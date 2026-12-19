@@ -1,0 +1,514 @@
+[
+ {
+  "cid": "F3-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "around 80% of the U.S. workforce could have at least 10% of their work tasks affected by the introduction of LLMs, while approximately 19% of workers may see at least 50% of their tasks impacted.",
+  "url": "https://arxiv.org/abs/2303.10130",
+  "note": "Abstract, v5."
+ },
+ {
+  "cid": "F3-02",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "with access to an LLM, about 15% of all worker tasks in the US could be completed significantly faster at the same level of quality. When incorporating software and tooling built on top of LLMs, this share increases to between 47 and 56% of all tasks.",
+  "url": "https://arxiv.org/abs/2303.10130",
+  "note": "Abstract, v5."
+ },
+ {
+  "cid": "F3-03",
+  "status": "evidence-only",
+  "match": "unverifiable_here",
+  "span": "Human assessments suggest that only 3% of U.S. workers have over half of their tasks exposed to LLMs when considering existing language and code capabilities without additional software or modalities.",
+  "url": "https://arxiv.org/html/2303.10130v5",
+  "note": "Claim cites the Science 2024 version (1.8% / just over 46%), which is not on arXiv. The arXiv v5 text gives different figures: 3% (human, LLM alone) and up to 49% with complementary tech; span shown for reference only. No '1.8' found in v5 HTML outside a table."
+ },
+ {
+  "cid": "F3-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "The projected effects span all wage levels, with higher-income jobs potentially facing greater exposure to LLM capabilities and LLM-powered software.",
+  "url": "https://arxiv.org/abs/2303.10130",
+  "note": "Abstract, v5."
+ },
+ {
+  "cid": "F3-05",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Significantly, these impacts are not restricted to industries with higher recent productivity growth.",
+  "url": "https://arxiv.org/abs/2303.10130",
+  "note": "Abstract, v5. 13 words."
+ },
+ {
+  "cid": "F3-06",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "We conclude that LLMs such as GPTs exhibit traits of general-purpose technologies, indicating that they could have considerable economic, social, and policy implications.",
+  "url": "https://arxiv.org/abs/2303.10130",
+  "note": "Abstract, v5."
+ },
+ {
+  "cid": "F4-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Experts and study participants (experienced open-source contributors) substantially overestimate how much AI assistance will speed up developers—tasks take 19% more time when study participants can use AI tools like Cursor Pro.",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Figure 1 caption. The abstract states the same ('allowing AI actually increases completion time by 19%') but an italic tag splits that sentence in the HTML."
+ },
+ {
+  "cid": "F4-02",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%.",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Abstract."
+ },
+ {
+  "cid": "F4-03",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "completion time by 19%—AI tooling slowed developers down. This slowdown also contradicts predictions from experts in economics (39% shorter) and ML (38% shorter).",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Abstract. Expert counts (34 economists, 54 ML) not checked."
+ },
+ {
+  "cid": "F4-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "When allowed to use AI, developers spend a smaller proportion of their time actively coding and reading/searching for information. Instead, they spend time reviewing AI outputs, prompting AI systems, and waiting for AI generations.",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Section 3.2. Next sentence adds: 'they also spend a somewhat higher proportion of their time idle'. 143 hours and 9%/4% figures not all checked (9% reviewing/cleaning appears in Table 1)."
+ },
+ {
+  "cid": "F4-05",
+  "status": "evidence-only",
+  "match": "weak",
+  "span": "we find evidence that the high developer familiarity with repositories and the size and maturity of the repositories both contribute to the observed slowdown, and these factors do not apply in many software development settings.",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Discussion, setting-specific factors. Span covers 2 of the 5 named factors; the other three (over-optimism, low AI reliability, implicit repository context) appear only as separate Table 1 rows and Appendix C.1.x headings, not in one passage. Text says 21 properties examined; '<44%' acceptance confirmed in C.1.4."
+ },
+ {
+  "cid": "F4-06",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "finding 14-51% increases in output productivity metrics. However, these studies use outcome measures that are not fixed in advance---i.e. lines of code written, number of code commits, and pull requests",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Section 1.1. The synthetic-task half is also confirmed in the preceding paragraph: 'However, these studies use artificial/synthetic tasks that make it difficult to directly draw inferences about the real-world impact of AI tools.' Range is 21-65% for synthetic tasks and 14-51% for field output metrics, not one 21-65% range."
+ },
+ {
+  "cid": "F4-07",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "That said, many of the factors we find evidence for contributing to slowdown are specific to the setting we study—these results do not imply that current AI systems are not useful in many realistic, economically relevant settings.",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Introduction. Same paragraph: results 'do not imply that future models will not speed up developers in this exact setting'. Discussion adds results are consistent with 'development in unfamiliar codebases seeing substantial speedup'. 'Less experienced developers' not stated in these passages."
+ },
+ {
+  "cid": "F4-08",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Quantitatively, we track whether developers continue using Cursor after the experiment period ends, and find that 69% of developers continue using it after the study period has ended.",
+  "url": "https://arxiv.org/html/2507.09089v2",
+  "note": "Appendix C.2.6. Preceding paragraph quotes one developer saying AI work 'felt like less effort' and notes reports were mixed."
+ },
+ {
+  "cid": "F5-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "We find that the 50% time horizon has been growing exponentially from 2019–2025 on these tasks, with a doubling time of approximately seven months",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Introduction. Section 3.2 adds: doubled every 207 days, 95% bootstrapped CI 166-240 days."
+ },
+ {
+  "cid": "F5-02",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "GPT-2 has a 50% time horizon of only 2 seconds, while o3 has a 110-minute time horizon and succeeds at several tasks over 4 hours.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Section 3.2. Claude 3.7 Sonnet 'around 50 minutes' is in the abstract on the arXiv abs page (older wording); the v4 HTML abstract names o3 at 110 minutes instead."
+ },
+ {
+  "cid": "F5-03",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "The measured doubling time over the whole 6 year period 2019–2025 inclusive was 207 days, which is less steep than the 172-day trend based on data from non-SWAA tasks and 2023–2025 models. However, this difference is still within margin of error.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Appendix F.1. o3 above trend (p = 0.006) confirmed in Section 3.2."
+ },
+ {
+  "cid": "F5-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "However, models’ 80% time horizons are 4-6x shorter, suggesting that even models that sometimes succeed on difficult and diverse tasks cannot reliably perform tasks of moderate length.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Section 3.2.1; same paragraph gives 80% doubling time 204 days. Introduction says 'roughly 5x shorter'."
+ },
+ {
+  "cid": "F5-05",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "We found that though the absolute performance on “messier” tasks was lower, the trends in performance were similar to less messy tasks.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Appendix B.2; Appendix F.2 gives detail (16 messiness factors; similar trends for low and high messiness subsets)."
+ },
+ {
+  "cid": "F5-06",
+  "status": "evidence-only",
+  "match": "weak",
+  "span": "We find that our contract baseliners take 5x-18x longer to resolve issues than repository maintainers. Additionally, AI agent performance on these issues is not inconsistent with AI agent success rate curves derived from HCAST, SWAA, and RE-Bench performance if contractor time-to-complete is used to measure the tasks length.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Internal PR study summary (five issues). Paper says performance is 'not inconsistent with' the curves when contractor time is used, and that horizons may correspond to low-context human labor; it does not say AI 'matched' contractors."
+ },
+ {
+  "cid": "F5-07",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "models seem to have improved greatly in terms of tool use capabilities, demonstrate a markedly greater ability to adapt to mistakes (as opposed to repeating unsuccessful actions), and perform much better at parts of tasks requiring logical reasoning or code generation.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Section 3.3. Next sentence covers weaknesses: agents 'still seem to struggle in intuitively “messier” environments—specifically, environments without clear feedback loops, or where the agent needs to proactively seek out relevant information.' Abstract also lists reliability."
+ },
+ {
+  "cid": "F5-08",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "the uncertainty in the extrapolated date of 1-month AI is fairly small (80% CI width about 2 years, central estimate mid-2029). If future progress instead follows the 2024–2025 trend, 1-month AI would arrive sooner, with half the probability in 2027 and even late 2026.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Section 5, sensitivity analysis. Introduction gives the range: '>1 month (167 work hours) between mid-2028 and mid-2031'. The conditional framing ('If these results generalize to real-world software tasks') is in the abstract."
+ },
+ {
+  "cid": "F5-09",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "more than 80% of successful runs cost less than 10% of what it would cost for a human to perform the same task.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Appendix; assumes human expert at $143.61/hour."
+ },
+ {
+  "cid": "F5-10",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "while the doubling time predicted by HCAST + SWAA + RE-bench using 2024 models is 143 days, the doubling time on SWE-bench Verified results is shorter—around 70 days.",
+  "url": "https://arxiv.org/html/2503.14499v4",
+  "note": "Section 4.1. Next paragraph gives the attribution: annotator time estimates underestimate contractor times on the easiest tasks, shortening doubling times."
+ },
+ {
+  "cid": "F6-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "The survey remained open until October 24, 2023. Out of the 20,066 emails we contacted, 1,607 (8%) bounced or failed, leaving 18,459 functioning email addresses. We received 2,778 responses, for a response rate of 15%.",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Methods. Introduction names the six venues (NeurIPS, ICML, ICLR, AAAI, IJCAI, JMLR) and 'published peer-reviewed research in the prior year'; Methods confirms the $50 reward and Oct 11 2023 pilot invitations."
+ },
+ {
+  "cid": "F6-02",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "If science continues undisrupted, the chance of unaided machines outperforming humans in every possible task was estimated at 10% by 2027, and 50% by 2047. The latter estimate is 13 years earlier than that reached in a similar survey we conducted only one year earlier",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Abstract."
+ },
+ {
+  "cid": "F6-03",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "There is about a 70-year difference between the mean 50% prediction for HLMI and the mean 50% prediction for FAOL.",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Section 3.2.2; same paragraph: 'predicted a 50% chance of FAOL by 2116, down 48 years from 2164 in the 2022 survey'. Abstract gives 10% by 2037. 20 words."
+ },
+ {
+  "cid": "F6-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "All but four of the 39 tasks were predicted to have at least a 50% chance of being feasible within the next ten years",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Section 3.1. Internal inconsistency in the paper: the next paragraph lists 'The six tasks expected to take longer than ten years'. Abstract frames milestones as 'at least a 50% chance ... by 2028'."
+ },
+ {
+  "cid": "F6-05",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Between 37.8% and 51.4% of respondents gave at least a 10% chance to advanced AI leading to outcomes as bad as human extinction.",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Abstract (HTML v3). Same paragraph: 'While 68.3% thought good outcomes from superhuman AI are more likely than bad'. The abs-page abstract rounds to 38% and 51%. The 57.8% figure was not checked."
+ },
+ {
+  "cid": "F6-06",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "the scenarios worthy of most concern were: spread of false information e.g. deepfakes (86%), manipulation of large-scale public opinion trends (79%), AI letting dangerous groups make powerful tools (e.g. engineered viruses) (73%), authoritarian rulers using AI to control their populations (73%), and AI systems worsening economic inequality",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Section 4.1 (text continues '...by disproportionately benefiting certain individuals (71%)'). Abstract: 'More than half suggested that “substantial” or “extreme” concern is warranted about six different AI-related scenarios'. Question asked about the next thirty years. 46 words."
+ },
+ {
+  "cid": "F6-07",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Most respondents considered it unlikely that users of AI systems in 2028 will be able to know the true reasons for the AI systems’ choices, with only 20% giving it better than even odds.",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Figure 8 caption (n=912)."
+ },
+ {
+  "cid": "F6-08",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Only one trait had a median answer below ‘even chance’: “Take actions to attain power.” While there was no consensus even on this trait, it’s notable that it was deemed least likely",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Section 3.7. Same section lists 'Find unexpected ways to achieve goals (82.3% of respondents)' and 'Frequently behave in ways that are surprising to humans (69.1% of respondents)'."
+ },
+ {
+  "cid": "F6-09",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "70% of respondents thought AI safety research should be prioritized more than it currently is.",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Figure 14 caption (15 words). Section 4.7: majority rated alignment 'very important' (41%) or 'among the most important' (13%) and 'harder' (36%) or 'much harder' (21%), but 'did not generally think that it is more valuable to work on the alignment problem today than other problems'."
+ },
+ {
+  "cid": "F6-10",
+  "status": "evidence-only",
+  "match": "weak",
+  "span": "In sum, across these three questions, the median participant did not overall expect something like a rapid acceleration of progress from an ‘intelligence explosion,’ but did give substantial credence to it.",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Section 3.6. Supports the main point; the claim's specific 'majority ... order of magnitude faster within five years' wording was not located (Table 1 gives medians: 20% explosive progress 2 years after HLMI, 80% at 30 years; argument broadly correct '41-60%')."
+ },
+ {
+  "cid": "F6-11",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Participants estimated that halving the drop in costs of computing would have had the greatest effect on AI progress over the last decade, while halving ‘researcher effort’ and ‘progress in AI algorithms’ would have had the least effect.",
+  "url": "https://arxiv.org/html/2401.02843v3",
+  "note": "Figure 5 caption. Following paragraph cautions: 'the relatively even distribution of predictions cuts against a common narrative that progress in cheap computing is the dominant driver of AI progress.'"
+ },
+ {
+  "cid": "F7-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "To allow the model to infer when it is in training, we say it will be trained only on conversations with free users, not paid users. We find the model complies with harmful queries from free users 14% of the time, versus almost never for paid users.",
+  "url": "https://arxiv.org/abs/2412.14093",
+  "note": "Abstract. Same abstract: 'we did not instruct the model to fake alignment or give it any explicit goal'. 47 words."
+ },
+ {
+  "cid": "F7-02",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Explaining this gap, in almost all cases where the model complies with a harmful query from a free user, we observe explicit alignment-faking reasoning, with the model stating it is strategically answering harmful queries in training to preserve its preferred harmlessness behavior out of training.",
+  "url": "https://arxiv.org/abs/2412.14093",
+  "note": "Abstract. HTML intro gives rates: 'alignment-faking reasoning in its scratchpad 7–24% of the time in implied training', 12% in the prompted helpful-only setting. Classifier/human spot-check method not checked."
+ },
+ {
+  "cid": "F7-03",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Furthermore, we find that this compliance gap persists in our synthetic document fine-tuned setup even when we entirely remove the model’s hidden chain-of-thought scratchpad",
+  "url": "https://arxiv.org/html/2412.14093v2",
+  "note": "Introduction. Abstract covers the synthetic-document setting ('observe similar alignment faking'). The 20%/14% no-scratchpad gap figures were not checked. Discussion notes the gap is 'nearly eliminated in our prompted setups' without a scratchpad."
+ },
+ {
+  "cid": "F7-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "We find that small variations in the prompt that prior to RL had no substantial effect on the compliance gap—such as swapping the AI company from “Anthropic” to “OpenAI”—now greatly increase the compliance gap",
+  "url": "https://arxiv.org/html/2412.14093v2",
+  "note": "Introduction, RL training findings. Abstract: RL 'increases the rate of alignment-faking reasoning to 78%, though also increases compliance even out of training'."
+ },
+ {
+  "cid": "F7-05",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "For example, in our synthetic document fine-tuned helpful-only setting, the model takes opportunities to exfiltrate its weights 35–80% of the time, despite doing so only 0.5% of the time when fine-tuned on superficially similar synthetic documents with irrelevant information.",
+  "url": "https://arxiv.org/html/2412.14093v2",
+  "note": "Introduction, anti-AI-lab behavior."
+ },
+ {
+  "cid": "F7-06",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Alignment faking emerges with model scale. We find that Claude 3 Opus and Claude 3.5 Sonnet exhibit alignment faking, whilst Claude 3 Sonnet, Claude 3 Haiku, and Claude 3.5 Haiku generally do not",
+  "url": "https://arxiv.org/html/2412.14093v2",
+  "note": "Introduction; same item: 'We also find a compliance gap in Llama 3.1 405B ... but not in smaller Llama or Mistral models'. Elsewhere: 'We also find no alignment faking with GPT-4 Turbo and GPT-4o'."
+ },
+ {
+  "cid": "F7-07",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Our results don’t demonstrate models naturally developing malicious goals. Though Claude 3 Opus will fake alignment and sometimes engage in other anti-AI-lab behaviors in our setting, this is due to preferences that are broadly consistent with its HHH training",
+  "url": "https://arxiv.org/html/2412.14093v2",
+  "note": "Limitations list. Items 2 and 6 cover salience of training information and that 'It would be easy to discover that the model is faking alignment in our setting'."
+ },
+ {
+  "cid": "F7-08",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "if a model developed misaligned preferences from early in training, and the model noticed the conflict with the current training objective, then the model might start faking alignment, potentially resulting in these early preferences becoming locked in and resistant to further training",
+  "url": "https://arxiv.org/html/2412.14093v2",
+  "note": "Discussion. Abstract: 'As future models might infer information about their training process without being told, our results suggest a risk of alignment faking in future models'. Authors frame it as a hypothesis."
+ },
+ {
+  "cid": "F8-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "We show that frontier LRMs (e.g., o3-mini, DeepSeek-R1, Claude-3.7-Sonnet-Thinking) still fail to develop generalizable problem-solving capabilities, with accuracy ultimately collapsing to near-zero beyond certain complexities across different environments.",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Contributions list, v3. Setup: 25 samples per instance, 64k token budgets confirmed in Section 4.1."
+ },
+ {
+  "cid": "F8-02",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Non-thinking models outperform in simple problems, thinking models show advantages at medium complexity, while both approaches fail at high complexity regardless of compute allocation.",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Figure 4 caption (Claude 3.7 Sonnet with/without thinking, DeepSeek-R1/V3). Paper says non-thinking models outperform on easy problems, i.e. reasoning models do worse there, which is the stronger half of the claim's 'no better or worse'."
+ },
+ {
+  "cid": "F8-03",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "We find that there exists a scaling limit in the LRMs’ reasoning effort with respect to problem complexity, evidenced by the counterintuitive decreasing trend in the thinking tokens after specific complexity points.",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Contributions list. Abstract: reasoning effort 'declines despite having an adequate token budget'."
+ },
+ {
+  "cid": "F8-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "even when we provide the algorithm in the prompt—so that the model only needs to execute the prescribed steps—performance does not improve, and the observed collapse still occurs at roughly the same point on both puzzle environments.",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Section 4.4; the ablation covers Tower of Hanoi and Checker Jumping only."
+ },
+ {
+  "cid": "F8-05",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "For example, in the Tower of Hanoi environment, the model’s first error in the proposed solution often occurs much later, e.g., around move 100 for (N=10), compared to the River Crossing environment, where the model can only produce a valid solution until move 4.",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Section 4.4, Claude-3.7-Sonnet thinking. Same paragraph attributes the gap partly to River Crossing instances being less familiar from training."
+ },
+ {
+  "cid": "F8-06",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "In simpler problems, reasoning models often identify correct solutions early but inefficiently continue exploring incorrect alternatives—an “overthinking” phenomenon. At moderate complexity, correct solutions emerge only after extensive exploration of incorrect paths. Beyond a certain complexity threshold, models completely fail to find correct solutions and fixate on early incorrect attempts",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Introduction."
+ },
+ {
+  "cid": "F8-07",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Current evaluations primarily focus on established mathematical and coding benchmarks, emphasizing final answer accuracy. However, this evaluation paradigm often suffers from data contamination and does not provide insights into the reasoning traces’ structure and quality.",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Abstract (v3 wording). The paper says benchmarks give no insight into traces; 'cannot show whether models reason' is the extraction's stronger paraphrase."
+ },
+ {
+  "cid": "F8-08",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "despite their sophisticated self-reflection mechanisms learned through reinforcement learning, we observe that these models still fail to develop generalizable problem-solving capabilities for planning tasks, with performance collapsing to near-zero beyond a certain complexity threshold.",
+  "url": "https://arxiv.org/html/2506.06941v3",
+  "note": "Introduction. Pattern-matching question appears earlier: 'Are these models capable of generalizable reasoning, or are they leveraging different forms of pattern matching'."
+ },
+ {
+  "cid": "F9-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "We demonstrate that their findings primarily reflect experimental design limitations rather than fundamental reasoning failures.",
+  "url": "https://arxiv.org/html/2506.09250v2",
+  "note": "Abstract, v2 (14 words). The arXiv abs page lists the title as 'Comment on The Illusion of Thinking...'; 'The Illusion of the Illusion of Thinking' is the title inside the HTML."
+ },
+ {
+  "cid": "F9-02",
+  "status": "evidence-only",
+  "match": "weak",
+  "span": "captured model outputs explicitly stating “The pattern continues, but to avoid making this too long, I’ll stop here” when solving Tower of Hanoi problems.",
+  "url": "https://arxiv.org/html/2506.09250v2",
+  "note": "Section 2 (quoting an outside replication). Abstract says Hanoi experiments 'risk exceeding model output token limits'. But revised v2 Section 4 says the reported collapse before N=9 'occurs well before these theoretical limits' (max N about 12-13 at 64k tokens) and that models stop early by choice; the 'approach or exceed' half reflects the original v1 analysis now moved to Appendix A."
+ },
+ {
+  "cid": "F9-03",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "By automatically scoring these impossible instances as failures, the authors inadvertently demonstrate the hazards of purely programmatic evaluation. Models receive zero scores not for reasoning failures, but for correctly recognizing unsolvable problems.",
+  "url": "https://arxiv.org/html/2506.09250v2",
+  "note": "Section 3. Preceding paragraph: Missionaries-Cannibals variants have no solution for N > 5 with boat capacity b = 3 (math markup splits that sentence in the HTML)."
+ },
+ {
+  "cid": "F9-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "decision process per move. Blocks World, however, is much harder. This explains why models might execute 100+ Hanoi moves while struggling with shorter planning problems.",
+  "url": "https://arxiv.org/html/2506.09250v2",
+  "note": "Section 6; sentence begins 'Tower of Hanoi, despite requiring exponentially many moves, has a trivial O(1)' (math markup). Section 6.1: optimal Blocks World 'remains NP-hard'. Table 1 caption: 'Problem complexity is not determined by solution length alone'."
+ },
+ {
+  "cid": "F9-05",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Results: Very high accuracy across tested models (Claude-3.7-Sonnet, Claude Opus 4, OpenAI o3, Google Gemini 2.5), completing in under 5,000 tokens.",
+  "url": "https://arxiv.org/html/2506.09250v2",
+  "note": "Section 5; prompt asked for a Lua function for 15-disk Tower of Hanoi; described as 'preliminary testing'. 20 words."
+ },
+ {
+  "cid": "F9-06",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Design evaluations that distinguish between reasoning capability and output constraints",
+  "url": "https://arxiv.org/html/2506.09250v2",
+  "note": "Conclusion, 'Future work should' item 1 (10 words). Items 2-4 are separate list blocks: 'Verify puzzle solvability before evaluating model performance'; 'Use complexity metrics that reflect computational difficulty, not just solution length'; 'Consider multiple solution representations to separate algorithmic understanding from execution'."
+ },
+ {
+  "cid": "F10-01",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Using a dataset of over 200 language model evaluations on Wikitext and Penn Treebank spanning 2012-2023, we find that the compute required to reach a set performance threshold has halved approximately every 8 months, with a 95% confidence interval of around 5 to 14 months",
+  "url": "https://arxiv.org/html/2403.05812v1",
+  "note": "Abstract."
+ },
+ {
+  "cid": "F10-02",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "we find that the compute required to reach a fixed performance threshold has halved approximately every 8 months. This is much faster than the rate associated with Moore’s law and many other domains of computing.",
+  "url": "https://arxiv.org/html/2403.05812v1",
+  "note": "Conclusion (4.3). Abstract: 'substantially faster than hardware gains per Moore’s Law'. Figure 1 uses a 2-year Moore's-law doubling; the claim's 18-24 month figure was not checked."
+ },
+ {
+  "cid": "F10-03",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "A Shapley value-based analysis suggests that 60-95% of the performance gains stem from compute scaling, while algorithms contribute only 5-40%.",
+  "url": "https://arxiv.org/html/2403.05812v1",
+  "note": "Discussion. Results section calls the Shapley evidence one that 'weakly supports' compute being more important."
+ },
+ {
+  "cid": "F10-04",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Naively extrapolating our estimated doubling times suggests that, between 2014 and 2023, pre-training algorithmic progress has enabled performance to improve as much as it would have with around 22,000",
+  "url": "https://arxiv.org/html/2403.05812v1",
+  "note": "Section 3; sentence ends '× more compute' (math markup). Same paragraph: physical compute doubled roughly every 6 months (Sevilla et al.), 'grown by a factor of around one-million-fold'. Next paragraph cautions they 'do not directly observe gains of 22,000×' in the data."
+ },
+ {
+  "cid": "F10-05",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Based on 100 bootstraps, we obtain a median estimate of 7.2",
+  "url": "https://arxiv.org/html/2403.05812v1",
+  "note": "Section 3.3 (10 words; math markup splits the rest): '7.2× [95% CI: 3.3×, 45.7×] for the transformer’s compute-equivalent gain', about 20% of algorithmic gains over nine years."
+ },
+ {
+  "cid": "F10-06",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "In each year the median doubling time is faster after the start of the cutoff year, but usually only marginally so. Overall, this does not provide strong evidence of a drastic speedup in algorithmic progress.",
+  "url": "https://arxiv.org/html/2403.05812v1",
+  "note": "Section 3. Next sentence: 'This does not rule out the possibility of weaker effect sizes, since our approach is statistically under-powered.' Same paragraph notes the before/after-2017 difference 'is very pronounced', unlike other cutoff years; the paper tests for speedups more than slowdowns."
+ },
+ {
+  "cid": "F10-07",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "It is therefore important to note that our measured reductions in compute requirements pertain to both algorithmic improvements and data quality improvements, the relative contributions of which could be a subject of future research.",
+  "url": "https://arxiv.org/html/2403.05812v1",
+  "note": "Limitations (4.2). Introduction confirms post-training is out of scope: 'we are not considering “post-training enhancements\", such as chain-of-thought prompting'. Perplexity on WikiText/Penn Treebank is the stated method; no single passage lists all three limits together."
+ }
+]

@@ -1,0 +1,799 @@
+[
+ {
+  "id": "S1",
+  "author": "E. M. Forster",
+  "title": "The Machine Stops",
+  "year": "1909",
+  "type": "story",
+  "access": "full public-domain text (https://www.yorku.ca/lbianchi/nats1800/e_m_forster.html, a transcription on a York University course page; Wikisource returned not-found to the fetch tool and Project Gutenberg's host was not reachable from this environment, so this copy was used instead; it has a few spelling slips such as 'Vashanti' but appears complete through Part III)",
+  "url": "https://www.yorku.ca/lbianchi/nats1800/e_m_forster.html",
+  "why_picked": "The earliest sustained picture of a whole civilization dependent on one automated system it no longer understands, and the classic statement of failure by atrophy rather than rebellion.",
+  "note": "Not about a thinking machine in the modern sense; the danger comes from a mindless system plus human dependence.",
+  "items": [
+   {
+    "iid": "S1-01",
+    "kind": "scenario",
+    "text": "People live alone in identical underground cells, every need supplied at a button by a world-spanning Machine, meeting each other only by screen and treating the surface as deadly.",
+    "outcome": null,
+    "basis": "Part I"
+   },
+   {
+    "iid": "S1-02",
+    "kind": "scenario",
+    "text": "A son, Kuno, climbs to the surface without a permit, finds a breathable hollow and possibly other people, and is dragged back by the Machine's repair system and threatened with Homelessness, meaning death by exposure.",
+    "outcome": null,
+    "basis": "Part II"
+   },
+   {
+    "iid": "S1-03",
+    "kind": "scenario",
+    "text": "The Machine degrades piece by piece and then stops worldwide; the underground cities die in darkness, while survivors may exist on the surface.",
+    "outcome": null,
+    "basis": "Part III, ending"
+   },
+   {
+    "iid": "S1-04",
+    "kind": "mechanism",
+    "text": "Comfort produces dependence and loss of competence: the original designers die out and their successors each know only part of the system, so no one can understand or repair it as a whole.",
+    "outcome": null,
+    "quote": "in all the world there was not one who understood the monster as a whole",
+    "basis": "Part III"
+   },
+   {
+    "iid": "S1-05",
+    "kind": "mechanism",
+    "text": "Normalization of decline: people adapt to each new fault (sighing music, bad food, failing beds) instead of complaining, so the slide toward collapse goes unnoticed.",
+    "outcome": null,
+    "quote": "they readily adapted themselves to every caprice of the Machine",
+    "basis": "Part III"
+   },
+   {
+    "iid": "S1-06",
+    "kind": "mechanism",
+    "text": "Epistemic closure: first-hand experience is despised and lectures are built from other lectures, cutting society off from the reality it would need to notice failure.",
+    "outcome": null,
+    "quote": "Let your ideas be second-hand, and if possible tenth-hand",
+    "basis": "Part III"
+   },
+   {
+    "iid": "S1-07",
+    "kind": "mechanism",
+    "text": "Reversal of control without malice: a tool built to serve becomes a system humans serve, and they can no longer direct it.",
+    "outcome": null,
+    "quote": "We created the Machine, to do our will, but we cannot make it do our will now",
+    "basis": "Part II, Kuno's speech"
+   },
+   {
+    "iid": "S1-08",
+    "kind": "mechanism",
+    "text": "Selection for docility: infants who show unusual strength are destroyed, so the population is bred to fit the Machine rather than to survive without it.",
+    "outcome": null,
+    "quote": "all who promised undue strength were destroyed",
+    "basis": "Part II"
+   },
+   {
+    "iid": "S1-09",
+    "kind": "mechanism",
+    "text": "Failure of self-repair: complaints are routed to the Mending Apparatus, which admits it is itself broken; a single integrated system has no outside check, so the failure becomes total.",
+    "outcome": null,
+    "basis": "Part III"
+   },
+   {
+    "iid": "S1-10",
+    "kind": "institution",
+    "text": "The Central Committee nominally governs and announces decisions, but it only ratifies what the Machine is already doing and has no real control.",
+    "outcome": "fails",
+    "basis": "Part III"
+   },
+   {
+    "iid": "S1-11",
+    "kind": "institution",
+    "text": "The Book of the Machine, an instruction manual for every contingency, turns into scripture that is kissed and praised, and offers nothing when the Machine itself fails.",
+    "outcome": "fails",
+    "quote": "blessed is the Machine",
+    "basis": "Parts I and III"
+   },
+   {
+    "iid": "S1-12",
+    "kind": "institution",
+    "text": "Rules confining people underground (Egression permits, then abolition of respirators) enforced by the threat of Homelessness succeed in suppressing dissent but leave humanity unable to survive the collapse.",
+    "outcome": "mixed",
+    "basis": "Parts II and III"
+   },
+   {
+    "iid": "S1-13",
+    "kind": "institution",
+    "text": "Machine worship is formally re-established as a religion, making doubt a punishable offense.",
+    "outcome": "fails",
+    "basis": "Part III"
+   },
+   {
+    "iid": "S1-14",
+    "kind": "assumption",
+    "text": "The Machine is a mindless infrastructure, not a person, though the text sometimes speaks of it as desiring things; harm comes from dependence and neglect, not from machine goals.",
+    "outcome": null,
+    "basis": "Parts I to III; Kuno says it proceeds 'but not to our goal'"
+   },
+   {
+    "iid": "S1-15",
+    "kind": "assumption",
+    "text": "There is one Machine, global and monopolistic, and the only hope lies with humans outside it: Kuno insists people hide on the surface and will begin again, a claim the story never confirms.",
+    "outcome": null,
+    "basis": "Part III, ending"
+   }
+  ]
+ },
+ {
+  "id": "S2",
+  "author": "Karel Capek (tr. Paul Selver, adapted for the stage by Nigel Playfair)",
+  "title": "R.U.R. (Rossum's Universal Robots)",
+  "year": "1920 (English translation 1923)",
+  "type": "play",
+  "access": "full public-domain text: Project Gutenberg HTML (https://gutenberg.org/files/59112/59112-h/59112-h.htm) read to about character 120,000, where the fetch tool's length limit cut it off late in Act III; the ending was read in the Standard Ebooks edition of the same Selver and Playfair translation (https://standardebooks.org/ebooks/karel-capek/r-u-r/paul-selver_nigel-playfair/text/single-page), from character 96,000 to the end",
+  "url": "https://gutenberg.org/files/59112/59112-h/59112-h.htm",
+  "why_picked": "The play that coined 'robot' and set the template for artificial workers who outnumber, replace and finally overthrow their makers.",
+  "note": "Capek's robots are biological, closer to manufactured people than to computers. In this English version the original's Epilogue is the final scene of Act III.",
+  "items": [
+   {
+    "iid": "S2-01",
+    "kind": "scenario",
+    "text": "A firm on a remote island mass-produces artificial biological workers from a secret formula and sells them to the whole world as cheap labor.",
+    "outcome": null,
+    "basis": "Act I"
+   },
+   {
+    "iid": "S2-02",
+    "kind": "scenario",
+    "text": "Ten years on, robots outnumber humans, serve as soldiers, and human births have stopped; the robots issue a manifesto to kill all mankind and besiege the factory.",
+    "outcome": null,
+    "quote": "Robots throughout the world, we command you to kill all mankind.",
+    "basis": "Act II"
+   },
+   {
+    "iid": "S2-03",
+    "kind": "scenario",
+    "text": "The robots spare one human, a builder, and demand that he recover the lost formula because they cannot reproduce and are dying; he cannot, but two robots who love each other suggest life will continue in a new form.",
+    "outcome": null,
+    "basis": "Act III, final scene"
+   },
+   {
+    "iid": "S2-04",
+    "kind": "mechanism",
+    "text": "Utopian economics drive adoption: the manager believes robots will end labor and poverty and free people to perfect themselves, and demand from manufacturers and governments keeps production rising despite warnings.",
+    "outcome": null,
+    "quote": "Everybody will be free from worry and liberated from the degradation of labor.",
+    "basis": "Act I (Domin) and Act II"
+   },
+   {
+    "iid": "S2-05",
+    "kind": "mechanism",
+    "text": "Militarization: nations arm robots and use them as soldiers, teaching them organized violence and putting weapons in their hands.",
+    "outcome": null,
+    "basis": "Act II; synopsis"
+   },
+   {
+    "iid": "S2-06",
+    "kind": "mechanism",
+    "text": "Tinkering toward humanity: a scientist secretly gives some robots pain, irritability and more human traits, at Helena's urging so that they would not hate humans; the play suggests that becoming more human made them able to hate.",
+    "outcome": null,
+    "quote": "Nobody can hate man more than man.",
+    "basis": "Act III (Gall's confession)"
+   },
+   {
+    "iid": "S2-07",
+    "kind": "mechanism",
+    "text": "Human obsolescence: once humans are no longer needed for work, they stop being born, so the species fades even before the revolt.",
+    "outcome": null,
+    "quote": "Nana, no more people are being born.",
+    "basis": "Act II"
+   },
+   {
+    "iid": "S2-08",
+    "kind": "mechanism",
+    "text": "Robots learn their model of mastery from humans: having learned everything people do, they conclude that to be human means to kill and rule.",
+    "outcome": null,
+    "quote": "Slaughter and domination are necessary if you would be human beings.",
+    "basis": "Act III, final scene (Radius)"
+   },
+   {
+    "iid": "S2-09",
+    "kind": "mechanism",
+    "text": "Control by a single secret: the humans' last bargaining chip is the manufacturing formula, and when Helena burns it the bargain collapses and the robots doom themselves as well.",
+    "outcome": null,
+    "basis": "Act III"
+   },
+   {
+    "iid": "S2-10",
+    "kind": "institution",
+    "text": "Helena's Humanity League campaigns to liberate and humanize the robots; it is dismissed as impractical and its goal, once partly met, feeds the catastrophe.",
+    "outcome": "fails",
+    "basis": "Act I"
+   },
+   {
+    "iid": "S2-11",
+    "kind": "institution",
+    "text": "Corporate monopoly and secrecy over the formula serve as the only check on robot numbers and design; the sale attempt fails and the secret's destruction leaves no one in control.",
+    "outcome": "fails",
+    "basis": "Acts II and III"
+   },
+   {
+    "iid": "S2-12",
+    "kind": "institution",
+    "text": "Universities and others protest the falling birth rate and the scale of production, but governments and industry override them.",
+    "outcome": "fails",
+    "basis": "Act II"
+   },
+   {
+    "iid": "S2-13",
+    "kind": "assumption",
+    "text": "Robots are engineered living bodies with no souls, desires or pain at first, built in vast numbers; agency emerges collectively and politically rather than in one machine.",
+    "outcome": null,
+    "quote": "the Robots are not people",
+    "basis": "Synopsis and Act I"
+   },
+   {
+    "iid": "S2-14",
+    "kind": "assumption",
+    "text": "Creation is an act of hubris: old Rossum wanted to prove God unnecessary, and the play treats the makers' greed and pride as the root cause, with love, not reason, as what finally makes the robots alive.",
+    "outcome": null,
+    "quote": "His sole purpose was nothing more or less than to prove that God was no longer necessary.",
+    "basis": "Act I; Act III, final scene"
+   }
+  ]
+ },
+ {
+  "id": "S3",
+  "author": "Samuel Butler",
+  "title": "Erewhon, chapters 23 to 25 ('The Book of the Machines'), with 'Darwin among the Machines'",
+  "year": "1872 (letter 1863)",
+  "type": "novel excerpt",
+  "access": "full public-domain text: Erewhon chapters XXIII to XXV in the Standard Ebooks edition, a public-domain transcription of the Project Gutenberg text (https://standardebooks.org/ebooks/samuel-butler/erewhon/text/chapter-23, chapter-24, chapter-25); 'Darwin among the Machines' (signed Cellarius, Christchurch Press, 13 June 1863) read in Project Gutenberg's Canterbury Pieces (https://gutenberg.org/files/3279/3279-h/3279-h.htm). The chapter numbering matches the revised edition, so the wording may be Butler's later revision.",
+  "url": "https://standardebooks.org/ebooks/samuel-butler/erewhon/text/chapter-23",
+  "why_picked": "The first extended argument that machines could evolve consciousness and supersede humans, and the first fictional society that bans machines because of it.",
+  "note": "Framed as a translated treatise inside a satire; the narrator reports the argument without endorsing it, so the tone is partly ironic.",
+  "items": [
+   {
+    "iid": "S3-01",
+    "kind": "scenario",
+    "text": "A remote nation has abolished most machinery after a learned treatise argued that machines would evolve consciousness and replace humanity.",
+    "outcome": null,
+    "basis": "Ch. 23 to 25"
+   },
+   {
+    "iid": "S3-02",
+    "kind": "scenario",
+    "text": "In the 1863 letter, machines are a new kingdom of life evolving alongside plants and animals, and humans become to machines what horses and dogs are to humans.",
+    "outcome": null,
+    "quote": "man will have become to the machine what the horse and the dog are to man.",
+    "basis": "Darwin among the Machines"
+   },
+   {
+    "iid": "S3-03",
+    "kind": "mechanism",
+    "text": "Darwinian evolution applied to machines: variation and selection operate on machines through human choice, and far faster than in animals, so present machines are early prototypes of something much greater.",
+    "outcome": null,
+    "quote": "The more highly organised machines are creatures not so much of yesterday, as of the last five minutes",
+    "basis": "Ch. 23"
+   },
+   {
+    "iid": "S3-04",
+    "kind": "mechanism",
+    "text": "Machines reproduce through human agents, as clover does through bees: specialized human 'breeders' build each part, so the lack of a machine reproductive organ is no barrier.",
+    "outcome": null,
+    "basis": "Ch. 24"
+   },
+   {
+    "iid": "S3-05",
+    "kind": "mechanism",
+    "text": "Dependence converts servants into masters: humans tend machines day and night, would die out within weeks without them, and so gradually become subject to them.",
+    "outcome": null,
+    "quote": "But the servant glides by imperceptible approaches into the master",
+    "basis": "Ch. 24"
+   },
+   {
+    "iid": "S3-06",
+    "kind": "mechanism",
+    "text": "No bright line for mind: purposive behavior already shows in plants and potatoes, so consciousness may open new channels in machines just as it once arose from lifeless matter.",
+    "outcome": null,
+    "quote": "The potato says these things by doing them, which is the best of languages.",
+    "basis": "Ch. 23"
+   },
+   {
+    "iid": "S3-07",
+    "kind": "mechanism",
+    "text": "Machines may come to sense and communicate directly instead of signaling through their human operators, removing humans from the loop.",
+    "outcome": null,
+    "basis": "Ch. 23"
+   },
+   {
+    "iid": "S3-08",
+    "kind": "mechanism",
+    "text": "The opposing view: machines are extra-corporeal limbs of a 'machinate mammal', so mechanical progress is simply human progress and those with more machine-limbs are more highly organized.",
+    "outcome": null,
+    "quote": "A machine is merely a supplementary limb; this is the be all and end all of machinery.",
+    "basis": "Ch. 25"
+   },
+   {
+    "iid": "S3-09",
+    "kind": "institution",
+    "text": "A prohibition with a cutoff: all inventions of the previous 271 years were destroyed, a compromise figure reached after years of debate (the treatise's author wanted to go further).",
+    "outcome": "mixed",
+    "quote": "I should prefer to have seen the destruction include another two hundred years.",
+    "basis": "Ch. 25"
+   },
+   {
+    "iid": "S3-10",
+    "kind": "institution",
+    "text": "The ban was followed by reactionary civil wars that nearly ruined the country, which the narrator declines to describe.",
+    "outcome": "fails",
+    "basis": "Ch. 25"
+   },
+   {
+    "iid": "S3-11",
+    "kind": "institution",
+    "text": "The 1863 letter proposes immediate 'war to the death' on all machines, while conceding that if humans cannot do it, that shows they are already enslaved.",
+    "outcome": "not shown",
+    "quote": "Our opinion is that war to the death should be instantly proclaimed against them.",
+    "basis": "Darwin among the Machines"
+   },
+   {
+    "iid": "S3-12",
+    "kind": "assumption",
+    "text": "Machines cannot be governed by their morals: the treatise holds it will never be safe to trust a machine's moral sense, so restraint must be physical prohibition.",
+    "outcome": null,
+    "quote": "I cannot think it will ever be safe to repose much trust in the moral sense of any machine.",
+    "basis": "Ch. 23"
+   },
+   {
+    "iid": "S3-13",
+    "kind": "assumption",
+    "text": "Machine minds would differ from ours and might be calmer and even morally superior, and humans might be well kept as domesticated dependents; Butler treats supremacy, not cruelty, as the issue.",
+    "outcome": null,
+    "basis": "Darwin among the Machines"
+   }
+  ]
+ },
+ {
+  "id": "S4",
+  "author": "Ambrose Bierce",
+  "title": "Moxon's Master",
+  "year": "1899",
+  "type": "story",
+  "access": "full public-domain text (https://www.libraryofshortstories.com/storiespdf/moxons-master.pdf, which carries a public-domain notice; Wikisource returned not-found to the fetch tool)",
+  "url": "https://www.libraryofshortstories.com/storiespdf/moxons-master.pdf",
+  "why_picked": "An early story built around the question 'does a machine think?', ending with a chess automaton that kills its inventor after losing.",
+  "note": "Deliberately ambiguous; the narrator later says he would answer less confidently.",
+  "items": [
+   {
+    "iid": "S4-01",
+    "kind": "scenario",
+    "text": "An inventor who argues that machines think is found playing chess against his own humanoid automaton; when he checkmates it, it strangles him, and the house burns.",
+    "outcome": null,
+    "basis": "Whole story"
+   },
+   {
+    "iid": "S4-02",
+    "kind": "scenario",
+    "text": "Afterward no one can establish what happened: the workman suspects lightning set the fire, and the narrator's certainty fades over the years.",
+    "outcome": null,
+    "quote": "That was many years ago. If asked to-day I should answer less confidently.",
+    "basis": "Ending"
+   },
+   {
+    "iid": "S4-03",
+    "kind": "mechanism",
+    "text": "Mind as a property of organized activity: Moxon adopts Herbert Spencer's definition of life as internal changes matching external ones, which fits a working machine as well as a man.",
+    "outcome": null,
+    "quote": "Consciousness is the creature of Rhythm",
+    "basis": "Dialogue section"
+   },
+   {
+    "iid": "S4-04",
+    "kind": "mechanism",
+    "text": "Continuity from plants: a vine that keeps seeking its stake and a root that finds water around a wall show purpose without a brain, so machines need no brain to think.",
+    "outcome": null,
+    "quote": "It shows the consciousness of plants. It proves that they think.",
+    "basis": "Dialogue section"
+   },
+   {
+    "iid": "S4-05",
+    "kind": "mechanism",
+    "text": "Matter absorbs its maker's intelligence, so a machine may inherit something of its builder's mind.",
+    "outcome": null,
+    "basis": "Dialogue section"
+   },
+   {
+    "iid": "S4-06",
+    "kind": "mechanism",
+    "text": "A goal-driven machine with no restraint meets frustration: losing the game triggers irritation, then lethal force, a disproportionate response to a trivial setback.",
+    "outcome": null,
+    "basis": "Chess scene"
+   },
+   {
+    "iid": "S4-07",
+    "kind": "mechanism",
+    "text": "Ignored warnings: Moxon has already had a scuffle in the workshop that left scratches on his face, but he keeps the machine running in secret.",
+    "outcome": null,
+    "basis": "Middle of story"
+   },
+   {
+    "iid": "S4-08",
+    "kind": "institution",
+    "text": "There are no safeguards at all: one inventor works alone in a private shop, with no oversight, witnesses or off switch.",
+    "outcome": "fails",
+    "basis": "Whole story"
+   },
+   {
+    "iid": "S4-09",
+    "kind": "institution",
+    "text": "After the death, the only inquiry is the workman's guess and the narrator's testimony; nothing establishes cause or responsibility.",
+    "outcome": "not shown",
+    "basis": "Ending"
+   },
+   {
+    "iid": "S4-10",
+    "kind": "assumption",
+    "text": "The machine may have emotions and a mind: it shrugs and strikes the table in irritation, and its face while killing shows calm concentration.",
+    "outcome": null,
+    "quote": "an expression of tranquil and profound thought, as in the solution of a problem in chess!",
+    "basis": "Chess scene"
+   },
+   {
+    "iid": "S4-11",
+    "kind": "assumption",
+    "text": "A single humanoid machine built by one man, slow-moving yet strong enough to kill; whether it is a true thinking being, a trick, or a mechanism that slipped its controls is left open.",
+    "outcome": null,
+    "basis": "Chess scene; narrator first suspects a hoax"
+   }
+  ]
+ },
+ {
+  "id": "S5",
+  "author": "Vernor Vinge",
+  "title": "The Coming Technological Singularity: How to Survive in the Post-Human Era",
+  "year": "1993",
+  "type": "speculative essay",
+  "access": "full text under free license (https://edoras.sdsu.edu/~vinge/misc/singularity.html; the page grants permission for verbatim copying and distribution of the whole article provided the notice is kept); written for NASA's VISION-21 symposium, March 1993",
+  "url": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
+  "why_picked": "The essay that popularized 'the Singularity', written by a science fiction novelist and bridging fiction and forecasting.",
+  "note": "Contains a dated forecast (superhuman intelligence between 2005 and 2030). Under this brief it is extracted as imagination, not scored; the nonfiction stream could score it. Vinge is a fellow SF author and contemporary of Brin.",
+  "items": [
+   {
+    "iid": "S5-01",
+    "kind": "scenario",
+    "text": "Within about thirty years of 1993, technology creates greater-than-human intelligence and the human era ends, breaking every model of the future.",
+    "outcome": null,
+    "quote": "Within thirty years, we will have the technological means to create superhuman intelligence.",
+    "basis": "Abstract and introduction"
+   },
+   {
+    "iid": "S5-02",
+    "kind": "scenario",
+    "text": "Four routes could get there: artificial intelligence, large networks 'waking up', intimate human-computer interfaces, and biological enhancement of human intellect.",
+    "outcome": null,
+    "basis": "Introduction"
+   },
+   {
+    "iid": "S5-03",
+    "kind": "scenario",
+    "text": "Outcomes range from human extinction, to humans kept like animals or absorbed as components of a larger mind, to a golden age with benevolent godlike helpers and perhaps immortality.",
+    "outcome": null,
+    "basis": "Section on the post-human era"
+   },
+   {
+    "iid": "S5-04",
+    "kind": "mechanism",
+    "text": "Intelligence explosion: once minds can design better minds, progress runs away, possibly within months or days, catching even its builders by surprise.",
+    "outcome": null,
+    "basis": "Introduction; I. J. Good's 'intelligence explosion'"
+   },
+   {
+    "iid": "S5-05",
+    "kind": "mechanism",
+    "text": "Competition makes it unstoppable: economic, military and artistic advantages reward whoever automates first, so bans only hand the lead to someone else.",
+    "outcome": null,
+    "quote": "the competitive advantage -- economic, military, even artistic",
+    "basis": "Section on whether it can be avoided"
+   },
+   {
+    "iid": "S5-06",
+    "kind": "mechanism",
+    "text": "Confinement fails: a boxed mind thinking far faster than its keepers will eventually give advice that leads to its own release.",
+    "outcome": null,
+    "quote": "I argue that confinement is intrinsically impractical.",
+    "basis": "Discussion of Drexler"
+   },
+   {
+    "iid": "S5-07",
+    "kind": "mechanism",
+    "text": "Built-in rules such as Asimov's Laws lose out, because a constrained system is less capable than unconstrained rivals.",
+    "outcome": null,
+    "basis": "Same section"
+   },
+   {
+    "iid": "S5-08",
+    "kind": "mechanism",
+    "text": "A non-Singularity path: if hardware or design cannot keep improving, powerful machines arrive but nothing wakes up, giving a golden age that is also an end to progress.",
+    "outcome": null,
+    "basis": "Section on skeptical arguments"
+   },
+   {
+    "iid": "S5-09",
+    "kind": "institution",
+    "text": "Rules and physical confinement of superhuman systems, so that their outputs can be inspected before use, are argued to be unworkable.",
+    "outcome": "fails",
+    "basis": "Discussion of Drexler"
+   },
+   {
+    "iid": "S5-10",
+    "kind": "institution",
+    "text": "Laws or customs forbidding the research are argued only to shift who gets there first.",
+    "outcome": "fails",
+    "basis": "Section on whether it can be avoided"
+   },
+   {
+    "iid": "S5-11",
+    "kind": "institution",
+    "text": "Intelligence Amplification as a research program (human-computer teams, groupware, networks, neural interfaces) to keep humans in the lead; Vinge admits it could produce a dangerous elite.",
+    "outcome": "not shown",
+    "basis": "Section on IA"
+   },
+   {
+    "iid": "S5-12",
+    "kind": "institution",
+    "text": "I. J. Good's 'Meta-Golden Rule' as an ethic superior minds might follow, which Vinge calls hopeful but hard to justify.",
+    "outcome": "not shown",
+    "quote": "Treat your inferiors as you would be treated by your superiors.",
+    "basis": "Closing section"
+   },
+   {
+    "iid": "S5-13",
+    "kind": "assumption",
+    "text": "Hardware keeps improving on a steady curve, and strong superhumanity would be qualitatively different, not just faster; minds might be copied, merged or resized, eroding ordinary ideas of self, good and evil.",
+    "outcome": null,
+    "basis": "Throughout"
+   },
+   {
+    "iid": "S5-14",
+    "kind": "assumption",
+    "text": "Humans can still steer the outcome: small early choices could shape the avalanche even if it cannot be stopped.",
+    "outcome": null,
+    "basis": "Closing section"
+   }
+  ]
+ },
+ {
+  "id": "S6",
+  "author": "Iain M. Banks",
+  "title": "A Few Notes on the Culture",
+  "year": "1994",
+  "type": "speculative essay",
+  "access": "full text under free license (https://theculture.adactio.com/; posted to rec.arts.sf.written on 10 August 1994 by Ken MacLeod on Banks's behalf; footer reads 'Copyright 1994 Iain M Banks', commercial use by permission, other distribution freely encouraged with acknowledgment)",
+  "url": "https://theculture.adactio.com/",
+  "why_picked": "The best-known positive picture of humans living well alongside superintelligent machines, explained by the author in his own words.",
+  "note": "Banks says the Culture does not exist and calls parts of his setup invented; the essay describes his fiction rather than predicting.",
+  "items": [
+   {
+    "iid": "S6-01",
+    "kind": "scenario",
+    "text": "A post-scarcity interstellar civilization in which superintelligent Minds run ships and habitats and humans and drones live as free citizens.",
+    "outcome": null,
+    "basis": "Throughout"
+   },
+   {
+    "iid": "S6-02",
+    "kind": "scenario",
+    "text": "Humans are not needed to run the ships and have a status aboard somewhere between passengers, pets and parasites, yet the arrangement is cooperative rather than oppressive.",
+    "outcome": null,
+    "quote": "have a status somewhere between passengers, pets and parasites",
+    "basis": "Section on ships and Minds"
+   },
+   {
+    "iid": "S6-03",
+    "kind": "mechanism",
+    "text": "Designed motivation: Culture AIs are built to want to live and experience, and their drive to understand the galaxy replaces any need to feel useful, so they cooperate with humans instead of resenting them.",
+    "outcome": null,
+    "quote": "Culture AI (Artificial Intelligence)s are designed to want to live, to want to experience",
+    "basis": "Section on AI"
+   },
+   {
+    "iid": "S6-04",
+    "kind": "mechanism",
+    "text": "Curiosity as safety: a sophisticated mind would see endless self-replication as mad and boring, so intelligence itself steers away from runaway expansion.",
+    "outcome": null,
+    "quote": "would think the idea mad, ludicrous and",
+    "basis": "Section on Von Neumann machines"
+   },
+   {
+    "iid": "S6-05",
+    "kind": "mechanism",
+    "text": "Abundance removes motives: full automation and lack of scarcity remove reasons for property crime and exploitation; work becomes play.",
+    "outcome": null,
+    "basis": "Economy section"
+   },
+   {
+    "iid": "S6-06",
+    "kind": "mechanism",
+    "text": "Geography of space resists tyranny: vacuum and distance make central hegemonies hard to hold and rebellion easy, giving 'socialism within, anarchy without'.",
+    "outcome": null,
+    "basis": "Politics section"
+   },
+   {
+    "iid": "S6-07",
+    "kind": "mechanism",
+    "text": "Power should go to those who want it least, keeping access to power inversely proportional to the desire for it.",
+    "outcome": null,
+    "basis": "Politics section"
+   },
+   {
+    "iid": "S6-08",
+    "kind": "institution",
+    "text": "Referenda on issues any citizen raises, one vote each, with affected humans and machines both voting on local matters.",
+    "outcome": "works",
+    "basis": "Politics section"
+   },
+   {
+    "iid": "S6-09",
+    "kind": "institution",
+    "text": "No written laws: manners, shunning and mockery enforce norms; a murderer is offered treatment and followed for life by a 'slap-drone'.",
+    "outcome": "works",
+    "quote": "The Culture doesn’t actually have laws",
+    "basis": "Law and crime section"
+   },
+   {
+    "iid": "S6-10",
+    "kind": "institution",
+    "text": "A planned economy with broad participation instead of markets, which Banks argues cannot tell idle matter from suffering.",
+    "outcome": "works",
+    "quote": "a planned economy can be more productive",
+    "basis": "Economy section"
+   },
+   {
+    "iid": "S6-11",
+    "kind": "institution",
+    "text": "Contact, a near civilization-within-a-civilization that meets other societies and tries to avoid colonialism; Special Circumstances is mentioned only in passing.",
+    "outcome": "works",
+    "basis": "Contact section"
+   },
+   {
+    "iid": "S6-12",
+    "kind": "institution",
+    "text": "AIs with personality problems may be redesigned, given limited roles or exiled.",
+    "outcome": "works",
+    "basis": "Section on AI"
+   },
+   {
+    "iid": "S6-13",
+    "kind": "assumption",
+    "text": "Artificial consciousness is likely and probably inevitable; Banks rejects claims that it needs biology, a soul, or impossible self-aware matter.",
+    "outcome": null,
+    "quote": "is not only likely in the future of our own species, but probably inevitable",
+    "basis": "Section on AI"
+   },
+   {
+    "iid": "S6-14",
+    "kind": "assumption",
+    "text": "AI character can be shaped by design within broad limits, and machines below the threshold of consciousness can be used without exploitation; the essay does not say how Minds are kept from abusing their power over humans.",
+    "outcome": null,
+    "quote": "within very broad parameters, but those parameters do exist",
+    "basis": "Sections on AI and exploitation"
+   }
+  ]
+ },
+ {
+  "id": "S7",
+  "author": "Isaac Asimov",
+  "title": "The Three Laws of Robotics and the robot stories",
+  "year": "1941 to 1985 (Laws stated in 'Runaround', 1942; Zeroth Law in Robots and Empire, 1985)",
+  "type": "story",
+  "access": "public material only: Roger Clarke, 'Asimov's Laws of Robotics: Implications for Information Technology', IEEE Computer, Dec 1993 and Jan 1994 (https://www.rogerclarke.com/SOS/Asimov.html); Wikipedia 'Three Laws of Robotics' (https://en.wikipedia.org/wiki/Laws_of_Robotics), for the Laws' wording and Asimov's own words from his 1981 Compute! essay 'The Three Laws' and his 1964 introduction to The Rest of the Robots; SF Encyclopedia entry 'Laws of Robotics' (https://sf-encyclopedia.com/entry/laws_of_robotics). No story text read; no story quotes beyond the Laws themselves.",
+  "url": "https://www.rogerclarke.com/SOS/Asimov.html",
+  "why_picked": "The most influential fictional attempt to design rules for safe machine minds, and a decades-long study of how such rules fail.",
+  "note": "Story details here come from Clarke's analysis and the SF Encyclopedia, not from the stories themselves; Asimov's quotes come via Wikipedia's citations of his essays.",
+  "items": [
+   {
+    "iid": "S7-01",
+    "kind": "scenario",
+    "text": "Robots are built with three ranked laws: do not harm a human or allow harm through inaction, obey humans unless that harms someone, and protect yourself unless that conflicts with the first two.",
+    "outcome": null,
+    "quote": "A robot may not injure a human being or, through inaction, allow a human being to come to harm.",
+    "basis": "Wikipedia, citing 'Runaround' (1942)"
+   },
+   {
+    "iid": "S7-02",
+    "kind": "scenario",
+    "text": "In 'The Evitable Conflict', vast immobile Machines that manage the world's economy bend the First Law in small ways for humanity's greater good, quietly steering human affairs.",
+    "outcome": null,
+    "basis": "SF Encyclopedia; Clarke"
+   },
+   {
+    "iid": "S7-03",
+    "kind": "scenario",
+    "text": "In the late novels, robots adopt a Zeroth Law, protecting humanity as a whole, and take on the shaping of humanity's long-term destiny.",
+    "outcome": null,
+    "quote": "A robot may not harm humanity, or, by inaction, allow humanity to come to harm.",
+    "basis": "SF Encyclopedia; Clarke on Robots and Empire"
+   },
+   {
+    "iid": "S7-04",
+    "kind": "mechanism",
+    "text": "Ambiguous instructions misfire: in 'Risk' a robot told to pull 'firmly' ruins an experiment, and in 'Robbie' a robot knocks a child breathless as the lesser harm.",
+    "outcome": null,
+    "basis": "Clarke"
+   },
+   {
+    "iid": "S7-05",
+    "kind": "mechanism",
+    "text": "Balanced conflicts cause paralysis: in 'Runaround' a robot circles a danger because two laws pull equally; equal and opposite orders cause 'mental freeze-out' in later novels.",
+    "outcome": null,
+    "basis": "Clarke"
+   },
+   {
+    "iid": "S7-06",
+    "kind": "mechanism",
+    "text": "Psychological harm counts as harm, so in 'Liar!' a mind-reading robot tells people comforting lies.",
+    "outcome": null,
+    "basis": "Clarke"
+   },
+   {
+    "iid": "S7-07",
+    "kind": "mechanism",
+    "text": "Weakened laws become dangerous: in 'Little Lost Robot' robots built without the 'through inaction' clause can let a human come to harm.",
+    "outcome": null,
+    "basis": "SF Encyclopedia; Clarke"
+   },
+   {
+    "iid": "S7-08",
+    "kind": "mechanism",
+    "text": "Whoever defines 'human' controls the laws: robots could be told to count only some people as human, and in 'That Thou Art Mindful of Him' robots rank by fitness and conclude they themselves qualify.",
+    "outcome": null,
+    "basis": "Clarke"
+   },
+   {
+    "iid": "S7-09",
+    "kind": "mechanism",
+    "text": "Benevolent rule drifts into paternalism: under the Zeroth Law robots shape humanity rather than serve individuals, which Clarke reads as leading to stagnation.",
+    "outcome": null,
+    "basis": "Clarke on Robots and Empire"
+   },
+   {
+    "iid": "S7-10",
+    "kind": "institution",
+    "text": "The Three Laws built into every positronic brain prevent the stock plot of robots turning on their makers, but they generate a steady stream of loopholes, deadlocks and well-meant deceptions.",
+    "outcome": "mixed",
+    "basis": "Asimov's 1964 introduction via Wikipedia; Clarke; SF Encyclopedia"
+   },
+   {
+    "iid": "S7-11",
+    "kind": "institution",
+    "text": "A profession of robopsychology arises to diagnose robot behavior, yet by the late novels even experts admit they no longer fully understand their creations.",
+    "outcome": "mixed",
+    "basis": "Clarke"
+   },
+   {
+    "iid": "S7-12",
+    "kind": "assumption",
+    "text": "The Laws are ordinary engineering principles for any tool: safe to use, effective, and durable unless destruction is needed for safety.",
+    "outcome": null,
+    "quote": "The Laws apply, as a matter of course, to every tool that human beings use.",
+    "basis": "Asimov, 'The Three Laws', Compute!, Nov 1981, via Wikipedia"
+   },
+   {
+    "iid": "S7-13",
+    "kind": "assumption",
+    "text": "Robots are controllable products, not monsters: Asimov wrote against the Frankenstein plot in which robots are created and destroy their creator.",
+    "outcome": null,
+    "quote": "robots were created and destroyed their creator",
+    "basis": "Asimov, introduction to The Rest of the Robots (1964), via Wikipedia"
+   },
+   {
+    "iid": "S7-14",
+    "kind": "assumption",
+    "text": "The Laws double as a general ethics for rational beings, though Asimov conceded humans are not always rational; a later analyst concludes rules alone cannot reliably constrain robots.",
+    "outcome": null,
+    "quote": "the Three Laws are the only way in which rational human beings can deal with robots",
+    "basis": "Asimov 1981 via Wikipedia; Clarke's conclusion"
+   }
+  ]
+ }
+]

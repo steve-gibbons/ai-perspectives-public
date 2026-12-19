@@ -1,0 +1,28 @@
+id: TR-ROLES-001
+type: transformation-record
+status: generated
+title: "Role workers over the extracted claims"
+transformation: "Rebuilt Dec 19 over quote-checked claims only (AI role workers rerun on the gated corpus; tools/mark_set_aside.py guards against unchecked citations; tools/prediction_rules_md.py lists only checked predictions). Quick-search outcome notes in predictions.json were replaced with 'pending formal check'. AI role workers (Claude subagents) with one job each: disagreement mapper and prediction tracker, assumption challenger, historical-parallels finder, research-versus-commentary checker, speculative comparer, book-list builder."
+inputs:
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "extractions/F.json sha256:3d86a7c3e1723997a014c9895839078d86e246c480b4a1a3b9185f4e9bbac9ed"
+  - "extractions/S1.json sha256:52da46a5c20a0c3bc1f3c13bb33f6ad0a874bd12adcc2a5a5c65efcadaf43ee8"
+  - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
+  - "prompts/10-role-shared-rules.md sha256:00b48f155f93b19eb1d03ae77a6212c07bbed08b0ac5bd4b5728415a7bfa1186"
+  - "prompts/20-roles.md sha256:aec0b2a73fc47b9923a29d0efea3fbe5b0d7de2629e004606c41d4aa52b24185"
+outputs:
+  - "results/disagreements.md sha256:6814cfa6f5044d49e76856983d725df62eaf23300dfb346578d87406c1bf5c44"
+  - "results/assumptions.md sha256:615df9a878644c9dcffdeff016ba1edb5bda3ef9d730d3291867c8b954712f5f"
+  - "results/history.md sha256:d2463f14423abdade730fd09b37eae8b3a860e53df4391c0745c7b58b53d798e"
+  - "results/research_vs_commentary.md sha256:a5a1f1a3542eadc288c4ae610b99f12c665e766dc54209c29bbb09ef88622ebf"
+  - "results/speculative_comparison.md sha256:c5e94672f86ce0dd73601ffebaa5decdeb84eb7706c9956e9eec21ee85a06d2a"
+  - "results/book_candidates.json sha256:bb06994748ec914f271e8b74be9b1a89f08f154fb37546ace173fd6c9739cb6b"
+  - "results/book_candidates.md sha256:adcd7641605e640236088ab5a46d2bbace96e73ce400116324a3109a4f1c0596"
+  - "results/predictions.json sha256:8f7c3eea5413e14ec181688ff8ffda0ef3b804a16e93b0045b48162968b43f3a"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

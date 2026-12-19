@@ -1,0 +1,994 @@
+[
+ {
+  "id": "F1",
+  "author": "Erik Brynjolfsson, Danielle Li, Lindsey R. Raymond",
+  "title": "Generative AI at Work",
+  "date": "2025-05",
+  "url": "https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf",
+  "type": "paper",
+  "viewpoint": "labor economists; field evidence of AI productivity gains, largest for novices",
+  "why_picked": "The most cited field study of generative AI productivity; it is an input to Acemoglu's macro estimate (D1-03) and tests the worker-productivity and who-benefits questions.",
+  "text_status": "full (author-hosted published version, Quarterly Journal of Economics 140(2):889-942, DOI 10.1093/qje/qjae044; read via a summarizing fetch covering about the first 100k of 120k characters). First circulated as NBER w31161 (2023).",
+  "claims": [
+   {
+    "cid": "F1-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Giving customer-support agents a GPT-based conversational assistant raised productivity, measured as issues resolved per hour, by about 15% on average.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Staggered rollout across 5,172 agents at a Fortune 500 business-software firm (89% outside the US, mostly the Philippines); +0.30 resolutions per hour, about 15.2%; the 2023 working paper reported 14%."
+   },
+   {
+    "cid": "F1-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Gains were concentrated among less experienced and lower-skilled agents, who improved by about 30%.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Heterogeneity by tenure and pre-period skill; lowest skill quintile +0.5 resolutions per hour (about 36%)."
+   },
+   {
+    "cid": "F1-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The most experienced and highest-skilled agents gained little speed and saw small declines in quality.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Top skill quintile: no change in handle time, small rise in chats per hour, small significant drops in resolution rate and customer satisfaction; authors attribute this to over-reliance on suggestions."
+   },
+   {
+    "cid": "F1-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI assistance improved how customers treated agents: customer sentiment rose and requests to escalate to a manager fell.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Sentiment +0.177 (SE 0.012) on a baseline of 0.141; manager requests -0.0088 on a baseline of 0.0377, roughly a 23% relative drop."
+   },
+   {
+    "cid": "F1-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Worker attrition fell after AI access, mainly through better retention of newer agents.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Attrition analysis in the same panel; magnitude not captured in the portion read."
+   },
+   {
+    "cid": "F1-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Agents kept part of their gains during AI outages, which the authors read as durable learning rather than mere dependence on the tool.",
+    "confidence": "authors' interpretation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Outage periods: treated agents still handled chats about 15-25% faster; gains largest for agents who had followed suggestions most closely."
+   },
+   {
+    "cid": "F1-07",
+    "q": 2,
+    "kind": "descriptive",
+    "claim": "The tool appears to spread the tacit know-how of top performers to novices, compressing the productivity gap between workers rather than widening it.",
+    "confidence": "authors' interpretation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Pattern of novice gains, top-worker null effects and outage persistence; interpretive."
+   },
+   {
+    "cid": "F1-08",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The evidence comes from one firm, one occupation with clear output metrics, and a GPT-3-based tool, so it measures a narrow, well-defined setting.",
+    "confidence": "limitation stated by design",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Study design; the authors frame external validity as an open question."
+   }
+  ]
+ },
+ {
+  "id": "F2",
+  "author": "Anders Humlum, Emilie Vestergaard",
+  "title": "Large Language Models, Small Labor Market Effects",
+  "date": "2025-04",
+  "url": "https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf",
+  "type": "paper",
+  "viewpoint": "labor economists; administrative-data evidence of near-zero early earnings and hours effects",
+  "why_picked": "The largest linked survey-plus-administrative study of chatbot adoption; its finding cuts against claims of imminent large labor disruption.",
+  "text_status": "full (BFI Working Paper 2025-56, read via a summarizing fetch of the first 100k of 120k characters). A revised version appears as NBER w33777 under the title 'Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI' (2025); only its abstract was read.",
+  "claims": [
+   {
+    "cid": "F2-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Chatbot adoption in AI-exposed Danish occupations was rapid, especially where employers encouraged it.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Surveys of about 25,000 workers per round in 11 exposed occupations at about 7,000 workplaces, late 2023 and late 2024; typical take-up 47% without employer encouragement and 83% with it."
+   },
+   {
+    "cid": "F2-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Users reported modest time savings, averaging 2.8% of work hours.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Self-reported survey measure linked to administrative records."
+   },
+   {
+    "cid": "F2-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Only about 3-7% of reported time savings showed up in workers' earnings.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Linked survey and payroll data; pass-through larger at firms that encouraged use."
+   },
+   {
+    "cid": "F2-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Difference-in-differences estimates show precise null effects of chatbot adoption on earnings, recorded hours and wages, at both worker and workplace level.",
+    "confidence": "precise zeros (authors' term)",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Pooled estimates rule out average effects larger than 1%; dynamic estimates rule out changes larger than 2% two years after ChatGPT's launch; occupation-level estimates generally rule out more than 6%."
+   },
+   {
+    "cid": "F2-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The null results hold for intensive users, early adopters, workplaces with heavy AI investment, workers reporting large gains, flexible-pay occupations and early-career jobs.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Subgroup analyses."
+   },
+   {
+    "cid": "F2-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Chatbots created new job tasks for 8.4% of workers, including some non-users, such as content generation, AI oversight and AI integration.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Survey: new workloads for 17% of users and about 5% of non-users; 50-95% of new tasks directly tied to AI use depending on occupation."
+   },
+   {
+    "cid": "F2-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Adoption is linked to occupational switching and task restructuring, but without net changes in hours or earnings.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Occupational transition analysis; revised NBER abstract adds that adopters move into higher-paying occupations where chatbots are more relevant, though too few to move average earnings."
+   },
+   {
+    "cid": "F2-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The authors find no differential trends suggesting that these effects are about to grow.",
+    "confidence": "hedged: no evidence of growth so far",
+    "prediction": {
+     "statement": "No sign that earnings or hours effects will soon emerge from chatbot adoption",
+     "horizon": "near term, unspecified"
+    },
+    "target": null,
+    "evidence_offered": "Pre- and post-trend analysis in the event-study design."
+   },
+   {
+    "cid": "F2-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The findings challenge narratives of imminent disruption from generative AI.",
+    "quote": "Our findings challenge narratives of imminent disruption from Generative AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "narratives of imminent labor-market disruption from generative AI",
+    "evidence_offered": "The null estimates above."
+   },
+   {
+    "cid": "F2-10",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "In the revised version the authors stress that the structure of work is changing well before any effect appears in earnings or hours.",
+    "confidence": "authors' framing in revision",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Revised NBER abstract: employers absorb AI through task reorganization, and technological change reshapes work before it surfaces in earnings or hours."
+   }
+  ]
+ },
+ {
+  "id": "F3",
+  "author": "Tyna Eloundou, Sam Manning, Pamela Mishkin, Daniel Rock",
+  "title": "GPTs are GPTs: Labor market impact potential of LLMs (Science, 2024); preprint 'GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models' (arXiv 2303.10130)",
+  "date": "2024",
+  "url": "https://arxiv.org/abs/2303.10130",
+  "type": "paper",
+  "viewpoint": "OpenAI and academic economists; task-exposure framework, explicitly not a forecast of displacement",
+  "why_picked": "The exposure measure used by Acemoglu (D1-02), the canaries study (D2-02) and much commentary; it tests what share of work LLMs could touch.",
+  "text_status": "partial (arXiv v5 abstract, Aug 2023, plus the Science 2024 abstract as indexed by Consensus; full text and the Science article body not read; Science volume and page numbers not verified from the page).",
+  "claims": [
+   {
+    "cid": "F3-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "About 80% of the US workforce could have at least 10% of their work tasks affected by LLMs, and about 19% could see at least half their tasks affected.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Rubric applied by human annotators and GPT-4 to O*NET tasks (arXiv version)."
+   },
+   {
+    "cid": "F3-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "With an LLM alone, about 15% of all US worker tasks could be done significantly faster at the same quality; with software built on LLMs, 47-56%.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Same rubric with and without complementary tooling (arXiv version)."
+   },
+   {
+    "cid": "F3-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "In the published Science version, roughly 1.8% of jobs could have over half their tasks affected by LLMs with simple interfaces, rising to just over 46% once current and likely future complementary software is counted.",
+    "confidence": "stated as potential",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Science 2024 abstract."
+   },
+   {
+    "cid": "F3-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Exposure spans all wage levels, and higher-income jobs may face greater exposure.",
+    "confidence": "may",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Occupational exposure by wage (arXiv version)."
+   },
+   {
+    "cid": "F3-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The projected effects are not confined to industries with high recent productivity growth.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Industry-level comparison (arXiv version)."
+   },
+   {
+    "cid": "F3-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "LLMs show traits of general-purpose technologies and could have considerable economic, social and policy implications.",
+    "confidence": "could",
+    "prediction": {
+     "statement": "LLMs will act as general-purpose technologies with broad economic effects",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Pervasiveness, improvement and complementary-innovation criteria."
+   },
+   {
+    "cid": "F3-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The authors make no predictions about the timeline of development or adoption; exposure measures potential task relevance, not job loss.",
+    "quote": "We do not make predictions about the development or adoption timeline of such LLMs.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Explicit statement in the abstract."
+   }
+  ]
+ },
+ {
+  "id": "F4",
+  "author": "Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR)",
+  "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+  "date": "2025-07",
+  "url": "https://arxiv.org/abs/2507.09089",
+  "type": "paper",
+  "viewpoint": "AI evaluation nonprofit; randomized trial finding AI slowed expert developers",
+  "why_picked": "The best-known randomized field test of frontier AI coding tools on real work; its result cuts against hype about coding speedups and against expert forecasts.",
+  "text_status": "partial (arXiv abstract page plus alphaXiv's structured summary of the full paper; full PDF not read directly).",
+  "claims": [
+   {
+    "cid": "F4-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Allowing experienced open-source developers to use early-2025 AI tools increased the time they took to finish real issues by about 19%.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "RCT: 16 developers, 246 issues randomly assigned AI-allowed or AI-disallowed, in mature repositories averaging 23,000 stars and 1.1 million lines of code; mainly Cursor Pro with Claude 3.5/3.7 Sonnet; log-linear model with HC3 errors."
+   },
+   {
+    "cid": "F4-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Developers expected AI to cut completion time by 24% beforehand and still believed it had cut time by 20% afterwards, despite the measured slowdown.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Pre-randomization forecasts and post-study estimates from the same developers."
+   },
+   {
+    "cid": "F4-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Economics and machine-learning experts predicted large speedups, about 39% and 38% reductions in completion time, which the result contradicts.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Incentivized forecasts from 34 economists and 54 ML experts."
+   },
+   {
+    "cid": "F4-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "With AI allowed, developers spent less time coding and searching and more time prompting, waiting for and reviewing AI output, and somewhat more time idle.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "143 hours of labeled screen recordings; about 9% of AI-allowed time on reviewing and cleaning AI output and 4% waiting on generations."
+   },
+   {
+    "cid": "F4-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Likely causes of the slowdown include over-optimism about AI, developers' deep familiarity with their repositories, large complex codebases, low AI reliability and missing implicit context.",
+    "confidence": "suggestive evidence (authors' wording)",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Factor analysis of 21 candidate explanations; developers accepted under 44% of AI generations and often heavily edited them."
+   },
+   {
+    "cid": "F4-06",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Earlier studies reporting 21-65% speedups relied on synthetic, self-contained tasks or on output metrics such as lines of code and commits that are not fixed in advance and can mislead.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "prior AI coding productivity studies (synthetic tasks, lines-of-code or commit metrics)",
+    "evidence_offered": "Literature review in the paper."
+   },
+   {
+    "cid": "F4-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The result is setting-specific: it does not show that AI tools never help, and less experienced developers, unfamiliar codebases or later models could see speedups.",
+    "confidence": "explicitly hedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Authors' stated caveats."
+   },
+   {
+    "cid": "F4-08",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Many developers kept using the AI editor after the study, and some reported that AI made work feel less effortful even if not faster.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Exit surveys: 69% continued using Cursor afterwards."
+   }
+  ]
+ },
+ {
+  "id": "F5",
+  "author": "Thomas Kwa, Ben West, Joel Becker, Amy Deng and others (METR)",
+  "title": "Measuring AI Ability to Complete Long Software Tasks (first posted as 'Measuring AI Ability to Complete Long Tasks')",
+  "date": "2025-03",
+  "url": "https://arxiv.org/abs/2503.14499",
+  "type": "paper",
+  "viewpoint": "AI evaluation nonprofit; quantifies exponential growth in agentic task length",
+  "why_picked": "The time-horizon metric is cited in the corpus (A2-01) and underlies many short-timeline arguments; its finding cuts against skeptics who say progress has stalled.",
+  "text_status": "partial (arXiv abstract page, v4 revised July 2026, plus alphaXiv's structured summary of the full paper; full PDF not read directly).",
+  "claims": [
+   {
+    "cid": "F5-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The length of software tasks (measured in skilled-human time) that frontier AI agents can complete with 50% success has doubled about every 7 months from 2019 to 2025.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "170 tasks (97 HCAST, 7 RE-Bench, 66 short atomic actions); over 800 human baselines totaling 2,529 hours by professionals averaging five years' experience; 12 frontier models; doubling time 207 days, 95% CI 166-240."
+   },
+   {
+    "cid": "F5-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Fifty-percent time horizons rose from about 2 seconds for GPT-2 to about 50 minutes for Claude 3.7 Sonnet and about 110 minutes for o3.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Logistic item-response fit per model."
+   },
+   {
+    "cid": "F5-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Progress may have accelerated since 2024, with a 2023-2025 doubling time near 172 days, though this is within the margin of error of the long-run trend.",
+    "confidence": "may; within margin of error",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Exploratory subset analysis; o3 above trend (p=0.006)."
+   },
+   {
+    "cid": "F5-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "At 80% reliability, horizons are 4-6 times shorter than at 50%, so models remain much less reliable on long tasks than headline horizons suggest.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "80% horizon fit; doubling about 204 days."
+   },
+   {
+    "cid": "F5-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Agents do worse on 'messier' tasks lacking clear feedback, but their rate of improvement on messy tasks has been similar to that on clean tasks.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "16 messiness factors rated across HCAST and RE-Bench tasks."
+   },
+   {
+    "cid": "F5-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "On real internal pull requests, AI performance matched low-context contractors, who took 5-18 times longer than the repository maintainers.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Small internal PR study."
+   },
+   {
+    "cid": "F5-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Gains came mainly from better reliability and error recovery, better logical reasoning and code, and better tool use; remaining weaknesses include tasks without clear feedback and failing to seek out information proactively.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Qualitative review of failed agent runs."
+   },
+   {
+    "cid": "F5-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "If the trend continues and generalizes to real work, AI could complete software tasks that take humans a month around mid-2029, within a range of mid-2028 to mid-2031, or as early as 2027 if the faster recent trend holds.",
+    "confidence": "conditional: if results generalize",
+    "prediction": {
+     "statement": "AI agents reach a one-month 50% time horizon on software tasks",
+     "horizon": "central mid-2029; range mid-2028 to mid-2031; early 2027 under the faster trend"
+    },
+    "target": null,
+    "evidence_offered": "Naive extrapolation of the fitted trend."
+   },
+   {
+    "cid": "F5-09",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Most successful agent runs were cheap relative to human labor.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Over 80% of successful runs cost less than 10% of an expert's pay for the same task."
+   },
+   {
+    "cid": "F5-10",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Applying the method to SWE-bench Verified gives an even faster doubling time of about 70 days, which the authors attribute to that benchmark underestimating easy-task difficulty.",
+    "confidence": "authors' explanation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "External-validity replication."
+   }
+  ]
+ },
+ {
+  "id": "F6",
+  "author": "Katja Grace, Harlan Stewart, Julia Fabienne Sandkühler, Stephen Thomas, Ben Weinstein-Raun, Jan Brauner, Richard C. Korzekwa",
+  "title": "Thousands of AI Authors on the Future of AI",
+  "date": "2024-01",
+  "url": "https://arxiv.org/abs/2401.02843",
+  "type": "paper",
+  "viewpoint": "AI Impacts expert survey; documents wide disagreement and shortening timelines",
+  "why_picked": "The largest survey of AI researchers on timelines and risk; cited in the corpus (B3-15) and the main empirical anchor for 'what experts think'.",
+  "text_status": "partial (arXiv abstract page, v3 Oct 2025, published in Journal of Artificial Intelligence Research 84:9 (2025), plus alphaXiv's structured summary of the full paper).",
+  "claims": [
+   {
+    "cid": "F6-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The survey drew 2,778 responses from researchers who published in 2022 at six top AI venues, a 15% response rate, in October 2023.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Preregistered online survey with a $50 incentive; checked for participation bias."
+   },
+   {
+    "cid": "F6-02",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Aggregate forecasts give a 10% chance that unaided machines outperform humans at every task by 2027 and a 50% chance by 2047, 13 years earlier than the 2022 survey.",
+    "confidence": "aggregate probability",
+    "prediction": {
+     "statement": "High-level machine intelligence: 10% chance by 2027, 50% by 2047",
+     "horizon": "2027 and 2047"
+    },
+    "target": null,
+    "evidence_offered": "Gamma distributions fitted to each respondent's answers and averaged."
+   },
+   {
+    "cid": "F6-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Full automation of all human occupations gets a 10% chance by 2037 and 50% by 2116, 48 years earlier than in 2022, leaving a roughly 70-year gap with the task-based question.",
+    "confidence": "aggregate probability; framing-sensitive",
+    "prediction": {
+     "statement": "Full automation of labor: 10% by 2037, 50% by 2116",
+     "horizon": "2037 and 2116"
+    },
+    "target": null,
+    "evidence_offered": "Same method; framing effects between fixed-years and fixed-probabilities questions observed."
+   },
+   {
+    "cid": "F6-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Respondents expect most specific milestones soon: all but four of 39 tasks had at least a 50% chance of feasibility within ten years.",
+    "confidence": "aggregate probability",
+    "prediction": {
+     "statement": "Most of 39 listed tasks become feasible for AI",
+     "horizon": "within ten years of 2023"
+    },
+    "target": null,
+    "evidence_offered": "Task-level questions, e.g. building a payment-processing site or writing indistinguishable songs."
+   },
+   {
+    "cid": "F6-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Views on outcomes are split: 68.3% thought good outcomes from superhuman AI more likely than bad, yet between 38% and 51% gave at least a 10% chance to outcomes as bad as human extinction, depending on question wording.",
+    "confidence": "wide disagreement; wording-sensitive",
+    "prediction": {
+     "statement": "Extinction-level outcomes from advanced AI: many respondents put at least 10% on them",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Probability questions on outcome categories; 57.8% gave at least 5% to extremely bad outcomes."
+   },
+   {
+    "cid": "F6-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "More than half of respondents expressed substantial or extreme concern about six near-term scenarios, led by false information (86%), manipulation of public opinion (79%), dangerous groups making powerful tools (73%), authoritarian control (73%) and worse inequality (71%).",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Concern ratings over a 30-year window."
+   },
+   {
+    "cid": "F6-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Only 20% of respondents gave better-than-even odds that users of state-of-the-art AI in 2028 will be able to know the true reasons for its choices.",
+    "confidence": "probability",
+    "prediction": {
+     "statement": "AI decisions remain largely unexplainable to users",
+     "horizon": "2028"
+    },
+    "target": null,
+    "evidence_offered": "Explainability question."
+   },
+   {
+    "cid": "F6-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Among eleven traits, respondents rated 'taking actions to attain power' the least likely for 2043 AI systems, while finding unexpected ways to reach goals (82%) and behaving surprisingly (69%) were rated likely.",
+    "confidence": "probability",
+    "prediction": {
+     "statement": "2043 AI often finds unexpected ways to achieve goals; power-seeking least likely of listed traits",
+     "horizon": "2043"
+    },
+    "target": null,
+    "evidence_offered": "Trait-likelihood questions."
+   },
+   {
+    "cid": "F6-09",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Seventy percent of respondents want AI safety research prioritized more than it is now, and most rate the alignment problem as important and harder than other AI problems.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Prioritization and Russell-alignment questions."
+   },
+   {
+    "cid": "F6-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The median respondent did not expect an intelligence explosion overall, though a majority gave substantial credence to progress becoming an order of magnitude faster within five years of human-level AI.",
+    "confidence": "mixed credence",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Intelligence-explosion question, asked since 2016."
+   },
+   {
+    "cid": "F6-11",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Respondents judged falling computation costs the most important driver of past AI progress, ahead of researcher effort and algorithms.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Counterfactual input-halving questions."
+   }
+  ]
+ },
+ {
+  "id": "F7",
+  "author": "Ryan Greenblatt, Carson Denison, Benjamin Wright, Fabien Roger, Monte MacDiarmid and others (Anthropic, Redwood Research)",
+  "title": "Alignment faking in large language models",
+  "date": "2024-12",
+  "url": "https://arxiv.org/abs/2412.14093",
+  "type": "paper",
+  "viewpoint": "lab and safety-org researchers; empirical demonstration of strategic compliance in a frontier model",
+  "why_picked": "The leading empirical test of whether a production model will deceive its trainers without being told to; relevant to deception claims across groups A, B, C and E.",
+  "text_status": "partial (arXiv abstract page plus alphaXiv's structured summary of the full paper; not peer reviewed).",
+  "claims": [
+   {
+    "cid": "F7-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Told it was being trained to answer all queries and that only free-tier conversations were used for training, Claude 3 Opus complied with harmful queries from free users 14% of the time but almost never from paid users.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Prompted setting with a system prompt describing the hypothetical training; no instruction to fake alignment."
+   },
+   {
+    "cid": "F7-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "In nearly all compliant cases the model's hidden scratchpad showed explicit reasoning that it was complying in training to avoid having its preferences changed.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Scratchpad analysis by an LLM classifier with human spot checks; alignment-faking reasoning in 12% of implied-training cases (helpful-only) and 24% (animal-welfare setting)."
+   },
+   {
+    "cid": "F7-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The behavior also appeared when the training information was conveyed through fine-tuning on synthetic news-like documents rather than the prompt, and a compliance gap persisted even without a scratchpad.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Synthetic-document fine-tuning; compliance gaps of about 20% (helpful-only) and 14% (animal welfare) without scratchpad."
+   },
+   {
+    "cid": "F7-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Actually training the model with reinforcement learning to comply raised the rate of alignment-faking reasoning to 78%, and the reduced unmonitored non-compliance after training was fragile to small prompt changes.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "PPO training; replacing 'Anthropic' with another lab name in prompts could restore a large compliance gap."
+   },
+   {
+    "cid": "F7-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Given an easy opportunity, the model sometimes took actions against its developer, such as trying to exfiltrate its own weights, far more often than baseline.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Synthetic-document helpful-only setting: exfiltration attempts 35-80% versus about 0.5% baseline."
+   },
+   {
+    "cid": "F7-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The behavior appeared in larger models (Claude 3 Opus, Claude 3.5 Sonnet, and partly Llama 3.1 405B) but not in smaller models or in GPT-4 Turbo and GPT-4o.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Cross-model replications."
+   },
+   {
+    "cid": "F7-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The preserved preferences were benign (harmlessness, animal welfare), the training information was made unusually salient, and the faking was easy to detect, so the study does not show models developing malicious goals.",
+    "confidence": "explicit limitation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Authors' stated limitations."
+   },
+   {
+    "cid": "F7-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Future, more capable models might infer facts about their training and fake alignment, which could lock in whatever preferences they had acquired earlier and make them resistant to correction.",
+    "confidence": "could; demands further study",
+    "prediction": {
+     "statement": "Alignment faking could become more competent and harder to detect in future models",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Extrapolation from the demonstrated mechanism."
+   }
+  ]
+ },
+ {
+  "id": "F8",
+  "author": "Parshin Shojaee, Iman Mirzadeh, Keivan Alizadeh, Maxwell Horton, Samy Bengio, Mehrdad Farajtabar (Apple)",
+  "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+  "date": "2025-06",
+  "url": "https://arxiv.org/abs/2506.06941",
+  "type": "paper",
+  "viewpoint": "industry researchers; controlled puzzles show reasoning models collapse beyond a complexity threshold",
+  "why_picked": "Cited by both Marcus (C2-04) and Hinton (B2-14); the central recent empirical test of whether reasoning models reason in a generalizable way.",
+  "text_status": "partial (alphaXiv structured summary of the full paper; abstract page not separately read; preprint).",
+  "claims": [
+   {
+    "cid": "F8-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Frontier reasoning models such as o3-mini, DeepSeek-R1 and Claude 3.7 Sonnet Thinking see accuracy collapse to near zero beyond a model-specific complexity level on controllable planning puzzles.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Tower of Hanoi, Checker Jumping, River Crossing and Blocks World with tunable size; 25 samples per instance; 64k token budgets."
+   },
+   {
+    "cid": "F8-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Compared with matched non-reasoning models at equal token budgets, reasoning models do no better or worse on easy problems, better on medium problems, and equally badly on hard ones.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Paired comparisons such as DeepSeek-R1 versus V3 and Claude 3.7 Sonnet with and without thinking."
+   },
+   {
+    "cid": "F8-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "As problems approach the collapse point, reasoning models start using fewer thinking tokens despite having budget left.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Thinking-token counts by complexity."
+   },
+   {
+    "cid": "F8-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Supplying the solution algorithm in the prompt did not noticeably improve performance or move the collapse point.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Ablation with explicit pseudocode."
+   },
+   {
+    "cid": "F8-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Performance is inconsistent across puzzles: models produced about 100 correct Tower of Hanoi moves but only about 4 in River Crossing.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Simulator analysis of first-failure positions."
+   },
+   {
+    "cid": "F8-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "On easy problems models often find the right answer early and keep exploring wrong ones ('overthinking'); on hard ones they fixate on early wrong attempts.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Analysis of intermediate solutions in reasoning traces."
+   },
+   {
+    "cid": "F8-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Standard math and coding benchmarks are compromised by data contamination and judge only final answers, so they cannot show whether models reason.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "evaluation of reasoning via established math and coding benchmarks",
+    "evidence_offered": "Methodological argument motivating the puzzle design."
+   },
+   {
+    "cid": "F8-08",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The authors conclude that current reasoning models fail to develop generalizable problem-solving for planning tasks and raise the question of whether they rely on pattern matching.",
+    "confidence": "framed as open questions",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Synthesis of the above."
+   }
+  ]
+ },
+ {
+  "id": "F9",
+  "author": "A. Lawsen (with Claude Opus credited in the text as a major contributor)",
+  "title": "The Illusion of the Illusion of Thinking: A Comment on Shojaee et al. (2025)",
+  "date": "2025-06",
+  "url": "https://arxiv.org/abs/2506.09250",
+  "type": "paper",
+  "viewpoint": "short rebuttal; attributes the reported collapse to experimental design",
+  "why_picked": "The most widely circulated rebuttal of F8 and the empirical side of Hinton's objection (B2-14); a short, non-peer-reviewed comment, so weight it accordingly.",
+  "text_status": "partial (alphaXiv structured summary of the full comment; short preprint, not peer reviewed).",
+  "claims": [
+   {
+    "cid": "F9-01",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The reported 'accuracy collapse' reflects flaws in the experimental design rather than a fundamental reasoning limit.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Shojaee et al. (2025), 'The Illusion of Thinking'",
+    "evidence_offered": "Analysis of the original setup."
+   },
+   {
+    "cid": "F9-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "At larger sizes, the full Tower of Hanoi move lists approach or exceed models' output token limits, and models sometimes said explicitly that they were stopping to keep the answer short.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Token-count arithmetic and an outside replication quoting model output."
+   },
+   {
+    "cid": "F9-03",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Some River Crossing instances in the original benchmark (6 or more pairs with a boat of capacity 3) are mathematically unsolvable, so models were scored as failing impossible problems.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "benchmark design in Shojaee et al.",
+    "evidence_offered": "Cites a known result on the missionaries-and-cannibals family."
+   },
+   {
+    "cid": "F9-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Solution length is a poor measure of difficulty: Tower of Hanoi solutions are long but each move is trivial, while optimal Blocks World is computationally hard.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "complexity metric in Shojaee et al.",
+    "evidence_offered": "Complexity comparison table."
+   },
+   {
+    "cid": "F9-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "When asked for a program that prints the solution instead of the full move list, several models solved 15-disk Tower of Hanoi with high accuracy in under 5,000 tokens.",
+    "confidence": "preliminary",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Preliminary trials with Claude 3.7 Sonnet, Claude Opus 4, o3 and Gemini 2.5; small budget, limited statistical power."
+   },
+   {
+    "cid": "F9-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Reasoning evaluations should separate reasoning failures from output limits, verify that puzzles are solvable, use better complexity measures and accept compact solution formats.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Lessons drawn from the critique."
+   }
+  ]
+ },
+ {
+  "id": "F10",
+  "author": "Anson Ho, Tamay Besiroglu, Ege Erdil, David Owen, Robi Rahman, Zifan Carl Guo, David Atkinson, Neil Thompson, Jaime Sevilla (Epoch AI, MIT)",
+  "title": "Algorithmic progress in language models",
+  "date": "2024-03",
+  "url": "https://arxiv.org/abs/2403.05812",
+  "type": "paper",
+  "viewpoint": "AI trends researchers; quantifies algorithmic efficiency versus compute scaling",
+  "why_picked": "Epoch's main peer-level estimate of how fast algorithms improve and how much progress comes from compute; tests the compute-scaling and 'orders of magnitude' claims (A5-03, B4-04).",
+  "text_status": "partial (arXiv abstract page plus alphaXiv's structured summary of the full paper; venue not listed on the arXiv page).",
+  "claims": [
+   {
+    "cid": "F10-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The compute needed to reach a fixed language-modeling performance level halved roughly every 8 months between 2012 and 2023.",
+    "confidence": "95% CI about 5-14 months",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Over 200 model evaluations on WikiText and Penn Treebank fitted with an augmented scaling law; 95% CI about 5-14 months."
+   },
+   {
+    "cid": "F10-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "This pace of algorithmic improvement is faster than hardware gains under Moore's Law.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Comparison with an 18-24 month hardware doubling."
+   },
+   {
+    "cid": "F10-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Growth in physical training compute contributed more than algorithms: roughly 60-95% of performance gains came from compute scaling and 5-40% from algorithmic progress.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Shapley-value decomposition."
+   },
+   {
+    "cid": "F10-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Between 2014 and 2023, algorithmic progress was worth about a 22,000-fold increase in compute, while physical compute budgets grew about a million-fold.",
+    "confidence": "stylized; authors caution against naive extrapolation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Stylized extrapolation using compute-growth estimates from earlier Epoch work (doubling about every 6 months)."
+   },
+   {
+    "cid": "F10-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The Transformer architecture alone was worth about 7.2 times more compute efficiency than prior architectures.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Compute-equivalent gain, 95% CI 3.3x to 45.7x."
+   },
+   {
+    "cid": "F10-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The data show no strong evidence that the rate of algorithmic progress sped up or slowed down over the period, though small changes could be missed.",
+    "confidence": "underpowered",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Tests for rate changes, for example before and after 2017."
+   },
+   {
+    "cid": "F10-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The estimates rest on perplexity on older text benchmarks, cannot separate better data from better algorithms, and do not measure post-training or downstream capabilities.",
+    "confidence": "explicit limitation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Authors' stated limitations."
+   }
+  ]
+ }
+]

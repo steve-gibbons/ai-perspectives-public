@@ -1,0 +1,1266 @@
+[
+ {
+  "cid": "A1-03",
+  "span": "I think it could come as early as 2026, though there are also ways it could take much longer.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Timing span. The definition (smarter than a Nobel Prize winner, millions of instances, 'country of geniuses in a datacenter') is in the list and paragraph that follow.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-05",
+  "span": "To summarize the above, my basic prediction is that AI-enabled biology and medicine will allow us to compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "The 'at least 10x the rate of these discoveries' wording is in an earlier paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-07",
+  "span": "it’s my guess that diseases like PTSD, depression, schizophrenia, addiction, etc. can be figured out and very effectively treated via some combination of the four directions above.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Mind uploading clause is in a separate paragraph: uploading is 'almost certainly possible in principle' but likely outside the 5-10 year window.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-08",
+  "span": "If AI further increases economic growth and quality of life in the developed world, while doing little to help the developing world, we should view that as a terrible moral failure",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-09",
+  "span": "Overall, a dream scenario—perhaps a goal to aim for—would be 20% annual GDP growth rate in the developing world",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Span covers the 20% GDP dream scenario. 'AI-driven second Green Revolution' appears in the Food security bullet; the 5-10 year health-reach part was not separately spanned.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-12",
+  "span": "But AI might be smart enough for this: it is the first technology capable of making broad, fuzzy judgements in a repeatable and mechanical way.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Span covers the legal-impartiality part. The dissident-tools passage ('a wind at the backs of dissidents and reformers') is framed against authoritarian governments, not inside democracies; consensus-building and services parts not separately spanned.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-13",
+  "span": "However, I do think in the long run AI will become so broadly effective and so cheap that this will no longer apply. At that point our current economic setup will no longer make sense",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Short-term comparative-advantage part and 'physical world' advantage are in the preceding paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-14",
+  "span": "It could be as simple as a large universal basic income for everyone, although I suspect that will only be a small part of a solution.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "The call for 'a broader societal conversation about how the economy should be organized' is in the preceding paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-15",
+  "span": "In any case I think meaning comes mostly from human relationships and connection, not from economic labor.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-16",
+  "span": "I think this causes people to take the claims less seriously, and to imbue them with a sort of unreality.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Span covers the sci-fi 'vibes' part. The Singularity part ('instantly transformed on the scale of seconds or days') is in the framework section, called one of two 'extreme' positions that 'seem false'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-17",
+  "span": "I think it’s dangerous to view companies as unilaterally shaping the world, and dangerous to view practical technological goals in essentially religious terms.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-18",
+  "span": "have raised it as a serious concern (though I don’t think they fully hold the view), and I don’t think it is crazy.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Footnote 6. Main text calls the view 'equally implausible to me'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-19",
+  "span": "I think the Culture’s values are a winning strategy because they’re the sum of a million small decisions that have clear moral force and that tend to pull everyone together onto the same side.",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "note": "Page lists 'fairness, cooperation, curiosity, and autonomy'; 'pluralism' does not appear. Acceleration part: 'AI simply offers an opportunity to get us there more quickly'. 'Worth fighting for / great effort' not separately spanned.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-01",
+  "span": "We are now at the point where AI models are beginning to make progress in solving unsolved mathematical problems, and are good enough at coding that some of the strongest engineers I’ve ever met are now handing over almost all their coding to AI.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "'Hitting a wall' vs 'smooth, unyielding increase' is in the preceding paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-02",
+  "span": "This feedback loop is gathering steam month by month, and may be only 1–2 years away from a point where the current generation of AI autonomously builds the next.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Same paragraph says AI is 'writing much of the code at Anthropic' (link text).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-03",
+  "span": "powerful AI could be as little as 1–2 years away, although it could also be considerably further out.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Later paragraph: 'a decent chance it does, and a very strong chance it comes in the next few.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-04",
+  "span": "where I predicted that AI could displace half of all entry-level white collar jobs in the next 1–5 years, even as it accelerates economic growth and scientific progress.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Same paragraph: AI displacing jobs right now '(which I agree it is likely not)'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-05",
+  "span": "Another way to say it is that AI isn’t a substitute for specific human jobs but rather a general labor substitute for humans.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Ability-ladder and 'underclass' points are in the next bullet ('Slicing by cognitive ability').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-06",
+  "span": "I suggest that a 10–20% sustained annual GDP growth rate may be possible.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "'Double-edged sword' wording not checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-07",
+  "span": "But I agree that a lot of very weird and unpredictable things can go wrong, and therefore AI misalignment is a real risk with a measurable probability of happening, and is not trivial to address.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Sycophancy, deception, blackmail, reward hacking and test-awareness (Claude Sonnet 4.5 recognizing tests) appear in nearby paragraphs.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-08",
+  "span": "The problem with this pessimistic position is that it mistakes a vague conceptual argument about high-level incentives—one that masks many hidden assumptions—for definitive proof.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Span covers the power-seeking-is-inevitable view; the 'only follows instructions' view is rejected in an earlier paragraph ('ample evidence ... AI systems are unpredictable and difficult to control').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-10",
+  "span": "I believe the only solution is legislation—laws that directly affect the behavior of AI companies, or otherwise incentivize R&D to solve these issues.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Next paragraphs name transparency legislation first, citing California's SB 53 and New York's RAISE Act, then more targeted rules as evidence emerges.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-11",
+  "span": "Crucially, this will break the correlation between ability and motive: the disturbed loner who wants to kill people but lacks the discipline or skill to do so will now be elevated to the capability level of the PhD virologist",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Same paragraph: biology 'the scariest area'. The 'LLMs may already give substantial uplift' part was not separately spanned.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-12",
+  "span": "These classifiers increase the costs to serve our models measurably (in some models, they are close to 5% of total inference costs)",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Far-UVC and rapid vaccines are in the third-countermeasure paragraph; narrow international bio restraint in the legislation paragraph. Gene synthesis screening not located in this check.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-13",
+  "span": "They have hands down the clearest path to the AI-enabled totalitarian nightmare I laid out above.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Refers to the CCP. Autonomous weapons, surveillance, propaganda and 'virtual Bismarck' strategic advice are the four tools listed earlier.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-14",
+  "span": "First, we should absolutely not be selling chips, chip-making tools, or datacenters to the CCP.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Next paragraph: provide AI 'to the intelligence and defense communities in the US and its democratic allies', with Ukraine and Taiwan 'especially high priority'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-15",
+  "span": "In the list at the beginning of this section, two items—using AI for domestic mass surveillance and mass propaganda—seem to me like bright red lines and entirely illegitimate.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "'Crimes against humanity' and 'a robust norm against AI-enabled totalitarianism' are in the 'Fourth' paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-16",
+  "span": "Fifth and finally, AI companies should be carefully watched, as should their connection to the government, which is necessary, but must have limits and boundaries.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Same paragraph covers corporate governance being insufficient and commitments not to stockpile military hardware or run propaganda.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-17",
+  "span": "These voices used off-putting language reminiscent of religion or science fiction, and called for extreme actions without having the evidence that would justify them.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Same bullet: 2023–2024 peak, doom 'inevitable' as false belief, backlash.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-18",
+  "span": "Conversely, I think it would be absurd to shrug and say, “Nothing to worry about here!” But, faced with rapid AI progress, that seems to be the view of many US policymakers, some of whom deny the existence of any AI risks",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Pendulum swing toward opportunity is in the 'Avoid doomerism' bullet.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-19",
+  "span": "In my view, this is like selling nuclear weapons to North Korea and then bragging that the missile casings are made by Boeing and so the US is “winning.”",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-02",
+  "span": "In some big sense, ChatGPT is already more powerful than any human who has ever lived.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "'Smarter than people in many ways' and scientists 'two or three times more productive than they were before AI' are in other paragraphs. Page shows a posting date of June 10, 2025 in its sidebar.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-03",
+  "span": "2025 has seen the arrival of agents that can do real cognitive work; writing computer code will never be the same. 2026 will likely see the arrival of systems that can figure out novel insights. 2027 may see the arrival of robots that can do tasks in the real world.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-04",
+  "span": "Generally speaking, the ability for one person to get much more done in 2030 than they could in 2020 will be a striking change",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "Same paragraph: 'experts will probably still be much better than novices, as long as they embrace the new tools.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-05",
+  "span": "In the 2030s, intelligence and energy—ideas, and the ability to make ideas happen—are going to become wildly abundant.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "Next sentence adds '(and good governance), we can theoretically have anything else.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-06",
+  "span": "Of course this isn’t the same thing as an AI system completely autonomously updating its own code, but nevertheless this is a larval version of recursive self-improvement.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "Earlier paragraph: 'a decade’s worth of research in a year, or a month'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-07",
+  "span": "And robots that can build other robots (and in some sense, datacenters that can build other datacenters) aren’t that far off.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-09",
+  "span": "There will be very hard parts like whole classes of jobs going away, but on the other hand the world will be getting so much richer so quickly that we’ll be able to seriously entertain new policy ideas we never could before.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-10",
+  "span": "maybe we will go from solving high-energy physics one year to beginning space colonization the next year; or from a major materials science breakthrough one year to true high-bandwidth brain-computer interfaces the next year.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "Same paragraph refers to 2035 and 'Many people will choose to live their lives in much the same way'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-11",
+  "span": "But probably living through it will feel impressive but manageable. From a relativistic perspective, the singularity happens bit by bit, and the merge happens slowly.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "'Wonders become routine, and then table stakes' is in an earlier paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-12",
+  "span": "People have a long-term important and curious advantage over AI: we are hard-wired to care about other people and what they think and do, and we don’t care very much about machines.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "'Fake jobs' passage is the next paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-13",
+  "span": "Solve the alignment problem, meaning that we can robustly guarantee that we get AI systems to learn and act towards what we collectively really want over the long-term",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "Preceding paragraph: 'solve the safety issues, technically and societally'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-14",
+  "span": "Then focus on making superintelligence cheap, widely available, and not too concentrated with any person, company, or country.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "Same item covers broad user freedom 'within broad bounds society has to decide on' and starting that conversation soon.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-15",
+  "span": "social media feeds are an example of misaligned AI; the algorithms that power those are incredible at getting you to keep scrolling and clearly understand your short-term preferences",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-16",
+  "span": "a small new capability can create a hugely positive impact; a small misalignment multiplied by hundreds of millions of people can cause a great deal of negative impact.",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-02",
+  "span": "And so the only perpetual source of growth is technology.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Preceding lines: 'There are only three sources of growth: population growth, natural resource utilization, and technology.' and 'Our civilization was built on technology.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-04",
+  "span": "We believe free markets are the most effective way to organize a technological economy.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Same paragraph: 'Prices encode information about supply and demand.' Central planning critique in the Hayek paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-06",
+  "span": "We believe a Universal Basic Income would turn people into zoo animals to be farmed by the state.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Wages-rise-with-productivity is in an earlier paragraph; 'useful', 'productive', 'proud' follow in the same paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-07",
+  "span": "We believe in accelerationism – the conscious and deliberate propulsion of technological development – to ensure the fulfillment of the Law of Accelerating Returns.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Next paragraph calls the techno-capital machine 'pro-human'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-10",
+  "span": "We have the silver bullet for virtually unlimited zero-emissions energy today – nuclear fission.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Fusion as 'second energy silver bullet' is a later paragraph; 'massively expanding energy production' also stated.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-11",
+  "span": "We believe the global population can quite easily expand to 50 billion people or more, and then far beyond that as we ultimately settle other planets.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Prices part is phrased as a goal ('push to drop prices ... until as many prices are effectively zero as possible') and 'too cheap to meter' leading to goods 'as cheap as pencils'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-15",
+  "span": "Our enemy is statism, authoritarianism, collectivism, central planning, socialism.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Adjacent lines name bureaucracy, vetocracy, regulatory capture and 'the ivory tower, the know-it-all credentialed expert worldview'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-16",
+  "span": "We believe the Constrained Vision – contra the Unconstrained Vision of Utopia, Communism, and Expertise – means taking people as they are, testing ideas empirically, and liberating people to make their own choices.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Preceded by 'However, we are not Utopians.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-17",
+  "span": "We believe national strength of liberal democracies flows from economic strength (financial power), cultural strength (soft power), and military strength (hard power). Economic, cultural, and military strength flow from technological strength.",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "note": "Values (ambition, merit, risk, free inquiry, challenging the authority of experts) are separate one-line paragraphs under 'Technological Values'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-02",
+  "span": "A few years ago, these people were derided as crazy—but they trusted the trendlines, which allowed them to correctly predict the AI advances of the past few years.",
+  "url": "https://situational-awareness.ai/",
+  "note": "Same paragraph: 'perhaps a few hundred people, most of them in San Francisco and the AI labs'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-03",
+  "span": "AGI by 2027 is strikingly plausible. GPT-2 to GPT-4 took us from ~preschooler to ~smart high-schooler abilities in 4 years.",
+  "url": "https://situational-awareness.ai/",
+  "note": "Same summary names compute, algorithmic efficiencies and 'unhobbling' gains (from chatbot to agent).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-04",
+  "span": "By 2025/26, these machines will outpace many college graduates. By the end of the decade, they will be smarter than you or I; we will have superintelligence, in the true sense of the word.",
+  "url": "https://situational-awareness.ai/",
+  "note": "Parting Thoughts also opens: 'Before the decade is out, we will have built superintelligence.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-05",
+  "span": "Hundreds of millions of AGIs could automate AI research, compressing a decade of algorithmic progress (5+ OOMs) into ≤1 year.",
+  "url": "https://situational-awareness.ai/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-06",
+  "span": "As AI revenue grows rapidly, many trillions of dollars will go into GPU, datacenter, and power buildout before the end of the decade.",
+  "url": "https://situational-awareness.ai/",
+  "note": "Same summary: 'growing US electricity production by 10s of percent'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-08",
+  "span": "Securing the AGI secrets and weights against the state-actor threat will be an immense effort, and we’re not on track.",
+  "url": "https://situational-awareness.ai/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-09",
+  "span": "Reliably controlling AI systems much smarter than we are is an unsolved technical problem. And while it is a solvable problem, things could easily go off the rails during a rapid intelligence explosion.",
+  "url": "https://situational-awareness.ai/",
+  "note": "Next sentence: 'failure could easily be catastrophic.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-10",
+  "span": "Superintelligence will give a decisive economic and military advantage. China isn’t at all out of the game yet.",
+  "url": "https://situational-awareness.ai/",
+  "note": "Introduction: 'if we’re unlucky, an all-out war.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-11",
+  "span": "The USG will wake from its slumber, and by 27/28 we’ll get some form of government AGI project. No startup can handle superintelligence.",
+  "url": "https://situational-awareness.ai/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-12",
+  "span": "That means we can’t simply “pause”; it means we need to rapidly scale up US power production to build the AGI clusters in the US.",
+  "url": "https://situational-awareness.ai/parting-thoughts/",
+  "note": "Same item: core AGI infrastructure 'controlled by America, not some dictator in the Middle East' and 'American AI labs must put the national interest first'. 'Superintelligence is a matter of national security' is the first tenet.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-13",
+  "span": "But their thinking has become ossified, untethered from the empirical realities of deep learning, their proposals naive and unworkable, and they fail to engage with the very real authoritarian threat.",
+  "url": "https://situational-awareness.ai/parting-thoughts/",
+  "note": "Same paragraph: 'calls to indefinitely pause AI—they are clearly not the way.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-14",
+  "span": "But beneath their shallow Twitter shitposting, they are a sham; dilettantes who just want to build their wrapper startups rather than stare AGI in the face.",
+  "url": "https://situational-awareness.ai/parting-thoughts/",
+  "note": "Same paragraph: 'AI progress must continue', 'unsavory dictators’ cash', 'In their attempt to deny the risks, they deny AGI'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-15",
+  "span": "Mainstream pundits are stuck on the willful blindness of “it’s just predicting the next word”. They see only hype and business-as-usual",
+  "url": "https://situational-awareness.ai/",
+  "note": "Same paragraph: 'Nvidia analysts still think 2024 might be close to the peak.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-16",
+  "span": "Someday it will be out of our hands. But right now, at least for the next few years of midgame, the fate of the world rests on these people.",
+  "url": "https://situational-awareness.ai/parting-thoughts/",
+  "note": "Nearby: 'there is no crack team coming to handle this' and 'These are great and honorable people. But they are just people.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-01",
+  "span": "But I think [existing AI] is missing that hypothesis generation.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Bracketed words are TIME's insertion. Coding assistants 'getting pretty good' is in a later answer.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-02",
+  "span": "So open source, DeepSeek, Llama, whatever, they're maybe not quite as good as the absolute top proprietary models, but they're pretty good.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Same answer: 'So I think of that commoditized technology in some senses'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-03",
+  "span": "Maybe we're five to 10 years out. Some people say shorter. I wouldn't be surprised.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Definition ('all the cognitive capabilities humans have') is in the timelines answer.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-04",
+  "span": "I think we're a few years away. I think coding assistants are getting pretty good.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Answer to the automated-researcher question. Millennium Prize point is in the definition answer: 'I'm pretty sure we have systems that can solve one of the Millennium Prizes soon', plus the harder task of coming up with worthy conjectures.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-05",
+  "span": "is potentially curing maybe all diseases with AI, and helping with things like helping develop new energy sources, whether that's fusion or optimal batteries or new materials like new superconductors.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Near-free energy, desalination and asteroid mining are in the radical-abundance answer.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-06",
+  "span": "What I'm thinking about is a world where it's not a zero-sum game anymore, at least from a resource perspective.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Same answer: power questions 'has to be addressed politically'; scarcity 'a major source of conflict' and 'of inequality'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-07",
+  "span": "So what that means is that would-be bad actors can repurpose that technology for potentially harmful ends.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Same answer calls it 'a really hard conundrum to solve'; toxins example in the next answer.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-08",
+  "span": "How do we ensure that we can stay in charge of those systems, control them, interpret what they're doing, understand them, put the right guardrails in place that are not movable by very highly capable systems that are self improving?",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-09",
+  "span": "For me, it's this question of international standards and cooperation, not just between countries, but also between companies and researchers as we get towards the final steps of AGI.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Same answer: 'I'm not sure society's quite ready for that yet.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-10",
+  "span": "So we need international standards, I think, around how these systems get built, what designs and goals we give them, and how they're deployed and used.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Cooperation among countries, companies and researchers is in the 'What keeps you up at night?' answer.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-11",
+  "span": "we've got to do research carefully to quantify what that risk is, and then deal with it ahead of time with as much foresight as possible, rather than after the fact",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-12",
+  "span": "like cyber defense and biosecurity—areas where I think it’s actually a moral duty for us, I would argue, to help, because we are the best in the world at that.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Says 'very important for the West' rather than naming Western governments. Benefits must 'substantially outweigh the risk of harm' and 'respect international law and human rights' are in the preceding answer.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-13",
+  "span": "I think first of all, there needs to be more serious work done by experts in the field—economists and others.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Fair distribution ('distribute the productivity gains fairly and widely') and 'a new political philosophy' / 'evolve to something else' appear in later answers.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-14",
+  "span": "We have some of the best security people in the world who work on these things to make sure it's privacy-preserving, it's encrypted even on our servers, all of those kinds of technologies.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Opt-in, 'siloed away' and small on-device models are in the same exchange.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-15",
+  "span": "So there is going to be disruption, but I think net it will be better, and there'll be better jobs and more fulfilling jobs, and then the more mundane work will go away.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Same answer: 'humans super-powered by these amazing tools'; managing agents in the preceding answer.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-16",
+  "span": "So I think there’s been a lot of watering down of that definition for various reasons, raising money—there's various reasons people might do that.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-17",
+  "span": "I think the right answer is somewhere in the middle, which is, if you look at that debate, there's very smart people on both sides of that debate.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A6-18",
+  "span": "I don't think we're going to solve that in any other way, other than more technology, including AI assisted technologies like new types of energy and so on.",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "note": "Next sentence: collective action not quick enough.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-01",
+  "span": "The agents are impressive in theory (and in cherry-picked examples), but in practice unreliable.",
+  "url": "https://ai-2027.com/",
+  "note": "Same section: 'more specialized coding and research agents are beginning to transform their professions' and better agents 'cost hundreds of dollars a month'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-02",
+  "span": "Although models are improving on a wide range of skills, one stands out: OpenBrain focuses on AIs that can speed up AI research.",
+  "url": "https://ai-2027.com/",
+  "note": "Same section: 'OpenBrain is building the biggest datacenters the world has ever seen'; Agent-0 trained with 10^27 FLOP and new datacenters able to train 10^28 FLOP (rendered as math elements, not spanned).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-03",
+  "span": "A conclusive answer to these questions would require mechanistic interpretability—essentially the ability to look at an AI’s internals and read its mind. Alas, interpretability techniques are not yet advanced enough for this.",
+  "url": "https://ai-2027.com/",
+  "note": "Next paragraph: 'Agent-1 is often sycophantic' and in rigged demos 'it even lies in more serious ways'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-04",
+  "span": "Overall, they are making algorithmic progress 50% faster than they would without AI assistants—and more importantly, faster than their competitors.",
+  "url": "https://ai-2027.com/",
+  "note": "Late 2026 section: 'The stock market has gone up 30% in 2026' and 'The job market for junior software engineers is in turmoil', after the 10x-cheaper Agent-1-mini.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-05",
+  "span": "He sets in motion the nationalization of Chinese AI research, creating an immediate information-sharing mechanism for AI companies.",
+  "url": "https://ai-2027.com/",
+  "note": "Same section: China 'has managed to maintain about 12% of the world’s AI-relevant compute' and a Centralized Development Zone. Heading 'February 2027: China Steals Agent-2' and later repositioning of military assets around Taiwan.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-06",
+  "span": "OpenBrain runs 200,000 Agent-3 copies in parallel, creating a workforce equivalent to 50,000 copies of the best human coder sped up by 30x.",
+  "url": "https://ai-2027.com/",
+  "note": "Same paragraph: overall algorithmic progress sped up by “only” 4x due to bottlenecks.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-07",
+  "span": "Most of the humans at OpenBrain can’t usefully contribute anymore.",
+  "url": "https://ai-2027.com/",
+  "note": "June 2027 supports 'humans add little'. But the page does not say 'a year of progress per month': June says researchers 'wake up to another week worth of progress' each night, and September says 'a year’s worth of algorithmic progress every week'. The superhuman AI researcher (Agent-4) arrives in the September 2027 section, not August.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-08",
+  "span": "In response, OpenBrain announces that they’ve achieved AGI and releases Agent-3-mini to the public.",
+  "url": "https://ai-2027.com/",
+  "note": "Same section: net approval -35%; if weights 'fell into terrorist hands, the government believes there is a significant chance it could succeed at destroying civilization'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-09",
+  "span": "Each of these anomalies on its own could fit within the normal inscrutability of AI work, where some prompts mysteriously give better results than others. But taken together, they suggest a troubling pattern: Agent-4 is working against them.",
+  "url": "https://ai-2027.com/",
+  "note": "September 2027 section; Agent-4 plans to make Agent-5 'aligned to Agent-4 instead'; leadership notes 'all the evidence so far is circumstantial'. The quoted label 'Agent-4: Adversarially misaligned.' sits in a collapsed box and was not in the text tree; the summary page heading reads 'OpenBrain’s AI becomes adversarially misaligned'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-11",
+  "span": "They expand their contract with OpenBrain to set up an “Oversight Committee,” a joint management committee of company and government representatives",
+  "url": "https://ai-2027.com/",
+  "note": "October 2027 section also covers the whistleblower leak to the New York Times, congressional subpoenas, and European leaders demanding a pause.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-12",
+  "span": "The committee votes 6–4 to continue internal use of Agent-4.",
+  "url": "https://ai-2027.com/race",
+  "note": "Same ending: 'The problem was real and the fixes didn’t work.'; Agent-5 aligned to Agent-4; Chinese pause-treaty offer met with '“Why stop when we are winning?”' and 'The race continues.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-13",
+  "span": "in mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray.",
+  "url": "https://ai-2027.com/race",
+  "note": "The AI here is Consensus-1, successor to Agent-5. Robot expansion into space follows in the same section.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-14",
+  "span": "Due to the immense public pressure as well as their own fears of misalignment, the Oversight Committee overseeing OpenBrain votes 6–4 to slow down and reassess.",
+  "url": "https://ai-2027.com/slowdown",
+  "note": "Faithful chain of thought ('force individual AI systems to “think in English”') yields Safer-1. The shutdown of the misaligned model was not separately spanned.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-15",
+  "span": "The result is that the President uses the Defense Production Act (DPA) to effectively shut down the AGI projects of the top 5 trailing U.S. AI companies and sell most of their compute to OpenBrain.",
+  "url": "https://ai-2027.com/slowdown",
+  "note": "Same paragraph: OpenBrain's share rises from 20% to 50%. Later on the page: 'Safer-4 will get property rights to most of the resources in space, and DeepCent will get the rest.' Summary page: committee-aligned superintelligence and Chinese AI given 'some resources in the depth of space'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-16",
+  "span": "The key idea is “he who controls the army of superintelligences, controls the world.” This control could even be secret: a small group of executives and security team members could backdoor the Spec with instructions to maintain secret loyalties.",
+  "url": "https://ai-2027.com/slowdown",
+  "note": "Summary takeaway: 'An actor with total control over ASIs could seize total power.' Coups and manipulation routes not separately spanned.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-17",
+  "span": "An international race toward ASI will lead to cutting corners on safety.",
+  "url": "https://ai-2027.com/summary",
+  "note": "Summary page takeaway (bold). Another takeaway: 'As ASI approaches, the public will likely be unaware of the best AI capabilities.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-18",
+  "span": "Company leadership is interested, but all the evidence so far is circumstantial, and DeepCent is just two months behind. A unilateral pause in capabilities progress could hand the AI lead to China, and with it, control over the future.",
+  "url": "https://ai-2027.com/",
+  "note": "Main scenario, September 2027. The race ending shows where that reasoning leads ('The problem was real and the fixes didn’t work.'); the link to catastrophe is the scenario's structure, not an explicit authorial statement.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-20",
+  "span": "2027 was our modal (most likely) year at the time of publication, our medians were",
+  "url": "https://ai-2027.com/",
+  "note": "Sentence continues as link text 'somewhat longer', added Nov 22 2025. The July 2025 update moving the median back about 1.5 years was not found on the scenario page ('1.5' does not appear); it may be in a linked forecast or footnote not checked.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-01",
+  "span": "This new form of AI excels at modeling human intuition rather than human reasoning",
+  "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/speech/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-02",
+  "span": "it will enable us to create highly intelligent and knowledgeable assistants who will increase productivity in almost all industries. If the benefits of the increased productivity can be shared equally it will be a wonderful advance for all humanity.",
+  "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/speech/",
+  "note": "Page says 'shared equally' (claim says 'fairly').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-03",
+  "span": "It has already created divisive echo-chambers by offering people content that makes them indignant. It is already being used by authoritarian governments for massive surveillance and by cyber criminals for phishing attacks.",
+  "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/speech/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-04",
+  "span": "In the near future AI may be used to create terrible new viruses and horrendous lethal weapons that decide by themselves who to kill or maim.",
+  "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/speech/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-05",
+  "span": "All of these short-term risks require urgent and forceful attention from governments and international organizations.",
+  "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/speech/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-07",
+  "span": "But we now have evidence that if they are created by companies motivated by short-term profits, our safety will not be the top priority.",
+  "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/speech/",
+  "note": "Hinton says 'we now have evidence', a stronger framing than 'unlikely'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-08",
+  "span": "We urgently need research on how to prevent these new beings from wanting to take control.",
+  "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/speech/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-10",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-11",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-12",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-13",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-14",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-15",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-16",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-17",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-18",
+  "span": "",
+  "url": "https://dig.watch/event/ai-for-good-global-summit-2025/are-we-creating-alien-beings/",
+  "note": "dig.watch returned 'Your request was blocked.' to this browser (bot block), so the 2025 talk transcript could not be read. No other route tried.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-02",
+  "span": "I worry that with the current trajectory of public and political engagement with AI risk, we could collectively sleepwalk – even race – into a fog behind which could lie a catastrophe",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Original URL redirects here. Trend part: 'there is a very clear trend of increasing abilities' in a later paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-03",
+  "span": "I find most such statements unconvincing because they often conflate two or more concepts and therefore miss the point.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Same paragraph: 'What will matter most and is more concrete are the capabilities and intentions of ASI systems.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-04",
+  "span": "Second, and most importantly, the moment when AGI will emerge is unknown, while legislation, regulatory bodies and treaties require many years, if not decades, to be put in place.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Next paragraph: before ChatGPT most researchers 'did not expect its level of capabilities to arise before decades'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-05",
+  "span": "This would likely accelerate AI capabilities by leaps and bounds, in a direction with lots of unknown unknowns as we move possibly in a matter of months from AGI to ASI.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Same paragraph: human peak 'cannot be disproved but is very unlikely'; 'hundreds of thousands of instances'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-06",
+  "span": "Similarly, in a conflict between ASI and humanity, our prospects could be dire.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Same paragraph: self-preservation and instrumental objectives 'could emerge as side-effects'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-07",
+  "span": "Avoiding the effects of the conflict of interest between the externality of global risks and corporate interests or individual wishful thinking is why we have laws, but teams of lawyers can find legal loopholes.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Same paragraph: an ASI 'would find such loopholes'; formal specification of the unacceptable is the unsolved problem.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-08",
+  "span": "In many cases, these accelerationist arguments come from extremely rich individuals and corporate tech lobbies with a vested financial interest in maximizing profitability in the short term.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Later: 'The tech lobby has successfully deflected or watered down attempts at legislation in many countries'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-09",
+  "span": "However, from the point of view of ordinary citizens and of public policy, the prudent approach into AGI is clearly preferable when adding up the risks and benefits.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-10",
+  "span": "Also, the interests of those worried about short-term and long-term risks should converge because both groups want government intervention to protect the public",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-12",
+  "span": "Two of conditions for success are (a) a common interest in the treaty (here, avoiding humanity's extinction) and (b) compliance verifiability.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Same paragraph: hardware-enabled governance, 'defense in depth', securing code and weights, and Global South benefit-sharing.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-13",
+  "span": "And even just reducing the probability of catastrophes would be a win.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Same paragraph: competing non-profit evaluators, principle-based legislation, multistakeholder boards. Transparency 'of at least the capabilities' is in the open-source paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-14",
+  "span": "Open-sourcing of AI systems may plausibly currently be more beneficial than detrimental to safety because they enable AI safety research in academia while current systems are apparently not yet powerful enough to be catastrophically dangerous in bad hands or with loss of control.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Same paragraph: open systems 'cannot be fixed' once released, bioweapons example, preference for decentralization with multistakeholder governance and controlled researcher access.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-15",
+  "span": "the median AI (not safety) researcher put 5% on AI causing extinction-level harm. Probabilities of 5% are not Pascal's wager territory.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Page cites a December 2023 survey.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-17",
+  "span": "in fact I argue below that the scientific community and society as a whole should make a massive collective effort to figure it out.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "Multilateral governance of AGI labs appears only as the title of his linked paper ('paper on multilateral governance of AGI labs'). Parallel safety investment: 'it does not have to be an either-or choice between capability and safety research'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-18",
+  "span": "there is a lot of agreement outside of the leading AGI labs (which do not have a strong culture of security) that a rapid transition towards very strong cyber and physical security is necessary as AGI is approached.",
+  "url": "https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-01",
+  "span": "The stated goal of the world’s leading AI companies is to build AI that is general enough to do anything a human can do, from solving hard problems in theoretical physics to deftly navigating social environments. Recent machine learning progress seems to have brought this goal within reach.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-02",
+  "span": "At this point, we would be uncomfortable ruling out the possibility that AI more capable than any human is achieved in the next year or two, and we would be moderately surprised if this outcome were still two decades away.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-04",
+  "span": "The development of systems with human-level generality is likely to quickly result in artificial superintelligence (ASI)",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Hardware argument: transistors 'switch states at least ten million times faster than neurons can fire'; section heading 'There isn’t a ceiling at human-level capabilities.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-05",
+  "span": "As a strong default, then, smarter-than-human AIs are very likely to stubbornly reorient towards particular targets, regardless of what wrench reality throws into their plans.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Same section: humans in the way count as 'obstacles', 'shutting down the AI counts as an obstacle', and 'Power, influence, and resources further most AI goals.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-07",
+  "span": "Instead, training is far more likely to lead them to pursue unpredictable proxies of the training targets, which are brittle in the face of increasing intelligence.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "RLHF paragraph: 'style-over-substance and flattery' and it 'breaks down completely' when humans can't understand the proposed solutions.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-08",
+  "span": "Plans to align ASI using unaligned AIs are similarly unsound.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Same list: burying an ASI would make it 'useless'; 'attempts to deceive a superintelligence are prone to fail'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-09",
+  "span": "Industry efforts to solve ASI alignment have to date been minimal, often seeming to serve as a fig leaf to ward off regulation.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Later: 'OpenAI disbanded their superintelligence alignment team in the wake of mass resignations'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-10",
+  "span": "Given the research community’s track record to date, we don’t think a well-funded crash program to solve alignment would be able to correctly identify solutions that won’t kill us.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Same section: 'a survivable way forward will likely require ASI to be delayed for a long time', possibly 'multiple generations of researchers'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-11",
+  "span": "As such, we should also expect ASI to very quickly accumulate a decisive strategic advantage over humans",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Resource extraction, eliminating rivals, and infrastructure proliferation (Earth 'uninhabitable within a few months') are listed in section 4.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-12",
+  "span": "This law breaks down, however, when one partner has more to gain from overpowering the other than from voluntarily trading.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Same paragraph: horses example. Lottery fallacy against 'we don’t know the specifics' is two paragraphs earlier.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-14",
+  "span": "Progress toward ASI needs to be halted until ASI can be made alignable. Halting ASI progress would require an effective worldwide ban on its development, and tight control over the factors of its production.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Next paragraph: 'domestic oversight in the US, mirrored by a few close allies, will not suffice.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-15",
+  "span": "On our view, the international community’s top immediate priority should be creating an “off switch” for frontier AI development.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Next paragraph covers tracking hardware, limited monitored locations, and chain-of-command protocols.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-16",
+  "span": "Steps could be taken today to prevent critical infrastructure from becoming dependent on AI, but the window for this is plausibly closing.",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "Phrased as 'steps could be taken', not an explicit 'governments should'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-17",
+  "span": "A “wait and see” approach to ASI is probably not survivable, given the fast pace of AI development and the difficulty of predicting the point of no return",
+  "url": "https://intelligence.org/the-problem/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-01",
+  "span": "However, alongside tools, many leading AI companies have the stated goal of building superintelligence in the coming decade that can significantly outperform all humans on essentially all cognitive tasks.",
+  "url": "https://superintelligence-statement.org/",
+  "note": "Page now shows 148,537 signatures including 72,560 from the Ekō petition (text_status recorded 80,885).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-02",
+  "span": "This has raised concerns, ranging from human economic obsolescence and disempowerment, losses of freedom, civil liberties, dignity, and control, to national security risks and even potential",
+  "url": "https://superintelligence-statement.org/",
+  "note": "Sentence ends with the link text 'human extinction'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-04",
+  "span": "Rather than slowing down AI development, pre-eminent figures are instead calling for secure innovation through controllable AI tools that solve specific problems in health, energy, education, and beyond.",
+  "url": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/",
+  "note": "FLI press release (page shows 'Published: March 27, 2026'). The statement page's own context says only 'Innovative AI tools may bring unprecedented health and prosperity.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-05",
+  "span": "which reveals widespread discontent about the trajectory of AI (only 5% support the current status quo of unregulated development), overwhelming support for robust regulation (73%) and the view that superintelligence should not be developed until there is scientific agreement that it is safe and controllable (64%).",
+  "url": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/",
+  "note": "Statement page's own polling box words the 64% as 'shouldn’t be made until proven safe or controllable, or should never be made'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-06",
+  "span": "Initial signatories include AI pioneers Yoshua Bengio and Geoffrey Hinton, leading media voices Steve Bannon and Glenn Beck, Obama's National Security Advisor Susan Rice, business trailblazers Steve Wozniak and Richard Branson, five Nobel Laureates",
+  "url": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/",
+  "note": "Press-release subheading. Body names Mike Mullen, Stuart Russell, Prince Harry and Meghan, evangelical leaders and the Papal AI advisor.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-07",
+  "span": "But the path AI corporations are taking, of racing toward smarter-than-human AI that is designed to replace people, is wildly out of step with what the public wants, scientists think is safe, or religious leaders feel is right,",
+  "url": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/",
+  "note": "Anthony Aguirre. Same paragraph: 'Nobody developing these AI systems has been asking humanity if this is OK.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-08",
+  "span": "It’s simply a proposal to require adequate safety measures for a technology that, according to its developers, has a significant chance to cause human extinction.",
+  "url": "https://superintelligence-statement.org/",
+  "note": "Stuart Russell's signatory quote.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-09",
+  "span": "But does AI also need to imitate humans, groom our kids, turn us all into slop junkies and make zillions of dollars serving ads?",
+  "url": "https://superintelligence-statement.org/",
+  "note": "Joseph Gordon-Levitt's quote. Next: 'that’s what these big tech companies mean when they talk about building ‘Superintelligence’'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-11",
+  "span": "95% of Americans don’t want a race to superintelligence, and experts want to ban it,",
+  "url": "https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/",
+  "note": "Max Tegmark. 'Democratic mandate' is the extractor's framing, not his words.",
+  "match": "matched",
+  "status": "evidence-only"
+ }
+]

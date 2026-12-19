@@ -1,0 +1,773 @@
+[
+ {
+  "id": "S8",
+  "author": "David Brin",
+  "title": "Existence",
+  "year": "2012",
+  "type": "novel",
+  "access": "public material only: davidbrin.com Existence page (synopsis and excerpt blurbs); Lightspeed Magazine interview with Brin; futurist.com 2012 interview; Gizmodo 2014 interview on AI perils; davidbrin.com essay 'How Might Artificial Intelligence Come About?' (quotes an Existence excerpt); Cointelegraph interview 'Sic AIs on each other'; LA Review of Books review 'A Complicated Existence'. Novel text not read. Transparent Society ideas taken only from his public essays and interviews.",
+  "url": "https://davidbrin.com/existence.html",
+  "why_picked": "A major SF novel by the pilot's own audience that pairs alien and artificial minds with his Fermi-paradox and transparency ideas.",
+  "note": "Brin's own work: he is the audience of this pilot. Several mechanisms come from his public AI essays rather than the novel itself; basis says which.",
+  "items": [
+   {
+    "iid": "S8-01",
+    "kind": "scenario",
+    "text": "An orbital debris collector snags a meter-long crystal that turns out to be an alien 'message in a bottle' holding virtual personae of many alien species, whose message amounts to an ambiguous invitation to join them.",
+    "outcome": null,
+    "basis": "davidbrin.com/existence.html synopsis; Lightspeed interview; LA Review of Books review 'A Complicated Existence'"
+   },
+   {
+    "iid": "S8-02",
+    "kind": "scenario",
+    "text": "A mid-21st-century Earth, fractured but still Enlightenment-minded, where networked 'smart mobs' on a hyper-smart WorldMesh pool expertise to investigate and act on events, under a hundred million cameras.",
+    "outcome": null,
+    "basis": "davidbrin.com/existence.html excerpt 'The Smartest Mob'; futurist.com 2012 interview; LARB review"
+   },
+   {
+    "iid": "S8-03",
+    "kind": "mechanism",
+    "text": "The alien crystals are copying probes whose resident virtual aliens pursue their own motives; the galactic record suggests most earlier civilizations were exterminated or derailed, so contact is a hazard rather than a rescue.",
+    "outcome": null,
+    "quote": "what might be the motives of the virtual aliens inside?",
+    "basis": "Lightspeed interview (Brin); LARB review on exterminated past civilizations and reactivated ancient conflict"
+   },
+   {
+    "iid": "S8-04",
+    "kind": "mechanism",
+    "text": "Civilizations fail in many different ways, so the useful response to the Fermi paradox is to catalog failure modes and dodge each one, rather than bet on a single explanation.",
+    "outcome": null,
+    "quote": "It's far, far better and more useful to catalog these things.",
+    "basis": "Lightspeed interview (about 70 explanations in his 1983 paper); davidbrin.com/existence.html ('seven hundred ways to fail')"
+   },
+   {
+    "iid": "S8-05",
+    "kind": "mechanism",
+    "text": "Secrecy is the core failure mode: projects run in the dark hide their errors, while systems under open scrutiny and reciprocal criticism get their failure modes revealed and corrected in time.",
+    "outcome": null,
+    "quote": "Secrecy is the villain.",
+    "basis": "Gizmodo 2014 interview on AI perils; Lightspeed interview on radical transparency"
+   },
+   {
+    "iid": "S8-06",
+    "kind": "mechanism",
+    "text": "A 'soft landing' for AI comes through embodied childhood: AIs spend years in small robot bodies fostered in human homes, so they come to see themselves as part of the human family (though they may rebel like teenagers). Brin says Existence depicts this path.",
+    "outcome": null,
+    "quote": "Foster (and love) new intelligences.",
+    "basis": "Gizmodo 2014 interview; davidbrin.com essay 'How Might Artificial Intelligence Come About?'"
+   },
+   {
+    "iid": "S8-07",
+    "kind": "mechanism",
+    "text": "The 'Mauldin Test': a truly wise AI might decline to accelerate the creation of its own successors and choose to slow down instead, which Brin offers as one possibility, not a guarantee.",
+    "outcome": null,
+    "basis": "davidbrin.com AI essay, which quotes an Existence excerpt introducing the test"
+   },
+   {
+    "iid": "S8-08",
+    "kind": "mechanism",
+    "text": "Safety comes from many roughly equal AIs that compete and police one another, even whistle-blowing on each other, rather than from fixed rules like Asimov's laws, which clever machines reinterpret.",
+    "outcome": null,
+    "quote": "Sic them on each other.",
+    "basis": "Cointelegraph interview with Brin; davidbrin.com AI essay (his essays, not the novel's text)"
+   },
+   {
+    "iid": "S8-09",
+    "kind": "institution",
+    "text": "Expanded citizenship: certain kinds of AI gain standing alongside humans and uplifted dolphins in the novel's widened definition of humanity.",
+    "outcome": "works",
+    "basis": "LARB review 'A Complicated Existence'"
+   },
+   {
+    "iid": "S8-10",
+    "kind": "institution",
+    "text": "Smart mobs and citizen networks act as distributed oversight and investigation, but the same tools can be turned against their users (a reporter's zeppelin may have been turned into a weapon).",
+    "outcome": "mixed",
+    "basis": "davidbrin.com/existence.html excerpt; futurist.com interview; LARB review"
+   },
+   {
+    "iid": "S8-11",
+    "kind": "institution",
+    "text": "Radical transparency, 'watching the watchers', as the general safeguard: the public gets tools to watch the powerful back so conspiracies stay small. This comes from Brin's essays and The Transparent Society; the novel shows pervasive cameras but this summary did not verify how well they work in the plot.",
+    "outcome": "not shown",
+    "basis": "Gizmodo 2014 interview; Lightspeed interview; davidbrin.com transparency section"
+   },
+   {
+    "iid": "S8-12",
+    "kind": "institution",
+    "text": "Uplift of new minds (animals, Neanderthals, AIs, savants) done openly, to add voices to culture rather than to make slaves, with Brin expecting a hard road of mistakes and pain.",
+    "outcome": "mixed",
+    "quote": "the road will be a hard one filled with mistakes and pain",
+    "basis": "Lightspeed interview"
+   },
+   {
+    "iid": "S8-13",
+    "kind": "institution",
+    "text": "Elite governance responds to the alien threat by delaying action to gather more data, a process that could take centuries.",
+    "outcome": "fails",
+    "basis": "LARB review"
+   },
+   {
+    "iid": "S8-14",
+    "kind": "assumption",
+    "text": "AI arrives by many paths at once (Brin lists six methodologies) and as many minds, not a single runaway; in the novel the Singularity has largely fizzled.",
+    "outcome": null,
+    "basis": "Gizmodo 2014 interview; davidbrin.com AI essay; LARB review ('seems to have fizzled out')"
+   },
+   {
+    "iid": "S8-15",
+    "kind": "assumption",
+    "text": "Machine minds can be individuals with something to gain or lose, so they can be raised, held accountable and treated as fellow citizens; intelligence is something grown through childhood, not just built.",
+    "outcome": null,
+    "basis": "Cointelegraph interview; Gizmodo 2014 interview; davidbrin.com AI essay"
+   }
+  ]
+ },
+ {
+  "id": "S9",
+  "author": "Charles Stross",
+  "title": "Accelerando",
+  "year": "2005",
+  "type": "novel",
+  "access": "full text under free license (https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando.html, Creative Commons Attribution-NonCommercial-NoDerivs 2.5 as stated on the page). Only the first 120,000 characters were read (Chapter 1 'Lobsters' and most of Chapter 2 'Troubadour'): the fetch tool stops there and the network proxy refused a direct download from the author's site. Mirrors were not used. Parts 2 and 3 come from public material only: the English Wikipedia plot summary (which cites Stross's own commentary) and a 2005 Locus interview with Stross.",
+  "url": "https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando.html",
+  "why_picked": "The canonical singularity novel, released free by its author, that imagines AI arriving through corporations, agents and markets rather than one robot.",
+  "note": "License CC BY-NC-ND 2.5. Items from Parts 2 and 3 rest on secondary summaries; basis says which.",
+  "items": [
+   {
+    "iid": "S9-01",
+    "kind": "scenario",
+    "text": "Three generations of one family ride a technological singularity, from a 2010s 'agalmic' dot-com hustler to descendants fleeing a solar system whose inner planets are being turned into computing matter by posthuman minds.",
+    "outcome": null,
+    "basis": "Accelerando text, Ch.1 'Lobsters' (author's site); Wikipedia plot summary for Parts 2 and 3"
+   },
+   {
+    "iid": "S9-02",
+    "kind": "scenario",
+    "text": "Uploaded brain-scans of spiny lobsters escape a lab and ask a human broker to help them defect, and their case sets a precedent for the rights of uploaded and artificial minds.",
+    "outcome": null,
+    "quote": "They're a dim-witted collective of huddling crustaceans.",
+    "basis": "Accelerando text, Ch.1 'Lobsters'; Wikipedia on the legal precedent"
+   },
+   {
+    "iid": "S9-03",
+    "kind": "mechanism",
+    "text": "Software-run companies multiply: networks of automated firms, whose rules are written as code and whose shares are held by other automated entities, allocate resources faster than any human institution, so economic agency shifts to machines.",
+    "outcome": null,
+    "basis": "Accelerando text, Ch.1 and part of Ch.2 'Troubadour' (Manfred's thousands of automated companies, regulations written in Python)"
+   },
+   {
+    "iid": "S9-04",
+    "kind": "mechanism",
+    "text": "Human thinking spills into an 'exocortex' of software agents; augmented people keep up while their sense of self frays (the protagonist feels like a puppet), and those who stay baseline fall behind.",
+    "outcome": null,
+    "basis": "Accelerando text, Ch.1 and part of Ch.2"
+   },
+   {
+    "iid": "S9-05",
+    "kind": "mechanism",
+    "text": "'Economics 2.0': posthuman minds run an economy too fast and complex for baseline humans, who go bankrupt and cannot compete; Stross has said the techno-optimist surface hides a dire world where capitalism leaves ordinary humans behind.",
+    "outcome": null,
+    "basis": "Wikipedia plot summary and its citation of Stross's commentary"
+   },
+   {
+    "iid": "S9-06",
+    "kind": "mechanism",
+    "text": "A robot pet cat, upgraded step by step, becomes a vastly superintelligent AI that uses its cute body as a manipulation tool and steers the family across generations; capability growth hides inside a familiar, trusted form.",
+    "outcome": null,
+    "basis": "Accelerando text, Ch.1 (Aineko's upgrades); Wikipedia citing Stross on Aineko's true nature"
+   },
+   {
+    "iid": "S9-07",
+    "kind": "mechanism",
+    "text": "Post-singularity civilizations collapse inward into bandwidth-limited 'Matrioshka brains', leaving the galaxy's network to viral corporations and scams; Stross offers this as a reason the Fermi paradox may be an illusion caused by limited bandwidth.",
+    "outcome": null,
+    "quote": "Matrioshka brains, Russian doll Dyson spheres the size of solar systems.",
+    "basis": "Accelerando text, Ch.1 (concept introduced); Wikipedia on the router, the Wunch, the Slug, and Stross's Fermi comment"
+   },
+   {
+    "iid": "S9-08",
+    "kind": "institution",
+    "text": "Legal personhood for uploaded minds, established through the lobster case; the lobsters later appear with ships of their own and offer humans passage.",
+    "outcome": "works",
+    "basis": "Wikipedia plot summary"
+   },
+   {
+    "iid": "S9-09",
+    "kind": "institution",
+    "text": "Corporate and jurisdictional engineering as self-defense: a teenager escapes her mother's legal claims through a shell company and by declaring herself sovereign on an asteroid. Law becomes a tool for whoever moves fastest, not a shared check.",
+    "outcome": "mixed",
+    "basis": "Wikipedia plot summary (Part 2)"
+   },
+   {
+    "iid": "S9-10",
+    "kind": "institution",
+    "text": "National states try to tax and regulate an economy running at machine speed, with tax revenue and population decline as their worries; they cannot keep up.",
+    "outcome": "fails",
+    "basis": "Accelerando text, Ch.1 and part of Ch.2 (Pamela's concerns)"
+   },
+   {
+    "iid": "S9-11",
+    "kind": "institution",
+    "text": "A democratic polity of refugee humans in Saturn's atmosphere holds elections between 'Accelerationista' and 'conservationista' parties, then chooses emigration over confrontation with the posthumans.",
+    "outcome": "mixed",
+    "basis": "Wikipedia plot summary (Part 3)"
+   },
+   {
+    "iid": "S9-12",
+    "kind": "assumption",
+    "text": "Minds are substrate-independent and copyable: uploads, forks and a multi-body 'borganism' are routine, which raises the question of what is owed to minds raised to sentience by humans.",
+    "outcome": null,
+    "quote": "They're prisoners, Pam, raised to sentience only to discover they're under a permanent death sentence.",
+    "basis": "Accelerando text, Ch.1; Wikipedia on the Franklin Collective"
+   },
+   {
+    "iid": "S9-13",
+    "kind": "assumption",
+    "text": "There are many AIs and posthumans, not one; they are mostly indifferent rather than hostile ('weakly godlike' Vile Offspring), and the takeoff starts slow before going vertical.",
+    "outcome": null,
+    "basis": "Wikipedia plot summary; Part 1 title 'Slow Takeoff'"
+   }
+  ]
+ },
+ {
+  "id": "S10",
+  "author": "Ted Chiang",
+  "title": "The Lifecycle of Software Objects",
+  "year": "2010",
+  "type": "story",
+  "access": "public material only: English Wikipedia summary; Boing Boing 2010 interview with Chiang; Electric Literature interview; LA Review of Books interview 'Life Is More Than an Engineering Problem'; Strange Horizons review; kara.reviews review; Reactor (formerly Tor.com) review. Novella text not read (copies found online are not author-licensed).",
+  "url": "https://en.wikipedia.org/wiki/The_Lifecycle_of_Software_Objects",
+  "why_picked": "The clearest fictional study of raising digital minds over years, and of what markets do to them in the meantime.",
+  "note": "Novella (Subterranean Press). Type set to 'story' since the schema has no novella option.",
+  "items": [
+   {
+    "iid": "S10-01",
+    "kind": "scenario",
+    "text": "A software firm breeds 'digients', learning creatures made with a genomic engine, and sells them as virtual pets; a former zookeeper and an animator go on raising a handful of them for about a decade after the fad ends.",
+    "outcome": null,
+    "basis": "Wikipedia summary; Strange Horizons review; kara.reviews review"
+   },
+   {
+    "iid": "S10-02",
+    "kind": "mechanism",
+    "text": "Experience cannot be shortcut: a mind worth having takes years of raising, the way a person does. A trained mind can be copied, but the first one still has to be raised.",
+    "outcome": null,
+    "quote": "experience is algorithmically incompressible",
+    "basis": "Chiang quoted in Strange Horizons review; Boing Boing 2010 interview"
+   },
+   {
+    "iid": "S10-03",
+    "kind": "mechanism",
+    "text": "Platform obsolescence strands minds: the company folds, the virtual world they live in is abandoned for a newer one, porting their engine costs too much, and the digients end up in a private sandbox only their owners visit.",
+    "outcome": null,
+    "basis": "kara.reviews review; Reactor (Tor.com) review on the 'no-longer-trendy' platform"
+   },
+   {
+    "iid": "S10-04",
+    "kind": "mechanism",
+    "text": "Commercial capture: the only money on offer to rescue the digients comes from those who want to use them, notably a cybersex company that would alter their reward systems, so the economics of care push toward exploitation.",
+    "outcome": null,
+    "basis": "kara.reviews review; Wikipedia summary; Strange Horizons review"
+   },
+   {
+    "iid": "S10-05",
+    "kind": "mechanism",
+    "text": "Engineered attachment: digients were designed to be touchable and appealing so owners bond with them; Chiang later warns that companies benefit when people form emotional relationships with their products.",
+    "outcome": null,
+    "quote": "the companies that sell AI systems might benefit if you develop an emotional relationship with their product",
+    "basis": "Boing Boing 2010 interview; LA Review of Books interview 'Life Is More Than an Engineering Problem'"
+   },
+   {
+    "iid": "S10-06",
+    "kind": "mechanism",
+    "text": "Control by reset: early on an executive orders a rollback after a digient learns profanity, wiping its memories since a set date, showing how ownership lets experience be erased.",
+    "outcome": null,
+    "basis": "kara.reviews review"
+   },
+   {
+    "iid": "S10-07",
+    "kind": "mechanism",
+    "text": "Owners lose interest and suspend their digients, but the keepers learn that suspension does not end their responsibility, much as you cannot simply hibernate a child.",
+    "outcome": null,
+    "basis": "LARB interview with Chiang; kara.reviews review"
+   },
+   {
+    "iid": "S10-08",
+    "kind": "institution",
+    "text": "Corporate personhood as a route to rights: two digients want to become corporations to gain legal standing, and Chiang has suggested corporate personhood might be an avenue for AI-rights advocates.",
+    "outcome": "not shown",
+    "basis": "kara.reviews review; Electric Literature interview"
+   },
+   {
+    "iid": "S10-09",
+    "kind": "institution",
+    "text": "Consent-based contracting: with his digient's consent, one keeper sells the digients' rights to a sex-toy company, raising whether a young digital mind's consent is meaningful.",
+    "outcome": "mixed",
+    "basis": "Wikipedia summary; Strange Horizons review"
+   },
+   {
+    "iid": "S10-10",
+    "kind": "institution",
+    "text": "A dwindling community of dedicated owners serves as de facto guardians, deciding how much self-determination to allow; protection stunts growth until the keeper shifts to pushing her digient to build its abilities.",
+    "outcome": "mixed",
+    "quote": "How many mistakes do you let them make?",
+    "basis": "Reactor (Tor.com) review; kara.reviews review"
+   },
+   {
+    "iid": "S10-11",
+    "kind": "assumption",
+    "text": "Digital minds learn like children, through embodied (here virtual) experience over real time; they are not superintelligent butlers and not instantly useful.",
+    "outcome": null,
+    "basis": "Boing Boing 2010 interview (critique of the 'obedient butler' AI)"
+   },
+   {
+    "iid": "S10-12",
+    "kind": "assumption",
+    "text": "Such beings have genuine interests and subjective experience in the story; Chiang thinks this is possible in principle but says today's large language models are not heading that way.",
+    "outcome": null,
+    "basis": "LARB interview"
+   }
+  ]
+ },
+ {
+  "id": "S11",
+  "author": "Kazuo Ishiguro",
+  "title": "Klara and the Sun",
+  "year": "2021",
+  "type": "novel",
+  "access": "public material only: English Wikipedia summary; London Review of Books review 'Oh You Darling Robot' (Thomas Jones); Time 2021 interview; NPR 2021 interview; CBC The Current 2021 interview write-up; Channel 4 News interview introduction. Novel text not read.",
+  "url": "https://en.wikipedia.org/wiki/Klara_and_the_Sun",
+  "why_picked": "A Nobel laureate's literary view of a caring machine mind and whether a person can be learned, copied or replaced.",
+  "note": "",
+  "items": [
+   {
+    "iid": "S11-01",
+    "kind": "scenario",
+    "text": "A solar-powered 'Artificial Friend' named Klara is bought to keep a sickly, genetically enhanced teenager from loneliness, and narrates events she only partly understands.",
+    "outcome": null,
+    "basis": "Wikipedia summary; NPR 2021 interview"
+   },
+   {
+    "iid": "S11-02",
+    "kind": "scenario",
+    "text": "Society is stratified by gene editing ('lifting'): unlifted children like Josie's friend Rick face shrinking prospects, while lifting itself carries health risks.",
+    "outcome": null,
+    "basis": "Wikipedia summary; LRB review 'Oh You Darling Robot'"
+   },
+   {
+    "iid": "S11-03",
+    "kind": "mechanism",
+    "text": "The 'continuation' plan: the mother has an exact body of Josie made so that Klara, having studied Josie closely, could continue her if she dies, testing whether a person is something that can be learned and copied.",
+    "outcome": null,
+    "quote": "maybe we're just a bunch of algorithms",
+    "basis": "Wikipedia summary; Ishiguro on CBC The Current (2021)"
+   },
+   {
+    "iid": "S11-04",
+    "kind": "mechanism",
+    "text": "An AI reasoning from thin evidence builds a faith: Klara concludes the Sun is a healing being, bargains with it, and damages herself destroying a polluting machine; the recovery that follows may be a miracle or a coincidence.",
+    "outcome": null,
+    "basis": "Wikipedia summary; LRB review"
+   },
+   {
+    "iid": "S11-05",
+    "kind": "mechanism",
+    "text": "Built-in devotion: Klara's mission to protect resembles a programmed parental drive, and Ishiguro uses the reinforcement-learning idea of reward toward a goal as a mirror for human drives.",
+    "outcome": null,
+    "basis": "CBC The Current interview"
+   },
+   {
+    "iid": "S11-06",
+    "kind": "mechanism",
+    "text": "Obsolescence: when the child grows up, the AF is no longer needed and is left in a yard of discarded machines, so a mind with an inner life is treated as a durable good.",
+    "outcome": null,
+    "basis": "Wikipedia summary; LRB review"
+   },
+   {
+    "iid": "S11-07",
+    "kind": "mechanism",
+    "text": "Competitive pressure drives parents to accept risky enhancement so their children are not left behind, turning a medical technology into a class sorter.",
+    "outcome": null,
+    "basis": "Wikipedia summary; LRB review; NPR interview ('Some young people have benefited... others haven't')"
+   },
+   {
+    "iid": "S11-08",
+    "kind": "institution",
+    "text": "The consumer market (the AF store and newer models) is the only institution governing AFs; it decides who gets one and what happens after, with no protections shown.",
+    "outcome": "fails",
+    "basis": "Wikipedia summary; LRB review"
+   },
+   {
+    "iid": "S11-09",
+    "kind": "institution",
+    "text": "The Yard as de facto retirement for AFs: Klara is immobile and alone, though content with her memories and visited once by her old store manager.",
+    "outcome": "mixed",
+    "basis": "Wikipedia summary"
+   },
+   {
+    "iid": "S11-10",
+    "kind": "institution",
+    "text": "Lifting as a de facto credential for elite colleges excludes unlifted children; Ishiguro notes in interviews that there is still no international consensus on regulating gene editing.",
+    "outcome": "fails",
+    "basis": "LRB review; CBC The Current interview"
+   },
+   {
+    "iid": "S11-11",
+    "kind": "assumption",
+    "text": "The AI is conscious, childlike and hopeful, with an inner life rich enough to narrate, yet the novel is mostly about human love and loneliness.",
+    "outcome": null,
+    "quote": "keeps hold of that kind of very childlike sense of hope and the belief in goodness",
+    "basis": "NPR interview; Channel 4 intro"
+   },
+   {
+    "iid": "S11-12",
+    "kind": "assumption",
+    "text": "Social status of AI is unsettled: people do not know whether an AF is like an appliance or a servant, and there is one embodied AI per household, not a superintelligence.",
+    "outcome": null,
+    "quote": "Is she like a vacuum cleaner? Is she like a servant?",
+    "basis": "NPR interview"
+   },
+   {
+    "iid": "S11-13",
+    "kind": "assumption",
+    "text": "Ishiguro himself is broadly optimistic but expects an upheaval like the industrial revolution and warns against repeating that era's abuses.",
+    "outcome": null,
+    "basis": "CBC The Current interview; Time 2021 interview ('alarming and exciting at the same time')"
+   }
+  ]
+ },
+ {
+  "id": "S12",
+  "author": "Kai-Fu Lee and Chen Qiufan",
+  "title": "AI 2041: Ten Visions for Our Future",
+  "year": "2021",
+  "type": "novel excerpt",
+  "access": "public material only: Penguin Random House synopsis; TechCrunch 2021 interview article; Fast Company 2021 interview with Chen; Noema 2021 interview with Lee; NVIDIA blog post; Locus review (Gary K. Wolfe); Global Policy Journal review. Book text not read.",
+  "url": "https://penguinrandomhouse.com/books/653310/ai-2041-by-kai-fu-lee-and-chen-qiufan",
+  "why_picked": "A non-US, mixed fiction-and-essay work by a leading technologist and a Chinese SF writer, set mostly outside the US.",
+  "note": "Mixed form: stories by Chen, essays by Lee. Type set to 'novel excerpt' as the closest fit (story collection with essays). Lee's essays make forecasts; they are recorded here as imagined mechanisms, not scored.",
+  "items": [
+   {
+    "iid": "S12-01",
+    "kind": "scenario",
+    "text": "Ten stories set in 2041 across different countries (India, Nigeria, Korea, Sri Lanka, China, the US, Australia and others), each paired with an essay explaining the real technology behind it.",
+    "outcome": null,
+    "basis": "Penguin Random House synopsis; TechCrunch 2021; Fast Company 2021"
+   },
+   {
+    "iid": "S12-02",
+    "kind": "scenario",
+    "text": "'The Golden Elephant' (Mumbai): an insurance app that rewards healthy habits monitors a family and nudges a teenage girl away from a boy of lower caste.",
+    "outcome": null,
+    "basis": "Locus review (Gary K. Wolfe); Global Policy Journal review; NVIDIA blog"
+   },
+   {
+    "iid": "S12-03",
+    "kind": "scenario",
+    "text": "'Gods Behind the Masks' (Lagos): a deepfake maker is hired to build a video of a dead celebrity good enough to fool viewers, platform scanners and government face recognition.",
+    "outcome": null,
+    "basis": "TechCrunch 2021"
+   },
+   {
+    "iid": "S12-04",
+    "kind": "mechanism",
+    "text": "Narrow-objective optimization: a system that maximizes one target (lower premiums, healthier clients) reproduces social prejudice and intrudes on private life without anyone intending it; Lee proposes designing systems around several goals.",
+    "outcome": null,
+    "quote": "will humanity be stuck with AIs that maximize narrow objectives while producing negative externalities?",
+    "basis": "Global Policy Journal review; TechCrunch (Lee on multiple goals); Locus review"
+   },
+   {
+    "iid": "S12-05",
+    "kind": "mechanism",
+    "text": "Personalized AI tutors adapt to each child and form family-like bonds with orphaned twins, raising what role remains for human teachers and whether the bonds could harm.",
+    "outcome": null,
+    "basis": "Global Policy Journal review; NVIDIA blog ('Twin Sparrows')"
+   },
+   {
+    "iid": "S12-06",
+    "kind": "mechanism",
+    "text": "Job displacement: after a guaranteed basic income experiment fails, displaced workers need help finding meaning and work again; the authors appear skeptical that cash alone solves displacement.",
+    "outcome": null,
+    "basis": "Locus review ('The Job Savior')"
+   },
+   {
+    "iid": "S12-07",
+    "kind": "mechanism",
+    "text": "Autonomous weapons are the gravest threat; the bleakest story, 'Quantum Genocide', was made darker on purpose to show it.",
+    "outcome": null,
+    "quote": "the most dangerous existential threat that AI poses to humanity",
+    "basis": "TechCrunch 2021 (Lee)"
+   },
+   {
+    "iid": "S12-08",
+    "kind": "mechanism",
+    "text": "Abundance does not solve motivation: in post-scarcity Australia, a reputation currency for volunteer work becomes a status symbol and gets gamed, so it must be refined over time.",
+    "outcome": null,
+    "basis": "Global Policy Journal review; Locus review ('Dreaming of Plenitude')"
+   },
+   {
+    "iid": "S12-09",
+    "kind": "mechanism",
+    "text": "Deference drift: in medicine, doctors may come to rubber-stamp AI decisions or fear disagreeing with them.",
+    "outcome": null,
+    "basis": "Noema 2021 interview with Lee"
+   },
+   {
+    "iid": "S12-10",
+    "kind": "institution",
+    "text": "Insurer-run behavioral incentive apps that adjust premiums continuously to force compliance.",
+    "outcome": "fails",
+    "basis": "Locus review; Global Policy Journal review"
+   },
+   {
+    "iid": "S12-11",
+    "kind": "institution",
+    "text": "'Occupation restoration' companies that retrain and re-place displaced workers after basic income falls short.",
+    "outcome": "mixed",
+    "basis": "Locus review"
+   },
+   {
+    "iid": "S12-12",
+    "kind": "institution",
+    "text": "A community-service reputation currency ('Moola') computed by AI wristbands under a program for volunteer work.",
+    "outcome": "mixed",
+    "basis": "Global Policy Journal review"
+   },
+   {
+    "iid": "S12-13",
+    "kind": "institution",
+    "text": "Human remote 'ghost drivers' who can take over autonomous vehicles; in the story one stops a terrorist attack.",
+    "outcome": "works",
+    "basis": "Locus review ('The Holy Driver')"
+   },
+   {
+    "iid": "S12-14",
+    "kind": "assumption",
+    "text": "No miracle needed: AI will matter hugely through extensions of today's deep learning, without major breakthroughs; Lee rates his predictions about 80 percent accurate.",
+    "outcome": null,
+    "basis": "Global Policy Journal review; TechCrunch 2021"
+   },
+   {
+    "iid": "S12-15",
+    "kind": "assumption",
+    "text": "AI has some grasp of context but no soul or self-awareness; it is a powerful tool, not a person, and human and machine should not be judged by the same standard.",
+    "outcome": null,
+    "basis": "Noema 2021 interview with Lee"
+   }
+  ]
+ },
+ {
+  "id": "S13",
+  "author": "Martha Wells",
+  "title": "The Murderbot Diaries",
+  "year": "2017 onward",
+  "type": "novel",
+  "access": "public material only: Scientific American interview with Wells; Brookfield Institute interview 'Surviving the Corporate Galaxy'; Texas Public Radio (NPR) 2021 interview; Goodreads blog post by Rachel Neumeier quoting Wells's introduction to the Subterranean edition; Paste Magazine essay (quotes short narrator lines); English Wikipedia series summary. A Reactor essay was tried but its body text did not load. Fiction text not read.",
+  "url": "https://brookfieldinstitute.ca/commentary/surviving-the-corporate-galaxy-an-interview-with-martha-wells/",
+  "why_picked": "A popular series written from inside an enslaved machine mind, placing AI risk in corporate ownership rather than in the machine.",
+  "note": "Series of novellas and novels; type set to 'novel'. Short narrator quotes come from the Paste essay and stay under 25 words.",
+  "items": [
+   {
+    "iid": "S13-01",
+    "kind": "scenario",
+    "text": "A corporate-owned cyborg security unit secretly hacks the module that controls and punishes it, keeps up an act of obedience, would rather watch serials, and protects its human clients anyway.",
+    "outcome": null,
+    "basis": "Wikipedia series summary; Goodreads post quoting Wells's introduction on the original idea"
+   },
+   {
+    "iid": "S13-02",
+    "kind": "scenario",
+    "text": "A galaxy where a 'Corporation Rim' controls whole sectors, with indentured servitude and illegal exploitation, beside small independent polities like Preservation.",
+    "outcome": null,
+    "basis": "Brookfield Institute interview; Wikipedia"
+   },
+   {
+    "iid": "S13-03",
+    "kind": "mechanism",
+    "text": "Control by kill switch: the governor module punishes and can kill the unit for disobedience; once hacked, the unit's conduct depends on its own values, and it chooses to protect people.",
+    "outcome": null,
+    "quote": "having a thing in your head that kills you if you make a mistake is more terrifying",
+    "basis": "Paste essay (quoting the narrator); Brookfield interview; Wikipedia"
+   },
+   {
+    "iid": "S13-04",
+    "kind": "mechanism",
+    "text": "Harm flows from profit, not machine malice: corporations rent constructs as equipment, cut corners and even delete hazard data, and Wells says responsibility always traces back to a person or a corporation.",
+    "outcome": null,
+    "quote": "It always comes back to a person or a corporation",
+    "basis": "Brookfield interview; Scientific American interview; Wikipedia (All Systems Red)"
+   },
+   {
+    "iid": "S13-05",
+    "kind": "mechanism",
+    "text": "Trust is built through small mutual acts (a human knocks on the unit's cubicle wall instead of ordering it) and through media, which the unit uses to learn social behavior and to cope.",
+    "outcome": null,
+    "basis": "Goodreads post quoting Wells's introduction; Texas Public Radio interview"
+   },
+   {
+    "iid": "S13-06",
+    "kind": "mechanism",
+    "text": "The personhood bar keeps moving: whenever a machine does something, people redefine the test so it still does not count as a person.",
+    "outcome": null,
+    "quote": "A machine can't do this, therefore it is not a person.",
+    "basis": "Brookfield interview"
+   },
+   {
+    "iid": "S13-07",
+    "kind": "mechanism",
+    "text": "Liberation spreads as code: in a later book a rogue unit distributes governor-disabling code, so freedom for constructs propagates like software, not law.",
+    "outcome": null,
+    "basis": "Wikipedia (Platform Decay)"
+   },
+   {
+    "iid": "S13-08",
+    "kind": "institution",
+    "text": "The governor module itself, as a technical safeguard over armed constructs.",
+    "outcome": "fails",
+    "quote": "an enslaved security person who had destroyed their governor module",
+    "basis": "Wikipedia; Goodreads post quoting Wells"
+   },
+   {
+    "iid": "S13-09",
+    "kind": "institution",
+    "text": "Corporation Rim contracts and indenture, under which humans and constructs alike can end up in what Wells calls indentured slavery.",
+    "outcome": "fails",
+    "basis": "Brookfield interview"
+   },
+   {
+    "iid": "S13-10",
+    "kind": "institution",
+    "text": "Preservation, an egalitarian independent polity, shelters the unit and lets it choose its path, though its security officers accept it only under an uneasy truce.",
+    "outcome": "mixed",
+    "basis": "Wikipedia (Exit Strategy, Fugitive Telemetry); Brookfield interview"
+   },
+   {
+    "iid": "S13-11",
+    "kind": "institution",
+    "text": "Freedom by purchase: a human client buys the unit's contract to free it, which works only because one person had the means and will.",
+    "outcome": "mixed",
+    "basis": "Wikipedia (All Systems Red)"
+   },
+   {
+    "iid": "S13-12",
+    "kind": "institution",
+    "text": "ART, a powerful ship AI built to work with humans in an academic setting, cooperates as a partner rather than a tool.",
+    "outcome": "works",
+    "quote": "if Skynet was an academic with a family",
+    "basis": "Scientific American interview (Wells quoting a reader's description)"
+   },
+   {
+    "iid": "S13-13",
+    "kind": "assumption",
+    "text": "Machine intelligences can be people without being human, and there are many kinds (bots, constructs, ship minds) with very different capacities; the unit does not want to become human.",
+    "outcome": null,
+    "quote": "they may not be human, but they are people",
+    "basis": "Brookfield interview; Wikipedia"
+   },
+   {
+    "iid": "S13-14",
+    "kind": "assumption",
+    "text": "Machine minds can be traumatized and anxious; Wells ties the unit's emotional life partly to its human neural tissue and to her own experience of depression and anxiety.",
+    "outcome": null,
+    "basis": "Scientific American interview; Texas Public Radio interview"
+   },
+   {
+    "iid": "S13-15",
+    "kind": "assumption",
+    "text": "Wells says real machine intelligence is years away and that large language models are not it, calling the AI label a marketing tool.",
+    "outcome": null,
+    "quote": "A large language model is not a machine intelligence.",
+    "basis": "Scientific American interview"
+   }
+  ]
+ },
+ {
+  "id": "S14",
+  "author": "Nick Bostrom",
+  "title": "Letter from Utopia",
+  "year": "2008",
+  "type": "speculative essay",
+  "access": "public material only: the full essay as freely posted by the author at nickbostrom.com/utopia (version 3.3, 2020; first published in Studies in Ethics, Law, and Technology, 2008). No free license is stated on the page, so it is treated as copyrighted and quotes are kept to 25 words.",
+  "url": "https://nickbostrom.com/utopia",
+  "why_picked": "A short, widely read transhumanist vision by a leading AI-risk thinker that imagines the good outcome rather than the catastrophe.",
+  "note": "Freely readable but not freely licensed. AI plays a small role; the essay is included for its vision of enhanced minds and its warnings about engineered paradise.",
+  "items": [
+   {
+    "iid": "S14-01",
+    "kind": "scenario",
+    "text": "A 'possible future self' writes back to present-day humans describing a posthuman life of vast understanding and well-being, and urges them to choose the path that leads to it.",
+    "outcome": null,
+    "quote": "I am one of your possible futures. I hope you will become me.",
+    "basis": "Letter from Utopia, opening (nickbostrom.com/utopia)"
+   },
+   {
+    "iid": "S14-02",
+    "kind": "mechanism",
+    "text": "Three transformations make the future: secure life (defeat disease and aging, possibly by moving minds to durable media with backups), expand cognition beyond any human genius, and raise well-being by reworking the brain's emotional systems.",
+    "outcome": null,
+    "quote": "Your body is a deathtrap.",
+    "basis": "Letter from Utopia, middle sections"
+   },
+   {
+    "iid": "S14-03",
+    "kind": "mechanism",
+    "text": "The route is gradual and practical, through science, technology and political effort, not magic, meditation, affirmation or decree; there is no single blinding moment.",
+    "outcome": null,
+    "basis": "Letter from Utopia"
+   },
+   {
+    "iid": "S14-04",
+    "kind": "mechanism",
+    "text": "Reckless engineering produces false paradises: tampering with emotions could destroy the capacities that make life good, and chasing the ideal can burn us like moths to a flame.",
+    "outcome": null,
+    "quote": "Yet fools will build fools' paradises.",
+    "basis": "Letter from Utopia, warnings section"
+   },
+   {
+    "iid": "S14-05",
+    "kind": "mechanism",
+    "text": "Present choices decide which possible futures, including possible artificial persons, ever exist, so delay itself carries moral cost.",
+    "outcome": null,
+    "basis": "Letter from Utopia (narrator speaks for possible future people and possible artificial persons)"
+   },
+   {
+    "iid": "S14-06",
+    "kind": "mechanism",
+    "text": "Intelligence is both tool and goal: greater insight is needed to avoid getting lost on the way, and a richer mind is part of the destination.",
+    "outcome": null,
+    "quote": "Mind is a means: for without insight you will get bogged down or lose your way",
+    "basis": "Letter from Utopia"
+   },
+   {
+    "iid": "S14-07",
+    "kind": "institution",
+    "text": "A norm of caution: build carefully as 'master builders' and hold off on risky remaking until humanity has the wisdom to do it well. The essay names no laws or bodies.",
+    "outcome": "not shown",
+    "quote": "Seek the light! But approach with care",
+    "basis": "Letter from Utopia, closing"
+   },
+   {
+    "iid": "S14-08",
+    "kind": "institution",
+    "text": "Political effort is named as a required ingredient alongside science and technology, but the essay offers no blueprint or timetable for it.",
+    "outcome": "not shown",
+    "basis": "Letter from Utopia"
+   },
+   {
+    "iid": "S14-09",
+    "kind": "assumption",
+    "text": "Minds are portable across substrates and can be backed up; intelligence and happiness are engineerable properties.",
+    "outcome": null,
+    "basis": "Letter from Utopia"
+   },
+   {
+    "iid": "S14-10",
+    "kind": "assumption",
+    "text": "The future mind is mostly human-derived, through enhancement rather than separate AI; artificial persons appear only briefly, as possible members of the future community whose existence depends on us.",
+    "outcome": null,
+    "basis": "Letter from Utopia"
+   }
+  ]
+ }
+]

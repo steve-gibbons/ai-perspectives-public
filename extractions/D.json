@@ -1,0 +1,1056 @@
+[
+ {
+  "id": "D1",
+  "author": "Daron Acemoglu",
+  "title": "The Simple Macroeconomics of AI",
+  "date": "2024-05",
+  "url": "https://economics.mit.edu/sites/default/files/2024-05/The%20Simple%20Macroeconomics%20of%20AI.pdf",
+  "type": "paper",
+  "viewpoint": "mainstream economist, skeptic of large AI productivity forecasts, worried about inequality and harmful uses",
+  "why_picked": "The most-cited economist's counter-estimate to boom-era productivity forecasts, giving hard numbers for Q1/Q2.",
+  "text_status": "partial (May 12, 2024 MIT working-paper version, prepared for Economic Policy; read through about character 120,000 of the PDF text; the last paragraphs of Section 4 'Concluding Remarks and Discussion' were cut off by the fetch and the references were not read)",
+  "claims": [
+   {
+    "cid": "D1-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "If AI's micro effects come from task-level cost savings, its macro productivity effect is roughly the share of tasks affected times the average cost saving (a Hulten's-theorem argument).",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Task-based model; formal derivation."
+   },
+   {
+    "cid": "D1-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "About 20% of US labor tasks (wage-bill weighted) are exposed to AI, but only about 23% of those are profitably automatable in the near term, so roughly 4.6% of tasks are affected.",
+    "confidence": "author calls estimates back-of-the-envelope and highly uncertain",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Eloundou et al. (2023) exposure; Svanberg et al. computer-vision cost-effectiveness estimate."
+   },
+   {
+    "cid": "D1-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Average labor cost savings on affected tasks are about 27%, implying overall cost savings of about 14.4% on those tasks.",
+    "confidence": "unhedged within the model; inputs drawn from a few experiments",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Average of Noy and Zhang (2023) and Brynjolfsson et al. (2023) experiments; labor share 0.535."
+   },
+   {
+    "cid": "D1-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI will raise US total factor productivity by no more than about 0.66% over 10 years, about 0.064% per year.",
+    "quote": "no more than a 0.66% increase in total factor productivity (TFP) over 10 years",
+    "confidence": "stated as an upper bound; 'back-of-the-envelope'",
+    "prediction": {
+     "statement": "US TFP gain from AI of at most about 0.66%",
+     "horizon": "10 years"
+    },
+    "target": null,
+    "evidence_offered": "Combination of exposure, feasibility and cost-saving estimates."
+   },
+   {
+    "cid": "D1-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Because early evidence comes from easy-to-learn tasks with clear success metrics, and hard tasks (like diagnosis or advice) lack objective outcomes, the TFP gain is likely smaller still, under about 0.53% over 10 years.",
+    "confidence": "framed as a likely downward adjustment with assumed parameters (hard-task savings set at about one quarter of easy-task savings)",
+    "prediction": {
+     "statement": "US TFP gain from AI of under about 0.53% once hard tasks are accounted for",
+     "horizon": "10 years"
+    },
+    "target": null,
+    "evidence_offered": "Classification of exposed tasks as easy (about 72.6%) vs hard; argument that AI learning from average human behavior cannot beat average performance on hard tasks."
+   },
+   {
+    "cid": "D1-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI is likely to raise US GDP by only about 0.93% to 1.16% over 10 years, or about 1.4% to 1.56% if there is a large investment boom.",
+    "confidence": "ranges; author notes capital adjustment may take longer than 10 years",
+    "prediction": {
+     "statement": "US GDP gain from AI of roughly 0.9% to 1.6%",
+     "horizon": "10 years"
+    },
+    "target": null,
+    "evidence_offered": "GDP gain derived from TFP gain with capital share of about 0.43; Acemoglu-Restrepo investment response."
+   },
+   {
+    "cid": "D1-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Even if AI raises productivity of lower-skilled workers, it is unlikely to reduce inequality and is predicted to widen the gap between capital and labor income.",
+    "quote": "AI is predicted to widen the gap between capital and labor income.",
+    "confidence": "'unlikely'; 'predicted'",
+    "prediction": {
+     "statement": "Capital-labor income gap widens; no reduction in inequality",
+     "horizon": "next decade (implicit)"
+    },
+    "target": null,
+    "evidence_offered": "Model with elasticity of substitution about 0.5 and capital share about 0.4; theoretical example where low-skill gains raise the skill premium."
+   },
+   {
+    "cid": "D1-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Because AI exposure is spread more evenly across demographic groups than earlier automation, wage declines for any one group should be milder, though low-education women, especially white native-born women, may see real earnings fall.",
+    "confidence": "'may'",
+    "prediction": {
+     "statement": "Small real earnings declines for low-education women",
+     "horizon": "none given (medium run)"
+    },
+    "target": null,
+    "evidence_offered": "Distribution of exposure across demographic groups in the model."
+   },
+   {
+    "cid": "D1-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "New AI-enabled activities can have negative social value: AI-driven social media, digital ads and IT attack-defense spending could add up to about 2% to GDP while reducing welfare by roughly 0.72%, so GDP gains may overstate welfare gains.",
+    "confidence": "author calls these estimates 'extremely preliminary' and based on a single study; the paper's own arithmetic elsewhere gives -0.072%, a tenfold inconsistency in the text",
+    "prediction": {
+     "statement": "Some AI-created tasks raise GDP but lower welfare",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Bursztyn et al. (2023) estimate of user welfare loss from social media relative to revenue."
+   },
+   {
+    "cid": "D1-10",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI adoption by firms was still very limited (under 1.5% of US firms investing in AI in 2019), and adjustment costs may delay gains.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "US firm survey data cited; J-curve argument."
+   },
+   {
+    "cid": "D1-11",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "There is so far no evidence of revolutionary, singularity-like productivity effects, so that scenario is set aside.",
+    "quote": "there is so far no evidence of such revolutionary effects",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Absence of evidence; review of scenarios."
+   },
+   {
+    "cid": "D1-12",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Commonplace forecasts of large AI productivity gains, such as Goldman Sachs's 7% global GDP boost and about 1.5 points per year of US productivity growth, are far above what the evidence supports.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Goldman Sachs (2023) forecast; forecasters of large gains generally",
+    "evidence_offered": "Comparison with his own framework."
+   },
+   {
+    "cid": "D1-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "McKinsey's estimate of $17.1 to 25.6 trillion and 1.5 to 3.4 percentage points of extra annual growth is too large.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "McKinsey Global Institute (2023)",
+    "evidence_offered": "Comparison with his own framework."
+   },
+   {
+    "cid": "D1-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Scenarios of 100% to 300% GDP growth over a decade (Korinek and Suh) and singularity-style forecasts are speculative and not grounded in current evidence.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Korinek and Suh (2024) scenarios; Kurzweil-style singularity forecasts",
+    "evidence_offered": "Absence of evidence of revolutionary effects."
+   },
+   {
+    "cid": "D1-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Claims that AI will reduce inequality, for example because early experiments show the biggest gains for lower performers, are not supported; a 'blue-collar bonanza' is unlikely.",
+    "quote": "no evidence that AI will reduce inequality, as some are forecasting",
+    "confidence": "'no evidence'",
+    "prediction": null,
+    "target": "forecasters who expect AI to reduce inequality; The Economist's 'blue-collar bonanza' framing",
+    "evidence_offered": "Model showing inequality can rise even when low-skill workers gain."
+   },
+   {
+    "cid": "D1-16",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Better wage and inequality outcomes, and larger productivity gains, would require using AI to create new tasks for workers, especially middle- and lower-paid workers, but current AI research does not seem pointed in that direction.",
+    "confidence": "'likely depend on'; refers to his other work for how",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Points to Acemoglu (2021) and Acemoglu et al. (2023)."
+   },
+   {
+    "cid": "D1-17",
+    "q": 3,
+    "kind": "value",
+    "claim": "Policy and analysis should count the welfare costs of manipulative or harmful AI-created activities, not just GDP.",
+    "quote": "it is important to consider the potential negative implications of AI-generated new tasks and products on welfare",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Bad-tasks calculation."
+   }
+  ]
+ },
+ {
+  "id": "D2",
+  "author": "Erik Brynjolfsson, Bharat Chandar, Ruyu Chen",
+  "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+  "date": "2026-08",
+  "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+  "type": "paper",
+  "viewpoint": "empirical labor economists, tech-optimist lab, documenting early entry-level job losses while avoiding causal claims",
+  "why_picked": "The most-discussed early empirical evidence that generative AI is already hitting entry-level hiring.",
+  "text_status": "substitute (same paper, revised version): read the August 12, 2026 revision (data through June 2026), the only version posted on the Stanford Digital Economy Lab site; the original August 2025 version is linked from SIEPR only via a Google Drive file that would not load. Its headline (13% relative decline for ages 22-25 in the most exposed occupations) was confirmed from the SIEPR abstract page https://siepr.stanford.edu/publications/working-paper/canaries-coal-mine-six-facts-about-recent-employment-effects-artificial. Main text read through about character 100,000; the appendix tail was not read.",
+  "claims": [
+   {
+    "cid": "D2-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "There is no evidence of widespread, economy-wide job displacement from AI; average employment in the ADP sample rose about 6% from November 2022 to June 2026.",
+    "quote": "We find no evidence of widespread, economy-wide job displacement.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "ADP payroll data on millions of US workers."
+   },
+   {
+    "cid": "D2-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Employment of workers aged 22-25 in AI-exposed occupations is now 19% below where it would be had it kept pace with less-exposed peers, while experienced workers show no comparable gap.",
+    "confidence": "descriptive, not causal",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "ADP data; Eloundou et al. GPT-4 exposure quintiles. The original August 2025 version reported a 13% relative decline."
+   },
+   {
+    "cid": "D2-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The entry-level gap has widened steadily since first documented: from about 15% in the July 2025 data to 19% by June 2026.",
+    "confidence": "unhedged as description",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Repeated data vintages."
+   },
+   {
+    "cid": "D2-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The gap comes mainly from reduced hiring of young workers rather than more layoffs; separation rates actually fell.",
+    "quote": "The divergence instead reflects hiring.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Hiring and separation rates by exposure and age."
+   },
+   {
+    "cid": "D2-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Declines are concentrated in occupations where AI use mainly substitutes for human tasks; where AI mainly complements workers, employment is flat or rising, especially for experienced workers.",
+    "confidence": "unhedged as description",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Anthropic Economic Index split of Claude usage into automation vs complementary use."
+   },
+   {
+    "cid": "D2-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Adjustment is happening through employment rather than base pay; compensation differences by exposure are small.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "ADP compensation data for stayers and new hires."
+   },
+   {
+    "cid": "D2-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The pattern survives excluding tech firms and computer occupations, controlling for interest-rate exposure and remote work, and using other AI-exposure measures (which show 10-13% declines).",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Robustness checks."
+   },
+   {
+    "cid": "D2-08",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The result is weaker when controlling for occupations' college share (the estimate roughly halves and can become insignificant), some divergent trends predate generative AI, and the gap is much smaller in national survey data than in ADP.",
+    "confidence": "authors concede the magnitude 'appears specific to the ADP sample, but its direction is consistent'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Education controls; pre-trend analysis; ACS comparison (-0.022 vs -0.132)."
+   },
+   {
+    "cid": "D2-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI may be substituting for codified, book-learned knowledge that entry-level jobs were built around, while complementing tacit, experience-based knowledge, which would explain why the young are hit first.",
+    "quote": "automating the checkable, process-intensive tasks that historically justified entry-level headcount",
+    "confidence": "'suggestive', non-causal",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Gradients by codified vs tacit knowledge intensity of occupations."
+   },
+   {
+    "cid": "D2-10",
+    "q": 2,
+    "kind": "value",
+    "claim": "The findings are early suggestions that generative AI may be affecting the career ladder; the authors explicitly decline to forecast whether trends will continue.",
+    "quote": "We do not make predictions about future impacts or claim that the trends we document will continue indefinitely.",
+    "confidence": "'early suggestions'; 'may'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the facts above."
+   },
+   {
+    "cid": "D2-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Ongoing tracking is needed; the authors publish a public set of AI Economic Indicators and call for more research and new data, including on whether adjustment comes to resemble past transitions where employment and real wages rose.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None; methodological proposal."
+   },
+   {
+    "cid": "D2-12",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Studies finding no junior-hiring effect once remote work is accounted for (Lambert and Schindler 2026) differ because of data source and outcome definitions; on replication the authors still find exposure predicts fewer junior hires.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Lambert and Schindler (2026) and critics attributing the pattern to remote work",
+    "evidence_offered": "Replication of the rival specification."
+   },
+   {
+    "cid": "D2-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Critics pointing to Census/ACS data have a point about magnitude, but the direction of the effect is consistent; ADP over-represents larger firms and survey weighting changes complicate comparisons.",
+    "confidence": "partially concedes",
+    "prediction": null,
+    "target": "critics citing national survey data (e.g. Tucker 2026)",
+    "evidence_offered": "ACS vs ADP estimates."
+   }
+  ]
+ },
+ {
+  "id": "D3",
+  "author": "Helen Toner",
+  "title": "Written testimony, 'Oversight of AI: Insiders' Perspectives', US Senate Judiciary Subcommittee on Privacy, Technology, and the Law",
+  "date": "2024-09-17",
+  "url": "https://judiciary.senate.gov/imo/media/doc/2024-09-17_pm_-_testimony_-_toner.pdf",
+  "type": "testimony",
+  "viewpoint": "former OpenAI board member and Georgetown CSET policy researcher, takes AGI timelines seriously, favors light-touch adaptive oversight",
+  "why_picked": "An insider's account to Congress of what frontier labs believe about AGI and why self-governance fails.",
+  "text_status": "full (read through the fetch tool, which summarized and quoted rather than giving a verbatim transcript)",
+  "claims": [
+   {
+    "cid": "D3-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The biggest disconnect is between how AI companies view their own work and how policymakers treat it: inside the companies, building AGI is a serious goal, not science fiction or marketing.",
+    "quote": "it is an entirely serious goal",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Her experience as an insider; public statements of company leaders."
+   },
+   {
+    "cid": "D3-02",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Many people at leading AI companies think AGI is achievable within 10 or 20 years, and some in as little as 1-3 years.",
+    "quote": "achievable within 10 or 20 years, and some in as little as 1-3 years",
+    "confidence": "reports others' views; she says even if short timelines are wrong, human-level AI in a decade or two is a real possibility",
+    "prediction": {
+     "statement": "AGI could arrive; insiders expect it within 10-20 years, some within 1-3 years",
+     "horizon": "1-3 to 20 years from 2024"
+    },
+    "target": null,
+    "evidence_offered": "Views of engineers and executives at AI companies."
+   },
+   {
+    "cid": "D3-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Some leading researchers and CEOs warn that smarter-than-human AI may prove uncontrollable, with outcomes ranging from gradual loss of human control to literal human extinction.",
+    "confidence": "reports others' views ('possible, even likely' is their wording)",
+    "prediction": {
+     "statement": "Possible loss of control over smarter-than-human AI",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Public warnings from AI leaders."
+   },
+   {
+    "cid": "D3-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The science of measuring AI capabilities and risks is immature, and current safety techniques are stopgaps that will likely fail as systems get smarter.",
+    "quote": "are bandaids, not fundamental fixes, and are unlikely to hold up as the underlying systems get smarter.",
+    "confidence": "'unlikely to hold up'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Assessment of current alignment and evaluation methods."
+   },
+   {
+    "cid": "D3-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Company self-governance is fragile: internal guardrails give way when money is at stake.",
+    "quote": "My experience on the board of OpenAI taught me how fragile internal guardrails are when money is on the line",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI company self-governance and voluntary commitments as the sole safeguard",
+    "evidence_offered": "Her experience on OpenAI's board."
+   },
+   {
+    "cid": "D3-06",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Competitive, capital-hungry pressure leads companies to rush, with launch dates setting how much safety work gets done rather than a clear safety bar.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "frontier AI companies' release practices",
+    "evidence_offered": "Insider observation."
+   },
+   {
+    "cid": "D3-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "A 'wait and see' approach is totally inadequate while companies scale systems affecting hundreds of millions of people.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "industry claims that regulation is premature",
+    "evidence_offered": "Pace of deployment."
+   },
+   {
+    "cid": "D3-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The argument that any regulation will hand AI leadership to China is overstated; China is far from poised to overtake the US.",
+    "quote": "they are far from being poised to overtake the United States.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "opponents of regulation who invoke the China race",
+    "evidence_offered": "Assessment of Chinese AI capabilities and constraints."
+   },
+   {
+    "cid": "D3-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Framing the choice as regulation versus innovation is misleading, because light-touch adaptive measures can support innovation while managing risk.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "the 'regulation vs innovation' framing",
+    "evidence_offered": "Argument from policy design."
+   },
+   {
+    "cid": "D3-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Require transparency from high-stakes AI developers about training, capability and safety testing, risk management, internal deployments, safety cases and incidents, including codifying the Commerce Department (BIS) reporting requirements into statute.",
+    "quote": "codify nascent reporting requirements for advanced AI systems into statute",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Gap between public and private information."
+   },
+   {
+    "cid": "D3-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Fund measurement science and safety research through NIST, NSF, DOE and other agencies.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Immaturity of the science."
+   },
+   {
+    "cid": "D3-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build a third-party audit ecosystem, possibly with a federal body licensing auditors, so government does not rely only on company self-reports.",
+    "confidence": "'possibly'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Weakness of self-reporting."
+   },
+   {
+    "cid": "D3-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Strengthen whistleblower protections for employees of AI companies.",
+    "quote": "Bolster whistleblower protections for employees of AI companies",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Insiders are often the first to see problems."
+   },
+   {
+    "cid": "D3-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build technical expertise inside government and clarify how liability for AI harms is allocated so developers and deployers have incentives to take care.",
+    "quote": "Clarify how liability for AI harms should be allocated",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Need for capacity and incentives."
+   },
+   {
+    "cid": "D3-15",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Lay groundwork now for oversight that can scale up as capabilities advance, whether that happens quickly or slowly; voluntary if-then frameworks from Anthropic, OpenAI and Google DeepMind are a useful model.",
+    "quote": "perhaps quickly, perhaps slowly",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Uncertainty about pace of progress."
+   }
+  ]
+ },
+ {
+  "id": "D4",
+  "author": "JD Vance",
+  "title": "Remarks by the Vice President at the Artificial Intelligence Action Summit in Paris, France",
+  "date": "2025-02-11",
+  "url": "https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france",
+  "type": "speech",
+  "viewpoint": "US government, America-first accelerationist, deregulatory, pro-worker framing, hostile to safety-first and EU regulation",
+  "why_picked": "The defining statement of current US federal AI policy direction, explicitly rejecting the safety-first summit agenda.",
+  "text_status": "full (official White House page failed to load; read the American Presidency Project (UC Santa Barbara) copy of the official transcript)",
+  "claims": [
+   {
+    "cid": "D4-01",
+    "q": 1,
+    "kind": "value",
+    "claim": "The summit should be about AI opportunity rather than AI safety; regulators tend to be too risk-averse about breakthrough technologies.",
+    "quote": "The AI future is not going to be won by hand-wringing about safety.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-02",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI amounts to a new industrial revolution comparable to the steam engine and Bessemer steel.",
+    "quote": "a new industrial revolution, one on par with the invention of the steam engine",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "AI brings an industrial revolution on the scale of the steam engine",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Historical analogy."
+   },
+   {
+    "cid": "D4-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "About $700 billion will be spent on AI in 2028, more than half of it likely in the US.",
+    "confidence": "'give or take', 'likely'",
+    "prediction": {
+     "statement": "Roughly $700B global AI spending, over half in the US",
+     "horizon": "2028"
+    },
+    "target": null,
+    "evidence_offered": "None stated."
+   },
+   {
+    "cid": "D4-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI will make workers more productive and will not replace human beings.",
+    "quote": "It is not going to replace human beings",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "AI augments rather than replaces workers",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-05",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The US will keep American AI the global gold standard and be other countries' and companies' partner of choice.",
+    "quote": "American AI technology continues to be the gold standard worldwide",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The US will ensure the most powerful AI systems are built in the US on American-designed and -made chips, and will protect US AI and chip technology from adversaries.",
+    "quote": "the most powerful AI systems are built in the U.S. with American designed and manufactured chips",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Government should pursue pro-growth, light regulation that keeps Big Tech, Little Tech and other developers on a level playing field.",
+    "quote": "keep Big Tech, Little Tech, and all other developers on a level playing field",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI should follow a pro-worker growth path: train students to use AI and guarantee American workers a seat at the table in federal AI policy.",
+    "quote": "the Trump Administration will guarantee American workers a seat at the table",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI growth requires reliable energy and power infrastructure and domestic semiconductor capacity.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-10",
+    "q": 3,
+    "kind": "value",
+    "claim": "AI must stay free of ideological bias and must not become a tool of authoritarian censorship; protecting children online is different from restricting adults' access to views labeled misinformation.",
+    "quote": "AI must remain free from ideological bias",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Example of image generators producing historically inaccurate images."
+   },
+   {
+    "cid": "D4-11",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Excessive regulation, such as the EU's Digital Services Act and GDPR, burdens companies, polices content, and could kill a transformative industry; foreign governments tightening the screws on US tech firms is unacceptable.",
+    "quote": "excessive regulation of the AI sector could kill a transformative industry",
+    "confidence": "'could'",
+    "prediction": null,
+    "target": "EU regulation (DSA, GDPR) and European regulators",
+    "evidence_offered": "Claims that firms block EU users to avoid compliance costs."
+   },
+   {
+    "cid": "D4-12",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "When a massive incumbent asks for safety regulation, policymakers should ask whether it serves the public or the incumbent.",
+    "quote": "when a massive incumbent comes to us asking us for safety regulations",
+    "confidence": "framed as a question",
+    "prediction": null,
+    "target": "large AI incumbents seeking regulation (regulatory capture)",
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Fear that AI will replace workers is misplaced; the administration refuses to treat AI as a technology that will inevitably automate away the labor force.",
+    "quote": "We refuse to view AI as a purely disruptive technology that will inevitably automate away our labor force.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "people predicting large-scale job displacement",
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D4-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Authoritarian regimes use AI for surveillance, propaganda and military purposes, and cheap subsidized technology from them (like CCTV and 5G equipment) is a trap.",
+    "quote": "partnering with them means chaining your nation to an authoritarian master",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "China (unnamed 'authoritarian regimes') and countries partnering with them",
+    "evidence_offered": "Past experience with subsidized CCTV and 5G gear."
+   },
+   {
+    "cid": "D4-15",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Some allies are deindustrializing and driving out reliable power sources, which undercuts AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   }
+  ]
+ },
+ {
+  "id": "D5",
+  "author": "Kristalina Georgieva",
+  "title": "AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity.",
+  "date": "2024-01-14",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "type": "blog",
+  "viewpoint": "IMF managing director, global-macro view, optimistic on productivity, worried about inequality within and between countries",
+  "why_picked": "The leading international financial institution's headline framing of AI's labor exposure and inequality risk.",
+  "text_status": "full",
+  "claims": [
+   {
+    "cid": "D5-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Almost 40% of global employment is exposed to AI, which can both replace and complement human work.",
+    "quote": "almost 40 percent of global employment is exposed to AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "IMF staff analysis."
+   },
+   {
+    "cid": "D5-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Exposure is about 60% of jobs in advanced economies, about 40% in emerging markets and about 26% in low-income countries.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "IMF staff analysis."
+   },
+   {
+    "cid": "D5-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "In advanced economies roughly half of exposed jobs may gain productivity from AI, while the other half may see lower labor demand, lower wages and less hiring, and in extreme cases some jobs may disappear.",
+    "confidence": "'may', 'could'",
+    "prediction": {
+     "statement": "Half of exposed advanced-economy jobs face lower demand and wages; some may disappear",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "IMF staff analysis."
+   },
+   {
+    "cid": "D5-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Emerging and low-income economies face fewer immediate disruptions but lack the infrastructure and skills to benefit, so AI could widen gaps between nations over time.",
+    "confidence": "'could'",
+    "prediction": {
+     "statement": "Widening income gaps between nations",
+     "horizon": "over time"
+    },
+    "target": null,
+    "evidence_offered": "Lower exposure and readiness scores."
+   },
+   {
+    "cid": "D5-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Within countries AI will likely worsen overall inequality in most scenarios, since gains may go to workers who can use it and to capital owners who are already higher earners.",
+    "quote": "In most scenarios, AI will likely worsen overall inequality.",
+    "confidence": "'likely', 'in most scenarios'",
+    "prediction": {
+     "statement": "Overall inequality rises in most scenarios",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "IMF scenario analysis."
+   },
+   {
+    "cid": "D5-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI may help less experienced workers improve quickly, and younger workers may find it easier to exploit opportunities than older workers, who may struggle to adapt.",
+    "confidence": "'may'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Research cited by IMF staff."
+   },
+   {
+    "cid": "D5-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The IMF AI Preparedness Index, covering 125 countries, finds wealthier economies generally better prepared, with Singapore, the US and Denmark scoring highest.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Index on digital infrastructure, human capital and labor policy, innovation and integration, and regulation and ethics."
+   },
+   {
+    "cid": "D5-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Countries should build comprehensive social safety nets and retraining programs for vulnerable workers to make the transition inclusive, protect livelihoods, and avoid social tensions.",
+    "quote": "establish comprehensive social safety nets and offer retraining programs for vulnerable workers.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Inequality forecast."
+   },
+   {
+    "cid": "D5-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Advanced economies should prioritize AI innovation and integration while building strong regulatory frameworks to keep AI safe and maintain public trust.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Preparedness Index results."
+   },
+   {
+    "cid": "D5-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Emerging and developing economies should first invest in digital infrastructure and a digitally skilled workforce.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Preparedness Index results."
+   },
+   {
+    "cid": "D5-11",
+    "q": 2,
+    "kind": "value",
+    "claim": "AI offers higher productivity, growth and incomes but also job loss and inequality; the net effect is hard to predict, but policy can shape it.",
+    "quote": "The AI era is upon us, and it is still within our power to ensure it brings prosperity for all.",
+    "confidence": "'hard to predict'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   }
+  ]
+ },
+ {
+  "id": "D6",
+  "author": "AFL-CIO",
+  "title": "Artificial Intelligence: Principles to Protect Workers",
+  "date": "2025-10-15",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "type": "report",
+  "viewpoint": "largest US labor federation, worker-power and guardrails first, distrustful of Big Tech and employer self-regulation",
+  "why_picked": "Chosen over SAG-AFTRA and WGA contract terms because it is the US labor federation's own comprehensive, economy-wide AI platform (eight principles), not a single-sector bargaining agreement.",
+  "text_status": "full (web version of the report; the downloadable PDF was not separately read)",
+  "claims": [
+   {
+    "cid": "D6-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "New AI technology is being rolled out on everyone, much of it unregulated and some of it dangerous.",
+    "quote": "new AI-powered technology is being unleashed on all of us, much of it unregulated and some of it dangerous.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None specific."
+   },
+   {
+    "cid": "D6-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Employers already use AI to monitor, evaluate and control workers, often without their knowledge, including penalizing breaks, pushing unsafe speed-ups, and tracking union activity.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Examples of workplace surveillance practices."
+   },
+   {
+    "cid": "D6-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Employers collect and sometimes sell worker data and feed it into unproven automation, contributing to deskilling, stress, injury, burnout and job loss.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None specific."
+   },
+   {
+    "cid": "D6-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Without rules and worker voice, good jobs, safety, economic security and civil and worker rights are at risk, and AI could amplify hard-to-detect discrimination and election-undermining deepfakes.",
+    "confidence": "'at risk', 'could'",
+    "prediction": {
+     "statement": "Erosion of job quality and rights if AI goes unregulated",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Analogy to past trade and automation shocks."
+   },
+   {
+    "cid": "D6-05",
+    "q": 2,
+    "kind": "value",
+    "claim": "Harmful AI is not inevitable; there is a path where technology makes work better and safer.",
+    "quote": "Harmful AI is not inevitable.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Adoption of new technology in workplaces should be negotiated by labor and management, with advance notice, reemployment and income support, and training when AI causes job cuts, and strong enforcement against AI-enabled union busting.",
+    "quote": "The adoption of new technology in a workplace should be negotiated by labor and management.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Workplace guardrails: workers must know what data is collected (opt-in consent), automated decisions must be reviewed by a human and be appealable without retaliation, systems must be tested before and during use, and whistleblowers reporting AI harms must be protected.",
+    "quote": "Automated decisions must be reviewed by a human.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI must not be trained on creative works without explicit consent and compensation, and performers, writers and athletes need protection of their voices and likenesses.",
+    "quote": "making sure AI isn't trained on creative works without explicit consent and compensation.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Workforce training should be union-centered, through joint labor-management programs and Registered Apprenticeships, not low-quality 'Band-aid' programs.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Union training centers as existing resource."
+   },
+   {
+    "cid": "D6-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Workers and unions must be included in publicly funded AI research and development.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI decisions must be explainable and reviewable, workers must be able to override AI with professional judgment, and companies whose AI harms workers or the public must face liability and significant penalties.",
+    "quote": "AI systems that harm workers and the public must be held liable.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "High error rates of AI systems including LLMs."
+   },
+   {
+    "cid": "D6-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Government procurement should set the standard: no buying unsafe systems, and unions engaged before deploying tools that affect public work.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Algorithmic discrimination by race, gender, age, disability or other protected traits should be barred, and using technology to undermine democracy or civil rights should carry serious consequences.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-14",
+    "q": 3,
+    "kind": "value",
+    "claim": "AI should be used to augment and improve job quality, not to push millions of workers out of their jobs.",
+    "quote": "AI systems should not become a tool to jettison millions of workers from their jobs",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None."
+   },
+   {
+    "cid": "D6-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Big Tech special interests recommend doing nothing, which is itself a choice, and the wrong one; tech developers put profit first and have failed to protect people.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Big Tech and AI developers opposing regulation",
+    "evidence_offered": "None specific."
+   },
+   {
+    "cid": "D6-16",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Elected officials are wrongly trusting AI developers to self-regulate despite evidence they fail to protect people, and there are no meaningful national rules.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "policymakers relying on industry self-regulation",
+    "evidence_offered": "None specific."
+   },
+   {
+    "cid": "D6-17",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Past globalization (such as NAFTA) and automation policy put short-term gains for companies and investors ahead of working families, a mistake not to repeat with AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "past trade and automation policy",
+    "evidence_offered": "Historical analogy."
+   },
+   {
+    "cid": "D6-18",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Employers use AI for surveillance, control and union-busting, and public agencies have deployed AI hastily without protecting the public.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "employers and public agencies deploying AI",
+    "evidence_offered": "Examples of workplace practices."
+   }
+  ]
+ }
+]

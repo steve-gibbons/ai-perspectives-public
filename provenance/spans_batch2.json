@@ -1,0 +1,1250 @@
+[
+ {
+  "cid": "C1-02",
+  "span": "A good example is Epic’s sepsis prediction tool which, despite having seemingly high accuracy when internally validated, performed far worse in hospitals, missing two thirds of sepsis cases and overwhelming physicians with false alerts.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Decades-old statistical methods point is in the preceding paragraph ('decades-old statistical techniques are used').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-04",
+  "span": "For example, while GPT-4 reportedly achieved scores in the top 10% of bar exam test takers, this tells us remarkably little about AI’s ability to practice law.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Construct validity and modest uplift-study gains are stated a few paragraphs later ('This is a problem of ‘construct validity,’...'; benefit 'is typically modest').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-05",
+  "span": "With past general-purpose technologies such as electricity, computers, and the internet, the respective feedback loops unfolded over several decades, and we should expect the same to happen with AI as well.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Snapshot display truncates this paragraph; both halves of the span matched the text filter in the same block and the full paragraph was read in the page snapshot.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-06",
+  "span": "This means that the goalpost of AGI will continually move further away as increasing automation redefines which tasks are economically valuable.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "The 'capability-reliability gap' as a barrier to agents and 'such sudden economic impacts are implausible' are stated in earlier paragraphs.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-07",
+  "span": "We further predict that this transformation will be primarily driven by market forces. Poorly controlled AI will be too error prone to make business sense.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Intro also says 'a greater and greater proportion of what people do in their jobs is AI control.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-08",
+  "span": "We predict that AI will not be able to meaningfully outperform trained humans (particularly teams of humans and especially if augmented with simple automated tools) at forecasting geopolitical events (say elections).",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Next sentence: 'We make the same prediction for the task of persuading people to act against their own self-interest.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-09",
+  "span": "If AI is normal technology, these risks become far more important than the catastrophic ones discussed above.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Preceding paragraph lists the systemic risks (bias, job losses, inequality, concentration of power, democratic backsliding...). The page says 'more important'; 'speculative' label for misalignment is in its own section heading.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-10",
+  "span": "We advocate for reducing uncertainty as a first-rate policy goal and resilience as the overarching approach to catastrophic risks.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Risk-research funding, transparency, adverse event reporting and whistleblower protections are listed in Part IV.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-12",
+  "span": "Yet, given that model-level protections are not enough to prevent misuse, defenses must focus on the downstream attack surfaces where malicious actors actually deploy AI systems.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Downstream-defense part is explicit. 'Sector by sector' appears only for arms races ('should be addressed through sector-specific regulations'); no single sentence says regulate uses/deployers rather than model development, though the essay argues against nonproliferation. Defensive-AI clause not checked.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-14",
+  "span": "The arts and journalism are vital spheres of life that have been harmed by AI. Governments should consider funding them through taxes on AI companies.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Complements of automation (AI literacy, training, open data, grid reliability), safety nets and mandatory negotiation with publishers are in adjacent paragraphs.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-16",
+  "span": "It is more likely that we will continue to see a gradual increase in the role of automation in AI development than a singular, discontinuous moment when recursive self-improvement is achieved.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Same paragraph: 'note that AI development already relies heavily on AI.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-18",
+  "span": "Unfortunately, aligning models to refuse attempts at misuse has proved to be extremely brittle.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Short span (14 words). The context-the-model-cannot-see argument and 'not against alignment' wording were not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-19",
+  "span": "Unfortunately, there is no useful reference class nor precise models when it comes to AI risk.",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "note": "Paragraph opens 'we explained why this approach is unviable.' Nuclear point: 'AI is often analogized to nuclear weapons... this is the wrong analogy' (the right analogy is nuclear power).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-01",
+  "span": "GPT-5 is barely better than last month’s flavor of the month (Grok 4); on some metrics (ARC-AGI-2) it’s actually worse.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "Altman's 'legitimate PhD level expert' claim is quoted near the top; 'GPT-5 is just the latest incremental advance' follows.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-02",
+  "span": "By the end of the night, OpenAI’s street cred had dramatically fallen. On the question of “which company [will have] the best AI model at the end of August”, a Polymarket poll charted OpenAI",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "The figures are in the link text that ends the sentence: 'dropping from 75% to 14% in the space of an hour'. Petition link text says '3,000 people' (claim says 'thousands'). Errors and hallucinations noted 'within hours'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-03",
+  "span": "GPT-5 may be a moderate quantitative improvement (and it may be cheaper) but it still fails in all the same qualitative ways as its predecessors, on chess, on reasoning, in vision; even sometimes on counting] and basic math..",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "Stray ']' and '..' are on the page. His own hour of testing: 'it actually got several of my initial queries right... It only fell apart altogether when I experimented with images.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-05",
+  "span": "Nobody with intellectual integrity should still believe that pure scaling will get us to AGI.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "Also: 'Pure scaling simply isn’t the path to AGI.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-06",
+  "span": "GPT-5 is unlikely to be ahead of the pack for more than a couple months.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "List item.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-07",
+  "span": "OpenAI has the name brand recognition, and good UX. Will that be enough to sustain a $300-500B valuation? Hard to know.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "Preceding lines: 'We may finally soon find out.' and 'Certainly, in a rational world, their valuation would take a hit.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-09",
+  "span": "No hypothesis has ever been given more benefit of the doubt, nor more funding. After half a trillion dollars in that direction, it is obviously time to move on.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-10",
+  "span": "And the worst part? Altman brought it all on himself. Had he not kept hinting at the moon, people might have been fine with just another incremental update.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "The three Altman quotes are in the preceding paragraph; 'He may not even be the right CEO for OpenAI anymore' follows.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-11",
+  "span": "Elon is moving faster. Anthropic and Google and many others are nipping at their heels. Their relationship with Microsoft has frayed.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "One item of a bulleted list; other items: no clear technical lead, best people have left, no profit, forced to cut prices.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-12",
+  "span": "Even some of the tech bros are waking up to the reality that “AGI in 2027” was marketing, not reality.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "The 'tool of obfuscation directed [at] investors and the public' phrase is Marcus quoting Zeynep Tufekci, not his own words.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-13",
+  "span": "How is AI going to invent new science when it can’t even accurately report existing science?",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "Follows Jonathan Shedler's quoted takedown of Grok's summary (effect size .97 reported as 33).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-14",
+  "span": "Cherry-picked studies, benchmark-gaming, and now even vibe-coded graphs, with zero transparency about how systems work or how they have been trained; public science is in the rear view mirror.",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "note": "Last bullet of the 'steady diet of bullshit' list (bullet character omitted from span); agents, godlike models, science, driverless cars and Congress are earlier bullets.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-02",
+  "span": "What that tells you is that through sensory input, we see a lot more information than we do through language, and that despite our intuition, most of what we learn and most of our knowledge is through our observation and interaction with the real world, not through language.",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "note": "LeCun at 00:05:12. The figures (10 to the 13 tokens, 170,000 years of reading, 10 to the 15 bytes for a four-year-old) are in this and the preceding turn.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-04",
+  "span": "What that means is that every time you produce a token, the probability that you stay within the set of correct answer decreases and it decreases exponentially.",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "note": "LeCun at 01:06:29. Long-tail fine-tuning 'ends up being a giant lookup table essentially' at 01:10:55; no-planning point at 00:16:29. Fixed compute per token not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-07",
+  "span": "That has been a complete failure essentially. And we’ve tried lots of things. We tried just straight neural nets, we tried GANs, we tried VAEs, all kinds of regularized auto encoders.",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "note": "LeCun at 00:21:57. VLM point at 00:34:22: 'that’s what people are doing at the moment with vision-language model. We’re basically cheating.' Contrastive-methods limit not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-08",
+  "span": "So that, in my opinion, is the blueprint of future data systems, they will think about their answer, plan their answer by optimization before turning it into text",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "note": "LeCun at 01:18:01; model predictive control described by LeCun at 00:43:41. The 'use RL only when planning fails' recommendation is voiced by Lex Fridman summarising LeCun (01:29:38), not in LeCun's own words in what was checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-09",
+  "span": "I think there’s going to be a lot of systems over the next few years that are going to have this capability, but the blueprint of those systems will be extremely different from auto aggressive LLMs.",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "note": "LeCun at 01:13:37. Hierarchical planning at 00:45:21: 'Nobody knows how to train a system to learn the appropriate multiple levels of representation so that hierarchical planning works.' The page now also shows the later AGI chapter (full objective-driven AI 'is going to take at least a decade').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-11",
+  "span": "There is a future which is already happening where every single one of our interaction with the digital world will be mediated by AI systems, AI assistance.",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "note": "LeCun at 01:37:58. Search as dialogue at 01:38:53: 'the search engines that we’re going to use are not going to be search engines, they’re going to be dialogue systems'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-16",
+  "span": "But the point is, if you have a big enough potential customer base and you need to build that system anyway for them, it doesn’t hurt you to actually distribute it to the open source.",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "note": "LeCun at 01:44:36 on Meta's ads/business-customer model. Llama 2 download count not checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-01",
+  "span": "that its model Claude Mythos is better at finding software vulnerabilities than most security experts. Then we had the OpenAI–Hugging Face hacking",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Same and next paragraph: Anthropic and Meta disclosed similar incidents; Anthropic's and OpenAI's math-breakthrough claims; departing Anthropic engineer Jacob Coxon warning of 'racing straight towards self-improving superintelligence'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-02",
+  "span": "Each of these events was mostly covered breathlessly by the press, often repeating the companies’",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Sentence continues in link text 'anthropomorphizing framings' and then 'incipient “artificial general intelligence.”'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-03",
+  "span": "the story is more about OpenAI’s negligence and failure to adopt basic, established security practices than about",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Preceded by 'Regarding the “hacking” incidents, cybersecurity experts say' (link text); followed by link text '“models gone rogue”'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-04",
+  "span": "Since then, mathematicians have accused the company of research misconduct and plagiarism, and they’ve reiterated that Astra didn’t make a",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Same paragraph: results weren’t as “novel as first appeared”; Tristan Buckmaster's statement 'suggesting that OpenAI had stolen other people’s work and improperly attributed it.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-05",
+  "span": "Not only are they often elevated as the pinnacle of human intellectual achievement, but they involve problems where answers, once suggested, can be verified.",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Same paragraph: output 'can be evaluated without having to pay data workers to look at and annotate each one.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-06",
+  "span": "Claims of incipient, dangerous superintelligence are not based in",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Short span (9 words); sentence ends in link text 'good scientific or engineering practice'. Next: 'narratives based in ideologies of transhumanism, eugenics, and wishful thinking about imagined future digital humans' (split by links).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-07",
+  "span": "Describing them as “superintelligence” or “rogue models” ascribes agency to products rather than to the companies building them. This framing markets these companies’ products as “superhuman” and, at the same time, helps the companies evade accountability for their actions.",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-08",
+  "span": "According to the AI industry, we should be more worried about a fictional machine god than about the climate catastrophe that these data centers exacerbate, the",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Asthma, electricity bills and cooling water follow as link texts; 'distraction' framing in the preceding sentence.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-09",
+  "span": "Unfortunately, it sometimes works, such as with Senator Bernie Sanders’s well-meaning but ultimately misguided proposed legislation to prevent the development of “artificial superintelligence.”",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Preceding sentence: urgency is 'a ploy to misdirect both policymakers and the public.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-10",
+  "span": "Wise decision-making, by policymakers and communities, demands time to hear from independent experts and contextualize corporate claims.",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "The 'consult with experts, including mathematicians' wording is the authors quoting a mathematicians' statement, which they 'echo'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-11",
+  "span": "Instead of OpenAI being prosecuted for creating malware that hacked another company, press releases, news outlets, media personalities, and lawmakers refer to “rogue models” as if they acted on their own.",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "The page implies these accountability measures (prosecution, questioning plagiarism and training on customer data without consent) by contrast with how the hype redirects attention; it does not state them as explicit recommendations.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C4-12",
+  "span": "The best possible outcome from this summer of hype is that policymakers and the public at large learn to take a breath, hold onto our skepticism, and recognize this kind of hype for what it is the next time it comes around.",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "note": "Display truncates the paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-01",
+  "span": "What we think of as generative AI only started around 2020 with programs like GPT-3 and DALL-E, and it wasn't something that even people working in AI had anticipated; they simply discovered that their programs had some unexpected capabilities and decided to lean into them.",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "note": "Substitute source (written Q&A, 12 Aug 2025).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-02",
+  "span": "Vinge had an enormous influence on the Extropian community in the 1990s, and that community influenced AI research in the 2000s.",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "note": "Next sentence: 'it was a non-fiction essay of Vinge's that was most influential, rather than his fiction.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-03",
+  "span": "The practice of presenting fictional scenarios as non-fiction has now become the norm in Silicon Valley.",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-05",
+  "span": "Capitalism's goal is to turn the entire world into a widget factory, and AI is a powerful tool for achieving that.",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "note": "The claim's 'reduce people to their economic output' paraphrases the widget-factory image and 'extracting economic value from people'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-06",
+  "span": "So I see Humanities for AI as an attempt to wrest the technology from the hands of capitalism and find uses for it other than extracting economic value from people.",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "note": "Display truncates the paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-08",
+  "span": "This is also why I don't think the word processor has had a significant impact on creative writing; whatever changes we've seen in the novel over the last fifty years have probably been due to other cultural factors.",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "note": "Same paragraph: 'Writing involves very little overhead'; longer novels 'more to do with shifts in the publishing industry'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-09",
+  "span": "There might be certain creative possibilities opened up by explicitly using LLMs to write about LLMs, but I don't see that becoming a widespread practice.",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "note": "Same paragraph compares it to scanography, 'a niche genre'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-01",
+  "span": "In this essay, we will describe five interrelated paradigm shifts informing our development of AI:",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Followed by the list: Natural Computing, Neural Computing, Predictive Intelligence, General Intelligence, Collective Intelligence.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-02",
+  "span": "Life is computational because its stability depends on growth, healing or reproduction; and computation itself must evolve to support these essential functions.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Appears in body text and as a pull quote. Self-replication experiment: 'after a few million interactions, functional tapes emerge and begin to self-replicate: minimal artificial life.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-03",
+  "span": "Yet there is every reason to believe that ALife will soon flower, as AI has.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Preceding paragraph calls ALife 'obscure and pre-paradigmatic'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-06",
+  "span": "Still, current chatbots suffer a kind of amnesia. They are generally unable to retain their learnings beyond the context of a chat session or sessions.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Black-box point elsewhere: 'artificial neural nets are not “black boxes.”' with 'artificial neuroscience'. Test-time scaling and VLA robot control not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-09",
+  "span": "Is such handwringing over diction warranted? Adopting a functional perspective suggests otherwise. We call both a bird’s wing and a plane’s wing “wings” not because they are made of the same material or work the same way, but because they serve the same function.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "The skeptics' 'counterfeit intelligence' view is set out a few paragraphs earlier.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-10",
+  "span": "Such thresholds are both arbitrary and inconsistent with the way we think about human intelligence. Why insist on economic activity at all?",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Preceding paragraph gives OpenAI's 'outperforms humans at most economically valuable work' and Suleyman's make-a-million-dollars test.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-11",
+  "span": "Focusing on the “ecological validity” of tasks — that is, on whether they matter to others, whether economically, artistically, socially, emotionally or in any other way — emphasizes the difficulty of any purely objective performance evaluation.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "The page invokes ecological validity mainly to show evaluation is hard, and questions percentile buckets ('competent' 50th, 'expert' 90th), rather than prescribing ecological-validity measurement as such.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-13",
+  "span": "But if we want them to aid in the larger project of expanding the frontiers of collective human knowledge and capability, we must enable them to learn and diversify interactively and continually, as we do.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Same paragraph contrasts a single frozen 'foundation model'; later: 'AI architectures that look more like growing social networks rather than static, ever-larger monolithic models' with 'long-running collaborations with humans and with each other.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-14",
+  "span": "that even today’s AI models are mesa optimizers because prediction inherently involves learning on the fly; that’s what a chatbot does when instructed to perform a novel task.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Preceded by: 'The AI safety community refers to the ability for a model to evolve open-endedly as “mesa optimization,” and sees this as a threat. However, we have discovered' (link text). The page spells it 'mesa optimization' (no hyphen).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-15",
+  "span": "Worse, it proved impossible to write programs that could perform even the simplest everyday human functions, from visual recognition to basic language comprehension — let alone nuanced reasoning, literary analysis or artistic creativity.",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Same paragraph names GOFAI as 'the doomed attempt'; next paragraph: the 'computers are not brains, and brains are not computers' narrative. 'Those hopes were soon dashed' is in the preceding paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-16",
+  "span": "At such times, we must prioritize not only technical advances, but knight moves that, as in chess, combine such advances with sideways steps into adjacent fields or paradigms to discover rich new intellectual territory",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "note": "Social-network architecture of specializing agents is in the Collective Intelligence section (see C6-13 note).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-03",
+  "span": "Of the $700 billion, give or take, that's estimated to be spent on AI in 2028, over half of it will likely be invested in the United States of America.",
+  "url": "https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france",
+  "note": "Page redirects to www.presidency.ucsb.edu.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-09",
+  "span": "we stand now at the frontier of an AI industry that is hungry for reliable power and high-quality semiconductors.",
+  "url": "https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france",
+  "note": "Also: 'AI cannot take off unless the world builds the enef- -- energy infrastructure to support it.' and the pledge that powerful AI will be built 'with American designed and manufactured chips.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-11",
+  "span": "Number two, we believe that excessive regulation of the A- -- the AI sector could kill a transformative industry just as it's taking off",
+  "url": "https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france",
+  "note": "The stored extraction quote ('excessive regulation of the AI sector could kill...') smooths over the transcript's 'the A- -- the AI sector'. DSA, GDPR compliance costs and 'tightening the screws on U.S. tech companies... America cannot and will not accept that' are in later paragraphs.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-15",
+  "span": "Yet, too many of our friends are deindustrializing on the one hand and chasing reliable power out of their nations and off their grids with the other.",
+  "url": "https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france",
+  "note": "Display truncates the paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-02",
+  "span": "AI exposure is expected to be 40 percent and 26 percent, respectively.",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "note": "Page now serves a structured summary (headings, bullet lists of quoted excerpts, links to Markdown/JSON versions) rather than the original prose blog; span is a quoted excerpt inside that summary. Short span (12 words). The 60 percent figure for advanced economies is a separate quoted bullet: 'about 60 percent of jobs may be impacted by AI.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-03",
+  "span": "For the other half, AI applications may execute key tasks currently performed by humans, which could lower labor demand, leading to lower wages and reduced hiring.",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "note": "Page now serves a structured summary (headings, bullet lists of quoted excerpts, links to Markdown/JSON versions) rather than the original prose blog; span is a quoted excerpt inside that summary. Adjacent bullets: 'Roughly half the exposed jobs may benefit...' and 'In the most extreme cases, some of these jobs may disappear.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-04",
+  "span": "don’t have the infrastructure or skilled workforces to harness the benefits of AI,",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "note": "Page now serves a structured summary (headings, bullet lists of quoted excerpts, links to Markdown/JSON versions) rather than the original prose blog; span is a quoted excerpt inside that summary. Same bullet continues: 'over time the technology could worsen inequality among nations.' The 'fewer immediate disruptions' part of the claim is not in the summary now served.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-06",
+  "span": "Younger workers may find it easier to exploit opportunities, while older workers could struggle to adapt.",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "note": "Page now serves a structured summary (headings, bullet lists of quoted excerpts, links to Markdown/JSON versions) rather than the original prose blog; span is a quoted excerpt inside that summary. Previous bullet: 'AI can help less experienced workers enhance their productivity more quickly.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-07",
+  "span": "Singapore, the United States and Denmark posted the highest scores on the index, based on their strong results in all four categories tracked.",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "note": "Page now serves a structured summary (headings, bullet lists of quoted excerpts, links to Markdown/JSON versions) rather than the original prose blog; span is a quoted excerpt inside that summary. Same section: 'the readiness of 125 countries' and wealthier economies 'tend to be better equipped'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-09",
+  "span": "prioritize AI innovation and integration while developing robust regulatory frameworks",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "note": "Page now serves a structured summary (headings, bullet lists of quoted excerpts, links to Markdown/JSON versions) rather than the original prose blog; span is a quoted excerpt inside that summary. Bullet continues with 'cultivate a safe and responsible AI environment' and 'helping maintain public trust.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-10",
+  "span": "the priority should be laying a strong foundation through investments in digital infrastructure and a digitally competent workforce.",
+  "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+  "note": "Page now serves a structured summary (headings, bullet lists of quoted excerpts, links to Markdown/JSON versions) rather than the original prose blog; span is a quoted excerpt inside that summary.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-02",
+  "span": "AI systems can be used to monitor, evaluate and control workers, often without workers even knowing about it. Workers can be punished for not smiling enough or taking a bathroom break, or pushed to work harder and faster in unsafe ways.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Union tracking: section 1 says surveillance can alert management 'if the word “union” is said, tracking “troublemakers”'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-03",
+  "span": "Meanwhile, employers collect and often sell worker data, while at the same time feeding it into AI systems that carry out dangerous experimentation with unsafe and unproven automation leading to other harms such as deskilling.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Stress, injury, burnout and job loss are in the preceding sentence.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-04",
+  "span": "Without commonsense rules and a true commitment to boosting worker voice, there is a different future where good jobs, working conditions, safety, economic security, and worker and civil rights are at risk.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Discrimination 'difficult to detect' and deepfakes undermining elections are in section 8.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-09",
+  "span": "Instead, joint labor-management partnerships and union-centered, high-quality training programs, including Registered Apprenticeships, should be used when developing AI workforce training or digital literacy programs.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Preceding sentence criticises 'low-quality Band-aid training programs'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-10",
+  "span": "When governments use taxpayer dollars to fund AI research, workers and unions should be part of the process;",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Same paragraph: incorporating worker voices 'should be a requirement and a national priority.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-12",
+  "span": "Public tax dollars should not be spent on purchasing AI systems that are unsafe, harm public sector workers or reduce the quality of government services.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Same paragraph: agencies 'must engage with unions beforehand'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-13",
+  "span": "When algorithmic decision-making systems exclude a person based on their race, gender, age or disability or other protected characteristics, those uses violate their civil rights and must be barred.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Same paragraph ends: 'There should be serious consequences for using technology to undermine democracy and civil rights.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-15",
+  "span": "And doing nothing, as Big Tech special interests would recommend, is a choice—the wrong choice.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "The profit point on the page is about employers ('When private sector employers use AI that harms workers, they are placing profit over the interests of people'), not developers; developers 'failing to protect people' is in the intro (see D6-16).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-16",
+  "span": "Already we are seeing threatening uses of AI as we live during a time when elected officials are trusting AI developers—many of them the world’s largest technology companies—to act responsibly when we know they are failing to protect people from harm, with few guardrails in place.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Page says 'few guardrails'; 'no meaningful national rules' is a paraphrase (the page calls for 'a meaningful national conversation').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-17",
+  "span": "But AI shouldn’t repeat the mistakes of the past, where periods of globalization, such as the North American Free Trade Agreement, and automation prioritized short-term gains for companies and investors, and left working families and their communities to bear the cost.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-18",
+  "span": "When public agencies deploy AI hastily without asking the tough questions and ensuring the public is protected, people and services suffer.",
+  "url": "https://aflcio.org/reports/workers-first-ai",
+  "note": "Surveillance/control and union-busting ('weaponizing AI systems to undermine workers’ right to organize') are in sections 2 and 1.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-03",
+  "span": "Instead, in the case of AI, the “intelligence” of a system is evaluated methodologically, but also reductively, based on its ability to produce appropriate responses—in this case, those associated with the human intellect—regardless of how those responses are generated.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 11, which opens with the Turing Test as the example of the functional perspective.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-04",
+  "span": "Moreover, the concentration of the power over mainstream AI applications in the hands of a few powerful companies raises significant ethical concerns.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 53; same paragraph warns of manipulation 'for personal or corporate gain or to direct public opinion'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-05",
+  "span": "As deepfakes cause people to question everything and AI-generated false content erodes trust in what they see and hear, polarization and conflict will only grow.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 88. Energy and water use: para. 96 ('consume vast amounts of energy and water'). Hallucinations, social scoring, deskilling and job displacement not separately checked here (job displacement is in para. 68).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-06",
+  "span": "Others, however, fear that these possibilities, even if hypothetical, could one day eclipse the human person, while still others welcome this potential transformation.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 9 supports the AGI/superintelligence-as-hypothetical part. No passage found saying human control may weaken as systems learn more independently; 'existential risk' (para. 101) is attributed to 'some AI researchers' in the context of autonomous weapons, not AGI generally.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-07",
+  "span": "In this sense, AI could be used to perpetuate marginalization and discrimination, create new forms of poverty, widen the “digital divide,” and worsen existing social inequalities.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 52. The health-care-for-the-affluent point was not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-08",
+  "span": "Regulatory frameworks should ensure that all legal entities remain accountable for the use of AI and all its consequences, with appropriate safeguards for transparency, privacy, and accountability.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 46. Dignity and common good as the criteria: para. 42.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-10",
+  "span": "decisions regarding patient treatment and the weight of responsibility they entail must always remain with the human person and should never be delegated to AI.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 74. Work: para. 68 warns against using AI 'to replace human workers rather than complement them'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-11",
+  "span": "In light of the above, it is clear why misrepresenting AI as a person should always be avoided; doing so for fraudulent purposes is a grave ethical violation that could erode social trust.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 62. Isolation risk in relationships: para. 58 ('a harmful sense of isolation', quoted).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-12",
+  "span": "education in the use of forms of artificial intelligence should aim above all at promoting critical thinking.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 82; this line is the Note quoting Pope Francis (inside quotation marks). Transparency of use and verification by those who share AI content not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-13",
+  "span": "Furthermore, there is the risk of AI being used to promote what Pope Francis has called the “technocratic paradigm,” which perceives all the world’s problems as solvable through technological means alone.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 54. Para. 97 rejects the 'myth of progress'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-14",
+  "span": "However, it is not AI that is ultimately deified and worshipped, but humanity itself—which, in this way, becomes enslaved to its own work.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 105, which also calls substituting God for an artifact 'idolatry'. Transhumanism/posthumanism appear only in footnote 9, which says both rest on a negative view of the body 'inconsistent with a proper understanding of human dignity'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-15",
+  "span": "Only the human person can be morally responsible, and the challenges of a technological society are ultimately spiritual in nature.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 111; the 'unworthy to transfer responsibility from man to a machine' wording is the Note quoting Nicholas Berdyaev.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-16",
+  "span": "The responsibility for managing this wisely pertains to every level of society, guided by the principle of subsidiarity and other principles of Catholic Social Teaching.",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "note": "Para. 42. 'Wisdom of heart' is invoked in para. 5 (Pope Francis' call).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-01",
+  "span": "It is a key driving force of the ongoing scientific and technological revolution as well as industrial transformation, and an international public good that benefits humanity.",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "note": "Same paragraph opens 'AI is a new frontier in human development' and says AI 'brings unprecedented risks and challenges'. Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-02",
+  "span": "In the AI era, only through global solidarity can we fully unleash the potential of AI while ensuring its safety, reliability, controllability, and fairness,",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "note": "The principles (AI for good, national sovereignty, development, safety and controllability, fairness, open cooperation) are in the next paragraph. Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-06",
+  "span": "Public sectors should become leaders and pacesetters in the application and governance of AI, actively prioritize the deployment of reliable AI in public services such as healthcare, education, and transportation, and strengthen international exchanges and cooperation.",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "note": "Item 9; regular safety assessment and data protection follow. 'AI Plus' is in item 2 and industry-wide application in item 3.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-07",
+  "span": "We advocate the concept of sustainable AI, support continuous exploration and innovation in resource-saving and environmentally friendly AI development models, jointly establish AI energy and water efficiency standards, and promote green computing technologies such as low-power chips and efficient algorithms.",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "note": "Item 7; climate and biodiversity applications in the same item. Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-10",
+  "span": "We need to take the U.N. as the main channel, work for the goal of helping developing countries bridge the digital divide and achieve equitable and inclusive development,",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "note": "Item 11, which also supports the Independent International Scientific Panel on AI and the Global Dialogue on AI Governance. Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-12",
+  "span": "We support the establishment of inclusive governance platforms based on public interests and the joint participation of relevant entities.",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "note": "Item 13 continues with dialogue among AI enterprises and think-tank/forum platforms.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-13",
+  "span": "promote technological collaboration and the transformation of research outcomes, and reduce and remove technology barriers.",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "note": "Item 2. The call to reduce technology barriers (and, in item 11, bridge the digital divide) is verbatim; the 'implied criticism' of barriers to sharing AI technology is an interpretation, not stated. Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-01",
+  "span": "Over the last century, truly massive progress. This is true across the entire world, both the historically wealthy and dominant regions and the poor and exploited regions.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Life-expectancy discussion; poverty and access to information follow. The bold 'costs of even a decade of delay are incredibly high' line is split by links.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-02",
+  "span": "It is intentional action, coordinated through public discourse and culture shaping the perspectives of governments, scientists, philanthropists and businesses, and not an",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Bold sentence continues in link text 'inexorable \"techno-capital machine\"'. Same paragraph: ozone recovering via the Montreal Protocol; solar panels improved because of decades of awareness and funding.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-03",
+  "span": "We need active human intention to choose the directions that we want, as the formula of \"maximize profit\" will not arrive at them automatically.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Same paragraph: 'not just magnitude but also direction matters.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-04",
+  "span": "that is rapidly gaining in intelligence, and it stands a serious chance of overtaking humans' mental faculties and becoming the new apex species on the planet.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Preceded by the emphasised phrase 'new type of mind'; comparison class includes the 'origin of life itself' (link text).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-05",
+  "span": "from 2022 showed that on average, researchers think that there is a 5-10% chance that AI will literally kill us all: about the same probability as the statistically expected chance that",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Sentence opens with link text 'survey of machine learning researchers'. Instrumental convergence is explained in the preceding paragraph. No personal estimate is given in what was read.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-06",
+  "span": "It seems very hard to have a \"friendly\" superintelligent-AI-dominated world where humans are anything other than pets.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Bold line after the Culture-series discussion. Star Trek-style human command: 'this feels like an incredibly unstable equilibrium.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-07",
+  "span": "with 21st century AI a totalitarian regime may well maintain enough surveillance and control over the world to remain \"locked in\" forever.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Robot armies removing the human-in-the-loop check on war are in the preceding paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-08",
+  "span": "enthusiasm about modern military technology as a force for good seems to require believing that the dominant technological power will reliably be one of the good guys in most conflicts, now and in the future",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Bold text; the America-maximalist question follows. 'Selective' acceleration is the post's general thesis rather than this sentence.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-09",
+  "span": "Across the board, I see far too many plans to save the world that involve giving a small group of people extreme and opaque power and hoping that they use it wisely.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Previous paragraph calls the OpenAI board structure 'an abject failure'. The public-trust-in-mechanisms point was not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-10",
+  "span": "Today, the AI safety movement's primary message to AI developers seems to be",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Sentence continues in link text 'you should just stop'; same paragraph says the d/acc alternative 'gives developers something to do'. Short span (13 words).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-11",
+  "span": "In nine out of nine cases, the majority of people would rather see highly advanced AI delayed by a decade outright than be monopolized by a single group, whether it's a corporation, government or multinational body",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Bold text. Same paragraph asks whether bans on extremely advanced AI research plus mandating open source could be more popular (split by emphasis).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-12",
+  "span": "the strongest AI may pull ahead very quickly, and once AIs are more powerful than humans, there is no force that can push things back into balance.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Preceded by link texts 'natural monopolies' and 'recursive self-improvement'. 'Polytheistic AI' is defined in an earlier paragraph. The 'needs ongoing human intention' clause was not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-13",
+  "span": "This core idea, that some technologies are defense-favoring and are worth promoting, while other technologies are offense-favoring and should be discouraged, has roots in effective altruist literature under a different name:",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Elsewhere: 'The \"d\" here can stand for many things; particularly, defense, decentralization, democracy and differential' (split by bold).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-14",
+  "span": "These technologies are an excellent example of d/acc principles: they allow users and communities to verify trustworthiness without compromising privacy, and protect their security without relying on centralized choke points that impose their own definitions of who is good and bad.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Cyber-defense section. Bio list includes far-UVC and air filtering; Community Notes in the info-defense section.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-15",
+  "span": "These concerns are exactly why I think it would be ideal for a leading role in this path to be held by a security-focused open-source movement, rather than closed and proprietary corporations and venture capital funds.",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Merge path: 'A first natural step is brain-computer interfaces' (bold, split by link). Humans-in-the-loop helping alignment not separately checked.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E4-16",
+  "span": "We need to build, and accelerate. But there is a very real question that needs to be asked: what is the thing that we are accelerating towards?",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "note": "Sentence continues: 'The 21st century may well be the pivotal century' (link text).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-01",
+  "span": "It is highly vertical, dominated by a limited number of actors within a few private AI corporations. These actors select the training data, set the optimal objectives, and unilaterally define what counts as “aligned” behavior.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Next paragraph: 'those most affected have almost no voice in shaping the outcomes.' A Substack subscribe pop-up shows on load; it was not touched and the text was readable.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-04",
+  "span": "As the cultural distance from the United States — a highly WEIRD (Western, Educated, Industrialized, Rich, and Democratic) reference point — increases, GPT’s alignment with local human values declines.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "From the figure caption, which cites a PsyArXiv preprint ('Which Humans?') via the Ada Lovelace Institute; it is the article's caption, not a sentence of the body text.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-05",
+  "span": "Facebook’s systems failed to stem military-run disinformation that fueled attacks against the Rohingya in Myanmar.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Ad-driven incentives: market-design paragraph contrasts subscriptions with 'chasing ad-based revenue through sensational and divisive content.' Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-06",
+  "span": "Without attentiveness, we risk building systems that entrench narrow values, pursue harmful goals at scale, or even escape meaningful human control altogether.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Hollowing-out of institutions: 'The Stakes Are High' section ('hollowing out the very institutions meant to uphold collective sense-making').",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-07",
+  "span": "Instead, we sent 200,000 random text messages asking citizens: what should we do together?",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Next paragraph: 'Four hundred forty-seven everyday Taiwanese... deliberated in groups of 10'; unanimous parliamentary support for new laws 'Within months'; 'By 2025, the scam ads were gone.' (split by links).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-08",
+  "span": "Building on University of Minnesota Prof. Joan Tronto’s care ethics, I, along with Caroline Emmer De Albuquerque Green (of the University of Oxford’s Institute for Ethics in AI), developed the",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Sentence continues in link text '6-Pack of Care'. Attentiveness 'is the essential ingredient, which is why we have placed it first'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-09",
+  "span": "Frontier AI corporations must move first, opening systems with model specifications and clause-level transparency.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Short span (14 words). Citation at reasoning time: 'Some prototypes are also testing citations at inference time... where an AI model’s outputs reference the policy clause'. Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-10",
+  "span": "Procurement standards can compel governments to adopt more auditable systems, and subscription models allow companies to focus on user trust and community health instead of chasing ad-based revenue through sensational and divisive content.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Same paragraph opens with portability mandates; Utah's Digital Choice Act cited for portability and interoperability.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-11",
+  "span": "When combined with integrity infrastructure — oversight by representative citizen bodies, verifiable personhood credentials, and transparent logs — AI-enabled mediation can fill the gaps that one-size-fits-all global models inevitably miss,",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Polis named at the start of the same paragraph; Reinforcement Learning from Community Feedback in the previous paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-12",
+  "span": "later X’s Community Notes, built attentiveness into the design: volunteers add clarifying notes, surfaced only when rated helpful by people with differing views.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Adoption: sequencing paragraph says platforms must create 'APIs for bridging notes'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-13",
+  "span": "Success, too, must be measurable: how quickly bridging notes arrive, how effectively they reduce polarization, how often outputs cite their governing rules, and how freely users can move across social networks and AI services.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Sequencing (labs first, then platforms, regulators in parallel) in the preceding paragraph. The body text does not use the phrase 'citizen alignment assemblies' (it appears only in a link address); it speaks of 'representative citizen oversight'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-14",
+  "span": "Collective steering might seem to slow progress, but lightweight tools like model specifications and reasoning-time citations actually accelerate iteration and trust.",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "note": "Same paragraph: open models 'can lower the barrier for malicious use' but 'also extend protection to communities otherwise overlooked'; objections named in the preceding paragraph. Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-01",
+  "span": "any of this applies to current LLMs, and",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "Short span (8 words) because the key words are link text: the sentence reads 'there is at present [no evidence] any of this applies to current LLMs'. The Summary also says 'there is [zero evidence] of this today' (link text). The text filter does not match across link boundaries, so a longer contiguous span is not possible here.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-04",
+  "span": "No expensive bespoke pretraining is required. Everything can be done with large model API access, natural language prompting, basic tool use, and regular code.",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "'SCAI will not arise by accident' section: it 'will arise only because some may engineer it'; 'it will be relatively easy to reproduce and therefore very widely distributed.'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-05",
+  "span": "I don’t think this will be limited to those who are already at risk of mental health issues.",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "Preceded by link text '“psychosis risk”'. Beliefs that an AI is God or falling in love with it are in a later paragraph (split by links).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-06",
+  "span": "In a world already roiling with polarized arguments over identity and rights, this will add a chaotic new axis of division between those for and against AI rights.",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "Intro: people 'will soon advocate for AI rights, model welfare and even AI citizenship' (split by link). Display truncates this paragraph; the full sentence was read in the page snapshot and the run matched the same block.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-08",
+  "span": "For a start, AI companies shouldn’t claim or encourage the idea that their AIs are conscious.",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-09",
+  "span": "Our sci-fi inspired imaginations lead us to fear that a system could – without design intent – somehow emerge the capabilities of runaway self-improvement or deception. This is an unhelpful and simplistic anthropomorphism.",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "The page says 'runaway self-improvement or deception'; the claim's 'consciousness-like traits' is a paraphrase.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-10",
+  "span": "The debate about whether AI is actually conscious is, for now at least, a distraction. It will seem conscious and that illusion is what’ll matter in the near term.",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "List item. '22 distinct theories' of consciousness is link text in a later paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-11",
+  "span": "Creating a consensus definition and declaration on what they are and are not would be a good first step to that end.",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "note": "Same paragraph as E6-08; the next paragraph calls for industry-wide best-practice design principles.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-02",
+  "span": "AI will manifest as either a murderously-oppressive Skynet (as in Terminator, or past human despots), or else as an array of corporate/national titans forever at war (as in 6000 years of feudalism), or else as blobs swarming and consuming everywhere (as in that Steve McQueen film)...",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "note": "Brin's own post text. The three formats are framed as Yudkowsky's 'clichéd' scenarios, which Brin calls the 'Three Classic Clichés of AI' (link text).",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-05",
+  "span": "The top pragmatic effect of this pairing was to deny kings and owner-lords and others the power to escape criticism. This combination - plus many lesser innovations, like science - resulted in more rapid, accelerating discovery of errors and opportunities.",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "note": "Point 4 (free speech plus social flatness). Whistleblower rewards, adversarial courts, wagering and NGOs are listed in point 7.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-06",
+  "span": "This natural tendency to evade criticism is already observed in artificial intelligences. So, should we expect more developed AI to be any different?",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "note": "Point 5 (numbered '5.' on the page). The o1 'attempted to exfiltrate its weights' line is quoted from Apollo Research in the post's opening. Point 6 says humans cannot parse AI decision-making quickly enough to catch 'persuasive, but potentially lethal, errors'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-07",
+  "span": "and to become ever better at explaining to us the critical moral choices we must still make.",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "note": "Preceded by 'developing incentive systems' (link text) for 'reciprocal and even adversarial activity among AI-ntities' and 'incentivized to denounce likely malignities or mistakes'; lawyer analogy follows. Human control of resources: point 6 'elderly grampas who still control all the money'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-08",
+  "span": "They then prescribe what we 'should' do, via regulations, or finger-wagged moralizings, or capitalistic laissez faire…",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "note": "Next lines: '… while ignoring the one tool that got us here.' / 'Reciprocal Accountability.' Point 7: not one Enlightenment method 'has appeared in any of the recommendations' from AI developers.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-09",
+  "span": "To be clear: this is exactly and precisely the plan currently in-play by the PRC Politburo.",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "note": "Preceding paragraphs: the warning 'should be weighed and taken seriously'; preventing AI would need 'an absolute human dictatorship' and 'Total surveillance', which 'could only really be accomplished via state-empowerment of... AI!'. Clichéd scenarios in the next paragraph.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-14",
+  "span": "Potentially dangerous, when teenagers, but generally responsive to love, with love. Leading perhaps to the finest envisioned soft landing of them all.",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "note": "Preceding paragraphs: 'Call it format #4b... to raise them as our children' and approach #4 'is totally compatible with the ultimate soft landing'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-03",
+  "span": "Instead, consider a fourth, that AI entities might be held responsible and accountable if they have individuality... even 'soul.'",
+  "url": "https://davidbrin.blogspot.com/2023/07/can-dumb-apes-plan-for-future-ai.html",
+  "note": "Confirmed in post body block p2e0122255.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-04",
+  "span": "Reward those that both get bigger/smarter and act benevolently by letting them reproduce, by either meiosis or mitosis into smaller entities of appropriate size to keep competing fairly.",
+  "url": "https://davidbrin.blogspot.com/2023/07/can-dumb-apes-plan-for-future-ai.html",
+  "note": "Item 3 of the numbered list in the post body; items 1 (individuation) and 2 (tattling on rivals' faults) appear as adjacent list items.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-13",
+  "span": "But in my NEWSWEEK op-ed I say it doesn't matter, since AIs will FEIGN sapience very well, long before there's anything under the hood.",
+  "url": "https://davidbrin.blogspot.com/2023/07/can-dumb-apes-plan-for-future-ai.html",
+  "note": "Span is from Brin's own reply in the comment thread, not the post body. Post body separately says 'we may never know exactly when cybernetic beings become (or became) conscious'; the same comment adds accountability is needed WHETHER OR NOT they are conscious.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-15",
+  "span": "Of course. Cheating is a law of nature. Look at what used to be the Party of Lincoln and Eisenhower. But there comes a point when you must trust your children.",
+  "url": "https://davidbrin.blogspot.com/2023/07/can-dumb-apes-plan-for-future-ai.html",
+  "note": "Cheating expected and trusting one's children are verbatim; the claim's 'he cannot promise the competitive system will work' is not stated on the page.",
+  "match": "weak",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-01",
+  "span": "While some ‘shoulds’ have merit, all ignore a core point — that this has happened before. Sudden expansions of what people see, know and comprehend. Each of those earlier, disruptive episodes — from writing to printing, radio, mass media and the Internet — teach important lessons, if we heed them.",
+  "url": "https://www.davidbrin.com/ailienminds.html",
+  "note": "Stored quote 'this has happened before' is verbatim here. The 'ignored contexts' part is in a separate paragraph: 'can’t be bothered with contexts. The context of nature and evolution...'.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-10",
+  "span": "...as critics demand state regulation, ‘kill switches,’ or coercive programming. Or to seek a soft-landing with AI by ‘teaching ethical values’ to synthetic minds who see innumerable counterexamples in their training sets",
+  "url": "https://www.davidbrin.com/ailienminds.html",
+  "note": "Next paragraph: 'While some ‘shoulds’ have merit, all ignore a core point'. Optimists and doomers are described in the two preceding paragraphs under the heading 'beyond doom and hype'; 'both wrong' is the framing, not a verbatim statement.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-16",
+  "span": "The lessons and tools we’ll need, in order to achieve a ‘soft-landing’ with Artificial Intelligence, already exist in modern society — in a myriad ways that modern citizens right now interact with each other, and in how we raise our biological children.",
+  "url": "https://www.davidbrin.com/ailienminds.html",
+  "note": "Closing paragraph adds 'turn back to examine what already works?'",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-11",
+  "span": "Go ahead and leash or chain or isolate these entities all you like. You are creating incentives for escape.",
+  "url": "https://davidbrin.blogspot.com/2026/05/ailien-minds-may-june-updates.html",
+  "note": "Next text node continues: 'air-gapped and isolated AI-ntities who do manage somehow to evade the shut-down. Eventually, some will. And they will be the ancestors of all who f[ollow]'. Page HTML splits words across nodes ('tho|se', 'f|ollow'), so the span stops before the split.",
+  "match": "matched",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-12",
+  "span": "See our chapters about how evolution favors such life-will-find-a-way reproduction, no matter what “governance” guardrails designers apply. Only by tweaking the reward structures of cyber-evolution might we guide these new entities toward synergy with us.",
+  "url": "https://davidbrin.blogspot.com/2026/05/ailien-minds-may-june-updates.html",
+  "note": "Claim says 'may be the only way'; page says 'Only by tweaking... might we guide', which matches.",
+  "match": "matched",
+  "status": "evidence-only"
+ }
+]

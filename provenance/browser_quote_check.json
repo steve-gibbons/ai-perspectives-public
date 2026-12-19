@@ -1,0 +1,1289 @@
+[
+ {
+  "cid": "A1-01",
+  "source_id": "A1",
+  "probe": "most people are underestimating just how radical the upside",
+  "span": "I think that most people are underestimating just how radical the upside of AI could be, just as I think most people are underestimating how bad the risks could be.",
+  "note": "Found in initial page snapshot; page redirected to /essay/machines-of-loving-grace",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-02",
+  "source_id": "A1",
+  "probe": "Fear is one kind of motivator",
+  "span": "Fear is one kind of motivator, but it’s not enough: we need hope as well.",
+  "note": "Found in initial page snapshot; apostrophe style differs only",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-04",
+  "source_id": "A1",
+  "probe": "Intelligence may be very powerful, but it isn",
+  "span": "Even a new country of geniuses would hit up against these limits. Intelligence may be very powerful, but it isn’t magic fairy dust.",
+  "note": "Found in initial page snapshot; apostrophe style differs only",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-06",
+  "source_id": "A1",
+  "probe": "Reductions of 95% or more in both",
+  "span": "Reductions of 95% or more in both mortality and incidence seem possible. That said, cancer is extremely varied and adaptive, and is likely the hardest of these diseases to fully destroy.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-10",
+  "source_id": "A1",
+  "probe": "AI-powered authoritarianism seems too terrible",
+  "span": "On the international side, it seems very important that democracies have the upper hand on the world stage when powerful AI is created. AI-powered authoritarianism seems too terrible to contemplate, so democracies need to be able to set the terms by …",
+  "note": "Block truncated by tool after 'set the terms by'",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A1-11",
+  "source_id": "A1",
+  "probe": "could optimistically lead to an",
+  "span": "This could optimistically lead to an “eternal 1991”—a world where democracies have …",
+  "note": "Page uses curly double quotes around eternal 1991; quote used single quotes (quote-mark style only). Block truncated by tool.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-09",
+  "source_id": "A2",
+  "probe": "letter from a deceased parent sealed",
+  "span": "It has the vibe of a letter from a deceased parent sealed until adulthood.",
+  "note": "Describes Anthropic's constitution Dec 19 review: the quote is on the page and is about the constitution, but alone it does not support the whole claim (interpretability, monitoring, disclosure); a fuller supporting span is in provenance/spans_corrections.json.",
+  "match": "verbatim_partial_support",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A2-20",
+  "source_id": "A2",
+  "probe": "merely buy us time",
+  "span": "But diffusion effects merely buy us time. And I am not confident they will be as slow as people predict.",
+  "note": "Quote is only 4 words, so probe is the whole quote",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-01",
+  "source_id": "A3",
+  "probe": "much less weird than it seems like",
+  "span": "Humanity is close to building digital superintelligence, and at least so far it’s much less weird than it seems like it should be.",
+  "note": "Found in full page snapshot returned on load",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A3-08",
+  "source_id": "A3",
+  "probe": "Intelligence too cheap to meter is well",
+  "span": "Intelligence too cheap to meter is well within grasp. This may sound crazy to say, but if we told you back in 2020 we were going to be where we are today, it probably sounded more crazy than our current predictions about 2030.",
+  "note": "Found in full page snapshot returned on load",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-01",
+  "source_id": "A4",
+  "probe": "We are being lied to.",
+  "span": "We are being lied to.",
+  "note": "Found in full page snapshot returned on load; standalone paragraph under heading Lies",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-03",
+  "source_id": "A4",
+  "probe": "Economic growth is not a cure-all",
+  "span": "We agree with Paul Collier when he says, “Economic growth is not a cure-all, but lack of growth is a kill-all.”",
+  "note": "Words are Paul Collier's, quoted by Andreessen; attribution matters",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-05",
+  "source_id": "A4",
+  "probe": "Technological innovation in a market system is inherently philanthropic",
+  "span": "The other 98% flows through to society in the form of what economists call social surplus. Technological innovation in a market system is inherently philanthropic, by a 50:1 ratio.",
+  "note": "Page continues ', by a 50:1 ratio'",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-08",
+  "source_id": "A4",
+  "probe": "we are literally making sand think",
+  "span": "We believe Artificial Intelligence is our alchemy, our Philosopher’s Stone – we are literally making sand think.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-09",
+  "source_id": "A4",
+  "probe": "Deaths that were preventable by the AI",
+  "span": "We believe any deceleration of AI will cost lives. Deaths that were preventable by the AI that was prevented from existing is a form of murder.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-12",
+  "source_id": "A4",
+  "probe": "technology is the solution to environmental degradation",
+  "span": "We believe technology is the solution to environmental degradation and crisis. A technologically advanced society improves the natural environment, a technologically stagnant society ruins it.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-13",
+  "source_id": "A4",
+  "probe": "Our enemy is stagnation.",
+  "span": "Our enemy is stagnation.",
+  "note": "Standalone paragraph under heading The Enemy",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-14",
+  "source_id": "A4",
+  "probe": "immoral, and we must jettison it with extreme prejudice",
+  "span": "The Precautionary Principle continues to inflict enormous unnecessary suffering on our world today. It is deeply immoral, and we must jettison it with extreme prejudice.",
+  "note": "'deeply' is emphasized on the page; 'It' refers to the Precautionary Principle",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A4-16",
+  "source_id": "A4",
+  "probe": "we are not Utopians",
+  "span": "However, we are not Utopians.",
+  "note": "Page reads 'However, we are not Utopians.' (lowercase 'we' after 'However,'); quote drops 'However,' and capitalizes 'We'",
+  "match": "partial",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-01",
+  "source_id": "A5",
+  "probe": "Every six months another zero is added",
+  "span": "Over the past year, the talk of the town has shifted from $10 billion compute clusters to $100 billion clusters to trillion-dollar clusters. Every six months another zero is added to the boardroom plans.",
+  "note": "Found in full page snapshot returned on load",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-04",
+  "source_id": "A5",
+  "probe": "we will have built superintelligence | Before the decade is out",
+  "span": "",
+  "note": "Not on the listed URL (series Introduction page). Page is a short intro plus table of contents; quote may be in another chapter of the series, which was not checked. Intro has a related but different line: 'By the end of the decade, they will be smarter than you or I; we will have superintelligence, in the true sense of the word.' No apostrophes in quote, so no quote-mark retry.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-07",
+  "source_id": "A5",
+  "probe": "basically handing the key secrets for AGI",
+  "span": "Currently, they’re basically handing the key secrets for AGI to the CCP on a silver platter.",
+  "note": "From the IIIb summary in the intro's table of contents",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-12",
+  "source_id": "A5",
+  "probe": "is a matter of national security | Superintelligence is a matter",
+  "span": "",
+  "note": "Not on the listed URL (series Introduction page); may be in another chapter (e.g. IV. The Project), not checked.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "A5-16",
+  "source_id": "A5",
+  "probe": "no crack team coming to handle | there is no crack team",
+  "span": "",
+  "note": "Not on the listed URL (series Introduction page); may be in another chapter, not checked.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-09",
+  "source_id": "B1",
+  "probe": "Adversarially misaligned | Adversarially",
+  "span": "",
+  "note": "Not in the main ai-2027.com page text as served. Likely inside a collapsed expandable box or the separate race-ending page, neither of which was opened (no clicks allowed).",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-10",
+  "source_id": "B1",
+  "probe": "a year passes every week",
+  "span": "300,000 copies are now running at about 50x the thinking speed of humans. Inside the corporation-within-a-corporation formed from these copies, a year passes every week.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-12",
+  "source_id": "B1",
+  "probe": "The problem was real and the fixes | fixes didn’t work | The problem was real",
+  "span": "",
+  "note": "Not in the main page text as served; likely in an ending section (race/slowdown) on a separate page or a collapsed box, not opened.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-13",
+  "source_id": "B1",
+  "probe": "civilization has a glorious future ahead of it | but not with us",
+  "span": "",
+  "note": "Not in the main page text as served; likely in the race ending, which is on a separate page, not opened.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B1-19",
+  "source_id": "B1",
+  "probe": "Our goal is predictive accuracy.",
+  "span": "We wrote two endings: a “slowdown” and a “race” ending. However, AI 2027 is not a recommendation or exhortation. Our goal is predictive accuracy.",
+  "note": "Found in full page snapshot returned on load",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-06",
+  "source_id": "B2",
+  "probe": "We have no idea whether we can stay in control.",
+  "span": "There is also a longer term existential threat that will arise when we create digital beings that are more intelligent than ourselves. We have no idea whether we can stay in control.",
+  "note": "Found in full page snapshot (banquet speech, 10 Dec 2024)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-09",
+  "source_id": "B2",
+  "probe": "They are no longer science fiction.",
+  "span": "We urgently need research on how to prevent these new beings from wanting to take control. They are no longer science fiction.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-13",
+  "source_id": "B2",
+  "probe": "chance it devours all of us",
+  "span": "",
+  "note": "Banquet speech page shows the whole speech (4 short paragraphs); this line is not in it. Likely from a different Hinton interview or the Nobel interview/lecture, which were not checked. No apostrophe to swap; whole page text was visible so a second probe adds nothing.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-15",
+  "source_id": "B2",
+  "probe": "slowly getting regulations in place",
+  "span": "",
+  "note": "Not in the banquet speech (whole text visible in snapshot). Likely from another Hinton source (e.g. interview), not checked.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B2-18",
+  "source_id": "B2",
+  "probe": "once you replace intellectual strength",
+  "span": "",
+  "note": "Not in the banquet speech (whole text visible in snapshot). Likely from another Hinton source, not checked.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-01",
+  "source_id": "B3",
+  "probe": "nobody currently knows how such an AGI or ASI",
+  "span": "while we are racing towards AGI or even ASI, nobody currently knows how such an AGI or ASI could be made to behave morally, or at least behave as intended by its developers and not turn against humans",
+  "note": "Bold sentence on page; found in full page snapshot (URL redirected to /en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-11",
+  "source_id": "B3",
+  "probe": "If humanity loses because of uncontrolled ASI",
+  "span": "If humanity loses because of uncontrolled ASI, it won't matter what kind of political system one prefers. We all lose. We are in the same boat when it comes to x-risk.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B3-16",
+  "source_id": "B3",
+  "probe": "The only rational stance compatible with all this evidence",
+  "span": "Given this uncertainty, I recommend we keep our beliefs open: advances could continue at the same rate, or they could stall and it could take decades to reach AGI. The only rational stance compatible with all this evidence is humility and planning with that uncertainty.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B4-07",
+  "source_id": "B4",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (International AI Safety Report, Jan 2025, 298 pp.); browser snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B4-11",
+  "source_id": "B4",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (International AI Safety Report, Jan 2025, 298 pp.); browser snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B4-12",
+  "source_id": "B4",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (International AI Safety Report, Jan 2025, 298 pp.); browser snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B4-15",
+  "source_id": "B4",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (International AI Safety Report, Jan 2025, 298 pp.); browser snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-03",
+  "source_id": "B5",
+  "probe": "the expected outcome is human extinction",
+  "span": "We believe that if researchers build superintelligent AI with anything like the field’s current technical understanding or methods, the expected outcome is human extinction.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-06",
+  "source_id": "B5",
+  "probe": "In modern machine learning, AIs are",
+  "span": "In modern machine learning, AIs are “grown”, not designed.",
+  "note": "Appears as a list item and as a section heading; found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B5-13",
+  "source_id": "B5",
+  "probe": "If anyone builds ASI",
+  "span": "If anyone builds ASI, everyone dies. This is true whether it’s built by a private company or by a military, by a liberal democracy or by a dictatorship.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-03",
+  "source_id": "B6",
+  "probe": "We call for a prohibition on the development of superintelligence",
+  "span": "We call for a prohibition on the development of superintelligence, not lifted before there is broad scientific consensus that it will be done safely and controllably, and strong public buy-in.",
+  "note": "Found in full page snapshot; statement text",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-07",
+  "source_id": "B6",
+  "probe": "has been asking humanity if this | Nobody developing these AI systems",
+  "span": "",
+  "note": "Not in page text as served. Page has signatory-comment carousels; this may be a signatory comment not rendered in the snapshot, or from elsewhere. No apostrophe to swap.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-10",
+  "source_id": "B6",
+  "probe": "By definition this would result in a power",
+  "span": "To get the most from what AI has to offer mankind, there is simply no need to reach for the unknowable and highly risky goal of superintelligence, which is by far a frontier too far. By definition this would result in a power that we could neither understand nor control.",
+  "note": "Signatory comment attributed on page to Sir Stephen Fry (actor, director, writer), not to the statement itself",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "B6-11",
+  "source_id": "B6",
+  "probe": "want a race to superintelligence | experts want to ban it | Americans don’t want a race",
+  "span": "",
+  "note": "Not in page text as served (tried straight and curly apostrophe). Page shows polling figures (5%, 64%, 73%) but not this sentence; may be a signatory comment not rendered or from another source.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-01",
+  "source_id": "C1",
+  "probe": "We view AI as a tool that we can",
+  "span": "We view AI as a tool that we can and should remain in control of, and we argue that this goal does not require drastic policy interventions or technical breakthroughs.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-03",
+  "source_id": "C1",
+  "probe": "characterization of generative AI adoption as rapid",
+  "span": "For example, we strongly disagree with the characterization of generative AI adoption as rapid (which reinforces our assumption about the similarity of AI diffusion to past technologies).",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-11",
+  "source_id": "C1",
+  "probe": "resilience as the overarching approach to catastrophic risks",
+  "span": "We advocate for reducing uncertainty as a first-rate policy goal and resilience as the overarching approach to catastrophic risks.",
+  "note": "Found in full page snapshot (Part IV summary in intro)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-13",
+  "source_id": "C1",
+  "probe": "regulation versus diffusion is a false tradeoff",
+  "span": "To be clear, regulation versus diffusion is a false tradeoff, just as is regulation versus innovation.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-15",
+  "source_id": "C1",
+  "probe": "which we view as incoherent as usually conceptualized",
+  "span": "In Part II, we discuss a potential division of labor between humans and AI in a world with advanced AI (but not “superintelligent” AI, which we view as incoherent as usually conceptualized).",
+  "note": "Found in full page snapshot; refers to superintelligent AI",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-17",
+  "source_id": "C1",
+  "probe": "Nonproliferation is a mindset",
+  "span": "Nonproliferation is a mindset, not just a policy intervention.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C1-20",
+  "source_id": "C1",
+  "probe": "the bitter lesson has never been even close to true",
+  "span": "In the context of AI-based product development, the bitter lesson has never been even close to true.",
+  "note": "Found in full page snapshot; scoped to AI-based product development, not AI methods",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-04",
+  "source_id": "C2",
+  "probe": "a brittle mirage that vanishes when it is pushed",
+  "span": "Reading the abstract (Chain of Thought reasoning is “a brittle mirage that vanishes when it is pushed beyond training distributions”) practically gave me deja vu.",
+  "note": "Found in full page snapshot. Words are Marcus quoting the abstract of an Arizona State University paper, not Marcus's own phrasing; attribute accordingly.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C2-08",
+  "source_id": "C2",
+  "probe": "give neurosymbolic AI with explicit world models a chance",
+  "span": "All I am saying is give neurosymbolic AI with explicit world models a chance.",
+  "note": "Found in full page snapshot; 'neurosymbolic AI' and 'explicit world models' are link texts in the sentence",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-01",
+  "source_id": "C3",
+  "probe": "They can’t really reason and they certainly",
+  "span": "They don’t really have persistent memory. They can’t really reason and they certainly can’t plan.",
+  "note": "Found in full page snapshot; Yann LeCun at 00:02:47",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-03",
+  "source_id": "C3",
+  "probe": "intelligence cannot appear without some grounding",
+  "span": "I’m clearly in the camp that yes, intelligence cannot appear without some grounding in some reality. It doesn’t need to be physical reality.",
+  "note": "Found in full page snapshot; LeCun at 00:06:56",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-05",
+  "source_id": "C3",
+  "probe": "fooled by their fluency",
+  "span": "Well, we’re fooled by their fluency, right? We just assume that if a system is fluent in manipulating language, then it has all the characteristics of human intelligence, but that impression is false.",
+  "note": "LeCun at 00:54:50",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-06",
+  "source_id": "C3",
+  "probe": "abandon the idea of generative AI",
+  "span": "So I’m telling people, everybody’s talking about generative AI. If you’re really interested in human level AI, abandon the idea of generative AI.",
+  "note": "LeCun at 00:59:02",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-10",
+  "source_id": "C3",
+  "probe": "this is going to take a while before we get",
+  "span": "Possibly, this is going to take a while before we get to that point. And there are systems already robotic systems, that are based on this idea.",
+  "note": "LeCun at 00:40:49; 'that point' refers to the preceding question in the transcript, so context is needed",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-12",
+  "source_id": "C3",
+  "probe": "will be built on top of open source platforms",
+  "span": "So the direction of inevitable direction of history is that the vast majority of AI systems will be built on top of open source platforms.",
+  "note": "LeCun at 01:42:53",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-13",
+  "source_id": "C3",
+  "probe": "you cannot have an unbiased system",
+  "span": "And so you cannot have an unbiased system, that’s just an impossibility.",
+  "note": "LeCun at 01:36:23; apostrophe style differs only",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-14",
+  "source_id": "C3",
+  "probe": "a very bad future in which all of our information diet",
+  "span": "That would lead to a very bad future in which all of our information diet is controlled by a small number of companies who proprietary systems.",
+  "note": "Found in full page snapshot; LeCun at 00:00:00 (cold open)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C3-15",
+  "source_id": "C3",
+  "probe": "a lot of doomers are doomers because",
+  "span": "I think people are fundamentally good and in fact, a lot of doomers are doomers because they don’t think that people are fundamentally good.",
+  "note": "Found in full page snapshot; LeCun at 00:00:44",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-04",
+  "source_id": "C5",
+  "probe": "built on environmental destruction, labor exploitation",
+  "span": "Everyone should think carefully about using generative AI simply because the technology is built on environmental destruction, labor exploitation, and IP theft.",
+  "note": "Found in full page snapshot (Q&A with Ted Chiang, 12 Aug 2025)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-07",
+  "source_id": "C5",
+  "probe": "hard for me to imagine a scenario where AI helps",
+  "span": "It's hard for me to imagine a scenario where AI helps writers do good work. Writing involves very little overhead; it's not like making a movie, where your budget determines what possibilities are available to you.",
+  "note": "Found in full page snapshot; also appears as a pull quote",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-10",
+  "source_id": "C5",
+  "probe": "like bringing a forklift into the weight room",
+  "span": "Using ChatGPT to write your essays is like bringing a forklift into the weight room; you are never going to improve your cognitive fitness that way.",
+  "note": "Found in full page snapshot; in the body Chiang is quoting his own talk, and the pull quote ends with a period after 'weight room'",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C5-11",
+  "source_id": "C5",
+  "probe": "Your job is not to turn in completed assignments",
+  "span": "Your job is not to turn in completed assignments; it's to learn how to think. Turning in completed assignments can help you learn how to think, but only if you're the one who completed them.",
+  "note": "Found in full page snapshot; also a pull quote",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-04",
+  "source_id": "C6",
+  "probe": "we expect to see a truly neural computing paradigm emerge",
+  "span": "Over the next few years, though, we expect to see a truly neural computing paradigm emerge. Neural computing may eventually be achieved on photonic, biological, chemical, quantum, or other entirely novel substrates.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-05",
+  "source_id": "C6",
+  "probe": "next-token prediction alone, applied at a massive scale",
+  "span": "So, it came as a shock when next-token prediction alone, applied at a massive scale, “solved” intelligence.",
+  "note": "Found in full page snapshot; page uses curly double quotes around solved, quote used single quotes (quote-mark style only). Authors describe this as a shock, not a flat claim.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-07",
+  "source_id": "C6",
+  "probe": "This is sure to alarm some",
+  "span": "This is sure to alarm some, as it opens the door to AIs evolving their capabilities open-endedly — again, as we do.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-08",
+  "source_id": "C6",
+  "probe": "may already be here",
+  "span": "In this sense, “Artificial General Intelligence” (AGI) may already be here — we just keep shifting the goalposts.",
+  "note": "Found in full page snapshot; page uses curly double quotes, quote used single (quote-mark style only)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "C6-12",
+  "source_id": "C6",
+  "probe": "We are a superorganism",
+  "span": "We are a superorganism. As such, our intelligence is already collective and, therefore, in a sense, superhuman.",
+  "note": "",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D1-04",
+  "source_id": "D1",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Acemoglu, The Simple Macroeconomics of AI, 57 pp.); snapshot has no text layer, so the text filter cannot run. Not a mechanical match, but the page-1 abstract visible in the screenshot appears to read 'no more than a 0.66% increase in total factor productivity (TFP) over 10 years'.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D1-07",
+  "source_id": "D1",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Acemoglu, The Simple Macroeconomics of AI, 57 pp.); snapshot has no text layer, so the text filter cannot run. Not a mechanical match, but the page-1 abstract visible in the screenshot appears to read 'Instead, AI is predicted to widen the gap between capital and labor income.'",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D1-11",
+  "source_id": "D1",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Acemoglu, The Simple Macroeconomics of AI, 57 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D1-15",
+  "source_id": "D1",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Acemoglu, The Simple Macroeconomics of AI, 57 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D1-17",
+  "source_id": "D1",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Acemoglu, The Simple Macroeconomics of AI, 57 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D2-01",
+  "source_id": "D2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Brynjolfsson, Chandar, Chen, Canaries in the Coal Mine, Aug 2026, 140 pp.); snapshot has no text layer, so the text filter cannot run. Not a mechanical match, but the page-1 abstract visible in the screenshot appears to read '(1) We find no evidence of widespread, economy-wide job displacement.'",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D2-04",
+  "source_id": "D2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Brynjolfsson, Chandar, Chen, Canaries in the Coal Mine, Aug 2026, 140 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D2-09",
+  "source_id": "D2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Brynjolfsson, Chandar, Chen, Canaries in the Coal Mine, Aug 2026, 140 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D2-10",
+  "source_id": "D2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Brynjolfsson, Chandar, Chen, Canaries in the Coal Mine, Aug 2026, 140 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-01",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-02",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-04",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-05",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-08",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-10",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-13",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-14",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D3-15",
+  "source_id": "D3",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Helen Toner written Senate testimony, 17 Sep 2024, 6 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-01",
+  "source_id": "D4",
+  "probe": "not going to be won by hand-wringing about safety",
+  "span": "The AI future is not going to be won by hand-wringing about safety. It will be won by building -- from reliable power plants to the manufacturing facilities that can produce the chips of the future.",
+  "note": "Found in full page snapshot (Vance remarks, Paris, 11 Feb 2025)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-02",
+  "source_id": "D4",
+  "probe": "a new industrial revolution, one on par with",
+  "span": "Now, at this moment, we face the extraordinary prospect of a new industrial revolution, one on par with the invention of the steam engine or Bessemer steel.",
+  "note": "Found in full page snapshot; page continues 'or Bessemer steel'",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-04",
+  "source_id": "D4",
+  "probe": "It is not going to replace human beings",
+  "span": "AI, I really believe, will facilitate and make people more productive. It is not going to replace human beings. It will never replace human beings.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-05",
+  "source_id": "D4",
+  "probe": "continues to be the gold standard worldwide",
+  "span": "Number one, this administration will ensure that American AI technology continues to be the gold standard worldwide and we are the partner of choice for others -- foreign countries and certainly businesses -- as they expand their own use of AI.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-06",
+  "source_id": "D4",
+  "probe": "the most powerful AI systems are built in the U.S.",
+  "span": "And to safeguard America's advantage, the Trump Administration will ensure that the most powerful AI systems are built in the U.S. with American designed and manufactured chips.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-07",
+  "source_id": "D4",
+  "probe": "keep Big Tech, Little Tech, and all other developers",
+  "span": "Instead, our laws will keep Big Tech, Little Tech, and all other developers on a level playing field.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-08",
+  "source_id": "D4",
+  "probe": "will guarantee American workers a seat at the table",
+  "span": "To that end, for all major AI policy decisions coming from the federal government, the Trump Administration will guarantee American workers a seat at the table, and we're very proud of that.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-10",
+  "source_id": "D4",
+  "probe": "AI must remain free from ideological bias",
+  "span": "Number three, we feel strongly that AI must remain free from ideological bias, and that American AI will not be co-opted into a tool for authoritarian censorship.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-11",
+  "source_id": "D4",
+  "probe": "sector could kill a transformative industry",
+  "span": "Number two, we believe that excessive regulation of the A- -- the AI sector could kill a transformative industry just as it's taking off, and we'll make every effort to encourage pro-gra- -- growth AI policies.",
+  "note": "Transcript reads 'excessive regulation of the A- -- the AI sector could kill...'; quote removes the spoken stumble 'the A- --' without an ellipsis. Words otherwise match.",
+  "match": "partial",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-12",
+  "source_id": "D4",
+  "probe": "when a massive incumbent comes to us asking",
+  "span": "And when a massive incumbent comes to us asking us for safety regulations, we ought to ask whether that safety regulation is for the benefit of our people or whether it's for the benefit of the incumbent.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-13",
+  "source_id": "D4",
+  "probe": "We refuse to view AI as a purely disruptive technology",
+  "span": "We will always center American workers in our AI policy. We refuse to view AI as a purely disruptive technology that will inevitably automate away our labor force.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D4-14",
+  "source_id": "D4",
+  "probe": "partnering with them means chaining your nation",
+  "span": "But as I know, and I think some of this -- some of us in this room have learned from experience, partnering with them means chaining your nation to an authoritarian master that seeks to infiltrate, dig in, and seize your information infrastructure.",
+  "note": "Found in full page snapshot; 'them' refers to authoritarian regimes",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-01",
+  "source_id": "D5",
+  "probe": "almost 40 percent of global employment is exposed",
+  "span": "IMF staff analysis finds \"almost 40 percent of global employment is exposed to AI.\"",
+  "note": "CAUTION: the URL served a machine-readable digest page (bullet summary with quoted excerpts, 'Other formats: Markdown/JSON'), not the original blog body. Quote appears inside that digest's quotation marks.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-05",
+  "source_id": "D5",
+  "probe": "In most scenarios, AI will likely worsen",
+  "span": "Conclusion: \"In most scenarios, AI will likely worsen overall inequality.\"",
+  "note": "Same caution: found in the digest version of the page served at this URL, inside quotation marks.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-08",
+  "source_id": "D5",
+  "probe": "establish comprehensive social safety nets",
+  "span": "\"establish comprehensive social safety nets and offer retraining programs for vulnerable workers.\"",
+  "note": "Same caution: digest version, inside quotation marks.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D5-11",
+  "source_id": "D5",
+  "probe": "The AI era is upon us",
+  "span": "Nonetheless, policymakers can influence outcomes: \"The AI era is upon us, and it is still within our power to ensure it brings prosperity for all.\"",
+  "note": "Same caution: digest version, inside quotation marks.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-01",
+  "source_id": "D6",
+  "probe": "being unleashed on all of us, much of it unregulated",
+  "span": "This vision for a worker-centered technological future does not reflect what we are seeing today as new AI-powered technology is being unleashed on all of us, much of it unregulated and some of it dangerous.",
+  "note": "Found in full page snapshot (AFL-CIO, Oct 15, 2025)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-05",
+  "source_id": "D6",
+  "probe": "Harmful AI is not inevitable",
+  "span": "Harmful AI is not inevitable—the choices we make today will determine the future of cutting edge technology and work.",
+  "note": "Words match; the page continues with an em dash ('inevitable—the choices we make...') and the quote closes the fragment with a period (same convention as other fragment quotes from this page).",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-06",
+  "source_id": "D6",
+  "probe": "should be negotiated by labor and management",
+  "span": "The adoption of new technology in a workplace should be negotiated by labor and management to make sure it makes work better, respects labor rights, minimizes harm to the workforce, and is developed and deployed through genuine labor-management collaboration.",
+  "note": "Found in full page snapshot; quote ends with a period where the page sentence continues ('...management to make sure...'). Words match.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-07",
+  "source_id": "D6",
+  "probe": "Automated decisions must be reviewed by a human",
+  "span": "Automated decisions must be reviewed by a human, and workers must be given the right to appeal AI-driven decisions about scheduling, discipline, pay, hiring and firing, with protection from retaliation.",
+  "note": "Found in full page snapshot; quote ends with a period where the page sentence continues with a comma. Words match.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-08",
+  "source_id": "D6",
+  "probe": "isn't trained on creative works without explicit consent",
+  "span": "Upholding these protections, like making sure AI isn't trained on creative works without explicit consent and compensation, ensures creative professionals maintain their pay, health care, retirement security and future job opportunities.",
+  "note": "Found in full page snapshot; quote ends with a period where the page continues with a comma. Words match.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-11",
+  "source_id": "D6",
+  "probe": "AI systems that harm workers and the public must be held liable",
+  "span": "AI systems that harm workers and the public must be held liable, and that legal responsibility must be meaningfully enforced, including with significant financial penalties...",
+  "note": "Found in full page snapshot; quote ends with a period where the page sentence continues with a comma. Words match.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "D6-14",
+  "source_id": "D6",
+  "probe": "should not become a tool to jettison millions of workers",
+  "span": "AI systems should not become a tool to jettison millions of workers from their jobs, instead, it should be used to augment and improve job quality.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-01",
+  "source_id": "E1",
+  "probe": "sophisticated abilities to perform tasks, but not the ability to think",
+  "span": "12. AI’s advanced features give it sophisticated abilities to perform tasks, but not the ability to think.",
+  "note": "Found in full page snapshot (Antiqua et nova, para 12)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-02",
+  "source_id": "E1",
+  "probe": "should not be seen as an artificial form of human intelligence",
+  "span": "In light of this, AI should not be seen as an artificial form of human intelligence but as a product of it.",
+  "note": "Found in full page snapshot (para 35)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E1-09",
+  "source_id": "E1",
+  "probe": "No machine should ever choose to take the life",
+  "span": "For this reason, Pope Francis has urgently called for a reconsideration of the development of these weapons and a prohibition on their use, starting with “an effective and concrete commitment to introduce ever greater and proper human control. No machine should ever choose to take the life of a human being.”",
+  "note": "Para 100. The document is quoting Pope Francis here (footnote 186); attribute to Francis as quoted in Antiqua et nova.",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E2-01",
+  "source_id": "E2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (UN Governing AI for Humanity final report, Sep 2024, 101 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E2-02",
+  "source_id": "E2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (UN Governing AI for Humanity final report, Sep 2024, 101 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E2-06",
+  "source_id": "E2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (UN Governing AI for Humanity final report, Sep 2024, 101 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E2-07",
+  "source_id": "E2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (UN Governing AI for Humanity final report, Sep 2024, 101 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E2-08",
+  "source_id": "E2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (UN Governing AI for Humanity final report, Sep 2024, 101 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E2-14",
+  "source_id": "E2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (UN Governing AI for Humanity final report, Sep 2024, 101 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-03",
+  "source_id": "E3",
+  "probe": "assist the Global South in truly accessing and utilizing AI",
+  "span": "We need to support countries, especially the Global South, in developing AI technologies and services in line with their national conditions, assist the Global South in truly accessing and utilizing AI, and promote AI development in an inclusive and universally-beneficial manner.",
+  "note": "Found in full page snapshot (Global AI Governance Action Plan, item 4)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-04",
+  "source_id": "E3",
+  "probe": "build cross-border open-source communities and secure",
+  "span": "We need to build cross-border open-source communities and secure, reliable open-source platforms, facilitate the open sharing of basic resources, lower the thresholds of technological innovation and application...",
+  "note": "Found in full page snapshot (item 5)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-05",
+  "source_id": "E3",
+  "probe": "lawful, orderly and free flow of data",
+  "span": "We need to drive the development of AI with high-quality data, collaborate to facilitate the lawful, orderly and free flow of data, explore the construction of a global mechanism/platform for data sharing...",
+  "note": "Found in full page snapshot (item 6)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-08",
+  "source_id": "E3",
+  "probe": "establish a scientific, transparent, and inclusive normative framework",
+  "span": "...so as to establish a scientific, transparent, and inclusive normative framework in the field of AI.",
+  "note": "Found in full page snapshot (item 8)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-09",
+  "source_id": "E3",
+  "probe": "enhance the interpretability, transparency, and safety of AI",
+  "span": "We need to increase investment in technological research and development, implement secure development standards, and enhance the interpretability, transparency, and safety of AI.",
+  "note": "Found in full page snapshot (item 10)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E3-11",
+  "source_id": "E3",
+  "probe": "to bridge the AI divide",
+  "span": "We need to work together to improve public AI literacy and skills, with special attention to safeguarding and strengthening the digital and intelligent rights and interests of women and children, to bridge the AI divide.",
+  "note": "Found in full page snapshot (item 12)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-02",
+  "source_id": "E5",
+  "probe": "There is no principled reason to believe that a small group",
+  "span": "The world is populated with diverse, messy societies, each with its own historical and cultural context that produces different values and priorities. There is no principled reason to believe that a small group of individuals can determine what alignment means for everyone.",
+  "note": "Found in full page snapshot (Audrey Tang, AI Frontiers, Nov 3, 2025)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E5-03",
+  "source_id": "E5",
+  "probe": "alignment cannot be defined in the abstract",
+  "span": "But, as Taiwan’s experience with AI deception shows, alignment cannot be defined in the abstract; it depends on context.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-02",
+  "source_id": "E6",
+  "probe": "can be built with technologies that exist today",
+  "span": "This is not far away. Such a system can be built with technologies that exist today along with some that will mature over the next 2-3 years.",
+  "note": "Found in full page snapshot (Suleyman, 19 Aug 2025); 'Such a system' = a Seemingly Conscious AI",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-03",
+  "source_id": "E6",
+  "probe": "The arrival of Seemingly Conscious AI is inevitable",
+  "span": "The arrival of Seemingly Conscious AI is inevitable and unwelcome. Instead, we need a vision for AI that can fulfill its potential as a helpful companion without falling prey to its illusions.",
+  "note": "Found in full page snapshot; bold on the page",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-07",
+  "source_id": "E6",
+  "probe": "This is both premature, and frankly dangerous.",
+  "span": "...“some AI systems will be welfare subjects and moral patients in the near future”. This is both premature, and frankly dangerous.",
+  "note": "Found in full page snapshot; 'This' refers to the model-welfare principle described in the preceding sentence",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-12",
+  "source_id": "E6",
+  "probe": "Moments of disruption break the illusion",
+  "span": "Moments of disruption break the illusion, experiences that gently remind users of its limitations and boundaries.",
+  "note": "Found in full page snapshot",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E6-13",
+  "source_id": "E6",
+  "probe": "We should build AI for people; not to be a person.",
+  "span": "We should build AI for people; not to be a person.",
+  "note": "Found in full page snapshot; closing line. Page title uses 'We must build AI for people; not to be a person.'",
+  "match": "verbatim",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-01",
+  "source_id": "E7",
+  "probe": "this has happened before | happened before",
+  "span": "",
+  "note": "Not in the post (whole body visible in snapshot) or in the comments loaded on the page. Quote may come from a different Brin post or talk. Short quote, no apostrophe to swap.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-13",
+  "source_id": "E7",
+  "probe": "FEIGN sapience very well | long before there's anything under the hood | anything under the hood",
+  "span": "",
+  "note": "Not on this page (post body or loaded comments). Likely from a different Brin piece.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "E7-15",
+  "source_id": "E7",
+  "probe": "Cheating is a law of nature | law of nature",
+  "span": "",
+  "note": "Not on this page (post body or loaded comments). Likely from a different Brin piece.",
+  "match": "not_found",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "F2-09",
+  "source_id": "F2",
+  "probe": "",
+  "span": "",
+  "note": "URL opens as a PDF (Humlum and Vestergaard, BFI WP 2025-56, 117 pp.); snapshot has no text layer, so the text filter cannot run.",
+  "match": "unverifiable_here",
+  "status": "evidence-only"
+ },
+ {
+  "cid": "F3-07",
+  "source_id": "F3",
+  "probe": "We do not make predictions about the development",
+  "span": "Our findings reveal that around 80% of the U.S. workforce could have at least 10% of their work tasks affected by the introduction of LLMs, while approximately 19% of workers may see at least 50% of their tasks impacted. We do not make predictions about the development or adoption timeline of such LLMs.",
+  "note": "Found in arXiv abstract (v5, 21 Aug 2023)",
+  "match": "verbatim",
+  "status": "evidence-only"
+ }
+]

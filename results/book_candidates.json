@@ -1,0 +1,1375 @@
+{
+ "generated": "2026-12-19",
+ "formula": "score = C + 2*M + P + S + 0.5*A, where C = log10(1+citations)/log10(1+808) (the highest count found, Digital Empires), 0 when citations are n/a; M = number of claims in other corpus sources that name the book or its author (capped at 3); P = 1 for a confirmed major prize, shortlist, or major bestseller/best-of list; S = 1 if a text public stand-in in the author's own voice was found (full text, excerpt, sample, author essay or summary, interview transcript or text Q&A), 0.5 if only talks, podcasts or third-party coverage, 0 if none; A = 1 if the author already has a source in the 31-source corpus.",
+ "citation_source": "Consensus search (index built on Semantic Scholar and OpenAlex), queried 2026-12-19. Semantic Scholar API and Scite were not reachable from this session; Google Scholar not tried. For each book the highest-cited record whose title is the book was taken; review records sometimes carry the book's citations, and those are flagged in citations_note.",
+ "corpus_method": "Regex over claim, quote, target and evidence_offered fields of all 488 claims in extractions/*.json for each title and author surname; hits checked by hand; false hits (B3-11 'supremacy', A5-15 'Nvidia analysts') excluded.",
+ "groups": {
+  "A": "Lab/industry insiders and optimists",
+  "B": "Safety / x-risk",
+  "C": "Skeptics and critics",
+  "D": "Economics, labor, US policy",
+  "E": "Non-US, pluralist, philosophy, religion, SF",
+  "J": "Journalism and industry history"
+ },
+ "books": [
+  {
+   "rank": 1,
+   "title": "If Anyone Builds It, Everyone Dies",
+   "author": "Eliezer Yudkowsky and Nate Soares",
+   "year": 2025,
+   "group": "B",
+   "group_name": "Safety / x-risk",
+   "viewpoint": "Safety / x-risk (MIRI); halt frontier development",
+   "citations": null,
+   "citations_note": "only review records found (2, 1)",
+   "C_norm": 0.0,
+   "corpus_mentions": 1,
+   "corpus_mention_cids": [
+    "E7-09"
+   ],
+   "author_in_corpus": true,
+   "author_corpus_source": "B5 (MIRI, the authors' institute; B5-13 echoes the title)",
+   "prize_or_list": "NYT bestseller list (per LessWrong announcement)",
+   "P": 1,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Official free online supplement, per chapter",
+     "url": "https://ifanyonebuildsit.com/resources"
+    },
+    {
+     "label": "80,000 Hours video discussion",
+     "url": "https://80000hours.org/iabied/"
+    }
+   ],
+   "score": 4.5
+  },
+  {
+   "rank": 2,
+   "title": "The Coming Wave",
+   "author": "Mustafa Suleyman with Michael Bhaskar",
+   "year": 2023,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Lab insider (DeepMind co-founder, Microsoft AI); containment",
+   "citations": 73,
+   "citations_note": "German C.H.Beck edition record; English record not found",
+   "C_norm": 0.64,
+   "corpus_mentions": 1,
+   "corpus_mention_cids": [
+    "C6-10"
+   ],
+   "author_in_corpus": true,
+   "author_corpus_source": "E6",
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Publisher excerpt (PRH Higher Ed)",
+     "url": "https://penguinrandomhousehighereducation.com/2025/05/12/excerpt-from-the-coming-wave/"
+    },
+    {
+     "label": "BookBrowse excerpt",
+     "url": "https://bookbrowse.com/excerpts/index.cfm/book_number/4717/the-coming-wave"
+    },
+    {
+     "label": "Marketplace Tech interview",
+     "url": "https://www.marketplace.org/shows/marketplace-tech/its-imperative-and-nearly-impossible-to-contain-artificial-intelligence-expert-says"
+    }
+   ],
+   "score": 4.14
+  },
+  {
+   "rank": 3,
+   "title": "AI Snake Oil",
+   "author": "Arvind Narayanan and Sayash Kapoor",
+   "year": 2024,
+   "group": "C",
+   "group_name": "Skeptics and critics",
+   "viewpoint": "Skeptic / 'normal technology' (Princeton CS)",
+   "citations": 148,
+   "citations_note": "Princeton UP eBooks record",
+   "C_norm": 0.75,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": true,
+   "author_corpus_source": "C1",
+   "prize_or_list": "Nature Best Book of the Year (per Princeton UP)",
+   "P": 1,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Princeton SPIA excerpt",
+     "url": "https://spia.princeton.edu/news/excerpt-princeton-spia-ai-experts-separate-hype-substance-new-book"
+    },
+    {
+     "label": "Tech Policy Press conversation",
+     "url": "https://techpolicy.press/ai-snake-oil-separating-hype-from-reality"
+    }
+   ],
+   "score": 3.25
+  },
+  {
+   "rank": 4,
+   "title": "Taming Silicon Valley",
+   "author": "Gary Marcus",
+   "year": 2024,
+   "group": "C",
+   "group_name": "Skeptics and critics",
+   "viewpoint": "Skeptic of LLMs, pro-regulation (cognitive scientist)",
+   "citations": 76,
+   "citations_note": "MIT Press eBooks record",
+   "C_norm": 0.65,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": true,
+   "author_corpus_source": "C2",
+   "prize_or_list": "New Yorker Best Books of 2024 (per publisher page)",
+   "P": 1,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "MIT Press excerpt",
+     "url": "https://issuu.com/mitpress/docs/marcus_valley_excerpt"
+    },
+    {
+     "label": "TED AI Show transcript",
+     "url": "https://www.ted.com/podcasts/the-ted-ai-show/is-ai-just-all-hype-wgary-marcus-transcript"
+    }
+   ],
+   "score": 3.15
+  },
+  {
+   "rank": 5,
+   "title": "Empire of AI",
+   "author": "Karen Hao",
+   "year": 2025,
+   "group": "J",
+   "group_name": "Journalism and industry history",
+   "viewpoint": "Investigative journalism; AI industry as extractive empire",
+   "citations": 309,
+   "citations_note": "book record",
+   "C_norm": 0.86,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "Instant NYT bestseller; NYT, FT, Economist best book of the year (per author's site)",
+   "P": 1,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "MIT Technology Review conversation",
+     "url": "https://www.technologyreview.com/2025/07/09/1119784/inside-openais-empire-a-conversation-with-karen-hao/amp/"
+    },
+    {
+     "label": "Democracy Now extended interview",
+     "url": "https://www.democracynow.org/2025/6/4/extended_interview_karen_hao_on_how"
+    },
+    {
+     "label": "NPR Fresh Air",
+     "url": "https://www.npr.org/2025/05/20/nx-s1-5334670/journalist-karen-hao-discusses-her-book-empire-of-ai"
+    }
+   ],
+   "score": 2.86
+  },
+  {
+   "rank": 6,
+   "title": "Power and Progress",
+   "author": "Daron Acemoglu and Simon Johnson",
+   "year": 2023,
+   "group": "D",
+   "group_name": "Economics, labor, US policy",
+   "viewpoint": "Economists (MIT, Nobel 2024); steer technology toward workers",
+   "citations": 192,
+   "citations_note": "record is a PSCF review titled as the book; other record 18; treat with caution",
+   "C_norm": 0.79,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": true,
+   "author_corpus_source": "D1 (Acemoglu)",
+   "prize_or_list": "none found in searches (authors won the 2024 economics Nobel, per a review)",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Authors' MIT project page",
+     "url": "https://shapingwork.mit.edu/power-and-progress"
+    },
+    {
+     "label": "Authors' slides",
+     "url": "https://digitaleconomy.stanford.edu/app/uploads/2023/10/PowerandProgress_Acemoglu-Johnson_Slides-Oct-8-2023.pdf"
+    },
+    {
+     "label": "Project Syndicate essay note",
+     "url": "https://shapingwork.mit.edu/news/project-syndicate-will-we-squander-the-ai-opportunity"
+    }
+   ],
+   "score": 2.29
+  },
+  {
+   "rank": 7,
+   "title": "The AI Con",
+   "author": "Emily M. Bender and Alex Hanna",
+   "year": 2025,
+   "group": "C",
+   "group_name": "Skeptics and critics",
+   "viewpoint": "Skeptic / critical linguistics and sociology; anti-hype",
+   "citations": 63,
+   "citations_note": "record is an IEEE T&S Magazine review titled with the book; possible conflation, treat with caution",
+   "C_norm": 0.62,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": true,
+   "author_corpus_source": "C4 (Bender)",
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Publisher sample PDF (Penguin UK)",
+     "url": "https://cdn.penguin.co.uk/dam-assets/books/9781847928610/9781847928610-sample.pdf"
+    },
+    {
+     "label": "Tech Policy Press interview",
+     "url": "https://techpolicy.press/taking-on-the-ai-con"
+    }
+   ],
+   "score": 2.12
+  },
+  {
+   "rank": 8,
+   "title": "Digital Empires",
+   "author": "Anu Bradford",
+   "year": 2023,
+   "group": "D",
+   "group_name": "Economics, labor, US policy",
+   "viewpoint": "Law and policy (Columbia, Finnish-born); US vs EU vs China regulation",
+   "citations": 808,
+   "citations_note": "book record",
+   "C_norm": 1.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Author essay, Knight Institute",
+     "url": "https://knightcolumbia.org/research/after-the-fall-of-the-american-digital-empire"
+    },
+    {
+     "label": "McKinsey Author Talks",
+     "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-anu-bradford-discusses-the-race-to-become-the-next-technology-superpower"
+    },
+    {
+     "label": "Tech Policy Press conversation",
+     "url": "https://www.techpolicy.press/digital-empires-a-conversation-with-anu-bradford/"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "rank": 9,
+   "title": "Supremacy",
+   "author": "Parmy Olson",
+   "year": 2024,
+   "group": "J",
+   "group_name": "Journalism and industry history",
+   "viewpoint": "Journalism (UK, Bloomberg); OpenAI vs DeepMind race",
+   "citations": null,
+   "citations_note": "only review records (7, 0)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "FT & Schroders Business Book of the Year 2024",
+   "P": 1,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Author's Next Big Idea Club summary",
+     "url": "https://nextbigideaclub.com/magazine/ais-journey-good-intentions-supremacy-exploitation-bookbite/51659/"
+    },
+    {
+     "label": "Future of Life Institute podcast",
+     "url": "https://podcast.futureoflife.org/from-research-labs-to-product-companies-ai-s-transformation-with-parmy-olson"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "rank": 10,
+   "title": "The Reverse Centaur's Guide to Life After AI",
+   "author": "Cory Doctorow",
+   "year": 2026,
+   "group": "C",
+   "group_name": "Skeptics and critics",
+   "viewpoint": "Science fiction writer's nonfiction; labor-side critic of AI business models",
+   "citations": null,
+   "citations_note": "no record found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "'Instant New York Times bestseller' (retailer listing)",
+   "P": 1,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Democracy Now interview",
+     "url": "https://democracynow.org/2026/6/25/reverse_centaur_doctorow"
+    },
+    {
+     "label": "Boing Boing post",
+     "url": "https://boingboing.net/2026/05/14/cory-doctorows-reverse-centaur-book-why-ai-is-hell-on-workers.html"
+    },
+    {
+     "label": "Washington Monthly",
+     "url": "https://washingtonmonthly.com/2026/07/14/cory-doctorow-is-making-peace-with-ai/"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "rank": 11,
+   "title": "The Thinking Machine",
+   "author": "Stephen Witt",
+   "year": 2025,
+   "group": "J",
+   "group_name": "Journalism and industry history",
+   "viewpoint": "Journalism; Nvidia, Jensen Huang and compute",
+   "citations": null,
+   "citations_note": "only interview/review records (0, 1)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "FT & Schroders Business Book of the Year 2025",
+   "P": 1,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Fortune interview",
+     "url": "https://fortune.com/2025/12/19/nvidia-jensen-huang-book-thinking-machine-stephen-witt-interview/"
+    }
+   ],
+   "score": 2.0
+  },
+  {
+   "rank": 12,
+   "title": "Co-Intelligence",
+   "author": "Ethan Mollick",
+   "year": 2024,
+   "group": "D",
+   "group_name": "Economics, labor, US policy",
+   "viewpoint": "Business school / practitioner; augmentation at work",
+   "citations": 615,
+   "citations_note": "book record",
+   "C_norm": 0.96,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "Publisher 'Best Seller' label only",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Author's Next Big Idea Club summary",
+     "url": "https://nextbigideaclub.com/magazine/new-rules-co-existing-artificial-intelligence-bookbite/61944/"
+    },
+    {
+     "label": "Knowledge at Wharton",
+     "url": "https://knowledge.wharton.upenn.edu/article/co-intelligence-how-to-live-and-work-with-ai/"
+    }
+   ],
+   "score": 1.96
+  },
+  {
+   "rank": 13,
+   "title": "What Is Intelligence?",
+   "author": "Blaise Agüera y Arcas",
+   "year": 2025,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Lab scientist (Google) / philosophy of mind; intelligence as prediction",
+   "citations": 8,
+   "citations_note": "Antikythera record (a separate talk record has 3)",
+   "C_norm": 0.33,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": true,
+   "author_corpus_source": "C6",
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Corpus source C6 (Noema essay with Manyika)",
+     "url": "see C6 url in extractions/C.json"
+    },
+    {
+     "label": "Harvard Berkman Klein book talk",
+     "url": "https://cyber.harvard.edu/events/what-intelligence-lessons-ai-about-evolution-computing-and-minds"
+    },
+    {
+     "label": "Interview (MIT Poggio lab)",
+     "url": "https://poggio-lab.mit.edu/blogsupdates/interview-blaise-aguera-y-arcas"
+    }
+   ],
+   "score": 1.83
+  },
+  {
+   "rank": 14,
+   "title": "Blood in the Machine",
+   "author": "Brian Merchant",
+   "year": 2023,
+   "group": "D",
+   "group_name": "Economics, labor, US policy",
+   "viewpoint": "Labor history / tech journalism; Luddites and AI",
+   "citations": 81,
+   "citations_note": "book record",
+   "C_norm": 0.66,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Merchant op-ed, Boston Globe",
+     "url": "https://www.bostonglobe.com/2023/09/25/opinion/brian-merchant-luddites/"
+    },
+    {
+     "label": "Scientific American podcast",
+     "url": "https://www.scientificamerican.com/podcast/episode/what-the-luddites-can-teach-us-about-ai/"
+    },
+    {
+     "label": "Carnegie podcast",
+     "url": "https://carnegieendowment.org/podcasts/the-world-unpacked/a-luddites-guide-to-the-ai-economy"
+    }
+   ],
+   "score": 1.66
+  },
+  {
+   "rank": 15,
+   "title": "The Singularity Is Nearer",
+   "author": "Ray Kurzweil",
+   "year": 2024,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Techno-optimist futurist (Google); merge with AI",
+   "citations": 78,
+   "citations_note": "record is a PSCF review titled as the book; treat with caution",
+   "C_norm": 0.65,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Publisher sample PDF (Penguin UK)",
+     "url": "https://cdn.penguin.co.uk/dam-assets/books/9781847928290/9781847928290-sample.pdf"
+    },
+    {
+     "label": "Science Friday interview",
+     "url": "https://www.sciencefriday.com/segments/ray-kurzweil-the-singularity-is-nearer-book/"
+    }
+   ],
+   "score": 1.65,
+   "corpus_note": "D1-14 (Acemoglu) was the only mention; it is set aside until its quote is checked, so it is not counted."
+  },
+  {
+   "rank": 16,
+   "title": "AI: Unexplainable, Unpredictable, Uncontrollable",
+   "author": "Roman V. Yampolskiy",
+   "year": 2024,
+   "group": "B",
+   "group_name": "Safety / x-risk",
+   "viewpoint": "Safety / x-risk (academic); control may be impossible",
+   "citations": 71,
+   "citations_note": "Chapman & Hall/CRC record",
+   "C_norm": 0.64,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "University of Louisville Q&A",
+     "url": "https://louisville.edu/news/qa-uofl-ai-safety-expert-says-artificial-superintelligence-could-harm-humanity"
+    },
+    {
+     "label": "Future of Life Institute podcast",
+     "url": "https://futureoflife.org/podcast/roman-yampolskiy-on-the-uncontrollability-incomprehensibility-and-unexplainability-of-ai/"
+    }
+   ],
+   "score": 1.64
+  },
+  {
+   "rank": 17,
+   "title": "Nexus",
+   "author": "Yuval Noah Harari",
+   "year": 2024,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Historian (Israel); information networks, AI as agent",
+   "citations": 51,
+   "citations_note": "book record",
+   "C_norm": 0.59,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Publisher sample PDF (Penguin UK)",
+     "url": "https://cdn.penguin.co.uk/dam-assets/books/9781529933611/9781529933611-sample.pdf"
+    },
+    {
+     "label": "Harari essay on Waterstones blog",
+     "url": "https://www.waterstones.com/blog/yuval-noah-harari-on-the-power-of-artificial-intelligence"
+    }
+   ],
+   "score": 1.59
+  },
+  {
+   "rank": 18,
+   "title": "AIlien Minds",
+   "author": "David Brin",
+   "year": 2026,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Science fiction writer's nonfiction; reciprocal accountability among AIs",
+   "citations": null,
+   "citations_note": "book not found; Brin's 2022 Neohelicon article on AI has 2",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": true,
+   "author_corpus_source": "E7",
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Author's book page",
+     "url": "https://davidbrin.com/ailienminds.html"
+    },
+    {
+     "label": "Author's blog, May-June 2026 updates",
+     "url": "https://davidbrin.blogspot.com/2026/05/ailien-minds-may-june-updates.html"
+    },
+    {
+     "label": "Lifeboat Foundation post",
+     "url": "https://lifeboat.com/blog/2026/07/ailien-minds-raising-our-ai-heirs-david-brin"
+    }
+   ],
+   "score": 1.5
+  },
+  {
+   "rank": 19,
+   "title": "Code Dependent",
+   "author": "Madhumita Murgia",
+   "year": 2024,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Journalism (FT, UK/India); AI's effects on workers and marginalised people worldwide",
+   "citations": null,
+   "citations_note": "only review record (0)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "Shortlisted, Women's Prize for Non-Fiction 2024",
+   "P": 1,
+   "standin_S": 0.5,
+   "public_standins": [
+    {
+     "label": "Women's Prize conversation",
+     "url": "https://womensprize.com/in-conversation-with-madhumita-murgia/"
+    },
+    {
+     "label": "Microsoft EU book talk",
+     "url": "https://microsoft.com/en-eu/european-policy/events/book-talk/apr-24.aspx"
+    }
+   ],
+   "score": 1.5
+  },
+  {
+   "rank": 20,
+   "title": "Plurality",
+   "author": "Audrey Tang and E. Glen Weyl",
+   "year": 2024,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Pluralist / digital democracy (Taiwan)",
+   "citations": null,
+   "citations_note": "no book record found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": true,
+   "author_corpus_source": "E5 (Tang)",
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Full book, free online (open licence)",
+     "url": "https://plurality.net/"
+    },
+    {
+     "label": "Online edition, first section",
+     "url": "https://plurality.net/read/0-1/"
+    }
+   ],
+   "score": 1.5
+  },
+  {
+   "rank": 21,
+   "title": "AI Needs You",
+   "author": "Verity Harding",
+   "year": 2024,
+   "group": "D",
+   "group_name": "Economics, labor, US policy",
+   "viewpoint": "Policy (UK, ex-DeepMind); lessons from space race, IVF, internet",
+   "citations": 23,
+   "citations_note": "Princeton UP eBooks record",
+   "C_norm": 0.47,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "Behavioral Scientist notable book (per Princeton UP); minor",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "1Password blog interview",
+     "url": "https://1password.com/blog/ai-ethics-verity-harding-interview"
+    },
+    {
+     "label": "DataCamp podcast",
+     "url": "https://www.datacamp.com/podcast/what-history-tells-us-about-the-future-of-ai"
+    },
+    {
+     "label": "Bennett School event",
+     "url": "https://www.bennettschool.cam.ac.uk/events/ai-needs-you/"
+    }
+   ],
+   "score": 1.47
+  },
+  {
+   "rank": 22,
+   "title": "The Eye of the Master",
+   "author": "Matteo Pasquinelli",
+   "year": 2023,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Marxist social history of AI (Italy); labour as the template for AI",
+   "citations": 537,
+   "citations_note": "book record",
+   "C_norm": 0.94,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 0.5,
+   "public_standins": [
+    {
+     "label": "Verso editor's letter",
+     "url": "https://www.versobooks.com/en-gb/blogs/news/the-eye-of-the-master-a-letter-from-the-editor"
+    },
+    {
+     "label": "Critical Inquiry review",
+     "url": "https://criticalinquiry.uchicago.edu/marc_kohlbry_reviews_the_eye_of_the_master/"
+    }
+   ],
+   "score": 1.44
+  },
+  {
+   "rank": 23,
+   "title": "The Technological Republic",
+   "author": "Alexander C. Karp and Nicholas W. Zamiska",
+   "year": 2025,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Defense-tech CEO (Palantir); hard power, state-tech alliance",
+   "citations": 17,
+   "citations_note": "record is a review essay titled as the book; treat with caution",
+   "C_norm": 0.43,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Publisher sample PDF (Penguin UK)",
+     "url": "https://cdn.penguin.co.uk/dam-assets/books/9781847928528/9781847928528-sample.pdf"
+    },
+    {
+     "label": "NYRB review",
+     "url": "https://nybooks.com/articles/2025/09/25/the-war-app-the-technological-republic-karp-zamiska"
+    }
+   ],
+   "score": 1.43
+  },
+  {
+   "rank": 24,
+   "title": "The AI Mirror",
+   "author": "Shannon Vallor",
+   "year": 2024,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Philosopher (Edinburgh); AI reflects and narrows human virtue",
+   "citations": 12,
+   "citations_note": "record is a review; book record not found",
+   "C_norm": 0.38,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "SSIR excerpt",
+     "url": "https://ssir.org/articles/entry/the-ai-mirror-shannon-vallor"
+    },
+    {
+     "label": "Nautilus essay",
+     "url": "https://nautil.us/ai-is-the-black-mirror-1169121/"
+    },
+    {
+     "label": "Edinburgh inaugural lecture",
+     "url": "https://cahss.ed.ac.uk/news-events/lectures/inaugural-lectures/inaugural-lecture-professor-shannon-vallor"
+    }
+   ],
+   "score": 1.38
+  },
+  {
+   "rank": 25,
+   "title": "Superagency",
+   "author": "Reid Hoffman and Greg Beato",
+   "year": 2025,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Investor / accelerationist-lite; iterative deployment",
+   "citations": 8,
+   "citations_note": "book record",
+   "C_norm": 0.33,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "NPR interview transcript",
+     "url": "https://www.npr.org/transcripts/nx-s1-5168916"
+    },
+    {
+     "label": "KQED Forum",
+     "url": "https://www.kqed.org/forum/2010101909134/in-superagency-reid-hoffman-argues-ai-will-empower-not-diminish-us"
+    }
+   ],
+   "score": 1.33
+  },
+  {
+   "rank": 26,
+   "title": "The Worlds I See",
+   "author": "Fei-Fei Li",
+   "year": 2023,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Lab scientist memoir (Stanford, ImageNet); human-centered AI",
+   "citations": 5,
+   "citations_note": "record is a College & Research Libraries review titled with the book",
+   "C_norm": 0.27,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "NPR interview transcript",
+     "url": "https://www.npr.org/transcripts/1198908536"
+    },
+    {
+     "label": "McKinsey Author Talks",
+     "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-dr-fei-fei-li-sees-worlds-of-possibilities-in-a-multidisciplinary-approach-to-ai"
+    },
+    {
+     "label": "Tim Ferriss transcript",
+     "url": "https://tim.blog/2025/12/10/dr-fei-fei-li-the-godmother-of-ai-transcript/"
+    }
+   ],
+   "score": 1.27
+  },
+  {
+   "rank": 27,
+   "title": "Genesis: Artificial Intelligence, Hope, and the Human Spirit",
+   "author": "Henry Kissinger, Eric Schmidt, Craig Mundie",
+   "year": 2024,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Statesman plus tech executives; geopolitics and strategy",
+   "citations": 66,
+   "citations_note": "book record",
+   "C_norm": 0.63,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 0.5,
+   "public_standins": [
+    {
+     "label": "LSE event recording",
+     "url": "https://www.lse.ac.uk/lse-player/genesis-artificial-intelligence-hope-and-the-human-spirit"
+    },
+    {
+     "label": "Fast Company interview with Schmidt",
+     "url": "https://fastcompany.com/91232708/eric-schmidt-youre-not-going-to-succeed-unless-ai-is-checking-ai"
+    }
+   ],
+   "score": 1.13
+  },
+  {
+   "rank": 28,
+   "title": "How to Think About AI",
+   "author": "Richard Susskind",
+   "year": 2025,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Legal technologist (UK, Oxford); process vs outcome thinking",
+   "citations": 29,
+   "citations_note": "book record",
+   "C_norm": 0.51,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 0.5,
+   "public_standins": [
+    {
+     "label": "Oxford Martin book talk video",
+     "url": "https://www.oxfordmartin.ox.ac.uk/videos/how-to-think-about-ai"
+    },
+    {
+     "label": "RNZ interview",
+     "url": "https://www.rnz.co.nz/national/programmes/saturday/audio/2019003116/exciting-and-terrifying-richard-susskind-on-how-to-think-about-ai"
+    }
+   ],
+   "score": 1.01
+  },
+  {
+   "rank": 29,
+   "title": "AI Valley",
+   "author": "Gary Rivlin",
+   "year": 2025,
+   "group": "J",
+   "group_name": "Journalism and industry history",
+   "viewpoint": "Journalism; Silicon Valley money race",
+   "citations": null,
+   "citations_note": "no record found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "NPR interview transcript",
+     "url": "https://www.npr.org/transcripts/nx-s1-5332234"
+    },
+    {
+     "label": "Author's Next Big Idea Club summary",
+     "url": "https://nextbigideaclub.com/magazine/microsoft-google-beyond-business-cutting-edge-ai-looks-like-bookbite/55063/rivlinfeatured/"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 30,
+   "title": "Against the Machine",
+   "author": "Paul Kingsnorth",
+   "year": 2025,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Religious / anti-modern (Orthodox Christian, Ireland); AI as culmination of 'the Machine'",
+   "citations": 0,
+   "citations_note": "book-titled record with 0",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Audible interview",
+     "url": "https://www.audible.com/blog/interview-paul-kingsnorth-against-the-machine"
+    },
+    {
+     "label": "Word on Fire article",
+     "url": "https://www.wordonfire.org/articles/modernity-and-the-machine/"
+    },
+    {
+     "label": "The New Atlantis review",
+     "url": "https://thenewatlantis.com/publications/the-cassandra-of-the-machine"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 31,
+   "title": "Brave New Words",
+   "author": "Sal Khan",
+   "year": 2024,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Education entrepreneur (Khan Academy); AI tutors",
+   "citations": null,
+   "citations_note": "only review records (0)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "TED talk transcript",
+     "url": "https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education/transcript"
+    },
+    {
+     "label": "Author's Next Big Idea Club summary",
+     "url": "https://nextbigideaclub.com/magazine/khan-academys-founder-thinks-ai-education-bookbite/50110/khanfeatured/"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 32,
+   "title": "Deep Utopia",
+   "author": "Nick Bostrom",
+   "year": 2024,
+   "group": "B",
+   "group_name": "Safety / x-risk",
+   "viewpoint": "Philosopher (Sweden/UK); meaning in a solved world",
+   "citations": null,
+   "citations_note": "only review records (0)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Faster, Please! Q&A",
+     "url": "https://fasterplease.substack.com/p/life-in-an-ai-utopia-a-quick-q-and"
+    },
+    {
+     "label": "Clearer Thinking podcast ep. 224",
+     "url": "https://podcast.clearerthinking.org/episode/224/nick-bostrom-the-path-to-utopia/"
+    },
+    {
+     "label": "Author's book page",
+     "url": "https://nickbostrom.com/deep-utopia/2024-03-18"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 33,
+   "title": "Faking It",
+   "author": "Toby Walsh",
+   "year": 2023,
+   "group": "C",
+   "group_name": "Skeptics and critics",
+   "viewpoint": "AI professor (Australia); AI as imitation",
+   "citations": null,
+   "citations_note": "no book record found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Author essay, Festival of Dangerous Ideas",
+     "url": "https://medium.com/festival-of-dangerous-ideas/faking-it-ai-must-be-deceptive-eefcc8cca815"
+    },
+    {
+     "label": "ACS review",
+     "url": "https://ia.acs.org.au/article/2023/review--faking-it-by-toby-walsh.html"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 34,
+   "title": "Four Battlegrounds",
+   "author": "Paul Scharre",
+   "year": 2023,
+   "group": "D",
+   "group_name": "Economics, labor, US policy",
+   "viewpoint": "National security (CNAS); US-China AI competition",
+   "citations": null,
+   "citations_note": "only review records (4, 0)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "CFR podcast",
+     "url": "https://www.cfr.org/podcasts/artificial-intelligence-and-great-power-competition-paul-scharre"
+    },
+    {
+     "label": "Foreign Policy article",
+     "url": "https://foreignpolicy.com/2023/07/05/why-the-united-states-is-winning-the-ai-race-for-now/"
+    },
+    {
+     "label": "NPR interview",
+     "url": "https://www.npr.org/2023/03/02/1160714485/when-it-comes-to-the-dangers-of-ai-surveillance-poses-more-risk-than-anything"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 35,
+   "title": "Mastering AI",
+   "author": "Jeremy Kahn",
+   "year": 2024,
+   "group": "J",
+   "group_name": "Journalism and industry history",
+   "viewpoint": "Journalism (Fortune); balanced risks-and-benefits guide",
+   "citations": null,
+   "citations_note": "only spam records found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Fortune excerpt",
+     "url": "https://fortune.com/2024/07/10/outsourcing-our-writing-to-chatgpt-may-diminish-our-critical-thinking/"
+    },
+    {
+     "label": "Fortune Eye on AI",
+     "url": "https://fortune.com/2024/07/09/mastering-ai-jeremy-kahn-book-ai-risks-eye-on-ai"
+    },
+    {
+     "label": "Author's Next Big Idea Club summary",
+     "url": "https://nextbigideaclub.com/magazine/5-dramatic-predictions-ais-impact-future-bookbite/51020/mastering-ai_bbinline_solo/"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 36,
+   "title": "The Mind's Mirror",
+   "author": "Daniela Rus and Gregory Mone",
+   "year": 2024,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Lab scientist (MIT CSAIL director); robotics optimist",
+   "citations": null,
+   "citations_note": "no book record found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Porchlight excerpt",
+     "url": "https://www.porchlightbooks.com/blogs/excerpts/an-excerpt-from-i-the-minds-mirror-i"
+    },
+    {
+     "label": "CACM interview",
+     "url": "https://cacm.acm.org/opinion/imagining-intelligent-machines"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 37,
+   "title": "The Optimist",
+   "author": "Keach Hagey",
+   "year": 2025,
+   "group": "J",
+   "group_name": "Journalism and industry history",
+   "viewpoint": "Biography of Sam Altman (WSJ reporter)",
+   "citations": null,
+   "citations_note": "no record found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "TechCrunch interview",
+     "url": "https://techcrunch.com/2025/06/01/sam-altman-biographer-keach-hagey-explains-why-the-openai-ceo-was-born-for-this-moment"
+    },
+    {
+     "label": "MIT Technology Review review",
+     "url": "https://www.technologyreview.com/2025/05/28/1117486/openai-the-power-and-the-pride/amp/"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 38,
+   "title": "The Scaling Era: An Oral History of AI, 2019-2025",
+   "author": "Dwarkesh Patel (with Gavin Leech)",
+   "year": 2025,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Lab insiders in their own words (edited podcast interviews)",
+   "citations": null,
+   "citations_note": "no record found",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "Stripe Press book page",
+     "url": "https://stripe.press/scaling"
+    },
+    {
+     "label": "Stripe Press launch post",
+     "url": "https://stripepress.substack.com/p/the-scaling-era-an-oral-history-of"
+    },
+    {
+     "label": "Author AMA (source podcasts are public at dwarkesh.com)",
+     "url": "https://www.dwarkesh.com/p/scaling-ama"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 39,
+   "title": "Unmasking AI",
+   "author": "Joy Buolamwini",
+   "year": 2023,
+   "group": "C",
+   "group_name": "Skeptics and critics",
+   "viewpoint": "Algorithmic justice (MIT, Algorithmic Justice League); bias and harms",
+   "citations": null,
+   "citations_note": "only review record (0)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 1,
+   "public_standins": [
+    {
+     "label": "NPR Fresh Air transcript",
+     "url": "https://www.npr.org/transcripts/1215529902"
+    },
+    {
+     "label": "TED talk transcript",
+     "url": "https://www.ted.com/talks/joy_buolamwini_how_to_protect_your_rights_in_the_age_of_ai/transcript"
+    }
+   ],
+   "score": 1.0
+  },
+  {
+   "rank": 40,
+   "title": "The Atomic Human",
+   "author": "Neil D. Lawrence",
+   "year": 2024,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "ML professor (Cambridge, UK); what remains distinctly human",
+   "citations": 21,
+   "citations_note": "book record",
+   "C_norm": 0.46,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 0.5,
+   "public_standins": [
+    {
+     "label": "Author's own talk slides",
+     "url": "https://inverseprobability.com/slides/2024-03-12-the-atomic-human-st-andrews.slides.html"
+    },
+    {
+     "label": "Royal Society talk",
+     "url": "https://royalsociety.org/science-events-and-lectures/2024/07/the-atomic-human-sunday"
+    }
+   ],
+   "score": 0.96
+  },
+  {
+   "rank": 41,
+   "title": "These Strange New Minds",
+   "author": "Christopher Summerfield",
+   "year": 2025,
+   "group": "A",
+   "group_name": "Lab/industry insiders and optimists",
+   "viewpoint": "Neuroscientist and AI researcher (Oxford, UK AISI); how LLMs work",
+   "citations": 18,
+   "citations_note": "book record",
+   "C_norm": 0.44,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 0.5,
+   "public_standins": [
+    {
+     "label": "Nautilus piece",
+     "url": "https://nautil.us/ai-has-already-run-us-over-the-cliff-1217080"
+    },
+    {
+     "label": "Reason review",
+     "url": "https://reason.com/2026/04/10/these-strange-new-minds/"
+    }
+   ],
+   "score": 0.94
+  },
+  {
+   "rank": 42,
+   "title": "The New Empire of AI",
+   "author": "Rachel Adams",
+   "year": 2024,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Global South (South Africa); AI and global inequality",
+   "citations": null,
+   "citations_note": "book not found (author's 2021 article 'Can AI be decolonized?' has 320, not counted)",
+   "C_norm": 0.0,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 0.5,
+   "public_standins": [
+    {
+     "label": "UCT Ethics Lab article",
+     "url": "https://health.uct.ac.za/ethics-lab/articles/2025-03-20-global-empire-ai-whose-world-being-made"
+    },
+    {
+     "label": "New America event",
+     "url": "https://www.newamerica.org/events/the-new-empire-of-ai-the-future-of-global-inequality/"
+    },
+    {
+     "label": "UN Geneva talk",
+     "url": "https://commons.ungeneva.org/node/246"
+    }
+   ],
+   "score": 0.5
+  },
+  {
+   "rank": 43,
+   "title": "2084 and the AI Revolution (updated and expanded edition)",
+   "author": "John C. Lennox",
+   "year": 2024,
+   "group": "E",
+   "group_name": "Non-US, pluralist, philosophy, religion, SF",
+   "viewpoint": "Religious (Christian apologist, Oxford mathematician)",
+   "citations": 26,
+   "citations_note": "record is the 2020 first edition",
+   "C_norm": 0.49,
+   "corpus_mentions": 0,
+   "corpus_mention_cids": [],
+   "author_in_corpus": false,
+   "author_corpus_source": null,
+   "prize_or_list": "none found in searches",
+   "P": 0,
+   "standin_S": 0,
+   "public_standins": [
+    {
+     "label": "Author's site book page",
+     "url": "https://johnlennox.org/?p=8129"
+    },
+    {
+     "label": "Cedarville University review",
+     "url": "https://blogs.cedarville.edu/stem/2026/05/18/book-review-2084-and-the-ai-revolution/"
+    }
+   ],
+   "score": 0.49
+  }
+ ]
+}

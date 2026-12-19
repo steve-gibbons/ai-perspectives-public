@@ -1,0 +1,1 @@
+The outside AI reviews of the plan are withheld from the public release (vendors' terms on publishing outputs differ). Their SHA-256 hashes are listed in PROVENANCE.md; the collated points are in review/GROUP-EVAL-INPUT.md.

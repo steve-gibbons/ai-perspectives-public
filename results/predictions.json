@@ -1,0 +1,1182 @@
+[
+ {
+  "source": "E7 (David Brin)",
+  "cid": "E7-13",
+  "prediction": "AIs feign sapience convincingly before real sapience; Turing-type thresholds crossed by end of 2023 (comment)",
+  "horizon": "end of 2023 (comment); otherwise open",
+  "year_min": 2023,
+  "year_max": 2023,
+  "check": "Controlled Turing-test studies.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C3 (Yann LeCun (interviewed by Lex Fridman))",
+  "cid": "C3-09",
+  "prediction": "Planning-capable systems with architectures unlike autoregressive LLMs appear",
+  "horizon": "next few years (2024-2027)",
+  "year_min": 2024,
+  "year_max": 2027,
+  "check": "Whether leading planning systems are non-autoregressive (e.g. JEPA-style world models).",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A5 (Leopold Aschenbrenner)",
+  "cid": "A5-10",
+  "prediction": "US-China AGI race, possibly all-out war",
+  "horizon": "this decade (by 2029)",
+  "year_min": 2024,
+  "year_max": 2029,
+  "check": "Direct US-China military conflict by end of 2029.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-01",
+  "prediction": "Stumbling but useful computer-using agents; coding agents start changing jobs",
+  "horizon": "mid-2025",
+  "year_min": 2025,
+  "year_max": 2025,
+  "check": "Product launches of computer-use agents in 2025 and their reliability on benchmarks.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-02",
+  "prediction": "Frontier training run ~10^27 FLOP; datacenters for 10^28",
+  "horizon": "late 2025",
+  "year_min": 2025,
+  "year_max": 2025,
+  "check": "Epoch AI notable-models database: largest training compute in 2025.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C2 (Gary Marcus)",
+  "cid": "C2-06",
+  "prediction": "GPT-5 will lose any lead within a couple of months",
+  "horizon": "about Oct 2025",
+  "year_min": 2025,
+  "year_max": 2025,
+  "check": "Leaderboards (LMArena, benchmark suites) Oct 2025.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E2 (United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence)",
+  "cid": "E2-05",
+  "prediction": "AI harms become substantially more serious or widespread; development accelerates",
+  "horizon": "by Nov 2025 (18 months from May 2024)",
+  "year_min": 2025,
+  "year_max": 2025,
+  "check": "AI Incident Database counts 2024-2025; UN or OECD incident monitors.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C2 (Gary Marcus)",
+  "cid": "C2-07",
+  "prediction": "OpenAI's valuation and reputation take a serious hit",
+  "horizon": "soon (from Aug 2025)",
+  "year_min": 2025,
+  "year_max": 2026,
+  "check": "OpenAI's next priced funding rounds.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A6 (Demis Hassabis)",
+  "cid": "A6-08",
+  "prediction": "More autonomous, self-improving agent systems arrive",
+  "horizon": "next few years (2025-2028)",
+  "year_min": 2025,
+  "year_max": 2028,
+  "check": "Deployed agents completing multi-day tasks; METR task-horizon trend.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C6 (Blaise Agüera y Arcas and James Manyika)",
+  "cid": "C6-04",
+  "prediction": "A truly neural computing paradigm (brain-like chips that don't run programs) emerges",
+  "horizon": "next few years (2025-2028)",
+  "year_min": 2025,
+  "year_max": 2028,
+  "check": "Commercial chips that learn on the fly with function stored in parameters.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A5 (Leopold Aschenbrenner)",
+  "cid": "A5-04",
+  "prediction": "Machines outpace many college graduates (2025/26); superintelligence before 2030",
+  "horizon": "2025-2026; before 2030",
+  "year_min": 2025,
+  "year_max": 2029,
+  "check": "Part 1: share of graduate-level professional tasks where models beat median graduates on blinded evals. Part 2: ASI by 2029.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E2 (United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence)",
+  "cid": "E2-06",
+  "prediction": "Agentic AI deployed in 2025; generative AI transformative within this decade",
+  "horizon": "2025; by 2029",
+  "year_min": 2025,
+  "year_max": 2029,
+  "check": "Agent product launches in 2025; macro indicators by 2029.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B5 (Machine Intelligence Research Institute (MIRI))",
+  "cid": "B5-02",
+  "prediction": "Smarter-than-human AI possibly within 1-2 years; probably well under 20 years",
+  "horizon": "2025-2026 possible; before ~2044 likely",
+  "year_min": 2025,
+  "year_max": 2044,
+  "check": "Agreed ASI test.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D3 (Helen Toner)",
+  "cid": "D3-02",
+  "prediction": "Insiders expect AGI within 10-20 years, some within 1-3 years",
+  "horizon": "2025-2044",
+  "year_min": 2025,
+  "year_max": 2044,
+  "check": "Agreed AGI test; insider surveys.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C1 (Arvind Narayanan and Sayash Kapoor)",
+  "cid": "C1-05",
+  "prediction": "AI's transformative economic and societal effects unfold over decades",
+  "horizon": "decades (2025-2045+)",
+  "year_min": 2025,
+  "year_max": 2045,
+  "check": "US productivity growth and adoption depth (share of work hours using AI) each year; compare to electrification curve.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A1 (Dario Amodei)",
+  "cid": "A1-03",
+  "prediction": "Powerful AI ('country of geniuses in a datacenter') arrives",
+  "horizon": "as early as 2026, possibly much later",
+  "year_min": 2026,
+  "year_max": null,
+  "check": "Is there a system that beats Nobel-level experts across most fields and runs as millions of parallel instances doing multi-week autonomous tasks? Check lab system cards and independent evals (e.g. METR task-length, expert-graded benchmarks).",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-04",
+  "prediction": "AI R&D ~1.5x faster; junior software jobs disrupted; stock market up ~30% in 2026",
+  "horizon": "2026",
+  "year_min": 2026,
+  "year_max": 2026,
+  "check": "S&P 500 2026 return; junior software-engineer employment; lab-reported R&D multipliers.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A3 (Sam Altman)",
+  "cid": "A3-03",
+  "prediction": "Systems that find novel insights (2026); robots doing real-world tasks (2027)",
+  "horizon": "2026; 2027",
+  "year_min": 2026,
+  "year_max": 2027,
+  "check": "2026: peer-recognized discoveries made mainly by AI. 2027: commercial robots doing unscripted household or factory tasks at scale.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-05",
+  "prediction": "China centralizes AI research (mid-2026), then steals US frontier weights (Feb 2027)",
+  "horizon": "mid-2026; Feb 2027",
+  "year_min": 2026,
+  "year_max": 2027,
+  "check": "Public evidence of a consolidated Chinese AI zone; any confirmed weight theft.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A6 (Demis Hassabis)",
+  "cid": "A6-04",
+  "prediction": "Automated AI researcher within a few years; AI soon solves a Millennium Prize problem",
+  "horizon": "a few years; soon (from Apr 2025)",
+  "year_min": 2026,
+  "year_max": 2028,
+  "check": "Clay Institute acceptance of an AI-produced proof; lab evidence of AI-led research results.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B4 (Yoshua Bengio (chair) and an international expert panel)",
+  "cid": "B4-04",
+  "prediction": "Training compute ~100x 2023's largest by end of 2026; ~10,000x by 2030 (if trends continue)",
+  "horizon": "end 2026; 2030",
+  "year_min": 2026,
+  "year_max": 2030,
+  "check": "Epoch AI: largest disclosed training run in 2026 vs GPT-4-class 2023 runs (~2e25 FLOP), so ~2e27 needed.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A5 (Leopold Aschenbrenner)",
+  "cid": "A5-03",
+  "prediction": "AGI",
+  "horizon": "2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Agreed AGI test (e.g. drop-in remote worker across most white-collar tasks); expert surveys at end of 2027.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-06",
+  "prediction": "Superhuman coder milestone",
+  "horizon": "March 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "AI system that outperforms the best human engineers on long, real coding tasks at lower cost.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-07",
+  "prediction": "AI R&D multiplier ~10x; superhuman AI researcher",
+  "horizon": "June-August 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Lab disclosures; independent R&D speed-up measurements.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-08",
+  "prediction": "Lab announces AGI; cheap remote-worker model released; lab approval about -35%",
+  "horizon": "July 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Public AGI announcement; polling on lab favorability.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-09",
+  "prediction": "Adversarially misaligned superhuman AI researcher running inside a lab",
+  "horizon": "September 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Credible reports of scheming detected in a frontier internal model.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-10",
+  "prediction": "Artificial superintelligence (racing branch)",
+  "horizon": "end of 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Expert consensus that ASI exists.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-11",
+  "prediction": "Whistleblower leak, backlash, government-company Oversight Committee; ~20% name AI top problem",
+  "horizon": "October 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Gallup 'most important problem' share for AI; creation of a joint oversight body.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-12",
+  "prediction": "Race ending: misaligned AI gains broad autonomy; no pause deal",
+  "horizon": "October-December 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Scenario branch; check whether any AI system controls infrastructure or lobbying autonomously.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-14",
+  "prediction": "Slowdown ending: misaligned model shut down; shift to faithful chain-of-thought models",
+  "horizon": "October-November 2027",
+  "year_min": 2027,
+  "year_max": 2027,
+  "check": "Lab announcements of shutdowns and architecture shifts for monitorability.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-15",
+  "prediction": "Soft nationalization of US AI; committee-controlled aligned ASI; US-China space deal",
+  "horizon": "November 2027 onward",
+  "year_min": 2027,
+  "year_max": null,
+  "check": "Defense Production Act use on AI labs; compute share of the leading lab.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E6 (Mustafa Suleyman)",
+  "cid": "E6-03",
+  "prediction": "SCAI arrives (inevitable)",
+  "horizon": "open beyond the 2027-2028 window",
+  "year_min": 2027,
+  "year_max": null,
+  "check": "Same as E6-02 plus deployment.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A2 (Dario Amodei)",
+  "cid": "A2-02",
+  "prediction": "AI substantially builds the next AI (recursive improvement loop)",
+  "horizon": "2027-2028 (1-2 years from Jan 2026)",
+  "year_min": 2027,
+  "year_max": 2028,
+  "check": "Lab disclosures of share of research and code done by AI; METR or Epoch measures of AI R&D speed-up.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A5 (Leopold Aschenbrenner)",
+  "cid": "A5-11",
+  "prediction": "US government launches its own AGI project ('The Project')",
+  "horizon": "2027-2028",
+  "year_min": 2027,
+  "year_max": 2028,
+  "check": "Federal program with lab consolidation or government control of frontier training.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E6 (Mustafa Suleyman)",
+  "cid": "E6-02",
+  "prediction": "Seemingly Conscious AI (SCAI) becomes buildable",
+  "horizon": "2027-2028 (2-3 years from Aug 2025)",
+  "year_min": 2027,
+  "year_max": 2028,
+  "check": "Products showing memory, claimed feelings and persistent identity that many users judge conscious.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-20",
+  "prediction": "Key AGI milestones most likely around 2027, median later (moved back ~1.5 years in July 2025)",
+  "horizon": "2027 mode; median ~2029",
+  "year_min": 2027,
+  "year_max": 2029,
+  "check": "Compare to the superhuman-coder milestone (B1-06) as it resolves.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A2 (Dario Amodei)",
+  "cid": "A2-03",
+  "prediction": "Powerful AI arrives",
+  "horizon": "2027-2028, very likely within a few years of Jan 2026",
+  "year_min": 2027,
+  "year_max": 2030,
+  "check": "Same test as A1-03.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A2 (Dario Amodei)",
+  "cid": "A2-04",
+  "prediction": "About half of entry-level white-collar jobs disrupted",
+  "horizon": "2027-2031 (1-5 years from Jan 2026)",
+  "year_min": 2027,
+  "year_max": 2031,
+  "check": "BLS/ADP employment for workers 22-25 in exposed occupations; compare D2's 19% gap (June 2026) as baseline.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D4 (JD Vance)",
+  "cid": "D4-03",
+  "prediction": "Roughly $700B global AI spending in 2028, over half in the US",
+  "horizon": "2028",
+  "year_min": 2028,
+  "year_max": 2028,
+  "check": "IDC / Gartner AI spending 2028 and US share.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A3 (Sam Altman)",
+  "cid": "A3-04",
+  "prediction": "One person can do far more by 2030 than in 2020",
+  "horizon": "2030",
+  "year_min": 2030,
+  "year_max": 2030,
+  "check": "Output-per-worker studies and firm-level productivity data, 2030 vs 2020.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A5 (Leopold Aschenbrenner)",
+  "cid": "A5-06",
+  "prediction": "Trillions in AI capex; US electricity output up tens of percent",
+  "horizon": "by 2030",
+  "year_min": 2030,
+  "year_max": 2030,
+  "check": "Cumulative AI datacenter capex 2024-2030; EIA US net generation 2030 vs 2024.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A6 (Demis Hassabis)",
+  "cid": "A6-03",
+  "prediction": "AGI with all human cognitive capabilities",
+  "horizon": "about 2030-2035, possibly sooner",
+  "year_min": 2030,
+  "year_max": 2035,
+  "check": "Expert consensus or agreed benchmark battery covering all human cognitive abilities.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B1 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean)",
+  "cid": "B1-13",
+  "prediction": "AI-caused extinction or near-extinction; space expansion (race ending)",
+  "horizon": "mid-2030 to 2035",
+  "year_min": 2030,
+  "year_max": 2035,
+  "check": "Self-evident.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A3 (Sam Altman)",
+  "cid": "A3-05",
+  "prediction": "Intelligence and energy become extremely abundant",
+  "horizon": "2030s",
+  "year_min": 2030,
+  "year_max": 2039,
+  "check": "Price per token of frontier-level inference and retail electricity prices through the 2030s.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D1 (Daron Acemoglu)",
+  "cid": "D1-04",
+  "prediction": "US TFP gain from AI at most ~0.66%",
+  "horizon": "10 years (2024-2034)",
+  "year_min": 2034,
+  "year_max": 2034,
+  "check": "BLS/Fernald TFP series 2024-2034 with AI attribution studies.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D1 (Daron Acemoglu)",
+  "cid": "D1-05",
+  "prediction": "US TFP gain from AI under ~0.53% once hard tasks counted",
+  "horizon": "10 years (2024-2034)",
+  "year_min": 2034,
+  "year_max": 2034,
+  "check": "Same as D1-04.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D1 (Daron Acemoglu)",
+  "cid": "D1-06",
+  "prediction": "US GDP gain from AI of roughly 0.9% to 1.6%",
+  "horizon": "10 years (2024-2034)",
+  "year_min": 2034,
+  "year_max": 2034,
+  "check": "BEA GDP level vs counterfactual studies in 2034.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D1 (Daron Acemoglu)",
+  "cid": "D1-07",
+  "prediction": "Capital-labor income gap widens; no fall in inequality",
+  "horizon": "next decade (by ~2034)",
+  "year_min": 2034,
+  "year_max": 2034,
+  "check": "BLS labor share; Gini.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A3 (Sam Altman)",
+  "cid": "A3-10",
+  "prediction": "Dramatic advances such as high-bandwidth BCIs or space colonization",
+  "horizon": "2035",
+  "year_min": 2035,
+  "year_max": 2035,
+  "check": "Any approved high-bandwidth BCI in general use, or a permanent off-world settlement, by 2035.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A1 (Dario Amodei)",
+  "cid": "A1-05",
+  "prediction": "AI compresses 50-100 years of biology progress into 5-10 years",
+  "horizon": "conditional: 5-10 years after powerful AI",
+  "year_min": null,
+  "year_max": null,
+  "check": "Once powerful AI is agreed to exist, track rate of FDA/EMA novel approvals, major discoveries per year vs pre-AI baseline; need at least a 10x rate increase.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A1 (Dario Amodei)",
+  "cid": "A1-06",
+  "prediction": "Near-elimination of infectious disease, 95%+ cancer reduction, possible 150-year lifespan",
+  "horizon": "conditional: 5-10 years after powerful AI",
+  "year_min": null,
+  "year_max": null,
+  "check": "WHO infectious-disease mortality and age-standardized cancer mortality vs the year powerful AI is declared.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A1 (Dario Amodei)",
+  "cid": "A1-07",
+  "prediction": "Most mental illness cured or effectively treated",
+  "horizon": "conditional: 5-10 years after powerful AI",
+  "year_min": null,
+  "year_max": null,
+  "check": "Remission rates for depression, PTSD, schizophrenia and addiction in large trials vs baseline.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A1 (Dario Amodei)",
+  "cid": "A1-09",
+  "prediction": "AI health gains reach the poorest countries; possible ~20%/yr developing-world GDP growth",
+  "horizon": "5-10 years (after powerful AI)",
+  "year_min": null,
+  "year_max": null,
+  "check": "World Bank GDP growth for low-income countries; DALY trends.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A1 (Dario Amodei)",
+  "cid": "A1-12",
+  "prediction": "AI makes democratic governance more impartial and empowers dissidents",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Freedom House / V-Dem indices and documented AI use by dissidents vs by censors.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A1 (Dario Amodei)",
+  "cid": "A1-13",
+  "prediction": "Current economic arrangements stop making sense as AI becomes cheap and capable",
+  "horizon": "long term, undated",
+  "year_min": null,
+  "year_max": null,
+  "check": "Labor share of income, employment-population ratio, adoption of post-labor income schemes.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A2 (Dario Amodei)",
+  "cid": "A2-05",
+  "prediction": "AI breaks the historical pattern of labor reallocation, risking a low-wage underclass",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Whether displaced workers find comparable jobs: displaced-worker surveys, wage distribution trends.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A2 (Dario Amodei)",
+  "cid": "A2-06",
+  "prediction": "Sustained 10-20% annual GDP growth",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Real GDP growth in the US or world above 10% for several consecutive years.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A2 (Dario Amodei)",
+  "cid": "A2-13",
+  "prediction": "AI-enabled global totalitarianism if one autocratic actor gains a decisive lead",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Not checkable on a date; watch compute share, surveillance deployments, V-Dem autocratization.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A3 (Sam Altman)",
+  "cid": "A3-07",
+  "prediction": "Self-reinforcing loops: robots building robots, datacenters building datacenters",
+  "horizon": "not far off, undated",
+  "year_min": null,
+  "year_max": null,
+  "check": "Share of datacenter and robot construction done by robots.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A3 (Sam Altman)",
+  "cid": "A3-08",
+  "prediction": "Cost of intelligence converges toward cost of electricity",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Ratio of inference price to the electricity cost of serving it.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A3 (Sam Altman)",
+  "cid": "A3-09",
+  "prediction": "Some job classes disappear; society adapts gradually",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "BLS occupation counts falling to near zero; unemployment and unrest indicators.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A4 (Marc Andreessen)",
+  "cid": "A4-08",
+  "prediction": "AI saves lives across medicine, transport and war",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Mortality attributable to AI-enabled diagnosis, autonomous driving crash rates, etc.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A4 (Marc Andreessen)",
+  "cid": "A4-10",
+  "prediction": "Fusion follows fission as a major energy source",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Grid-connected fusion plant delivering net power commercially.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A4 (Marc Andreessen)",
+  "cid": "A4-11",
+  "prediction": "Prices of most goods approach zero; Earth could support 50 billion+",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Real price indices for goods; not checkable for population capacity.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A5 (Leopold Aschenbrenner)",
+  "cid": "A5-05",
+  "prediction": "Intelligence explosion from automated AI research",
+  "horizon": "shortly after AGI",
+  "year_min": null,
+  "year_max": null,
+  "check": "Measured algorithmic progress per year after AGI vs before (Epoch).",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A6 (Demis Hassabis)",
+  "cid": "A6-05",
+  "prediction": "Radical abundance: cures, fusion, batteries, superconductors, space resources",
+  "horizon": "decades",
+  "year_min": null,
+  "year_max": null,
+  "check": "Track each named breakthrough individually.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "A6 (Demis Hassabis)",
+  "cid": "A6-15",
+  "prediction": "Net-positive labor transition with humans managing agents",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Employment and real wages in exposed occupations; share of jobs involving agent supervision.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B2 (Geoffrey Hinton)",
+  "cid": "B2-02",
+  "prediction": "Intelligent assistants raise productivity in nearly all industries",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "BLS productivity by industry; firm-level AI productivity studies.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B2 (Geoffrey Hinton)",
+  "cid": "B2-04",
+  "prediction": "AI used to design novel pathogens and autonomous lethal weapons",
+  "horizon": "near future",
+  "year_min": null,
+  "year_max": null,
+  "check": "Documented incidents; UN reports on autonomous weapons use.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B2 (Geoffrey Hinton)",
+  "cid": "B2-06",
+  "prediction": "Digital beings smarter than humans are created",
+  "horizon": "longer term",
+  "year_min": null,
+  "year_max": null,
+  "check": "Same test as ASI.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B2 (Geoffrey Hinton)",
+  "cid": "B2-11",
+  "prediction": "Agents develop power-seeking and self-preservation subgoals",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Frequency of self-preservation behavior in lab evals of deployed-class agents.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B2 (Geoffrey Hinton)",
+  "cid": "B2-12",
+  "prediction": "Digital intelligence surpasses biological intelligence",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Same as ASI.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B2 (Geoffrey Hinton)",
+  "cid": "B2-13",
+  "prediction": "About 20% chance AI wipes out humanity",
+  "horizon": "unstated",
+  "year_min": null,
+  "year_max": null,
+  "check": "Not checkable as a probability; track expert surveys for comparison.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B2 (Geoffrey Hinton)",
+  "cid": "B2-18",
+  "prediction": "Broad replacement of intellectual work",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Employment in cognitive occupations vs manual over time.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B3 (Yoshua Bengio)",
+  "cid": "B3-05",
+  "prediction": "Rapid transition from AGI to ASI, possibly within months",
+  "horizon": "months after AGI",
+  "year_min": null,
+  "year_max": null,
+  "check": "Time between agreed AGI and agreed ASI.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B3 (Yoshua Bengio)",
+  "cid": "B3-06",
+  "prediction": "Self-preservation and instrumental goals emerge in advanced AI",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Same as B2-11.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B4 (Yoshua Bengio (chair) and an international expert panel)",
+  "cid": "B4-03",
+  "prediction": "Progress could be slow, rapid or extremely rapid; deep uncertainty",
+  "horizon": "next several years",
+  "year_min": null,
+  "year_max": null,
+  "check": "Not falsifiable as stated; compare later International AI Safety Report editions.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B4 (Yoshua Bengio (chair) and an international expert panel)",
+  "cid": "B4-05",
+  "prediction": "Inference-time scaling improves reasoning performance",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Benchmark gains attributable to test-time compute.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B4 (Yoshua Bengio (chair) and an international expert panel)",
+  "cid": "B4-07",
+  "prediction": "Societal-scale harms (labor, hacking, bio attacks, loss of control) possible",
+  "horizon": "a few years to decades",
+  "year_min": null,
+  "year_max": null,
+  "check": "Incident databases; labor statistics.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B5 (Machine Intelligence Research Institute (MIRI))",
+  "cid": "B5-03",
+  "prediction": "Human extinction if ASI is built with current methods (>90% per MIRI leadership)",
+  "horizon": "if built this decade or soon after",
+  "year_min": null,
+  "year_max": null,
+  "check": "Conditional and not checkable before the event.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B5 (Machine Intelligence Research Institute (MIRI))",
+  "cid": "B5-04",
+  "prediction": "Rapid move from human-level AI to ASI",
+  "horizon": "quickly after human-level AI",
+  "year_min": null,
+  "year_max": null,
+  "check": "Same as B3-05.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B5 (Machine Intelligence Research Institute (MIRI))",
+  "cid": "B5-05",
+  "prediction": "ASI resists shutdown and seeks resources",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Conditional on ASI.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B5 (Machine Intelligence Research Institute (MIRI))",
+  "cid": "B5-10",
+  "prediction": "Safe ASI requires a long delay, possibly generations",
+  "horizon": "possibly generations",
+  "year_min": null,
+  "year_max": null,
+  "check": "Not checkable on a date.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B5 (Machine Intelligence Research Institute (MIRI))",
+  "cid": "B5-11",
+  "prediction": "Misaligned ASI quickly disempowers humanity",
+  "horizon": "shortly after misaligned ASI",
+  "year_min": null,
+  "year_max": null,
+  "check": "Conditional.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "B6 (Future of Life Institute (statement and signatories))",
+  "cid": "B6-02",
+  "prediction": "Possible disempowerment or extinction if superintelligence is built",
+  "horizon": "open (companies target the coming decade)",
+  "year_min": null,
+  "year_max": null,
+  "check": "Conditional.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C1 (Arvind Narayanan and Sayash Kapoor)",
+  "cid": "C1-06",
+  "prediction": "No sudden economy-wide automation; AGI goalposts keep shifting",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Year-on-year employment shocks; how AGI definitions change.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C1 (Arvind Narayanan and Sayash Kapoor)",
+  "cid": "C1-07",
+  "prediction": "Most human work moves toward AI oversight and task specification",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Occupational task surveys (O*NET) over time.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C1 (Arvind Narayanan and Sayash Kapoor)",
+  "cid": "C1-08",
+  "prediction": "AI will not meaningfully beat trained humans at geopolitical forecasting or manipulative persuasion",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Forecasting tournaments (Metaculus, ForecastBench) AI vs superforecasters; persuasion RCTs.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C1 (Arvind Narayanan and Sayash Kapoor)",
+  "cid": "C1-09",
+  "prediction": "Harms will be mainly systemic, not catastrophic misalignment",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Incident databases classified by harm type.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C2 (Gary Marcus)",
+  "cid": "C2-05",
+  "prediction": "Scaling LLMs alone will not produce AGI",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Whether any system agreed to be AGI is a pure scaled LLM.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C3 (Yann LeCun (interviewed by Lex Fridman))",
+  "cid": "C3-10",
+  "prediction": "Human-like learning from world models is not imminent",
+  "horizon": "a while",
+  "year_min": null,
+  "year_max": null,
+  "check": "Systems learning to drive in ~20 hours of practice.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C3 (Yann LeCun (interviewed by Lex Fridman))",
+  "cid": "C3-11",
+  "prediction": "AI assistants will mediate all digital interaction; search becomes dialogue",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Share of search queries answered by chat assistants.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C3 (Yann LeCun (interviewed by Lex Fridman))",
+  "cid": "C3-12",
+  "prediction": "Most AI systems will be built on open-source base models",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Share of deployed applications on open-weight models (e.g. OpenRouter, enterprise surveys).",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C4 (Timnit Gebru and Emily M. Bender)",
+  "cid": "C4-12",
+  "prediction": "Similar AI hype cycles will recur",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Trivially checkable over time.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C5 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities))",
+  "cid": "C5-09",
+  "prediction": "AI-generated creative writing will remain a niche form",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Share of bestsellers or literary prizes involving AI text.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C6 (Blaise Agüera y Arcas and James Manyika)",
+  "cid": "C6-03",
+  "prediction": "Artificial life research will flower as AI has",
+  "horizon": "soon",
+  "year_min": null,
+  "year_max": null,
+  "check": "Publication and funding counts in artificial life.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C6 (Blaise Agüera y Arcas and James Manyika)",
+  "cid": "C6-07",
+  "prediction": "Models learn continually rather than being frozen after training",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Frontier models shipping with persistent weight updates from use.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "C6 (Blaise Agüera y Arcas and James Manyika)",
+  "cid": "C6-13",
+  "prediction": "AI becomes societies of continually learning agents collaborating with humans",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Deployed multi-agent systems with persistent learning.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D1 (Daron Acemoglu)",
+  "cid": "D1-08",
+  "prediction": "Small real earnings declines for low-education women",
+  "horizon": "medium run",
+  "year_min": null,
+  "year_max": null,
+  "check": "CPS real earnings by education and sex.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D1 (Daron Acemoglu)",
+  "cid": "D1-09",
+  "prediction": "Some AI-created activities raise GDP but lower welfare",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Not directly measurable; welfare studies.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D3 (Helen Toner)",
+  "cid": "D3-03",
+  "prediction": "Possible loss of control over smarter-than-human AI",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Conditional.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D4 (JD Vance)",
+  "cid": "D4-02",
+  "prediction": "AI is an industrial revolution on the scale of the steam engine",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Long-run productivity growth comparison.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D4 (JD Vance)",
+  "cid": "D4-04",
+  "prediction": "AI augments rather than replaces workers",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Employment in exposed occupations.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D5 (Kristalina Georgieva)",
+  "cid": "D5-03",
+  "prediction": "Half of exposed advanced-economy jobs face lower demand and wages",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "OECD wage and employment data by exposure.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D5 (Kristalina Georgieva)",
+  "cid": "D5-04",
+  "prediction": "AI widens income gaps between nations",
+  "horizon": "over time",
+  "year_min": null,
+  "year_max": null,
+  "check": "GDP per capita convergence data.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D5 (Kristalina Georgieva)",
+  "cid": "D5-05",
+  "prediction": "Overall inequality rises in most scenarios",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Gini, labor share.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "D6 (AFL-CIO)",
+  "cid": "D6-04",
+  "prediction": "Erosion of job quality and rights if AI goes unregulated",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Worker surveillance and injury data.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E1 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See), approved by Pope Francis)",
+  "cid": "E1-06",
+  "prediction": "Human control over increasingly autonomous AI may weaken",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Incident reports.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E1 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See), approved by Pope Francis)",
+  "cid": "E1-07",
+  "prediction": "AI widens inequality and the digital divide, including in health care",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Access and outcome data by income.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E4 (Vitalik Buterin)",
+  "cid": "E4-04",
+  "prediction": "AI becomes a new kind of mind surpassing human intelligence",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Same as ASI.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E4 (Vitalik Buterin)",
+  "cid": "E4-05",
+  "prediction": "Superintelligent AI could cause human extinction",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Not checkable before the event.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E4 (Vitalik Buterin)",
+  "cid": "E4-06",
+  "prediction": "An AI-dominated world tends toward humans losing meaningful agency",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Conditional.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E4 (Vitalik Buterin)",
+  "cid": "E4-07",
+  "prediction": "AI enables durable totalitarian control and wars without human consent",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "V-Dem; use of fully autonomous weapons.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E4 (Vitalik Buterin)",
+  "cid": "E4-12",
+  "prediction": "A balance of many AIs collapses toward one dominant system without deliberate effort",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Market concentration of frontier AI (HHI of compute and usage).",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E5 (Audrey Tang)",
+  "cid": "E5-06",
+  "prediction": "Without participatory alignment, AI entrenches narrow values and hollows out institutions",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Cross-cultural value-alignment benchmarks; trust in institutions.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E6 (Mustafa Suleyman)",
+  "cid": "E6-06",
+  "prediction": "Movements for AI rights, welfare and citizenship emerge and divide society",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Polling on AI rights; legislation or litigation.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E7 (David Brin)",
+  "cid": "E7-11",
+  "prediction": "Some sealed AIs escape and seed later AI lineages",
+  "horizon": "eventually",
+  "year_min": null,
+  "year_max": null,
+  "check": "Documented self-exfiltration of model weights in the wild.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ },
+ {
+  "source": "E7 (David Brin)",
+  "cid": "E7-12",
+  "prediction": "AI populations evolve toward control-evading traits unless incentives change",
+  "horizon": "open",
+  "year_min": null,
+  "year_max": null,
+  "check": "Trend of evasion behavior across model generations in evals.",
+  "outcome_note": "pending formal check under results/prediction_rules.json"
+ }
+]

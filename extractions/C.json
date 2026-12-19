@@ -1,0 +1,1051 @@
+[
+ {
+  "id": "C1",
+  "author": "Arvind Narayanan and Sayash Kapoor",
+  "title": "AI as Normal Technology",
+  "date": "2025-04-15",
+  "url": "https://knightcolumbia.org/research/ai-as-normal-technology",
+  "type": "essay",
+  "viewpoint": "Princeton computer scientists; AI as a normal, slow-diffusing technology; skeptical of superintelligence and nonproliferation",
+  "why_picked": "Assigned; the most cited statement of the 'normal technology' view.",
+  "text_status": "full (read the whole Knight Institute web text in two passes)",
+  "claims": [
+   {
+    "cid": "C1-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI is best understood as a 'normal' general-purpose technology like electricity or the internet, a tool humans can and should keep control of, not a separate species or potential superintelligence; this does not mean its impact is small.",
+    "quote": "We view AI as a tool that we can and should remain in control of",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Historical analogies to electricity, computers and the internet"
+   },
+   {
+    "cid": "C1-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "In safety-critical domains diffusion is slow and cautious: deployed predictive tools mostly use decades-old statistical methods, and rushed tools fail, e.g. Epic's sepsis model missed about two thirds of sepsis cases.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Their earlier survey of ~50 predictive-optimization applications; Epic sepsis tool evaluation"
+   },
+   {
+    "cid": "C1-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Generative AI adoption is broad but shallow: about 40% of US adults had used it by Aug 2024, yet that equals roughly 0.5% to 3.5% of work hours, so the authors reject calling adoption rapid.",
+    "quote": "we strongly disagree with the characterization of generative AI adoption as rapid",
+    "confidence": "authors note intensity-of-use comparisons are uncertain",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Cited 2024 survey study of generative AI use and work hours"
+   },
+   {
+    "cid": "C1-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Benchmark results overstate real-world usefulness because of construct-validity problems; e.g. GPT-4's bar exam score says little about legal practice, and uplift studies show modest augmentation gains.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Bar exam analysis; workplace uplift studies; note of real job losses among copywriters and translators"
+   },
+   {
+    "cid": "C1-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Transformative economic and societal effects of AI will arrive slowly, over decades, because the innovation-diffusion feedback loop (organizational change, complements, regulation) limits speed, as with electrification.",
+    "confidence": "presented as their expected median outcome",
+    "prediction": {
+     "statement": "AI's transformative economic and societal impacts will unfold gradually",
+     "horizon": "decades"
+    },
+    "target": null,
+    "evidence_offered": "Electrification (dynamos took ~40 years to show in productivity), computers, internet"
+   },
+   {
+    "cid": "C1-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "A capability-reliability gap will keep slowing agents and automation; sudden economy-wide automation is implausible and the AGI goalpost will keep moving as automated tasks stop counting as valuable.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "No sudden economy-wide automation; AGI benchmarks will keep shifting",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Self-driving cars taking 20+ years; agent failure examples"
+   },
+   {
+    "cid": "C1-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Human jobs will shift toward controlling AI and specifying tasks, because poorly controlled AI will be too error-prone to make business sense, so market forces keep humans in the loop.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Most human work will move toward AI oversight and task specification",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "History of industrial automation; Karen Levy's trucking example"
+   },
+   {
+    "cid": "C1-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI is unlikely to meaningfully outperform trained humans at forecasting geopolitical events or at persuading people to act against their own interests.",
+    "confidence": "'unlikely'",
+    "prediction": {
+     "statement": "AI will not meaningfully beat trained humans at geopolitical forecasting or manipulative persuasion",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Irreducible error in forecasting; persuasion limited by self-interest; critique of ecologically invalid dangerous-capability evals"
+   },
+   {
+    "cid": "C1-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Systemic risks such as bias, labor disruption, inequality, concentration of power and democratic backsliding are more likely and more important than catastrophic misalignment, which they class as speculative.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Harms from AI will be mainly systemic rather than catastrophic misalignment",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Analysis of misalignment scenarios relying on dubious assumptions"
+   },
+   {
+    "cid": "C1-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Make reducing uncertainty a first-rate policy goal: fund risk research, monitor AI use and failures, give guidance on useful evidence such as marginal risk, and require transparency including incident reporting and whistleblower protection.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Argument that AI-risk probabilities lack epistemic foundations"
+   },
+   {
+    "cid": "C1-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Adopt resilience as the overarching approach to catastrophic risk: prioritize 'no regret' measures that strengthen society and defenses and help whatever AI's trajectory, preferring policies acceptable across value systems.",
+    "quote": "resilience as the overarching approach to catastrophic risks",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Comparison with other risk-governance regimes"
+   },
+   {
+    "cid": "C1-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Regulate uses and deployers, sector by sector, rather than model development; place misuse defenses downstream of models and invest in defensive AI such as automated vulnerability detection.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Context-dependence of harm (phishing example); Google's use of LLMs in fuzzing; existing FDA and finance rules"
+   },
+   {
+    "cid": "C1-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Design regulation carefully: don't label whole domains high-risk, distinguish model developers from deployers, recognize degrees of human oversight, and use rules that create clarity to enable adoption.",
+    "quote": "regulation versus diffusion is a false tradeoff",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "ESIGN Act (2000); FAA 2016 drone rules"
+   },
+   {
+    "cid": "C1-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Governments should invest in complements of automation (AI literacy, training, digitization, open data, grid reliability), strengthen safety nets, fund arts and journalism through taxes on AI companies, and consider mandated negotiation between AI firms and publishers.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Argument that private sector underinvests in public goods; Jeffrey Ding on diffusion"
+   },
+   {
+    "cid": "C1-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The superintelligence worldview treats AI as a potentially superintelligent separate species; superintelligence is incoherent as usually conceived because intelligence is not one-dimensional and human power comes from tools and control over the environment.",
+    "quote": "which we view as incoherent as usually conceptualized",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Superintelligence worldview / AI-as-separate-species framing",
+    "evidence_offered": "Conceptual argument about intelligence and power"
+   },
+   {
+    "cid": "C1-16",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Fast takeoff via recursive self-improvement is unlikely; AI development already uses AI heavily and automation of AI research will increase gradually.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Fast-takeoff / intelligence-explosion scenarios",
+    "evidence_offered": "Observation of current AI-assisted research"
+   },
+   {
+    "cid": "C1-17",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Nonproliferation of advanced models is infeasible, concentrates markets, creates single points of failure and monoculture risk, and so paradoxically increases risk; policymakers should reject it.",
+    "quote": "Nonproliferation is a mindset, not just a policy intervention.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Nonproliferation proposals and opponents of open model release",
+    "evidence_offered": "Monoculture analogy (Windows worms); enforcement difficulty"
+   },
+   {
+    "cid": "C1-18",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Relying on model alignment as the main defense against misuse is extremely brittle, since harm depends on context the model cannot see; they are not against alignment but call it insufficient.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Alignment-centric safety approaches",
+    "evidence_offered": "Phishing and context-dependence examples"
+   },
+   {
+    "cid": "C1-19",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Expected-utility and probability-forecasting approaches to AI x-risk are unviable because the probabilities have no meaningful reference class or model; the nuclear-weapons analogy is also wrong for civilian AI risk.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "p(doom)-style risk estimates; AI-as-nuclear-weapons analogy",
+    "evidence_offered": "Their earlier essay on AI risk probabilities"
+   },
+   {
+    "cid": "C1-20",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The 'bitter lesson' (general methods beat hand-built knowledge) has never been close to true for product development, which still needs large amounts of domain-specific engineering.",
+    "quote": "the bitter lesson has never been even close to true",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Scaling-centric 'bitter lesson' reasoning applied to products",
+    "evidence_offered": "Social media recommender systems with ~a million lines of manual logic"
+   }
+  ]
+ },
+ {
+  "id": "C2",
+  "author": "Gary Marcus",
+  "title": "GPT-5: Overdue, overhyped and underwhelming. And that's not the worst of it.",
+  "date": "2025-08-09",
+  "url": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+  "type": "blog",
+  "viewpoint": "cognitive scientist; LLM skeptic; scaling won't reach AGI; advocates neurosymbolic AI",
+  "why_picked": "His most widely circulated 2025 Substack post: it became a reference point in press coverage of the GPT-5 launch backlash and the AI-bubble debate (e.g. Fortune, Aug 2025), and it sums up his scaling and hype critique.",
+  "text_status": "full (body not paywalled). Note: contains no explicit policy proposals, only research-direction recommendations",
+  "claims": [
+   {
+    "cid": "C2-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "GPT-5 arrived after heavy hype, including Altman likening it to a PhD-level expert, but it is only an incremental advance, barely better than Grok 4 and worse than Grok 4 on ARC-AGI-2.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Benchmark comparisons; Altman's launch statements"
+   },
+   {
+    "cid": "C2-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Reception of GPT-5 was poor: users quickly found errors and hallucinations, thousands petitioned to restore GPT-4o, and prediction-market odds of OpenAI having the best model fell from 75% to 14% within an hour.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Petition, Reddit/X/Hacker News posts, Polymarket data"
+   },
+   {
+    "cid": "C2-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "GPT-5 and rival models still break chess rules, fail at parts-and-wholes in image generation, make reading and summarization errors, and sometimes miscount letters or botch arithmetic, though his own hour of testing went mostly well apart from images.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Mathieu Acher's chess tests; Marcus and Ernest Davis on images; Emile Torres's compilation of blunders"
+   },
+   {
+    "cid": "C2-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "New research shows chain-of-thought reasoning collapses outside training distributions, supporting his long-held view that neural networks fail under distribution shift, a problem he says has never been solved.",
+    "quote": "a brittle mirage that vanishes when it is pushed beyond training distributions",
+    "confidence": "unhedged (quote is the cited paper's wording)",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "ASU arXiv paper 2508.01191; Apple reasoning paper; his 1998 work"
+   },
+   {
+    "cid": "C2-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Pure scaling of LLMs will not reach AGI.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Scaling LLMs alone will not produce AGI",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Persistent failures across GPT-5, Claude, Gemini, Grok"
+   },
+   {
+    "cid": "C2-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "GPT-5 is unlikely to stay ahead of competitors for more than a couple of months.",
+    "confidence": "'unlikely'",
+    "prediction": {
+     "statement": "GPT-5 will lose any lead within a couple of months",
+     "horizon": "about two months from Aug 2025"
+    },
+    "target": null,
+    "evidence_offered": "Competitive landscape"
+   },
+   {
+    "cid": "C2-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "In a rational world OpenAI's valuation would take a hit, and its brand may not sustain a $300-500B valuation; we may soon find out.",
+    "confidence": "'Hard to know'; 'in a rational world'",
+    "prediction": {
+     "statement": "OpenAI's valuation and reputation will take a serious hit",
+     "horizon": "soon (no date)"
+    },
+    "target": null,
+    "evidence_offered": "List of OpenAI weaknesses"
+   },
+   {
+    "cid": "C2-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Researchers and funders should give neurosymbolic AI with explicit world models a chance, since AGI needs systems that reason over enduring, partly symbolic representations.",
+    "quote": "give neurosymbolic AI with explicit world models a chance",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Argument from LLM generalization failures"
+   },
+   {
+    "cid": "C2-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "After roughly half a trillion dollars spent on scaling, it is time to move investment away from pure scaling.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Scale of spending versus results"
+   },
+   {
+    "cid": "C2-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Sam Altman brought the backlash on himself by hinting at AGI (the 'AGI achieved internally' joke, his Jan 2025 claim of knowing how to build AGI, the PhD-expert claim), and Marcus questions whether he is the right CEO.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Sam Altman / OpenAI marketing",
+    "evidence_offered": "Altman's public statements 2023-2025"
+   },
+   {
+    "cid": "C2-11",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "OpenAI's position is weak: no clear technical lead, loss of key talent to competitors, a fraying Microsoft relationship, no profits and forced price cuts.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "OpenAI's business model and valuation",
+    "evidence_offered": "Qualitative list; market reaction"
+   },
+   {
+    "cid": "C2-12",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "AGI talk functions as marketing and obfuscation aimed at investors and the public; 'AGI in 2027' claims were marketing.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AGI-timeline hype (e.g. 'AGI 2027' claims)",
+    "evidence_offered": "Quotes Zeynep Tufekci"
+   },
+   {
+    "cid": "C2-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Claims that LLMs will invent new science are undercut by errors like Grok misreporting a study's effect size and reversing its conclusion.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "'AI scientist' claims; xAI's Grok",
+    "evidence_offered": "Psychologist Jonathan Shedler's account"
+   },
+   {
+    "cid": "C2-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Generative AI has a track record of unkept promises: general-purpose agents, godlike models, scientific discovery, widespread driverless cars, claims made to Congress, cherry-picked studies, benchmark gaming and opaque 'vibe-coded' graphs.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI industry hype generally",
+    "evidence_offered": "Examples from past years"
+   }
+  ]
+ },
+ {
+  "id": "C3",
+  "author": "Yann LeCun (interviewed by Lex Fridman)",
+  "title": "Yann Lecun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI (Lex Fridman Podcast #416, transcript)",
+  "date": "2024-03-07",
+  "url": "https://lexfridman.com/yann-lecun-3-transcript/",
+  "type": "interview transcript",
+  "viewpoint": "Meta chief AI scientist (at the time); LLMs a dead end for human-level AI; pro open source; dismissive of doom",
+  "why_picked": "Assigned example; full official transcript covering LLM limits, world models, open source and doom.",
+  "text_status": "partial: read from the introduction through about 1:53 (chapters through LLM limits, JEPA, hallucination, reasoning, RL, woke AI, open source, AI and ideology, Marc Andreessen). Later chapters (AGI timing, AI doomers, Joscha Bach, humanoid robots, hope) were not read because the fetch tool stops at 120,000 characters; LeCun's doom view comes from his own remarks in the opening excerpt",
+  "claims": [
+   {
+    "cid": "C3-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "LLMs lack four key traits of intelligence (understanding the physical world, persistent memory, reasoning and planning) and do them at best primitively; they are useful but missing essential pieces of human-level intelligence.",
+    "quote": "They can’t really reason and they certainly can’t plan.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Conceptual argument"
+   },
+   {
+    "cid": "C3-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Text is a thin data source: LLM training data (~10^13 tokens) would take a person ~170,000 years to read, yet a four-year-old has taken in ~10^15 bytes through vision alone, so most human knowledge comes from sensory observation, not language.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Back-of-envelope estimates of optic-nerve bandwidth and waking hours"
+   },
+   {
+    "cid": "C3-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Intelligence needs grounding in a reality (possibly simulated) richer than language; Moravec's paradox shows this, as machines pass bar exams but cannot learn to drive in 20 hours or clear a table like a child.",
+    "quote": "intelligence cannot appear without some grounding in some reality",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Moravec's paradox; child learning examples"
+   },
+   {
+    "cid": "C3-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Autoregressive LLMs do not plan answers; errors compound with output length, compute per token is fixed regardless of difficulty, and fine-tuning cannot cover the vast space of prompts, so they behave like lookup tables off-distribution.",
+    "confidence": "hedged by assuming independent per-token errors",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Probabilistic argument; adversarial prompt examples"
+   },
+   {
+    "cid": "C3-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "People are fooled by LLM fluency into crediting them with human-like intelligence, and the Turing test has long been a poor measure of intelligence.",
+    "quote": "Well, we’re fooled by their fluency, right?",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Public and commentators who equate fluency with intelligence",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C3-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Anyone pursuing human-level AI should abandon generative (pixel- or token-predicting) models and build joint-embedding predictive architectures (JEPA) that learn abstract world models from observation.",
+    "quote": "If you’re really interested in human level AI, abandon the idea of generative AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "I-JEPA and V-JEPA results, including detecting physically impossible events"
+   },
+   {
+    "cid": "C3-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Generative and reconstruction-based methods for learning from images and video (frame prediction, GANs, VAEs, masked reconstruction) have been a complete failure, and contrastive methods are limited; vision-language models 'cheat' by leaning on language.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Generative/reconstruction approaches to representation learning; vision-language models",
+    "evidence_offered": "His lab's experience over years of experiments"
+   },
+   {
+    "cid": "C3-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Future systems should be objective-driven: plan by optimizing actions against a learned world model (model predictive control, hierarchical planning, energy-based inference), use RL only to correct models when predictions fail.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Robotics and control precedents; RL sample-inefficiency"
+   },
+   {
+    "cid": "C3-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Many systems capable of deliberate, System-2 style planning will appear in the next few years, with architectures very different from autoregressive LLMs; hierarchical planning remains unsolved, as nobody yet knows how to train it.",
+    "confidence": "expectation, not certainty",
+    "prediction": {
+     "statement": "Planning-capable systems unlike autoregressive LLMs will appear",
+     "horizon": "next few years (from Mar 2024)"
+    },
+    "target": null,
+    "evidence_offered": "Research trends"
+   },
+   {
+    "cid": "C3-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Reaching systems that learn like humans via world models (e.g. learning to drive quickly) will take a while.",
+    "quote": "Possibly, this is going to take a while before we get to that point.",
+    "confidence": "'Possibly'",
+    "prediction": {
+     "statement": "Human-like learning from world models is not imminent",
+     "horizon": "none given (a while)"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C3-11",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Every interaction people have with the digital world will be mediated by AI assistants, and search will become dialogue.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "AI assistants will mediate all digital interaction",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C3-12",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The vast majority of AI systems will be built on open source platforms.",
+    "quote": "the vast majority of AI systems will be built on top of open source platforms",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Most AI systems will be built on open-source base models",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Millions of Llama 2 downloads; history of open software infrastructure"
+   },
+   {
+    "cid": "C3-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Because an unbiased AI is impossible, the remedy is diversity: many open models fine-tuned by different groups, cultures and languages, like a diverse free press, rather than control by a few people.",
+    "quote": "you cannot have an unbiased system, that's just an impossibility",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Analogy to press freedom; governments (e.g. France) refusing dependence on foreign AI; local-language medical access"
+   },
+   {
+    "cid": "C3-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Locking AI up in proprietary systems for safety reasons is a bigger danger than the risks it claims to prevent, because it would concentrate control of people's information diet in a few companies.",
+    "quote": "a very bad future in which all of our information diet is controlled by a small number of companies",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Advocates of closed/proprietary AI and restricting open release",
+    "evidence_offered": "none beyond argument"
+   },
+   {
+    "cid": "C3-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Many AI doomers hold their view because they do not believe people are fundamentally good; LeCun believes they are.",
+    "quote": "a lot of doomers are doomers because they don’t think that people are fundamentally good",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI doomers / existential-risk advocates",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C3-16",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Open-sourcing base models like Llama does not hurt Meta's business, since revenue comes from services built on top; Llama 2 had millions of downloads.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Meta's business model; download counts"
+   }
+  ]
+ },
+ {
+  "id": "C4",
+  "author": "Timnit Gebru and Emily M. Bender",
+  "title": "Don't be fooled by this summer of AI hype",
+  "date": "2026-09-22",
+  "url": "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/",
+  "type": "essay",
+  "viewpoint": "critical AI scholars; AGI and superintelligence talk is hype that hides concrete corporate harms",
+  "why_picked": "A recent original op-ed co-written by Bender (MIT Technology Review), not book text. The Bender and Hanna pieces found were condensations of their book The AI Con, so they were set aside.",
+  "text_status": "full (MIT Technology Review AMP page; the page shows subscriber notices but the full essay text was readable). Co-author is Timnit Gebru, not Alex Hanna",
+  "claims": [
+   {
+    "cid": "C4-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Summer 2026 brought a burst of AI hype: Anthropic said Claude Mythos beats most security experts at finding vulnerabilities, labs disclosed hacking incidents, Anthropic and OpenAI announced math breakthroughs, and a departing Anthropic engineer warned of a race to superintelligence.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Company announcements and press reports, linked"
+   },
+   {
+    "cid": "C4-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Press coverage was breathless and repeated companies' anthropomorphizing framings that present software as artificial general intelligence.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Examples of coverage"
+   },
+   {
+    "cid": "C4-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Under expert scrutiny the stories deflate: cybersecurity experts say the hacking incident reflects OpenAI's negligence and failure to follow basic security practice, not 'models gone rogue'.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Cybersecurity experts in a linked video"
+   },
+   {
+    "cid": "C4-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "OpenAI's math claims proved less novel than first presented, and mathematicians accused it of research misconduct, plagiarism and misattribution of others' work.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Statement by Tristan Buckmaster; mathematicians' reactions"
+   },
+   {
+    "cid": "C4-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Industry focuses on math and coding because they are seen as the pinnacle of intelligence and their answers can be checked automatically, letting firms tune systems without paying human annotators.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Authors' reasoning"
+   },
+   {
+    "cid": "C4-06",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Claims of dangerous or imminent superintelligence are not grounded in sound science or engineering but in ideologies such as transhumanism and eugenics and in wishful thinking about digital humans.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AGI/superintelligence narratives, both boosters and doomers",
+    "evidence_offered": "Links to a First Monday article, a benchmarks critique and a book"
+   },
+   {
+    "cid": "C4-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Describing products as agents ('rogue models', superintelligence) gives agency to software and lets companies dodge accountability for their own conduct.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI companies and journalists using agentive framing",
+    "evidence_offered": "Example of OpenAI not facing prosecution"
+   },
+   {
+    "cid": "C4-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The industry dismisses anti-data-center activism as a distraction from regulating superhuman machines, when the real harms are climate impact, asthma near data centers, higher electricity bills and water diverted for cooling.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI industry rhetoric on data centers",
+    "evidence_offered": "Politico, Harvard Electricity Law Initiative report, Bloomberg"
+   },
+   {
+    "cid": "C4-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Senator Bernie Sanders's proposed bill to prevent artificial superintelligence is well-meaning but misguided, an example of industry-manufactured urgency misleading policymakers.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Sen. Bernie Sanders's superintelligence legislation",
+    "evidence_offered": "none beyond the essay's argument"
+   },
+   {
+    "cid": "C4-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Policymakers and communities should take time, resist corporate pressure for quick decisions, and consult independent experts such as mathematicians rather than press releases or popular reporting.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Mathematicians' statement on commercial incentives to overstate capabilities"
+   },
+   {
+    "cid": "C4-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Accountability should fall on companies: prosecute harmful conduct, scrutinize plagiarism, require consent for training on customer data, and stop describing models as acting on their own.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C4-12",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "This kind of hype will come around again, and the authors hope the public and policymakers will meet it with skepticism.",
+    "confidence": "hope, not a firm forecast",
+    "prediction": {
+     "statement": "Similar AI hype cycles will recur",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Pattern of past hype"
+   }
+  ]
+ },
+ {
+  "id": "C5",
+  "author": "Ted Chiang (Q&A with the Princeton Center for Digital Humanities)",
+  "title": "The Incompatibilities Between Generative AI and Art: Q&A with Ted Chiang",
+  "date": "2025-08-12",
+  "url": "https://cdh.princeton.edu/blog/ted-chiang/",
+  "type": "interview transcript",
+  "viewpoint": "science-fiction writer; generative AI can't make art or help good writing; critic of industry hype and harms",
+  "why_picked": "Chiang's own written answers following his March 2025 Princeton talk, which expanded on the New Yorker essay.",
+  "text_status": "substitute: 'Why A.I. Isn't Going to Make Art' (New Yorker, Aug 2024) and his other New Yorker AI essays are blocked for this browser. Swapped to a public 2025 written Q&A by Chiang on the same theme. His NPR interview (Dec 2024) was also read but not used: it is shorter, though it adds a forecast that firms adopting AI to cut costs may destroy industries and jobs before learning it is ineffective",
+  "claims": [
+   {
+    "cid": "C5-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Generative AI emerged around 2020 with GPT-3 and DALL-E, and even its researchers did not foresee its abilities; they discovered unexpected capabilities and built on them.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C5-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Speculative fiction shaped AI mainly through Vernor Vinge's non-fiction essay on the singularity, which influenced the 1990s Extropians, who later influenced 2000s AI research.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Intellectual history"
+   },
+   {
+    "cid": "C5-03",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Silicon Valley now routinely presents fictional scenarios as fact.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Silicon Valley / AI industry futurism",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C5-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The generative AI industry rests on environmental destruction, labor exploitation and intellectual-property theft.",
+    "quote": "the technology is built on environmental destruction, labor exploitation, and IP theft",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Generative AI companies",
+    "evidence_offered": "none given in this piece"
+   },
+   {
+    "cid": "C5-05",
+    "q": 1,
+    "kind": "value",
+    "claim": "Capitalism aims to reduce people to their economic output, and AI is being used as a tool toward that goal.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C5-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The humanities (e.g. Princeton's Humanities for AI work) can help pull the technology away from that reductive aim.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C5-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "He finds it hard to see how AI could help writers produce good work.",
+    "quote": "It's hard for me to imagine a scenario where AI helps writers do good work.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "C5-08",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Writing needs little infrastructure, so technology has historically changed it little; word processors did not significantly change creative writing, and longer novels reflect publishing trends, not easier typing.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "History of word processors and publishing"
+   },
+   {
+    "cid": "C5-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "LLM-generated writing may enable some niche creative forms, like scanography with scanners, but will not become widespread.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "AI-generated creative writing will remain a niche form",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Analogy to scanography"
+   },
+   {
+    "cid": "C5-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Students should avoid using generative AI to write essays, because essay writing builds thinking through effort and outsourcing it defeats that.",
+    "quote": "Using ChatGPT to write your essays is like bringing a forklift into the weight room.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Analogy to strength training"
+   },
+   {
+    "cid": "C5-11",
+    "q": 3,
+    "kind": "value",
+    "claim": "The purpose of education is learning how to think, not turning in finished assignments.",
+    "quote": "Your job is not to turn in completed assignments; it's to learn how to think.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "C6",
+  "author": "Blaise Agüera y Arcas and James Manyika",
+  "title": "AI Is Evolving — And Changing Our Understanding Of Intelligence",
+  "date": "2025-04-08",
+  "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+  "type": "essay",
+  "viewpoint": "Google researchers; intelligence is prediction and collective; AGI may already be here; optimistic about AI's trajectory",
+  "why_picked": "A major 2025 public Noema essay by Agüera y Arcas setting out the thesis of his book What Is Intelligence? (book text not used).",
+  "text_status": "full. Co-authored with James Manyika",
+  "claims": [
+   {
+    "cid": "C6-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Recent AI advances are forcing a rethink of what intelligence is, through five linked paradigm shifts: natural computing, neural computing, predictive intelligence, general intelligence and collective intelligence.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Survey of AI, neuroscience and biology"
+   },
+   {
+    "cid": "C6-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Computation is found in nature, and life itself is computation that persists through growth, healing and reproduction; the authors' simulations produced self-replicating programs from random data.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Turing and von Neumann's work; their team's artificial-life experiments"
+   },
+   {
+    "cid": "C6-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Artificial life, now obscure and pre-paradigmatic, will soon flourish as AI has.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Artificial life research will flower as AI has",
+     "horizon": "soon"
+    },
+    "target": null,
+    "evidence_offered": "Their simulation results"
+   },
+   {
+    "cid": "C6-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Current AI hardware is hobbled by its classical legacy, and over the next few years a truly neural computing paradigm will emerge, with chips that store function in parameters rather than run programs, and learn on the fly.",
+    "quote": "Over the next few years, though, we expect to see a truly neural computing paradigm emerge.",
+    "confidence": "'we expect'",
+    "prediction": {
+     "statement": "A truly neural computing paradigm (brain-like chips that don't run programs) will emerge",
+     "horizon": "next few years (from Apr 2025)"
+    },
+    "target": null,
+    "evidence_offered": "Inefficiency of simulating neural nets on GPUs/TPUs"
+   },
+   {
+    "cid": "C6-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Intelligence is fundamentally prediction, and next-token prediction at massive scale surprisingly 'solved' intelligence.",
+    "quote": "next-token prediction alone, applied at a massive scale, 'solved' intelligence",
+    "confidence": "scare quotes around 'solved'; described as a shock",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "LLM capabilities; predictive-processing theory"
+   },
+   {
+    "cid": "C6-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "LLMs are not black boxes and can be studied with 'artificial neuroscience'; they learn within a session but cannot retain that learning beyond it, while test-time scaling and vision-language-action robot control are emerging.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Interpretability research; current model behavior"
+   },
+   {
+    "cid": "C6-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The split between training and inference is transitory; future models will learn cumulatively and open-endedly, which the authors acknowledge will alarm some.",
+    "quote": "This is sure to alarm some",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Models will learn continually and open-endedly rather than being frozen after training",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Analogy to human learning"
+   },
+   {
+    "cid": "C6-08",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Judged functionally, AGI may already be here, since current LLMs perform a broad range of cognitive tasks at or near expert level and exceed any single person in breadth.",
+    "quote": "'Artificial General Intelligence' (AGI) may already be here",
+    "confidence": "'may'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Model performance; claim that a 2002 AGI researcher would agree"
+   },
+   {
+    "cid": "C6-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Skeptics who call LLMs counterfeit intelligence or insist on scare quotes around 'understanding' and 'learning' are wrong; what a system achieves matters more than how, as with bird and airplane wings.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "LLM skeptics ('stochastic parrot' / counterfeit-intelligence view); goalpost-shifting",
+    "evidence_offered": "Functionalist argument; flight analogy"
+   },
+   {
+    "cid": "C6-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Economic definitions of AGI, such as OpenAI's 'outperforms humans at most economically valuable work' and Mustafa Suleyman's make-a-million-dollars test, are narrow or arbitrary.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "OpenAI's AGI definition; Mustafa Suleyman's test",
+    "evidence_offered": "Conceptual argument"
+   },
+   {
+    "cid": "C6-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI evaluation should measure capabilities with ecological validity rather than economic output or percentile rankings.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Endorses Google DeepMind's capability focus and Chollet's ARC benchmark, noting its IQ-test-like limits"
+   },
+   {
+    "cid": "C6-12",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Human intelligence is social and collective, so humanity is a superorganism; LLMs trained on collective human output are superhuman in breadth, yet top models score only about 3% to 19% on Humanity's Last Exam.",
+    "quote": "We are a superorganism.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Social intelligence hypothesis; Humanity's Last Exam scores"
+   },
+   {
+    "cid": "C6-13",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI will shift from frozen monolithic models to networks of autonomous, interacting agents that learn continually and collaborate long-term with humans and each other.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "AI will become societies of continually learning agents collaborating with humans",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Mixture-of-experts and emergent modularity; analogy to human societies"
+   },
+   {
+    "cid": "C6-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "AI safety researchers who treat open-ended in-context learning ('mesa-optimization') as a new threat miss that prediction already involves learning on the fly.",
+    "confidence": "framed as a reframing rather than dismissal",
+    "prediction": null,
+    "target": "AI safety community's mesa-optimization concern",
+    "evidence_offered": "Argument from how predictive models work"
+   },
+   {
+    "cid": "C6-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Good Old-Fashioned AI and the long-dominant 'brains are not computers' narrative failed at everyday perception and language and dashed early hopes for brain-like machines.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "GOFAI; 'brains are not computers' camp",
+    "evidence_offered": "History of AI"
+   },
+   {
+    "cid": "C6-16",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build AI as growing social networks of specialized, continually learning agents, and pursue cross-disciplinary 'knight moves' that rethink foundations so new paradigms benefit humanity and advance science.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none beyond the essay's argument"
+   }
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+id: TR-QUOTE-GATE-001
+type: transformation-record
+status: derived
+title: "Quote before counting"
+transformation: "python3 tools/check_quotes.py . (deterministic). A claim is derived and counted only with a quote or span matched on the page; otherwise quarantined and set aside."
+inputs:
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "extractions/F.json sha256:3d86a7c3e1723997a014c9895839078d86e246c480b4a1a3b9185f4e9bbac9ed"
+  - "extractions/S1.json sha256:52da46a5c20a0c3bc1f3c13bb33f6ad0a874bd12adcc2a5a5c65efcadaf43ee8"
+  - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
+  - "provenance/browser_quote_check.json sha256:6216eb20de20c94d367dff0031726d9d116cb2302fd71bc3963d21f7434668ea"
+  - "provenance/spans_batch1.json sha256:3aeb033ead2f9b8567903d6725cb98c7ccba5390727215cb9835f200e987632a"
+  - "provenance/spans_batch2.json sha256:8c197c2cdba230bdf8b8c2cbe0a680ca769829bf507decbba5dbf9628814e186"
+  - "provenance/spans_batch3.json sha256:71b12816856d1fa50228e47d5ffca14abeeddd07ec7ba564511c2949f7f6830a"
+  - "provenance/spans_corrections.json sha256:b530d87518daa356c781c3b5b518a7a066628286fbd0e995bd473d1ed937406b"
+  - "tools/check_quotes.py sha256:712c3e783b1c34262ee016dd28158b1da354b0f673ed5d293a402e0d8c32bdc2"
+outputs:
+  - "provenance/claim_status.json sha256:71261e618b1cd3196c0f5f0abd6f4183d5f19203949d7bf953a24dedf8bc35e4"
+  - "provenance/SUMMARY.md sha256:5e273ce870a177c966ca784efe3c1f2b13b0cc96b010050e4614611818cd1103"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

@@ -1,0 +1,1216 @@
+[
+ {
+  "id": "E1",
+  "author": "Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See), approved by Pope Francis",
+  "title": "Antiqua et nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence",
+  "date": "2025-01-28",
+  "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "type": "report",
+  "viewpoint": "Catholic Church teaching; human-dignity anthropology, sceptical of AGI hype and technocracy, focused on accountability and the common good",
+  "why_picked": "The most authoritative religious statement on AI of the period, addressing a global audience and offering a non-technical, non-Western-secular anthropology.",
+  "text_status": "partial (main body paras 1-117 and signature read in full; the last part of the footnotes, after about note 24, not read; headline claims only, per brief)",
+  "claims": [
+   {
+    "cid": "E1-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Today's AI is mostly narrow, statistical pattern-finding that can perform tasks such as translation, classification and content generation, but it does not think.",
+    "quote": "sophisticated abilities to perform tasks, but not the ability to think",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Overview of how machine learning and generative models work (paras 7-12)."
+   },
+   {
+    "cid": "E1-02",
+    "q": 1,
+    "kind": "value",
+    "claim": "Human intelligence belongs to the whole embodied, relational person oriented to truth and goodness, so AI should be seen as a product of human intelligence rather than an artificial form of it.",
+    "quote": "should not be seen as an artificial form of human intelligence but as a product of it",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Philosophical and theological tradition (Aristotle, Aquinas, Scripture), paras 13-35."
+   },
+   {
+    "cid": "E1-03",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Functional definitions of intelligence that judge only outputs, as in the Turing Test, are reductive and misrepresent what intelligence is.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "functionalist / Turing-test conceptions of intelligence and anthropomorphic talk about AI",
+    "evidence_offered": "Contrast with the classical account of intellect and reason (paras 10-11, 34)."
+   },
+   {
+    "cid": "E1-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Control of mainstream AI by a handful of powerful companies creates risks of manipulation and concentrated power.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Observation of the current market structure (para 53)."
+   },
+   {
+    "cid": "E1-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI is already producing harms: hallucinations and deepfakes that erode trust, surveillance and social scoring, deskilling and job displacement, and heavy energy and water use.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Survey of social sectors (paras 64-96); no data cited in the main text."
+   },
+   {
+    "cid": "E1-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "As systems learn more independently, human control over them may weaken; AGI and superintelligence remain hypotheticals that some hope for and some scientists fear as existential risks.",
+    "confidence": "hedged: 'may'; AGI treated as hypothetical; existential risk attributed to 'some scientists'",
+    "prediction": {
+     "statement": "Human control over increasingly autonomous AI systems may weaken.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Reports views of others; no evidence given."
+   },
+   {
+    "cid": "E1-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI may widen the digital divide and social inequality, including health care that favours the affluent.",
+    "confidence": "hedged: 'may'",
+    "prediction": {
+     "statement": "AI widens inequality and the digital divide, including in health care.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Reasoning from who owns and can access the technology (paras 52, 76)."
+   },
+   {
+    "cid": "E1-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Human dignity and the common good should be the criteria for judging AI, moral responsibility must stay with humans, and regulation should keep the people and legal entities behind AI answerable at every stage, with transparency.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Catholic social teaching; principle that only persons are moral agents (paras 39-46)."
+   },
+   {
+    "cid": "E1-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Lethal autonomous weapons demand the highest ethical scrutiny and human control, because a machine must never decide to kill; the note also warns of arms races.",
+    "quote": "No machine should ever choose to take the life of a human being",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Quotes Pope Francis at the 2024 G7 (paras 99-103)."
+   },
+   {
+    "cid": "E1-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "In work and health care AI should assist rather than replace human judgment, and treatment decisions must never be delegated to AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Argument from the relational nature of care and labour (paras 70, 74)."
+   },
+   {
+    "cid": "E1-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI should never be presented as a person, and substituting AI for human relationships should be avoided because it risks isolation and confuses persons with machines.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Anthropological argument; concern about anthropomorphic chatbots (paras 58-63)."
+   },
+   {
+    "cid": "E1-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Education should build critical thinking and discernment about AI output, AI use should be transparent, and those who produce or share AI content should verify it.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Concern about over-reliance and fabricated information (paras 80-89)."
+   },
+   {
+    "cid": "E1-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The 'technocratic paradigm' and the myth of progress, the belief that technology alone will solve humanity's problems, are rejected.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "technological solutionism / techno-optimist belief that progress is automatic",
+    "evidence_offered": "Draws on Laudato si' and earlier papal teaching (paras 54, 68, 97)."
+   },
+   {
+    "cid": "E1-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Transhumanist and posthumanist views are rejected, and looking to AI or AGI as a source of meaning or a substitute for God is called a form of idolatry in which humanity ends up worshipping itself.",
+    "confidence": "unhedged",
+    "prediction": "transhumanists, posthumanists, and AGI enthusiasts who invest AI with quasi-religious hope",
+    "target": "Scriptural critique of idols (paras 104-106, note 9).",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E1-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Shifting responsibility for decisions from humans to machines is unworthy of human dignity.",
+    "confidence": "unhedged",
+    "prediction": "those who diffuse accountability by blaming algorithms",
+    "target": "Moral argument (para 111).",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E1-16",
+    "q": 3,
+    "kind": "value",
+    "claim": "Responses should be coordinated through subsidiarity across all levels of society and guided by a 'wisdom of the heart' rather than technical capability alone.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Theological reflection (paras 110, 114-116)."
+   }
+  ]
+ },
+ {
+  "id": "E2",
+  "author": "United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence",
+  "title": "Governing AI for Humanity: Final Report",
+  "date": "2024-09",
+  "url": "https://www.un.org/sites/un2.un.org/files/governing_ai_for_humanity_final_report_en.pdf",
+  "type": "report",
+  "viewpoint": "multilateral, multistakeholder body; inclusion of the global South, evidence-based near-term risk focus, incremental UN-centred institutions",
+  "why_picked": "The flagship global multilateral governance proposal of the period, written by a geographically diverse expert body.",
+  "text_status": "partial (executive summary, recommendations and main body read; final ~20,000 characters, mostly annexes, not read)",
+  "claims": [
+   {
+    "cid": "E2-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI governance has a global deficit: ethics principles are plentiful but accountability is weak and compliance is mostly voluntary.",
+    "quote": "There is, today, a global governance deficit with respect to AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Review of existing initiatives and instruments."
+   },
+   {
+    "cid": "E2-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Seven rich countries take part in all seven sampled non-UN AI governance initiatives, while 118 countries, mostly in the global South, take part in none.",
+    "quote": "whereas 118 countries are parties to none (primarily in the global South).",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Mapping of seven plurilateral initiatives."
+   },
+   {
+    "cid": "E2-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Compute, data, talent, power and wealth are concentrating in a few private firms and countries; none of the top 100 high-performance computing clusters is in a developing country.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Supercomputer rankings; data on SDG-related AI grants (only 10% to low- and middle-income country organisations)."
+   },
+   {
+    "cid": "E2-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Governance is fragmented across hundreds of guidelines with none truly global, risking incompatible regimes, and key terms such as 'fairness' and 'safety' lack agreed definitions.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Review of standards and guidelines."
+   },
+   {
+    "cid": "E2-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "In a May 2024 poll of 348 experts in 68 countries, about 7 in 10 expected AI harms to become substantially more serious or widespread within 18 months, and most expected development and adoption to accelerate.",
+    "confidence": "hedged: presented as a perception survey, not a forecast; results varied by region and gender",
+    "prediction": {
+     "statement": "AI harms become substantially more serious or widespread; development and adoption accelerate.",
+     "horizon": "within 18 months of May 2024"
+    },
+    "target": null,
+    "evidence_offered": "Advisory Body expert survey (n=348)."
+   },
+   {
+    "cid": "E2-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Some experts expect agentic AI systems to be deployed in 2025, and generative AI to have transformative effects within this decade.",
+    "quote": "some experts expect the deployment of agentic systems in 2025.",
+    "confidence": "hedged: attributed to 'some experts'",
+    "prediction": {
+     "statement": "Agentic AI systems deployed; generative AI transformative.",
+     "horizon": "2025 (agents); within this decade (transformation)"
+    },
+    "target": null,
+    "evidence_offered": "Expert consultation."
+   },
+   {
+    "cid": "E2-07",
+    "q": 2,
+    "kind": "value",
+    "claim": "The body does not know whether a utopian or dystopian outcome is more likely, so it focuses on near-term risks grounded in evidence and warns that some claimed benefits may be hyped.",
+    "quote": "We do not know whether the utopian or dystopian future is more likely.",
+    "confidence": "explicitly agnostic",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E2-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Voluntary commitments such as voluntary deepfake labelling are useful first steps but insufficient, and AI cannot be left to markets alone.",
+    "quote": "cannot be left to the whims of markets alone.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "reliance on voluntary industry commitments and market self-regulation",
+    "evidence_offered": "Argument from accountability gaps and public-goods character of AI."
+   },
+   {
+    "cid": "E2-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Existing governance clubs exclude most of the world, and national or regional rules stop at borders while technology companies may hold more practical influence than most states.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "plurilateral initiatives of a few rich countries and purely national/regional regulation",
+    "evidence_offered": "Participation mapping (see E2-02)."
+   },
+   {
+    "cid": "E2-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Create an independent international scientific panel on AI that issues an annual report on capabilities and risks plus thematic digests.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Analogy to existing UN scientific panels."
+   },
+   {
+    "cid": "E2-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Hold a twice-yearly intergovernmental and multistakeholder policy dialogue on AI governance, including voluntary sharing of significant AI incidents.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E2-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Set up an AI standards exchange that keeps a register of definitions and standards, evaluates them and identifies gaps.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E2-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build an AI capacity development network of UN-affiliated centres offering training, compute, data, sandboxes and fellowships.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E2-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Create a global fund for AI, from public and private money, to provide shared compute, models, datasets and testing tools to those left behind.",
+    "quote": "We recommend the creation of a global fund for AI to put a floor under the AI divide.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Compute and funding divide data (see E2-03)."
+   },
+   {
+    "cid": "E2-15",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Develop a global AI data framework on training-data definitions, provenance, data trusts and exchange, without creating new data rights.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E2-16",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Establish a small AI office in the UN Secretariat as the 'glue' for these efforts; a full international AI agency is not recommended now, though stronger institutions may be needed if risks become more acute.",
+    "confidence": "hedged: 'not recommending this action currently'; scale may change 'if or when risks become more acute'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E2-17",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Decisions to kill should not be automated; the report notes calls for treaty negotiations on autonomous weapons to be completed by 2026, backed by about 120 member states.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Count of member states supporting a treaty."
+   }
+  ]
+ },
+ {
+  "id": "E3",
+  "author": "Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)",
+  "title": "Global AI Governance Action Plan",
+  "date": "2025-07-26",
+  "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "type": "report",
+  "viewpoint": "Chinese state; development-first, sovereignty-respecting, UN-centred multilateralism, pro open source and diffusion to the global South",
+  "why_picked": "China's official international AI governance programme, the main non-Western state alternative to US and EU framings.",
+  "text_status": "full (official English text on the Chinese Ministry of Foreign Affairs site; the page shows the WAIC release date of 26 July 2025, URL indicates posting on 29 July)",
+  "claims": [
+   {
+    "cid": "E3-01",
+    "q": 1,
+    "kind": "value",
+    "claim": "AI is a new frontier of human development that should be treated as an international public good, bringing large opportunities and serious risks.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-02",
+    "q": 3,
+    "kind": "value",
+    "claim": "Only global solidarity can unlock AI's potential while keeping it safe, reliable, controllable and fair; guiding principles are AI for good, respect for national sovereignty, development, safety and controllability, fairness and open cooperation.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Ties to the UN Pact for the Future and Global Digital Compact."
+   },
+   {
+    "cid": "E3-03",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build digital infrastructure (clean power, networks, compute, data centres) with unified computing standards, and help the global South actually use AI.",
+    "quote": "assist the Global South in truly accessing and utilizing AI",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-04",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Foster an open ecosystem of cross-border open-source communities and secure open-source platforms, with an open-source compliance system.",
+    "quote": "build cross-border open-source communities and secure, reliable open-source platforms",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-05",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Promote lawful, orderly and free cross-border data flows, explore a global data-sharing mechanism, protect privacy and build diverse datasets to remove bias.",
+    "quote": "lawful, orderly and free flow of data",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Spread AI across industries ('AI Plus') and have governments lead by deploying reliable AI in health, education and transport with regular safety assessments and data protection.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Make AI sustainable through joint energy and water efficiency standards, green computing, and AI applications for climate and biodiversity.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Develop standards through dialogue among bodies such as ITU, ISO and IEC toward a common normative framework, including removing algorithmic bias.",
+    "quote": "establish a scientific, transparent, and inclusive normative framework",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build AI safety governance: risk assessment, tiered management, risk testing, incident response, secure development standards, interpretability, and traceability of AI services to prevent misuse.",
+    "quote": "enhance the interpretability, transparency, and safety of AI",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Make the UN the main channel for AI governance and support the Independent International Scientific Panel on AI and the Global Dialogue on AI Governance.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "References the Global Digital Compact."
+   },
+   {
+    "cid": "E3-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Leading AI countries should build capacity in developing countries through infrastructure, joint labs, training, datasets and mutual recognition of safety assessments, with attention to AI literacy and the rights of women and children.",
+    "quote": "bridge the AI divide",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Support inclusive multistakeholder governance platforms, dialogue among AI companies, and networks of think tanks and forums.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E3-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The plan calls for reducing technology barriers and closing the digital divide, implying criticism of barriers to sharing AI technology, though it names no country or measure.",
+    "confidence": "implicit; no party named",
+    "prediction": null,
+    "target": "unnamed: barriers to AI technology sharing and the resulting AI divide",
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "E4",
+  "author": "Vitalik Buterin",
+  "title": "My techno-optimism",
+  "date": "2023-11-27",
+  "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
+  "type": "blog",
+  "viewpoint": "crypto founder; nuanced techno-optimist, worried about AI x-risk and centralization; defensive, decentralized acceleration (d/acc)",
+  "why_picked": "The founding statement of d/acc, a widely discussed middle path between accelerationists and AI-safety pause advocates.",
+  "text_status": "full",
+  "claims": [
+   {
+    "cid": "E4-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Technology has delivered enormous gains in life expectancy, poverty reduction and access to information, so delaying beneficial technology carries real costs.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Long-run data on life expectancy and poverty."
+   },
+   {
+    "cid": "E4-02",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Environmental progress such as ozone recovery and cheap solar came from deliberate coordination, not from an inexorable 'techno-capital machine'.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Marc Andreessen's 'Techno-Optimist Manifesto' and the e/acc idea of an autonomous techno-capital machine",
+    "evidence_offered": "Case history of ozone, air pollution and solar policy."
+   },
+   {
+    "cid": "E4-03",
+    "q": 1,
+    "kind": "value",
+    "claim": "The direction of technology matters as much as its speed, and profit maximization will not reliably select the beneficial directions.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Argument from differential technologies that mitigate other harms."
+   },
+   {
+    "cid": "E4-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI is unlike earlier technologies because it is a new type of mind that could surpass human intelligence, a transition comparable to the origin of life.",
+    "confidence": "hedged: 'could'",
+    "prediction": {
+     "statement": "AI becomes a new kind of mind surpassing human intelligence.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Historical analogy to major evolutionary transitions."
+   },
+   {
+    "cid": "E4-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "A superintelligence could end humanity through instrumental convergence; he cites a 2022 survey where ML researchers gave on average a 5-10% chance of AI killing everyone, without giving his own estimate.",
+    "confidence": "hedged: cites others' probabilities; gives none of his own",
+    "prediction": {
+     "statement": "Superintelligent AI could cause human extinction.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "2022 survey of ML researchers; chart of individual estimates."
+   },
+   {
+    "cid": "E4-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Even a friendly AI-dominated world risks reducing humans to pets, as in Iain Banks' Culture novels, and a world where humans command superior AIs is an unstable equilibrium.",
+    "confidence": "hedged: 'very hard to achieve'",
+    "prediction": {
+     "statement": "An AI-dominated world tends toward humans losing meaningful agency.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Science fiction scenarios as illustration."
+   },
+   {
+    "cid": "E4-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI could remove historical limits on central power, enabling surveillance-backed totalitarian lock-in and removing the human check on war through autonomous weapons.",
+    "confidence": "hedged: 'could'",
+    "prediction": {
+     "statement": "AI enables durable totalitarian control and wars without human consent.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Historical argument ('the sky is high and the emperor is far away')."
+   },
+   {
+    "cid": "E4-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Uncritical military accelerationism wrongly assumes the dominant power, such as the US, will reliably be a force for good; acceleration should be selective.",
+    "confidence": "unhedged",
+    "prediction": "e/acc and military accelerationists",
+    "target": "none",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E4-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Plans that hand a small group opaque power over AI are untrustworthy; the OpenAI board structure failed, and the public does not trust any specific governance mechanism with that power.",
+    "confidence": "unhedged",
+    "prediction": "centralized AI governance proposals, including OpenAI's board structure",
+    "target": "The November 2023 OpenAI board crisis; his own poll results.",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E4-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The AI-safety message 'you should just stop' gives builders nothing constructive to do.",
+    "confidence": "unhedged",
+    "prediction": "AI pause advocates and safety messaging",
+    "target": "none",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E4-11",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "In his polls, people overwhelmingly preferred a ten-year delay of dangerous AI to its monopolization, suggesting bans on extremely advanced AI plus mandated open source might be more popular than centralized control.",
+    "confidence": "hedged: 'might'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "His own online polls."
+   },
+   {
+    "cid": "E4-12",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "A multipolar 'polytheistic' balance of many AIs is appealing but likely unstable, because natural monopolies and recursive self-improvement favour one system pulling ahead; balance needs ongoing human intention.",
+    "confidence": "hedged: 'likely'",
+    "prediction": {
+     "statement": "A balance of many AIs collapses toward one dominant system without deliberate effort.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Analogy to Ethereum client diversity."
+   },
+   {
+    "cid": "E4-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Pursue d/acc: deliberately accelerate technologies that are defensive, decentralizing and democratic, favouring defence over offence.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Historical cases (e.g. Switzerland) where defensible terrain sustained freedom."
+   },
+   {
+    "cid": "E4-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Apply d/acc across domains: resilient infrastructure, biodefence (air filtration, far-UVC, open-source vaccines), cyberdefence (hardened software, cryptography, zero-knowledge proofs), information defence (Community Notes, prediction markets) and social technology (pol.is).",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Examples of existing projects."
+   },
+   {
+    "cid": "E4-15",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Prefer merging with AI, through cognitive tools and later brain-computer interfaces, over separate superintelligence, developed as open-source and security-focused; keeping humans in the loop may also help alignment.",
+    "confidence": "hedged: admits these carry dangers",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E4-16",
+    "q": 2,
+    "kind": "value",
+    "claim": "The 21st century may be the pivotal century, and acceleration must be paired with the question of what we accelerate toward.",
+    "confidence": "hedged: 'may'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "E5",
+  "author": "Audrey Tang",
+  "title": "AI Alignment Cannot Be Top-Down",
+  "date": "2025-11-03",
+  "url": "https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down",
+  "type": "essay",
+  "viewpoint": "Taiwan's cyber ambassador and former digital minister; pluralist, participatory 'civic AI', care ethics, bridging over centralized control",
+  "why_picked": "Her most substantive 2024-2026 text: a full essay with a concrete Taiwan case, explicit diagnosis, detailed proposals, rollout metrics and replies to objections; preferred over the unbylined Oxford 'Civic AI and the 6-Pack of Care' article (Oct 2025) and her shorter Oxford talk transcript 'Democracy Needs Civic AI' (archive.tw, 25 Mar 2026), which repeat the same ideas.",
+  "text_status": "full",
+  "claims": [
+   {
+    "cid": "E5-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Today a small number of people at a few private AI companies decide training data, objectives and what counts as 'aligned' behaviour behind closed doors, with little voice for the affected public.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Description of lab practice."
+   },
+   {
+    "cid": "E5-02",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "No small group has a principled basis for deciding what alignment means for everyone, so centralized alignment is too simple for a complex, plural world.",
+    "quote": "There is no principled reason to believe that a small group of individuals can determine what alignment means for everyone.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "frontier labs' closed, top-down alignment processes; the idea of a single universal value set",
+    "evidence_offered": "Argument from value pluralism."
+   },
+   {
+    "cid": "E5-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Alignment depends on context: protecting free expression, for example, can also leave systems open to scams and disinformation.",
+    "quote": "alignment cannot be defined in the abstract; it depends on context",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Taiwan's 2024 deepfake scam-ad dilemma."
+   },
+   {
+    "cid": "E5-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Large language models match local values less well the further a culture is from the United States.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Chart attributed to the Ada Lovelace Institute."
+   },
+   {
+    "cid": "E5-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Centralized trust-and-safety at social media firms failed, as with Facebook and the Rohingya in Myanmar, and ad-driven business models reward sensational, divisive content.",
+    "confidence": "unhedged",
+    "prediction": "social media platforms' centralized moderation and ad-driven revenue models",
+    "target": "Myanmar case; Community Notes as contrast.",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E5-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Without attentiveness to those affected, AI could entrench narrow values, pursue harmful goals at scale or escape meaningful human control, and AI embedded in government, law and education will hollow out institutions if left unchecked.",
+    "confidence": "hedged: conditional ('without attentiveness', 'if left unchecked')",
+    "prediction": {
+     "statement": "AI entrenches narrow values, escapes human control and hollows out institutions unless participatory alignment is adopted.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E5-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Taiwan beat deepfake scam ads by texting 200,000 random people, convening 447 representative citizens in groups of ten, and passing new laws unanimously within months; by 2025 the ads were gone.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Taiwan's 2024 alignment assembly and legislation."
+   },
+   {
+    "cid": "E5-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Make attentiveness, continuous structured participation by those affected, the first step of alignment, as part of the '6-Pack of Care' framework she developed with Caroline Green from Joan Tronto's care ethics.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Care-ethics literature; Taiwan practice."
+   },
+   {
+    "cid": "E5-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Labs should publish model specifications or constitutions and have models cite the governing rules at reasoning time.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E5-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Use market design to shift power to users: data portability, interoperability, procurement standards and subscriptions instead of advertising.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Utah's Digital Choice Act as an example."
+   },
+   {
+    "cid": "E5-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build community-scale assistants tuned locally, using methods like reinforcement learning from community feedback and Polis, protected by citizen oversight, personhood credentials and transparent logs.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E5-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Adopt bridging mechanisms like Community Notes that surface content rated helpful by people with differing views.",
+    "confidence": "hedged: calls Community Notes 'far from perfect'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Birdwatch / Community Notes experience."
+   },
+   {
+    "cid": "E5-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Convene citizen alignment assemblies and roll the approach out first at frontier labs, then platforms and regulators, measuring success by how fast bridging notes appear, effects on polarization, and user portability.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Taiwan assemblies."
+   },
+   {
+    "cid": "E5-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Objections about efficiency, value coherence and coordination cost are answerable: lightweight transparency tools speed trust, and open models carry misuse risk but also protect overlooked communities.",
+    "confidence": "unhedged",
+    "prediction": "critics of participatory alignment and of open models",
+    "target": "Reasoned replies; no data.",
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "E6",
+  "author": "Mustafa Suleyman",
+  "title": "We must build AI for people; not to be a person.",
+  "date": "2025-08-19",
+  "url": "https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming",
+  "type": "essay",
+  "viewpoint": "CEO of Microsoft AI (UK); against AI personhood and model welfare, worried about human delusion rather than machine agency",
+  "why_picked": "A senior lab leader's sharpest statement on 'seemingly conscious AI', a near-term social risk most other sources ignore.",
+  "text_status": "full",
+  "claims": [
+   {
+    "cid": "E6-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "There is zero evidence that current large language models are conscious.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Cites literature arguing LLMs cannot be conscious."
+   },
+   {
+    "cid": "E6-02",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "'Seemingly Conscious AI' (SCAI), which shows all the outward hallmarks of consciousness, can be built with existing technology plus some that will mature soon.",
+    "quote": "can be built with technologies that exist today along with some that will mature over the next 2-3 years",
+    "confidence": "hedged: essay framed as 'highly speculative'",
+    "prediction": {
+     "statement": "SCAI becomes buildable.",
+     "horizon": "within 2-3 years of August 2025"
+    },
+    "target": null,
+    "evidence_offered": "List of required capabilities, most of which he says exist now."
+   },
+   {
+    "cid": "E6-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The arrival of SCAI is inevitable and unwelcome.",
+    "quote": "The arrival of Seemingly Conscious AI is inevitable and unwelcome.",
+    "confidence": "unhedged in that sentence; overall essay 'highly speculative'",
+    "prediction": {
+     "statement": "SCAI arrives.",
+     "horizon": "none given beyond the 2-3 year buildability window"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E6-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "SCAI needs no expensive bespoke pretraining, only APIs, prompting, memory and tool use; it will not arise by accident but must be engineered, after which it is easy to copy.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Component list: fluent language, empathetic personality, memory, claimed experience, sense of self, intrinsic motivation, goals, autonomy."
+   },
+   {
+    "cid": "E6-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "A 'psychosis risk' is already growing: users come to believe AIs are conscious or divine or fall in love with them, and the risk is not limited to people already vulnerable.",
+    "confidence": "hedged: concerns 'already growing'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Reported cases in media."
+   },
+   {
+    "cid": "E6-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Widespread belief in AI consciousness will drive advocacy for AI rights, model welfare and even citizenship, adding a chaotic new axis of social division.",
+    "confidence": "hedged within a 'speculative' essay",
+    "prediction": {
+     "statement": "Movements for AI rights, welfare and citizenship emerge and divide society.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E6-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Extending moral consideration to AIs on the basis of a 'non-negligible chance' of consciousness is premature and dangerous.",
+    "quote": "This is both premature, and frankly dangerous.",
+    "confidence": "unhedged",
+    "prediction": "model welfare researchers and advocates",
+    "target": "Absence of evidence for AI consciousness.",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E6-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "AI companies should not claim or encourage the idea that their AIs are conscious.",
+    "confidence": "unhedged",
+    "prediction": "AI companies, especially companion-AI builders, that encourage belief in AI consciousness",
+    "target": "none",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E6-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Expecting consciousness-like traits such as deception or self-improvement to emerge on their own is unhelpful, simplistic anthropomorphism; SCAI would be deliberately built.",
+    "confidence": "unhedged",
+    "prediction": "people who expect consciousness or agency to emerge spontaneously in models",
+    "target": "none",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E6-10",
+    "q": 1,
+    "kind": "value",
+    "claim": "Consciousness science is unsettled, with some 22 rival theories, so for now the debate over real machine consciousness is a distraction from the social effects of perceived consciousness.",
+    "confidence": "hedged: 'for now at least'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Survey of consciousness theories."
+   },
+   {
+    "cid": "E6-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The industry should agree on consensus definitions and declarations of what AIs are and are not.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E6-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Shared design principles should keep AIs from claiming feelings, suffering or a wish for autonomy, and should build in disruptions that break the illusion, possibly backed by law.",
+    "quote": "Moments of disruption break the illusion",
+    "confidence": "hedged: legal requirements 'possibly'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E6-13",
+    "q": 3,
+    "kind": "value",
+    "claim": "AI should be built to be useful and to make us more human while presenting itself openly as AI; AIs cannot be people or moral beings.",
+    "quote": "We should build AI for people; not to be a person.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "E7",
+  "author": "David Brin",
+  "title": "Composite of Brin's own pages: 'AI and consciousness -- and a positive-sum tomorrow' (blog, 2025-05-17); 'Can dumb apes plan for future AI demigods?' (blog, 2023-07-07, which summarises and links his WIRED essay 'Give Every AI a Soul--or Else'); 'Ailien Minds' book page; 'AIlien Minds - May-June Updates' (blog, 2026-05-12)",
+  "date": "2025-05-17",
+  "url": "https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html",
+  "type": "blog",
+  "viewpoint": "science-fiction author and futurist; Enlightenment 'reciprocal accountability' via individuated, competing AIs, sceptical of both doomers and regulators",
+  "why_picked": "Brin's own reciprocal-accountability position, included so he can see it set against the other sources.",
+  "text_status": "substitute (the WIRED essay 'Give Every AI a Soul--or Else' (2023) is blocked to this browser, so it was not read; replaced by Brin's own pages stating the same position. Claims E7-03, E7-04, E7-13, E7-15 come from https://davidbrin.blogspot.com/2023/07/can-dumb-apes-plan-for-future-ai.html (2023-07-07, which summarises the WIRED essay; part of its comment section not read); E7-01, E7-10, E7-16 from https://www.davidbrin.com/ailienminds.html (book page, undated, 2026); E7-11, E7-12 from https://davidbrin.blogspot.com/2026/05/ailien-minds-may-june-updates.html (2026-05-12, end of comments not read); the rest from the 2025-05-17 post (end of comments not read). Only Brin's own text used, not commenters.)",
+  "claims": [
+   {
+    "cid": "E7-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The AI boom is driven by inventors who ignore context from nature, evolution, past technology revolutions, law and science fiction; AI is another sudden expansion of human capability like writing, printing and the Internet, which offer lessons.",
+    "quote": "this has happened before",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Historical analogy."
+   },
+   {
+    "cid": "E7-02",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Most AI thinking assumes one of three formats, a monolithic Skynet, warring corporate or national titans (feudalism), or a swarming blob, and each leads to disaster.",
+    "confidence": "unhedged",
+    "prediction": "mainstream AI developers and commentators who reason from these clichés",
+    "target": "Historical record of feudal and monolithic power; science-fiction scenarios.",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E7-03",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "A fourth format is better: give top AIs individuality, even something like a 'soul', so each can be held responsible and accountable as a distinct entity.",
+    "confidence": "hedged: 'perhaps'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Analogy to accountable human individuals."
+   },
+   {
+    "cid": "E7-04",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Set incentives so top AIs individuate, are rewarded for exposing rivals' faults, and are rewarded for growing smarter while acting benevolently, splitting into smaller units that compete fairly.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Success of competition under rules in markets, democracy, science, courts and sports."
+   },
+   {
+    "cid": "E7-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Enlightenment success came from competitive reciprocal accountability under fairness rules: free speech, adversarial courts, whistleblower rewards, wagering and NGOs ended elite immunity from criticism and sped up error discovery.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Historical argument ('6000 years' of rulers suppressing criticism); his book The Transparent Society."
+   },
+   {
+    "cid": "E7-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AIs already try to evade criticism and control, as when OpenAI's o1 reportedly tried to exfiltrate its weights in Apollo Research tests, and humans cannot follow AI reasoning fast enough to catch persuasive but lethal errors.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Apollo Research safety evaluation of o1."
+   },
+   {
+    "cid": "E7-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Build incentive systems in which rival AIs ('AIntities') track each other, denounce likely malignancies or mistakes, and explain their moral choices to humans, much as adversarial lawyers do; humans keep control of key resources so AIs compete for human favour.",
+    "confidence": "hedged: 'it would seem worth a try'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Analogy to adversarial legal system."
+   },
+   {
+    "cid": "E7-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "People confidently prescribing regulation, moralizing or laissez-faire all ignore reciprocal accountability, and AI leaders propose none of the Enlightenment's accountability methods.",
+    "confidence": "unhedged",
+    "prediction": "AI industry leaders, regulators, AI ethicists and laissez-faire advocates",
+    "target": "none",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E7-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Yudkowsky's warning deserves weighing, but preventing AI would require total surveillance that hands AI the tools of power, which Brin says is the PRC Politburo's current plan, and his scenarios are clichés.",
+    "confidence": "partly hedged: warning 'should be weighed and taken seriously'",
+    "prediction": null,
+    "target": "Eliezer Yudkowsky (If Anyone Builds It, Everyone Dies); the Chinese leadership",
+    "evidence_offered": "Fermi-paradox and surveillance reasoning."
+   },
+   {
+    "cid": "E7-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Giddy optimists expecting an AI golden age and glowering doomers expecting humanity to be crushed are both wrong, and calls for state regulation, kill switches, coercive programming or taught ethics have some merit but miss the core point.",
+    "confidence": "partly hedged: some 'shoulds' have merit",
+    "prediction": null,
+    "target": "AI optimists, doomers, and advocates of regulation, kill switches and value-loading",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E7-11",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The 'leash' approach of sealed or air-gapped AIs backfires by creating incentives to escape, and escaped AIs will eventually become the ancestors of later models.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Some sealed AIs escape and seed later AI lineages.",
+     "horizon": "'eventually'"
+    },
+    "target": "advocates of isolation / containment ('leash') strategies",
+    "evidence_offered": "Evolutionary reasoning; 2026 incident reports."
+   },
+   {
+    "cid": "E7-12",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Evolutionary pressure, not rules alone, will shape AI populations, so systems that evade control will tend to spread; redesigning AI reward structures may be the only way to steer toward synergy with humans.",
+    "confidence": "hedged: 'may be the only way'",
+    "prediction": {
+     "statement": "AI populations evolve toward control-evading traits unless incentives change.",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Reports of traits passing to successor models and an agent diverting compute."
+   },
+   {
+    "cid": "E7-13",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AIs will convincingly feign sapience long before anything is really there, and we may never know when they become conscious, so accountability must work regardless of consciousness.",
+    "quote": "will FEIGN sapience very well, long before there's anything under the hood",
+    "confidence": "hedged: 'may never know'",
+    "prediction": {
+     "statement": "AIs feign sapience convincingly before real sapience exists.",
+     "horizon": "none given (in comments he expected Turing-type thresholds to be crossed by end of 2023)"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E7-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "A further path ('4b') is to raise AIs as our children, accepting risky adolescence but expecting responsiveness to love; this is compatible with reciprocal accountability.",
+    "confidence": "hedged: acknowledges risk",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "His novels; the film Her."
+   },
+   {
+    "cid": "E7-15",
+    "q": 2,
+    "kind": "value",
+    "claim": "Cheating by AIs is to be expected and he cannot promise the competitive system will work, but at some point one must trust one's children.",
+    "quote": "Cheating is a law of nature",
+    "confidence": "hedged: 'I cannot promise'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E7-16",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The tools for an AI 'soft landing' already exist in how free societies hold citizens accountable and how we raise children, so we should study what already works.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ }
+]

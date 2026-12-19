@@ -1,0 +1,10 @@
+[
+ {
+  "cid": "A2-09",
+  "status": "evidence-only",
+  "match": "matched",
+  "span": "Constitutional AI (along with similar alignment methods) and mechanistic interpretability are most powerful when used together, as a back-and-forth process of improving Claude’s training and then testing for problems.",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "note": "Found Dec 19 after a rebuild worker flagged that the extracted quote alone did not support the claim. Confirmed with the browser text filter. Covers constitution-based training and interpretability; the system-card disclosure part is elsewhere in the essay."
+ }
+]

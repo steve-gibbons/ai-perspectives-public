@@ -1,0 +1,21 @@
+id: TR-SINGLE-SOURCE-001
+type: transformation-record
+status: derived
+title: "Single-source and shared claim counts"
+transformation: "python3 tools/single_source.py . (deterministic): counts authors per cluster over counted claims only."
+inputs:
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
+  - "provenance/claim_status.json sha256:71261e618b1cd3196c0f5f0abd6f4183d5f19203949d7bf953a24dedf8bc35e4"
+  - "tools/single_source.py sha256:3fb07623a717e9357224ca16e4ff71a9787e717192676cea12cc83f80ee6e6b3"
+outputs:
+  - "results/single_source_claims.md sha256:8f423ddcf85a9823cd18300c8724386794ce453763e33c6b000366aa7b8a2a20"
+  - "results/single_source_by_source.md sha256:c631dd3a721e364fcc694e76ea092ead0a2349710ae5c66139ce973b4cdffb7e"
+  - "results/shared_claims.md sha256:d509b29e41ce29353f1f34429f4cc81ee27066eb28d7120b91d0c76be1ee9d70"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

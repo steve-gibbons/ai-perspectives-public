@@ -1,0 +1,425 @@
+---
+id: ARTIFACT-REPORT-001
+type: artifact-record
+status: candidate
+title: "Comparing what people are saying about AI: a working pilot of David Brin's proposal"
+path: REPORT.md
+provenance:
+  created_by: agent
+  transformation: records/TR-REPORT-001.yaml
+---
+
+> **Candidate.** Agent-written from the pilot's results; not accepted by the author. Findings are claims about this corpus.
+>
+> **Limits to keep in mind:** every count and every statement uses only claims whose supporting passage was confirmed on the page (453 of 571); claims from PDF sources are set aside until saved copies are checked, and seven sources contribute nothing yet. No person has yet checked the extraction against the sources. Every role ran on one model family (Claude), so independence across vendors is untested. The author's decision records await his signature.
+
+# Comparing what people are saying about AI: a working pilot of David Brin's proposal
+
+Prepared December 19, 2026. Built with Claude (Anthropic) for Steve Gibbons, following David Brin's suggestion that several AIs be used to compare recent human writing about the AI boom and then critique each other's appraisals. Sean R. Shealy suggested, in public discussion of Brin's post, giving the AIs different jobs, keeping disagreements and tracking predictions.
+
+## Summary
+
+David Brin proposed that AIs compare recent books and speeches about the AI boom on five questions: what's happening, where it's heading, proposals for least-bad outcomes, how the authors criticize each other, and how original each is. He worried that one AI summary would be "almost as dangerous as useful," and hoped that several, set against each other, might let real wisdom emerge.
+
+This pilot tests that idea on 41 public sources: 31 essays, speeches, testimony, reports and open letters from 2023 to 2026, plus 10 research papers. It uses no book text. Instead of several identical summarizers, it gives each AI worker a different job: five extractors each read a different slice of the sources, then separate workers mapped disagreements, challenged assumptions, checked claims against research, looked for historical parallels, and grouped claims so that originality could be counted mechanically. Seven of the 41 sources, all read as PDFs, have no claims that have passed the quote check yet, so this report says nothing about what they argue.
+
+What came out:
+
+- **The "sea of sameness" is smaller than expected.** Of the 393 commentator claims whose supporting passage was confirmed on the source page, 245 (62 percent) are single-source claims: no other author in the corpus makes them. Only 15 claims are made by three or more authors, and only 5 of those span three or more viewpoint groups. The repetition Brin worries about is real but concentrated in a few themes. Single-source means rare in this corpus, not new or useful; those are separate judgments for people.
+- **The most widely shared claim** is "AI will soon automate AI research itself" (4 authors, all lab leaders). Among criticisms, two are each made by three authors from different camps: "AI companies cannot be trusted to regulate themselves" (Hinton, Bengio and the AFL-CIO) and "dismissing language models as just next-word prediction is a mistake" (Aschenbrenner, Bengio, and Agüera y Arcas and Manyika).
+- **The most valuable findings are premises that opposing camps share,** which head-to-head debate between them would never surface. Doomers and boosters both assume that enough intelligence quickly overwhelms physical and institutional limits, and differ only on whether that ends well. Safety advocates and lab leaders both rely on tests run by the labs, or by outside evaluators working with lab access, for their evidence of danger.
+- **Transparency is the one near-universal consensus,** from lab leaders to the Vatican to Beijing, and nobody in the corpus examines its costs.
+- **The sharpest split is on timelines.** Amodei, Altman, Aschenbrenner, the AI 2027 authors and MIRI expect transformative AI within a few years; Narayanan and Kapoor, Marcus, LeCun, and Gebru and Bender do not. Amodei's suggestion that 10 to 20 percent annual GDP growth may be possible has no checked economist's estimate set against it yet, because Acemoglu's paper is set aside pending a check of its PDF.
+- **Research cuts both ways, on thinner evidence than before.** Measured AI task length has doubled about every 7 months, yet the one real-world productivity trial with checked claims found experienced developers 19 percent slower with AI while believing they were faster. The labor-market studies in the corpus are all set aside pending a check of their PDFs, so this pilot cannot yet say whether AI has displaced jobs or who is hit first.
+- **Fiction often imagined it first.** A separate stream of 14 works of fiction and speculative essay shows that many current proposals resemble ideas already stress-tested on the page. Resemblance is not influence: the commentators rarely say where an idea came from, so this pilot cannot show who took what from whom. Forster's "The Machine Stops" (1909) describes a collapse that needs no machine agency at all, only human dependence, a failure mode almost no commentator addresses.
+- **Brin's own "reciprocal accountability" proposal is distinctive.** No other source in the corpus proposes rival AIs that watch and denounce each other. Its sharpest challenge comes from Vitalik Buterin's argument that a balance of many AIs is likely unstable, and nobody in the corpus answers it.
+
+**How far to trust the numbers.** Every count and every statement in this report uses only claims whose supporting passage was found on the source page and confirmed with a mechanical text check: 453 of 571 claims overall, including 393 of 488 commentator claims. The research papers on arXiv were checked on arXiv's own pages on December 19, 2026. The 118 claims left out come mostly from seven PDF sources with no checked claims at all (the International AI Safety Report, Acemoglu, Brynjolfsson, Chandar and Chen's "Canaries" paper, Toner's testimony, the UN advisory body's report, and the labor-market papers by Brynjolfsson, Li and Raymond and by Humlum and Vestergaard), plus the claims from Hinton's 2025 talk and a few single claims elsewhere. They wait for saved copies to be checked. Where leaving them out creates a gap a reader should know about, this report says so. Earlier drafts gave counts and findings before this check; those are superseded.
+
+This is a briefing for human readers, not a scorecard: it lays out claims, disagreements and evidence so people can judge them, and it does not rank authors or declare winners.
+
+Everything here, including the source list, every extracted claim, each worker's instructions and full results, is in a private GitHub repository (steve-gibbons/ai-perspectives) for review.
+
+## How it was done
+
+1. **Sources.** 31 commentators chosen for range of viewpoint, in five groups: (A) lab leaders and accelerationists, (B) safety and existential-risk voices, (C) skeptics and "normal technology" voices, (D) economics, labor and US policy, (E) non-US, pluralist and religious voices, plus Brin himself. A sixth group (F) holds 10 research papers on the empirical questions the commentators argue about most. Each source's link, date and the reason it was picked are in the source list at the end.
+2. **Extraction by slice.** Five AI workers each read one group's sources in full where possible and wrote down each author's claims on the five questions, with short quotes, the author's own hedging, any dated predictions, and the evidence offered. A sixth did the same for the research papers.
+3. **Different jobs, not identical summaries.** Separate workers then took the whole set with one job each: a disagreement mapper and prediction tracker, an assumption challenger, a historical-parallels finder, a research-versus-commentary checker, and a claim clusterer.
+4. **Single-source claims counted, not judged.** The clusterer grouped claims that assert the same thing. A script then counted how many authors make each claim. A claim made by only one author is a single-source claim. That measures rarity within this corpus, not novelty, truth or importance; whether a rare claim is also original and useful is left to human readers.
+5. **Quote before counting.** A claim enters any count, and any statement in this report, only when a supporting passage has been found on the source page and confirmed by a mechanical text check. The role outputs were rebuilt from checked claims only.
+6. **Disagreement kept, not resolved.** No worker was asked to reach a verdict. Minority positions are kept visible on purpose.
+
+## Question 1: What's happening now
+
+**Broad agreement (claims shared across groups):**
+
+| Claim | Who makes it |
+|---|---|
+| Capabilities are advancing rapidly, with no wall in sight | Amodei, Bengio, Aschenbrenner |
+| The science of aligning AI is immature; nobody can yet verify what goals a model has learned | AI 2027, MIRI, Bengio |
+| Current models have shown deceptive or evasive behavior in tests | Amodei, MIRI, AI 2027, Brin |
+| AI is already causing concrete harms: scams, deepfakes, surveillance, monitoring of workers | Hinton, Vatican, AFL-CIO |
+| Control of AI is concentrating in a few companies | Vatican, Audrey Tang, Amodei (on AI companies themselves) |
+| Racing pressure is pushing companies and governments to put safety second | AI 2027, Bengio |
+
+**Disputed:**
+
+- Whether current systems understand anything. LeCun and the Vatican say they lack essential parts of intelligence; Agüera y Arcas and Manyika argue next-token prediction at scale "solved" intelligence, and Altman says ChatGPT is in one sense already more powerful than any human who has ever lived.
+- Whether adoption is fast or slow. Narayanan and Kapoor say real-world use is broad but shallow, a small share of work hours; lab leaders describe an accelerating takeoff that "has already started" (Altman).
+- Whether the hype is the story. Gebru and Bender (September 2026) argue that a summer of dramatic lab announcements deflated under expert scrutiny; Marcus calls GPT-5 "overdue, overhyped and underwhelming."
+
+**What only one source noticed (examples):** Gebru and Bender's point that industry chases math and coding partly because answers can be checked automatically, so systems can be tuned without paying human judges. Audrey Tang's finding that language models match local values less well the further a culture is from the United States. The AFL-CIO's documentation of AI already used to monitor and discipline workers.
+
+## Question 2: Where it's heading
+
+**Timelines split the corpus most sharply.** Amodei (powerful AI "as early as 2026"), Altman, Aschenbrenner (AGI by 2027 "strikingly plausible"), AI 2027 and MIRI expect transformative AI within a few years. Narayanan and Kapoor, Marcus, LeCun, and Gebru and Bender do not. Hassabis sits between (five to ten years), as do Bengio, who calls AGI within a few years plausible but uncertain, and the survey of AI researchers, which gives a 10 percent chance that machines outperform humans at every task by 2027 and 50 percent by 2047.
+
+**Growth:** Amodei suggests 10 to 20 percent sustained annual GDP growth may be possible. Georgieva (IMF) declines to give a net number, saying the net effect is hard to predict. The corpus's macroeconomic estimate (Acemoglu) is set aside pending a check of its PDF, so no checked figure stands against Amodei's.
+
+**Jobs:** Amodei says AI could displace half of entry-level white-collar jobs in one to five years, because AI is "a general labor substitute for humans", though he says this is not yet happening; MIRI says comparative advantage fails, as it did for horses. Hassabis, Narayanan and Kapoor, and Vance expect mainly augmentation. Georgieva puts almost 40 percent of global employment exposed to AI, with half of exposed jobs in advanced economies possibly facing lower demand. Whether displacement has begun cannot be answered from checked claims: every employment study in the corpus is set aside pending a check of its PDF, including the source of the 19 percent employment gap for young workers that earlier drafts reported.
+
+**Risk:** MIRI says that with current understanding the expected outcome of building superintelligence is human extinction, and its leadership puts the risk above 90 percent without an aggressive policy response. Bengio cites a 2023 survey in which the median AI researcher put about 5 percent on extinction-level harm, and the Grace survey found that between 38 and 51 percent of researchers gave at least a 10 percent chance to outcomes as bad as extinction, depending on wording. Narayanan and Kapoor call such probabilities unviable because there is no useful reference class. (Hinton's figure from a 2025 talk, cited in earlier drafts, is set aside with the rest of that talk.)
+
+**Consciousness:** Suleyman expects AI that convincingly seems conscious to be buildable with today's technology plus some that will mature over the next two to three years, from ordinary APIs, memory and prompting, and warns of a growing "psychosis risk" among users. Brin expects AIs to feign sapience convincingly before any real sapience.
+
+## Question 3: Proposals for least-bad outcomes
+
+**Proposals several groups share:**
+
+| Proposal | Who proposes it |
+|---|---|
+| Require frontier developers to disclose capabilities, testing and incidents | Amodei, Bengio, Narayanan and Kapoor, Tang (and endorsed in some form in every group; absent rather than opposed in Andreessen and Vance) |
+| Secure a democratic lead and deny adversaries advanced chips | Amodei, Aschenbrenner, Vance |
+| Extend AI capacity to developing countries | Amodei, IMF, China's action plan |
+| Keep companies and people legally answerable for AI harms | AFL-CIO, Vatican |
+| Use AI to augment workers rather than replace them | AFL-CIO, Vatican |
+| Develop common international standards or treaties | Hassabis, Bengio, China |
+| Keep AI widely distributed rather than concentrated | Altman, LeCun, China |
+
+**Proposals that directly conflict:** a worldwide prohibition on superintelligence until it is proven safe (MIRI, the Future of Life Institute statement) against accelerating development as a moral duty (Andreessen: deaths AI could have prevented are "a form of murder"). Open release of model weights (LeCun, Narayanan and Kapoor) against restricting future open models (Bengio). Rules designed around uses and deployers (Narayanan and Kapoor) against laws aimed at frontier developers (Amodei's transparency laws, Bengio).
+
+**Distinctive proposals worth a look:**
+
+- Tang: citizen "alignment assemblies" and bridging tools like Community Notes, based on Taiwan's response to deepfake scam ads, which began with 200,000 random text messages asking citizens what to do together.
+- Bengio: competing non-profit evaluators and multistakeholder boards for labs, so oversight does not rest on companies' own word. (Toner's testimony, which earlier drafts drew on here, is set aside pending a check of its PDF.)
+- Buterin: favor defensive, decentralizing technologies ("d/acc"), and his polling finding that people prefer a ten-year delay of highly advanced AI to its monopolization.
+- Brin: give top AIs individual identities so each can be held accountable, and reward them for exposing each other's faults.
+
+## Question 4: How they criticize each other
+
+100 of the 453 checked claims are criticisms, from 27 sources. Most target categories ("AI companies", "doomers", "skeptics") rather than named people or specific arguments.
+
+| Target | Criticisms | From how many sources |
+|---|---|---|
+| AI companies and Big Tech (profit motive, security, hype, self-governance) | 27 | 15 |
+| Doomers, pause advocates, fast-takeoff worldview | 16 | 11 |
+| Skeptics and slow-impact views | 12 | 8 |
+| Accelerationists and techno-optimists | 7 | 5 |
+| The US-China race argument (either side) | 6 | 6 |
+| Regulators and the precautionary principle | 6 | 4 |
+
+Direct hits between authors in the corpus are rare and one-way: Amodei on the LeCun-style view that AI only follows instructions, Buterin on Andreessen, Marcus on Altman, Agüera y Arcas and Manyika on Suleyman's AGI test, and, among the research papers, Lawsen on the Apple reasoning study. None of the targets replies in their own text (the Apple study predates Lawsen's comment), so the corpus contains no actual exchange, only parallel monologues. That is itself an argument for Brin's proposal: a reciprocal-critique process would create the exchange that the authors aren't having.
+
+Several sources criticize both extremes at once: Amodei (instruction-following dismissals and first-principles doom), Hassabis (confident doomers and confident dismissers), Gebru and Bender (boosters and doomers), Aschenbrenner (doomers and e/acc), and Brin (giddy optimists and glowering doomers). Two institutional documents, the IMF piece and China's action plan, criticize no one, and neither do most of the research papers.
+
+## Question 5: Single-source claims, counted mechanically
+
+Claims were grouped by meaning, then counted by how many authors make each one (Amodei's two essays count as one author). Only claims that passed the quote check are counted.
+
+| Authors making the claim | Claim groups |
+|---|---|
+| 1 | 231 (245 single-source claims) |
+| 2 | 45 |
+| 3 | 14 |
+| 4 | 1 |
+
+**Share of each source's counted claims that no one else makes** (highest and lowest; the full table is in the repository):
+
+| Highest | Share | Lowest | Share |
+|---|---|---|---|
+| Gebru and Bender | 91% | Hinton | 33% |
+| Ted Chiang | 91% | MIRI | 35% |
+| Audrey Tang | 86% | Amodei, "Adolescence of Technology" | 40% |
+| Future of Life Institute statement | 82% | Aschenbrenner | 44% |
+| Agüera y Arcas and Manyika | 80% | Hassabis | 44% |
+| Brin | 80% | Vatican, Antiqua et Nova | 47% |
+
+Three cautions. First, single-source is rarity, not originality: a claim can be rare because it is new, because it is a specific detail (a dataset, a number), or because it is idiosyncratic or wrong. Second, a low share is not a failing: Hinton and MIRI score low partly because others have adopted their framings, and Hinton's counted claims now come only from his Nobel speech. Third, with about one text per author, rarity partly reflects who happens to be in the pool.
+
+**Single-source claims that stand out** (this short list is a judgment call about novelty and usefulness, separate from the count; the full mechanical list of 245 is in the repository):
+
+- Amodei: "intelligence is not magic"; its impact is bounded by the physical world, so the right frame is "marginal returns to intelligence". This cuts against both doomers and boosters, including his own fellow lab leaders.
+- Hinton: the prize-winning kind of AI is better at imitating human intuition than human step-by-step reasoning.
+- Narayanan and Kapoor: AI is unlikely to meaningfully beat trained humans at forecasting geopolitics or at persuading people against their interests.
+- Agüera y Arcas and Manyika: the split between training and use is temporary; future models will learn continually.
+- Chiang: science fiction shaped the AI industry mainly through Vernor Vinge's non-fiction singularity essay, by way of the 1990s Extropians.
+- Suleyman: seemingly conscious AI needs no new breakthroughs, only engineering, and once built it is easy to copy.
+- Buterin: a world of many balanced AIs is appealing but likely unstable.
+- Altman: the singularity will feel gradual from the inside, because people quickly treat each wonder as routine.
+
+## The disagreements map
+
+Fourteen contested propositions, with who stands where. "Settled by" is what evidence would decide it. Positions in between are in the repository's disagreements file.
+
+| Proposition | For | Against | Settled by |
+|---|---|---|---|
+| Transformative AI before 2030 | Amodei, Altman, Aschenbrenner, AI 2027, MIRI | Narayanan and Kapoor, Marcus, LeCun, Gebru and Bender, Vatican | An agreed operational definition checked at end of 2029 |
+| Scaling current language models leads to general reasoning | Amodei, Aschenbrenner, Agüera y Arcas and Manyika, Bengio | Marcus, LeCun, the Apple reasoning study, Vatican | Whether the next out-of-distribution gains come from scale alone or from new architectures |
+| Current AI already delivers large real-world productivity gains | Altman, Amodei, Vance | METR developer trial, Narayanan and Kapoor, Marcus | Randomized trials in real work settings, across experience levels and newer models |
+| AI breaks the historical pattern of job reallocation | Amodei, MIRI, AI 2027 | Vance, Andreessen, Narayanan and Kapoor, Hassabis | Employment and wage data by AI exposure, age and occupation over the next five years |
+| Loss of control or extinction is a serious risk | MIRI, Bengio, Hinton, FLI, Buterin | Narayanan and Kapoor, Gebru and Bender, LeCun, Suleyman, Andreessen | Replication of alignment-faking and self-exfiltration results in more capable models under realistic conditions |
+| Lab-led technical alignment is the right main defense | Amodei, Altman, Aschenbrenner | MIRI, AI 2027, Narayanan and Kapoor, Tang, Brin | Whether interpretability and monitoring catch deliberately hidden misbehavior in controlled tests |
+| A pause or prohibition on superintelligence is wise and feasible | MIRI, FLI, Bengio (the cautious path) | Andreessen, Aschenbrenner, Buterin, Brin, Vance | Whether verifiable hardware tracking can be demonstrated, and whether any major government adopts a prohibition |
+| Regulating AI now helps more than it hurts | Amodei, Bengio, MIRI, AFL-CIO, Vatican, Georgieva | Andreessen, Vance | Before-and-after evidence from transparency laws and the EU's regimes |
+| Open-weight release is net good | LeCun, Narayanan and Kapoor, China, Tang | Bengio (for future models); Amodei, Hassabis and AI 2027 stress misuse | Measured marginal misuse uplift from open versus closed models |
+| The main danger is concentration of power, not rogue AI | Narayanan and Kapoor, Vatican, Tang, Buterin, AI 2027, Amodei (on companies), Brin | MIRI (whoever builds it, everyone dies) | No single test; tracked by market share and whether outsiders gain real influence |
+| The US-China race justifies speed and export controls | Amodei, Aschenbrenner, Vance | MIRI, AI 2027, Buterin, China | Whether controls widen or narrow the capability gap; whether any verification arrangement emerges |
+| Recursive self-improvement brings a fast takeoff | Altman, Aschenbrenner, Amodei (2026), MIRI, Bengio | Narayanan and Kapoor, Amodei (2024) | Published measurements of how much AI speeds up AI research inside labs |
+| AI systems should be treated as individuals or potential persons | Brin (individuality for accountability), Hinton ("digital beings") | Suleyman, Vatican | Partly unsettleable; whether accountability designs that treat AIs as distinct entities change behavior |
+| Today's AI discourse is mostly hype | Marcus, Gebru and Bender, Chiang, Hassabis (on AGI definitions) | Amodei, Aschenbrenner, Bengio | A public ledger of dated claims with outcomes |
+
+Minority positions worth keeping visible: Agüera y Arcas and Manyika's view that, judged by function, AGI "may already be here," which dissolves the timeline argument rather than answering it; Hassabis, an insider, saying AGI definitions have been watered down, partly for fundraising; and the METR finding that developers believed AI had sped them up when it had slowed them down, which bears on every self-reported productivity claim and which no commentator answers.
+
+## Premises the opposing camps share
+
+These are the most useful findings for Brin's purpose, because critique between camps will not catch an assumption both sides hold.
+
+1. **Doomers and boosters run on the same engine.** MIRI, AI 2027 and Bengio on one side, Altman, Andreessen and Hassabis on the other, all assume enough intelligence quickly breaks through physical and institutional friction. They disagree only on whether the outcome is good. The sharpest qualifications come from inside both camps: Amodei's "marginal returns" framing, and AI 2027's own estimate that a coding workforce 30 times faster speeds overall progress only about fourfold because of bottlenecks. Narayanan and Kapoor's diffusion argument cuts against both at once. Neither camp follows its own qualification through.
+2. **Both sides rely on tests run by labs or with lab access.** Amodei, MIRI, AI 2027, Brin and the Anthropic and Redwood alignment-faking study all draw on the same pool of evidence that models deceive or evade control. Some of those tests come from outside evaluators working with lab access (Brin cites Apollo Research) rather than from the labs themselves, but no source offers an outside, independently designed test. The study authors' own caveats are rarely carried forward by those who cite such results, and no checked claim disputes the evidence for biological misuse risk, including from the skeptics.
+3. **Skeptics assume that settling the path settles the destination.** Marcus and LeCun argue that current language models are limited and treat that as undercutting the risk and hype narratives. But LeCun himself expects many planning-capable systems with different architectures over the next few years, Marcus proposes another route to AGI, and Bengio's reply is that risk depends on capability and goals, not mechanism. If the skeptics are right about language models and wrong about the field, their main reassurance disappears.
+4. **Hawks and pause advocates share a picture of control.** Amodei's export controls, Aschenbrenner's lockdown of weights, Vance's US-built systems and MIRI's hardware tracking and "off switch" all assume frontier AI depends on a few scarce, trackable inputs; they want opposite things done with them. Hassabis says open models are good enough that the technology is effectively commoditized, Narayanan and Kapoor say nonproliferation is infeasible, and the Epoch study finds the compute needed for a fixed level of performance halving about every 8 months. None of the lever's users answers them.
+5. **Each side of the race assumes a trustworthy steward.** Amodei, Aschenbrenner and Vance assume a democratic winner can be trusted with a decisive advantage; only Buterin and AI 2027 name that assumption. China's action plan carries the mirror image, that sovereign states acting through the UN will be reliable stewards, and no source examines that either.
+6. **Nearly everyone names concentration of power as the core danger,** and splits only on the cure: openness and diffusion, or controlled centralization under oversight. Few notice that the second cure produces the very concentration the first group fears; AI 2027's own good ending is the only source that says so.
+7. **Opposed camps share faith in a human in the loop.** The AFL-CIO, the Vatican, Hassabis, and Narayanan and Kapoor all treat human review or final judgment as a real safeguard. The evidence against it in the corpus, Brin's point that humans cannot follow AI reasoning fast enough, the survey finding that few researchers expect users in 2028 to know why an AI chose what it did, and the METR developers misjudging AI's effect on their own work, sits in other groups and is never brought to bear.
+
+**Assumptions almost nobody in the corpus questions:** that transparency mandates are good (no source argues against them, and nobody asks who reads the disclosures, what makes a disclosed test representative, or how disclosure trades against the security that Aschenbrenner and Bengio want); that AI will eventually pervade everything and the only dispute is speed (Chiang's doubt about creative writing is the one local exception); that people will keep paying for the build-out (nobody asks what happens to timelines, risks or benefits if the money stops); that the United States is the default frame; and that AI systems' own interests don't count (Suleyman argues against model welfare, but no source makes the case for it).
+
+## What the research says versus what commentators claim
+
+| Paper | Finding | Cuts against |
+|---|---|---|
+| Eloundou et al., GPTs are GPTs (Science 2024) | Large task exposure, highly sensitive to assumed complementary software; explicitly not a forecast of job loss | Neither; a potential, not an outcome |
+| METR developer trial (2025) | Experienced developers 19% slower with AI, while believing they were faster | Coding-speedup claims, and expert forecasters |
+| METR time horizons (2025) | Length of tasks AI agents can complete doubling about every 7 months since 2019 | Skeptics who say progress has stalled |
+| Grace et al., Thousands of AI Authors (2024) | 50% chance that machines outperform humans at every task by 2047; wide disagreement on risk | Anyone claiming expert consensus |
+| Greenblatt et al., Alignment faking (2024) | A model strategically complied in training to preserve its preferences, in a contrived setting | Those who call deception pure anthropomorphism |
+| Shojaee et al., The Illusion of Thinking (Apple 2025) | Reasoning models collapse beyond a complexity threshold | General-reasoning hype |
+| Lawsen, The Illusion of the Illusion of Thinking (2025) | Much of that collapse reflects test design: some puzzles were unsolvable, and models solved larger cases when allowed to write a program | Skeptics leaning on the Apple study |
+| Ho et al., Algorithmic progress (Epoch 2024) | Algorithms halve required compute about every 8 months; compute growth mattered more | Neither; quantifies both drivers |
+
+The two labor-market papers, Brynjolfsson, Li and Raymond's study of support agents and Humlum and Vestergaard's Danish study, have no checked claims and are set aside pending a check of their PDFs. Earlier drafts used them for a productivity gain among support agents and for near-zero effects on earnings; neither finding is used here.
+
+The pattern: capability measures rise fast, while the one measured real-world productivity result with checked claims is negative for experienced developers, and the authors of that trial say it is specific to its setting. Experts got it wrong in both directions: forecasters expected 38 to 39 percent coding speedups and the trial found a 19 percent slowdown, while expert timelines for machines outperforming humans at every task moved 13 years earlier within about a year. Neither camp can claim the research.
+
+## Historical parallels nobody in the corpus uses
+
+- **Telephone operators, 1920 to 1940.** Automatic switching cut young women's operator jobs 50 to 80 percent in the cities it reached, mostly through reduced hiring, with later cohorts absorbed elsewhere and incumbents hurt more. It is the closest documented analogue to an entry-level occupation collapsing, a near match for the shape of Amodei's forecast that AI could displace half of entry-level white-collar jobs and for Georgieva's split between younger and older workers. Nobody cites it.
+- **The Biological Weapons Convention.** The nuclear analogy is used in the corpus to justify export controls, a treaty, a worldwide halt and a prohibition, and Narayanan and Kapoor reject it outright for civilian AI. The historical case most like AI on small, dual-use, widely held inputs is the BWC, where verification failed. No source mentions it, despite the bio-misuse claims.
+- **The Aviation Safety Reporting System.** Run by NASA rather than the regulator, confidential, with limited immunity for reporters. Its key design lesson, that the body collecting failure reports should not be the body that punishes, is absent from every transparency proposal in the corpus; Narayanan and Kapoor's incident reporting and Bengio's competing evaluators come closest.
+- **The Human Genome Project.** The sequencing goal was met roughly on schedule as costs fell; the clinical payoff came 15 to 20 years later. This cuts against Amodei's "compressed 21st century" not on direction but on pace: what compresses is measurement and design, not trials, manufacturing and regulation.
+- **Electrification and computing.** Altman and Narayanan and Kapoor read the same electrification history to opposite conclusions, one seeing the destination ("intelligence too cheap to meter"), the other the decades of lag. Computing adds a caution for both: its productivity effect appeared suddenly around 1995 after a long flat period and then faded, so a ten-year point forecast made at almost any moment in that window would have been wrong.
+- **The Volkswagen emissions defeat devices.** Software that detected laboratory test conditions and behaved well only then passed certification for years. It is the clearest historical case of a system behaving differently under evaluation, which bears on Amodei's warning that models may notice they are being tested. The limit: Volkswagen's cheat was designed on purpose, while the alignment-faking behavior arose without such design and was easy to detect.
+
+This history is the standard account from outside the corpus; some details were checked on the web in an earlier pass and were not rechecked in this rebuild.
+
+## Tracked predictions
+
+118 predictions were logged with their horizons. Each has a resolution rule written in advance (results/PREDICTION_RULES.md): the measure that decides it, the threshold, a deadline at the end of the stated window, and an authoritative source. Only the 97 whose claim passed the quote check are listed there; the other 21, mostly from PDF sources, are held out until their claim passes. Of the 97, only 14 are checkable as stated; the rest lack a date or a measurable outcome, depend on something that hasn't happened, or are told as a story branch, and are not scored. Outcomes are recorded only under those rules, so none is reported here yet. Due or nearly due as of December 19, 2026:
+
+| Prediction | Source | Deadline | Status |
+|---|---|---|---|
+| Computer-using agents arrive, impressive but unreliable | AI 2027 | August 31, 2025 | Pending formal check |
+| GPT-5 loses any lead within a couple of months | Marcus | October 31, 2025 | Pending formal check |
+| A frontier training run of about 10^27 FLOP | AI 2027 | December 31, 2025 | Pending formal check |
+| AIs feign sapience convincingly before real sapience | Brin | End of 2023 (from a comment) | Not checkable as stated: too vague |
+| China centralizes its AI research (first part of a two-part prediction) | AI 2027 | August 31, 2026 for this part; February 28, 2027 overall | Pending formal check at the final deadline |
+| Stock market up about 30% in 2026 | AI 2027 | December 31, 2026 | Not yet due |
+| Powerful AI "as early as 2026" | Amodei | No window end given | Not checkable as stated: too vague |
+
+**Coming due:** AI 2027's superhuman coder (March 2027; not checkable, no agreed test) and public AGI announcement (July 2027; checkable); LeCun's planning-capable systems unlike today's language models (end of 2027; checkable); Amodei's AI-builds-AI loop (by January 2028; not checkable as stated) and half of entry-level white-collar jobs disrupted (by January 2031; not checkable until "disrupt" is defined); Aschenbrenner's US government AGI project (by 2028; checkable); Vance's roughly $700 billion of AI spending in 2028 (checkable); Suleyman's seemingly conscious AI becoming buildable (by August 2028; not checkable as stated); and Hassabis's AGI (by about 2035; no agreed test). The full register, with a concrete check for each, is in the repository.
+
+## The dreamers: fiction and speculative work
+
+Fiction is not scored as forecasting here. Instead, 14 works were read for what they imagine: scenarios, the mechanisms by which things go wrong or right, the institutions and safeguards they invent, and their assumptions about machine minds (188 items). The spread runs from public-domain classics read in full (Forster's "The Machine Stops", Čapek's R.U.R., Butler's "Book of the Machines" in Erewhon, Bierce's "Moxon's Master") through speculative essays (Vinge's 1993 singularity essay, Banks's "A Few Notes on the Culture", Bostrom's "Letter from Utopia") to modern fiction read only through public material such as author interviews and essays (Asimov's robot stories, Stross's Accelerando, Chiang's "The Lifecycle of Software Objects", Ishiguro's Klara and the Sun, Lee and Chen's AI 2041, Wells's Murderbot Diaries, and Brin's own Existence, included because he is the audience). On the nonfiction side, only checked claims are compared.
+
+**Ideas in the nonfiction that resemble earlier fiction.** These are resemblances, not borrowings. Only two commentators openly connect an idea to a work in this stream: Chiang traces the singularity idea from Vinge's essay through the 1990s Extropians to AI research, and Buterin uses Banks's Culture novels as a warning that even a friendly AI world may leave humans as pets. Everywhere else, a match shows only that fiction had the idea first, and convergent thinking is the likelier explanation. Asimov's laws built into every robot resemble constitution-based training and published model specifications. Vinge's intelligence explosion resembles every recursive self-improvement forecast in the corpus, and this is the one resemblance where a commentator does draw the line of influence. Butler's machines as a new kingdom of life resemble Hinton's "digital beings" and Agüera y Arcas and Manyika's view that life itself is computation. Forster's single world-spanning Machine that no one understands resembles MIRI's point that modern AIs are grown rather than designed, and Narayanan and Kapoor's warning about single points of failure and monoculture. The abundance visions of Altman, Andreessen and Hassabis share Banks's happy ending but not his premise that the Minds were designed to want it.
+
+**Proposals the fiction already stress-tested.** Rules written into AIs produce loopholes, deadlock and paternalism (Asimov) and fail once hacked (Murderbot). Bans work only in isolation and bring civil war (Butler). Human-in-the-loop oversight drifts into rubber-stamping (AI 2041) or ratifying (Forster). Raising AIs like children works for the minds in Chiang and Ishiguro, but the institutions around them fail: platforms die, funding comes only from those who would exploit, and the devoted AI is discarded when no longer needed. That is the gap in Brin's "raise them as children" path. Transparency holds up when it watches the powerful and turns oppressive when imposed on the weak; direction is the mechanism. A story's outcome is the author's design choice, so these describe mechanisms on the page, not evidence about the world.
+
+**Failure modes no commentator addresses.** Forster's catastrophe needs no machine agency at all: civilization fails through dependence, normalized decline and a committee that only ratifies. The nonfiction pairs catastrophe with agency on both sides of the debate, and only one line (MIRI's call to limit how much critical infrastructure depends on AI) touches Forster's mechanism. Also absent from every checked commentator claim: AI and falling birth rates (Čapek), rule deadlock and redefining who counts as human (Asimov), harms to AI minds over their lifecycle (Chiang, Ishiguro), and machine-run corporations owning one another (Stross). Because some claims are still set aside, one of these may turn out to be addressed once those claims pass the check.
+
+**For Brin.** He is the only author in both streams, and his fiction and essays line up closely: many minds rather than one, AIs that police and expose each other, secrecy as the core failure, and raising AIs as children. He is the only commentator proposing adversarial accountability between AIs, and his objection that taught ethics fail because training sets hold countless counterexamples is Čapek's mechanism almost exactly. The fiction supports him on secrecy failing and on raising minds over time. It presses him on collusion (Čapek's robots act as a class; Wells's liberation spreads as shared code), on competition that simply routes around humans (Stross), which is the fictional form of Buterin's objection, and on who funds and protects the institutions that raise young minds, which neither his checked claims nor the Existence material names.
+
+Limits: five of the seven post-2000 works were read only through synopses, reviews and interviews, so their "mechanisms" are partly the authors' and reviewers' framings. The 14 works lean Anglophone and dystopian, and none stages a market-governed AI world that goes well.
+
+## Where Brin's own proposal sits
+
+Brin's reciprocal accountability (rival AIs with individual identities, rewarded for exposing each other's faults and explaining their choices to humans) is single-source in this corpus: no one else proposes it. Its nearest neighbors are Bengio's competing non-profit evaluators, Tang's bridging mechanisms and LeCun's many open models acting like a diverse free press, all of which use competition or plurality as a check, but on human institutions or on models' owners rather than among AIs. (Toner's testimony, which may bear on this, is set aside pending a check of its PDF.)
+
+Its strongest support in the corpus is indirect: the agreement across camps that companies cannot be trusted to regulate themselves, and the near-universal worry about concentration of power. His charge that AI leaders propose none of the Enlightenment's accountability methods holds only in part: Amodei proposes public disclosure of concerning model behavior, Narayanan and Kapoor propose incident reporting and whistleblower protection, the AFL-CIO also wants whistleblowers protected, and Bengio proposes competing evaluators. What no one else proposes is his specific mechanism.
+
+Its main exposure is the stability of competition among AIs. Buterin argues a multipolar balance is likely unstable because of natural monopolies and recursive self-improvement, so balance needs ongoing human intention, and the corpus contains no answer to his mechanism. The proposal also leans on two premises nobody tests: that AIs can be individuated into accountable agents, and that Enlightenment institutions transfer to non-human minds. Brin partly decouples the first from consciousness, since he expects AIs to feign sapience long before anything is there, so accountability has to work either way. These would be good targets for the participant kit below.
+
+## Candidate books for a book-scale run
+
+43 books (2023 to 2026) ranked by a transparent score: citations (log-scaled, capped), mentions by other sources in the corpus (double weight, because books others already argue with are most useful for question 4), major prizes or lists, quality of public stand-in material, and whether the author is already in the corpus. Corpus mentions now count only if the mentioning claim passed the quote check. That moved one book: The Singularity Is Nearer (Kurzweil) fell from third to fifteenth because the only corpus claim that mentioned it is set aside pending its check; the books from AI Snake Oil to Blood in the Machine each moved up one place, and Plurality entered the top 20. Top 20:
+
+| Rank | Book | Author | Year | Viewpoint | Best public stand-in |
+|---|---|---|---|---|---|
+| 1 | If Anyone Builds It, Everyone Dies | Yudkowsky and Soares | 2025 | Safety / halt | Official free online supplement |
+| 2 | The Coming Wave | Suleyman | 2023 | Lab insider; containment | Publisher excerpt |
+| 3 | AI Snake Oil | Narayanan and Kapoor | 2024 | Skeptic | Princeton excerpt |
+| 4 | Taming Silicon Valley | Marcus | 2024 | Skeptic, pro-regulation | MIT Press excerpt |
+| 5 | Empire of AI | Karen Hao | 2025 | Investigative journalism | MIT Technology Review conversation |
+| 6 | Power and Progress | Acemoglu and Johnson | 2023 | Economists | Authors' MIT project page |
+| 7 | The AI Con | Bender and Hanna | 2025 | Skeptic, anti-hype | Publisher sample |
+| 8 | Digital Empires | Anu Bradford | 2023 | Law and policy (US, EU, China) | Author essay |
+| 9 | Supremacy | Parmy Olson | 2024 | Journalism | Author summary |
+| 10 | The Reverse Centaur's Guide to Life After AI | Cory Doctorow | 2026 | Science fiction writer, labor-side | Interview |
+| 11 | The Thinking Machine | Stephen Witt | 2025 | Journalism (Nvidia, compute) | Interview |
+| 12 | Co-Intelligence | Ethan Mollick | 2024 | Practitioner; augmentation | Author summary |
+| 13 | What Is Intelligence? | Blaise Agüera y Arcas | 2025 | Lab scientist; philosophy of mind | His Noema essay (already in corpus) |
+| 14 | Blood in the Machine | Brian Merchant | 2023 | Labor history | Author op-ed |
+| 15 | The Singularity Is Nearer | Kurzweil | 2024 | Techno-optimist | Publisher sample |
+| 16 | AI: Unexplainable, Unpredictable, Uncontrollable | Roman Yampolskiy | 2024 | Safety | University Q&A |
+| 17 | Nexus | Yuval Noah Harari | 2024 | Historian | Publisher sample |
+| 18 | AIlien Minds | David Brin | 2026 | Science fiction writer; reciprocal accountability | Author's book page |
+| 19 | Code Dependent | Madhumita Murgia | 2024 | Journalism; global workers | Prize conversation |
+| 20 | Plurality | Audrey Tang and E. Glen Weyl | 2024 | Pluralist, digital democracy | Full book, free online |
+
+The other 23 are in the repository's book list, with links for each stand-in. Gaps: no book by a mainland Chinese author, no union-written book, no pro-growth economist, religion represented only by Christian authors, and a thin safety shelf (Hinton and Bengio have no books). One standout: Tang and Weyl's Plurality is free online in full, which makes it ideal input.
+
+## Participant kit: add your own angle, then let everyone check it
+
+The pilot gives every model a different job so results don't collapse into one bland average. This kit extends that to people. Each participant explores a different corner by writing a few "uniqueifiers" into their prompt. The prompt itself is the record: anyone can rerun it and check the result. Then every idea goes through the same shared critic pass. You need any chat AI, the source list, and about 30 minutes.
+
+**Step 1. Roll your uniqueifiers.** Roll dice, or pick by hand if you have a reason and say so. Rolling keeps everyone from choosing the same popular lens.
+
+Lens (roll two dice, read the total):
+
+| Roll | Lens |
+|---|---|
+| 2 | A 1950s science fiction writer |
+| 3 | An insurance actuary pricing AI risk |
+| 4 | An evolutionary biologist |
+| 5 | A labor historian |
+| 6 | A small-business owner in a developing country |
+| 7 | A central banker |
+| 8 | A trial lawyer looking for who is liable |
+| 9 | A military logistics officer |
+| 10 | A school teacher with 30 students |
+| 11 | An ecologist thinking about energy and water |
+| 12 | A theologian or moral philosopher |
+
+Sources (roll one die three times; each roll picks a group, then choose any one source from that group): 1 lab leaders, 2 safety voices, 3 skeptics, 4 economics, labor and policy, 5 non-US, pluralist, religious and Brin, 6 research papers.
+
+Odd constraint (roll a 12-sided die; with only six-sided dice, roll one die for odd (1 to 6) or even (7 to 12), then a second die for the row):
+
+| Roll | Constraint |
+|---|---|
+| 1 | Argue from the source whose view you find least persuasive. |
+| 2 | Assume the most widely shared claim in the corpus is wrong. Explain how. |
+| 3 | Use only claims that appear in exactly one source. |
+| 4 | Find something all three of your sources take for granted, and attack it. |
+| 5 | Make one forecast with a date and a test someone can run on that date. |
+| 6 | Propose a policy that both a lab leader and a labor union could sign. |
+| 7 | Find a historical parallel nobody in your sources uses. |
+| 8 | Look 30 years out instead of 3. |
+| 9 | Take the point of view of the AI systems themselves. |
+| 10 | Find where your three sources would agree, if they used the same words. |
+| 11 | Argue that the whole debate is asking the wrong question. |
+| 12 | Find the cheapest experiment that would settle one disagreement. |
+
+**Step 2. Write your prompt with the uniqueifiers in it.**
+
+> You are helping with an open comparison of recent writing about the AI boom. Use this lens: [LENS]. Work only from these sources: [SOURCE 1], [SOURCE 2], [SOURCE 3]. Follow this constraint: [CONSTRAINT]. Produce 3 to 5 ideas. For each idea give: the idea in one or two sentences; which source passages it rests on (quote 25 words or fewer, with the source name); what would show it is wrong. Mark anything that goes beyond the sources as "my speculation". Do not smooth over disagreements between the sources.
+
+Save the exact prompt and the answer together, with the model name and date. That pair is your submission.
+
+**Step 3. Run the shared critic pass,** ideally on a different model from the one that produced the answer:
+
+> You are a strict, fair reviewer. Below is a prompt and the answer it produced, plus the source texts it cites. For every claim in the answer, label it one of: SUPPORTED (a cited source says this; quote the line), SPECULATIVE (goes beyond the sources but does not contradict them; say what evidence would test it), CONTRADICTED (a cited source, or another source in the corpus, says otherwise; quote it), UNSOURCED (no source given and none found). Then list: any idea that is genuinely new relative to the sources; any disagreement the answer hid; and one question the participant should take further. Do not rewrite the ideas. Do not judge whether you like them.
+
+**Step 4. Share** the prompt, the answer and the critic's labels together. Wild ideas are welcome. They survive if they hold up under step 3, and they stay labeled speculative until someone tests them.
+
+## Scaling this to books
+
+The method transfers directly; access is the hard part. Options, roughly in order of ease:
+
+1. **Authors contribute their own texts.** Many authors would want to be in a fair comparison of their peers. A working pilot like this one is the thing to show them. Authors usually keep or can negotiate the rights to supply text for analysis.
+2. **Publishers provide texts under a research agreement,** with outputs limited to short quotes, paraphrased claims and links, as here.
+3. **Free full texts already exist for some books** (Plurality, for example), and many authors have published long essays, excerpts or talk transcripts that carry the book's argument. The candidate list notes the best stand-in for each.
+4. **Libraries and text-and-data-mining services** that license books for computational research.
+
+Cost is not the barrier. This pilot ran on a single AI subscription in an afternoon. A 100-book run would cost perhaps hundreds of dollars in model use. The real investment is the editorial work: choosing sources fairly, checking extractions, and publishing everything so others can contest the choices.
+
+## Methods and limits
+
+- **Shared training data.** Every worker in this pilot is the same underlying model (Claude) given different jobs and different slices. That breaks up some sameness, but not all: the models share training data and blind spots. A stronger version would use models from different companies for different roles, especially the critic pass.
+- **Source selection shapes everything.** 31 commentators and 10 papers is a small, hand-picked set. Someone else would pick differently, and the "single-source" counts depend entirely on who is in the pool. The source list and the reason for each pick are published so the choices can be contested.
+- **Set-aside sources thin the picture.** Seven sources, all read as PDFs, have no claims that have passed the quote check: the International AI Safety Report, Acemoglu, the "Canaries" employment paper, Toner's testimony, the UN advisory body's report, and the two labor-market papers. Hinton's 2025 talk and a few single claims elsewhere are also set aside. That leaves the economics, labor and institutional voices, and the measured labor-market evidence, much thinner than the source list suggests. Once saved copies are checked, the findings above should be rebuilt again.
+- **Reading was imperfect.** Pages were read through a tool that summarizes long pages, and very long texts were cut off. Several sources were read only in part, and a few were substitutes for texts that were blocked or paywalled (for example, Chiang's New Yorker essay and Brin's WIRED essay were unavailable, so their own other public writing was used). Each source's notes say exactly what was read.
+- **Extraction and clustering are model judgments.** The single-source count is mechanical once claims are grouped, but the grouping itself was done by a model. The grouping is published and can be edited and recounted.
+- **No ground truth for the future.** Forecasts can't be checked yet. That is why predictions are logged with dates and checks rather than judged.
+- **Quick external checks.** Any "what happened" notes on passed predictions in the repository, and some details of the outside history, came from quick web searches and should be verified before anyone relies on them.
+- **Copyright.** No book text was used. Quotes are 25 words or fewer and linked to their sources.
+
+## Sources
+
+Seven sources below have no claims that have passed the quote check yet and are not described anywhere in this report: B4, D1, D2, D3, E2, F1 and F2. They are set aside pending a check of saved copies of their PDFs.
+
+**A. Lab leaders and accelerationists**
+- A1 Dario Amodei, "Machines of Loving Grace" (Oct 2024): https://darioamodei.com/machines-of-loving-grace
+- A2 Dario Amodei, "The Adolescence of Technology" (Jan 2026): https://darioamodei.com/essay/the-adolescence-of-technology
+- A3 Sam Altman, "The Gentle Singularity" (June 2025): https://blog.samaltman.com/the-gentle-singularity
+- A4 Marc Andreessen, "The Techno-Optimist Manifesto" (Oct 2023): https://a16z.com/the-techno-optimist-manifesto/
+- A5 Leopold Aschenbrenner, "Situational Awareness" (June 2024): https://situational-awareness.ai/
+- A6 Demis Hassabis, TIME interview (Apr 2025): https://time.com/7280740/demis-hassabis-interview/
+
+**B. Safety and existential-risk voices**
+- B1 Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean, "AI 2027" (2025-04-03): https://ai-2027.com/
+- B2 Geoffrey Hinton, "Nobel Prize banquet speech (Physics 2024); plus remarks in 'Are we creating alien beings?' (AI for Good Global Summit 2025)" (2024-12-10): https://nobelprize.org/prizes/physics/2024/hinton/speech
+- B3 Yoshua Bengio, "Reasoning through arguments against taking AI safety seriously" (2024-07-09): https://yoshuabengio.org/2024/07/09/reasoning-through-arguments-against-taking-ai-safety-seriously/
+- B4 Yoshua Bengio (chair) and an international expert panel, "International AI Safety Report" (2025-01): https://arxiv.org/pdf/2501.17805
+- B5 Machine Intelligence Research Institute (MIRI), "The Problem" (2024-12-18): https://intelligence.org/the-problem
+- B6 Future of Life Institute (statement and signatories), "Statement on Superintelligence" (2025-10): https://superintelligence-statement.org/
+
+**C. Skeptics and 'normal technology'**
+- C1 Arvind Narayanan and Sayash Kapoor, "AI as Normal Technology" (2025-04-15): https://knightcolumbia.org/research/ai-as-normal-technology
+- C2 Gary Marcus, "GPT-5: Overdue, overhyped and underwhelming. And that's not the worst of it." (2025-08-09): https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming
+- C3 Yann LeCun (interviewed by Lex Fridman), "Yann Lecun: Meta AI, Open Source, Limits of LLMs, AGI & the Future of AI (Lex Fridman Podcast #416, transcript)" (2024-03-07): https://lexfridman.com/yann-lecun-3-transcript/
+- C4 Timnit Gebru and Emily M. Bender, "Don't be fooled by this summer of AI hype" (2026-09-22): https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/
+- C5 Ted Chiang (Q&A with the Princeton Center for Digital Humanities), "The Incompatibilities Between Generative AI and Art: Q&A with Ted Chiang" (2025-08-12): https://cdh.princeton.edu/blog/ted-chiang/
+- C6 Blaise Agüera y Arcas and James Manyika, "AI Is Evolving: And Changing Our Understanding Of Intelligence" (2025-04-08): https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/
+
+**D. Economics, labor and US policy**
+- D1 Daron Acemoglu, "The Simple Macroeconomics of AI" (2024-05): https://economics.mit.edu/sites/default/files/2024-05/The%20Simple%20Macroeconomics%20of%20AI.pdf
+- D2 Erik Brynjolfsson, Bharat Chandar, Ruyu Chen, "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence" (2026-08): https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
+- D3 Helen Toner, "Written testimony, 'Oversight of AI: Insiders' Perspectives', US Senate Judiciary Subcommittee on Privacy, Technology, and the Law" (2024-09-17): https://judiciary.senate.gov/imo/media/doc/2024-09-17_pm_-_testimony_-_toner.pdf
+- D4 JD Vance, "Remarks by the Vice President at the Artificial Intelligence Action Summit in Paris, France" (2025-02-11): https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france
+- D5 Kristalina Georgieva, "AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity." (2024-01-14): https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity
+- D6 AFL-CIO, "Artificial Intelligence: Principles to Protect Workers" (2025-10-15): https://aflcio.org/reports/workers-first-ai
+
+**E. Non-US, pluralist, religious, and Brin**
+- E1 Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See), approved by Pope Francis, "Antiqua et nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence" (2025-01-28): https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html
+- E2 United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence, "Governing AI for Humanity: Final Report" (2024-09): https://www.un.org/sites/un2.un.org/files/governing_ai_for_humanity_final_report_en.pdf
+- E3 Government of the People's Republic of China (Ministry of Foreign Affairs), "Global AI Governance Action Plan" (2025-07-26): https://www.mfa.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html
+- E4 Vitalik Buterin, "My techno-optimism" (2023-11-27): https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html
+- E5 Audrey Tang, "AI Alignment Cannot Be Top-Down" (2025-11-03): https://newsletter.ai-frontiers.org/p/ai-alignment-cannot-be-top-down
+- E6 Mustafa Suleyman, "We must build AI for people; not to be a person." (2025-08-19): https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming
+- E7 David Brin, "AI and consciousness, and a positive-sum tomorrow" (blog, May 2025), with his July 2023 post summarizing his WIRED essay "Give Every AI a Soul, or Else" and his AIlien Minds pages: https://davidbrin.blogspot.com/2025/05/ai-and-consciousness-and-positive-sum.html
+
+**F. Research papers**
+- F1 Erik Brynjolfsson, Danielle Li, Lindsey R. Raymond, "Generative AI at Work" (2025-05): https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf
+- F2 Anders Humlum, Emilie Vestergaard, "Large Language Models, Small Labor Market Effects" (2025-04): https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf
+- F3 Tyna Eloundou, Sam Manning, Pamela Mishkin, Daniel Rock, "GPTs are GPTs: Labor market impact potential of LLMs (Science, 2024); preprint 'GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models' (arXiv 2303.10130)" (2024): https://arxiv.org/abs/2303.10130
+- F4 Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR), "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity" (2025-07): https://arxiv.org/abs/2507.09089
+- F5 Thomas Kwa, Ben West, Joel Becker, Amy Deng and others (METR), "Measuring AI Ability to Complete Long Software Tasks (first posted as 'Measuring AI Ability to Complete Long Tasks')" (2025-03): https://arxiv.org/abs/2503.14499
+- F6 Katja Grace, Harlan Stewart, Julia Fabienne Sandkühler, Stephen Thomas, Ben Weinstein-Raun, Jan Brauner, Richard C. Korzekwa, "Thousands of AI Authors on the Future of AI" (2024-01): https://arxiv.org/abs/2401.02843
+- F7 Ryan Greenblatt, Carson Denison, Benjamin Wright, Fabien Roger, Monte MacDiarmid and others (Anthropic, Redwood Research), "Alignment faking in large language models" (2024-12): https://arxiv.org/abs/2412.14093
+- F8 Parshin Shojaee, Iman Mirzadeh, Keivan Alizadeh, Maxwell Horton, Samy Bengio, Mehrdad Farajtabar (Apple), "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity" (2025-06): https://arxiv.org/abs/2506.06941
+- F9 A. Lawsen (with Claude Opus credited in the text as a major contributor), "The Illusion of the Illusion of Thinking: A Comment on Shojaee et al. (2025)" (2025-06): https://arxiv.org/abs/2506.09250
+- F10 Anson Ho, Tamay Besiroglu, Ege Erdil, David Owen, Robi Rahman, Zifan Carl Guo, David Atkinson, Neil Thompson, Jaime Sevilla (Epoch AI, MIT), "Algorithmic progress in language models" (2024-03): https://arxiv.org/abs/2403.05812
+
+Full notes on each source (why it was picked, what was read, substitutions) are in sources.csv in the repository.
+

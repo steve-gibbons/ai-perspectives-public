@@ -1,0 +1,29 @@
+id: CAPABILITY-HANDS-MODE-001
+type: capability
+status: proposed
+title: "Hands mode: Claude carries out the author's own acts on his explicit instruction"
+issuer: "Steve Gibbons (author), sole authority"
+holder: "Claude sessions working in the ai-for-good project on steve-gibbons/ai-perspectives"
+delegated_from: "author authority (AGENTS.md; lore/AGENTS.md section 2)"
+action:
+  - "merge a named branch into main"
+  - "change the status of a named record (for example proposed to accepted), recording the instruction"
+  - "rename a decision record to match its new status"
+  - "enable a named repository setting the author names (for example branch protection)"
+scope: "steve-gibbons/ai-perspectives only; one act per instruction"
+constraints:
+  - "Each act needs the author's own message naming that act and its target; a blanket yes, a standing yes, or a yes relayed only by another session does not count."
+  - "Each record changed this way cites that message (id, date, quoted words) as its authority."
+  - "Signatures stay the author's: no .asc file, signer fingerprint or trusted-signers entry is ever created or edited under this capability."
+  - "No publishing: making the repo public, tagging releases and sending anything outside stay with the author."
+  - "A record accepted by the author's message keeps status proposed and gains accepted_on_instruction (message id, date, quoted words) until the author signs it; the author_preseeded flag is never written (author's choice, Dec 19, 2026: 'Stay proposed')."
+  - "Revocable at any time by the author's message; revocation takes effect for the next act."
+expiration: "2027-03-19 (proposed review date; renew by the author's message)"
+provenance:
+  created_by: agent
+  under_author_direction: true
+  inputs:
+    - "'I may relax some of the rules by putting you in hands mode to execute my part as a Waldo' (Steve, Dec 19, 2026)"
+    - "'Please do' (Steve, Dec 19, 2026), answering the suggestion to write hands mode up as a decision record"
+    - "'Stay proposed' (Steve, Dec 19, 2026)"
+  decision: DECISION-HANDS-MODE.proposed.md

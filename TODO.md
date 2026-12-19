@@ -1,0 +1,33 @@
+# To do
+
+## Gap 1: verify the outcomes of predictions already due
+- [ ] For each prediction in `results/predictions.json` listed as passed or due in 2026 in `results/disagreements.md` (16 entries; the 8 with machine-readable years are batched in `crosscheck/batches/predictions-due.md`, so add the other 8 by hand), find a primary source for the outcome (official statistics, the lab's own announcement, a peer-reviewed or expert assessment). Record the link, the date read, and a verdict: met, partly met, missed, too early, or can't tell.
+- [ ] Have at least two people or tools check each verdict independently (prompt C in `kit/CROSS_CHECK_KIT.md`). Where they disagree, a person decides and writes down why.
+- [ ] Replace the pilot's quick-search notes in `results/disagreements.md` and `REPORT.md` with the verified entries.
+- [ ] Set a recurring review date (for example, each January) for predictions that fall due that year.
+
+## Gap 2: test independence from Claude
+- [ ] Run the cross-check kit on a random sample of claims with at least three non-Claude tools (planned: ChatGPT, Gemini, Perplexity, Grok, DeepSeek free tiers; Siri noted as possibly not independent of ChatGPT).
+- [ ] Re-run one extraction slice (suggest slice C, six sources) entirely on a non-Claude model and compare the claim sets: what each found that the other missed.
+- [ ] Re-cluster a sample of claims with a non-Claude model and compare single-source counts.
+- [ ] Report the agreement rates, and the splits, in `results/cross_check_summary.md`.
+
+## Other follow-ups from the threat model
+- [ ] Make a verbatim quote required for every claim, and write a script that checks each quote appears in a saved copy of the source text.
+- [ ] Save a copy (or hash) of each source text as read, with the date.
+- [ ] Write source-selection rules and open a nominations process (GitHub issues work).
+- [ ] Turn on branch protection and pull-request review before the repo goes public.
+- [ ] Tag the pilot as v0.1 before the first outside review.
+
+## From the revised threat model (Dec 19)
+- [ ] When the cross-checks run, report agreement as independent voices (Siri plus ChatGPT as one; note any tool that relays another vendor's model).
+- [ ] Re-check the six monitored sources (B1, B4, B5, B6, D2, E7) before the first outside release.
+- [ ] Decide how to handle public participants in the tally (identity, one entry per person per run) before opening the kit widely.
+- [ ] Widen the speculative stream beyond Anglophone, mostly dystopian works, including at least one work that stages a market-governed AI world going well.
+
+## From the adopted review fixes (Dec 19)
+
+- [ ] Run `python3 tools/snapshot_sources.py .` on a normal computer (Steve's Mac, once it's back after the move). Until then the claims from PDF sources (B4, D1, D2, D3, E2, F1, F2) stay quarantined, along with B2's dig.watch transcript, which blocked the cloud browser.
+- [ ] Review the 14 claims whose supporting passage was only weak (provenance/spans_batch*.json, match "weak").
+- [x] Check the F group (arXiv papers) for spans on arXiv's own abstract and HTML pages (Dec 19: 59 of 64 matched).
+- [ ] Fill predictions' stated wording from verified spans and review the thresholds set for words like "about".

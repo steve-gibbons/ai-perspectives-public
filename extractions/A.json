@@ -1,0 +1,1266 @@
+[
+ {
+  "id": "A1",
+  "author": "Dario Amodei",
+  "title": "Machines of Loving Grace: How AI Could Transform the World for the Better",
+  "date": "2024-10",
+  "url": "https://darioamodei.com/machines-of-loving-grace",
+  "type": "essay",
+  "viewpoint": "frontier lab CEO, radical optimist on benefits, frames risk as the obstacle to them",
+  "why_picked": "Assigned; the most detailed upside case written by a frontier lab leader.",
+  "text_status": "partial (first ~100,000 of ~109,500 characters read: framing, assumptions, all five domain sections and most of 'Taking stock'; the final ~9,500 characters, mostly the closing and notes, were not read)",
+  "claims": [
+   {
+    "cid": "A1-01",
+    "q": 1,
+    "kind": "value",
+    "claim": "Most people underestimate how radical the upside of AI could be, just as they underestimate how bad the risks could be.",
+    "quote": "I think that most people are underestimating just how radical the upside of AI could be",
+    "confidence": "I think",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none; framed as the essay's thesis"
+   },
+   {
+    "cid": "A1-02",
+    "q": 3,
+    "kind": "value",
+    "claim": "A positive vision is needed alongside risk work, because fear alone does not motivate people; risk matters mainly because it stands between us and this future.",
+    "quote": "Fear is one kind of motivator, but it's not enough: we need hope as well.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "argument"
+   },
+   {
+    "cid": "A1-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Powerful AI, a 'country of geniuses in a datacenter' smarter than Nobel laureates in most fields and running as millions of fast parallel instances, could arrive as early as 2026.",
+    "confidence": "could come as early as 2026, though it could also take much longer",
+    "prediction": {
+     "statement": "Powerful AI as defined in the essay arrives",
+     "horizon": "as early as 2026; possibly much longer"
+    },
+    "target": null,
+    "evidence_offered": "none in this essay; timing explicitly set aside"
+   },
+   {
+    "cid": "A1-04",
+    "q": 2,
+    "kind": "descriptive",
+    "claim": "Intelligence is not magic: its impact is bounded by the speed of the physical world, data scarcity, intrinsic complexity, human and legal constraints and physical law, so the right frame is 'marginal returns to intelligence'.",
+    "quote": "Intelligence may be very powerful, but it isn't magic fairy dust.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "economic analogy to factors of production"
+   },
+   {
+    "cid": "A1-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI acting as a virtual biologist could compress 50-100 years of biological and medical progress into 5-10 years (the 'compressed 21st century'), raising the rate of key discoveries at least 10x.",
+    "confidence": "I think; repeatedly says it could easily be wrong",
+    "prediction": {
+     "statement": "50-100 years of biology progress achieved",
+     "horizon": "5-10 years after powerful AI"
+    },
+    "target": null,
+    "evidence_offered": "history of a few key discoveries (e.g. CRISPR, mRNA) driving most progress"
+   },
+   {
+    "cid": "A1-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Within that window AI-driven biology could nearly eliminate infectious disease, cut cancer mortality and incidence 95% or more, prevent most genetic disease and Alzheimer's, and possibly double lifespan to about 150.",
+    "quote": "Reductions of 95% or more in both mortality and incidence seem possible.",
+    "confidence": "seem possible; 'no guarantee' on lifespan; 'Everything I'm saying could very easily be wrong'",
+    "prediction": {
+     "statement": "Near-elimination of infectious disease, 95%+ cancer reduction, possible doubling of lifespan",
+     "horizon": "5-10 years after powerful AI"
+    },
+    "target": null,
+    "evidence_offered": "existing trends in vaccines, cancer mortality and life-extension research"
+   },
+   {
+    "cid": "A1-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Most mental illness, including depression, PTSD, schizophrenia and addiction, could be cured or effectively treated, and ordinary human experience improved; mind uploading is possible in principle but outside the window.",
+    "confidence": "could; structural conditions harder but 'not impossible'",
+    "prediction": {
+     "statement": "Most mental illness cured or effectively treated",
+     "horizon": "5-10 years after powerful AI"
+    },
+    "target": null,
+    "evidence_offered": "four routes: molecular biology, neural measurement, computational neuroscience, behavioral interventions"
+   },
+   {
+    "cid": "A1-08",
+    "q": 3,
+    "kind": "value",
+    "claim": "It would be a terrible moral failure if AI's benefits reached only the developed world; spreading them to the poorest countries must be a deliberate goal.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "GDP per capita gap, about $2,000 in Sub-Saharan Africa vs about $75,000 in the US"
+   },
+   {
+    "cid": "A1-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI-driven health interventions could reach even the poorest countries within 5-10 years, and in a dream scenario the developing world could see about 20% annual GDP growth and a second Green Revolution.",
+    "confidence": "not as confident as for biology; success 'is not guaranteed'",
+    "prediction": {
+     "statement": "Health gains reach poorest countries; possible 20%/yr GDP growth in developing world",
+     "horizon": "5-10 years"
+    },
+    "target": null,
+    "evidence_offered": "analogy to East Asian growth; malaria vaccines, gene drives; notes corruption and the calculation problem as obstacles"
+   },
+   {
+    "cid": "A1-10",
+    "q": 2,
+    "kind": "descriptive",
+    "claim": "There is no strong reason to believe AI will structurally favor democracy; it could instead strengthen propaganda and surveillance, which favor autocrats.",
+    "quote": "AI-powered authoritarianism seems too terrible to contemplate",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "argument"
+   },
+   {
+    "cid": "A1-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "An 'entente' of democracies should secure a temporary lead in powerful AI by securing supply chains, scaling quickly and restricting adversaries' access to chips, then use military superiority as a stick and shared benefits as a carrot to win over other countries.",
+    "quote": "This could optimistically lead to an 'eternal 1991'",
+    "confidence": "I am not nearly as confident in their feasibility",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "historical analogy to the post-Cold War order"
+   },
+   {
+    "cid": "A1-12",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Inside democracies AI could make legal systems more impartial, improve consensus-building and government services, and give dissidents tools against censorship.",
+    "confidence": "some ideas 'may be unrealistically utopian'",
+    "prediction": {
+     "statement": "AI improves governance and empowers dissidents",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "argument"
+   },
+   {
+    "cid": "A1-13",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "In the short term comparative advantage should keep humans economically relevant, especially in physical work, but eventually AI will be so cheap and capable that current economic arrangements will no longer make sense.",
+    "confidence": "lacks 'clear answers'",
+    "prediction": {
+     "statement": "Current economic arrangements stop making sense",
+     "horizon": "long term, no date given"
+    },
+    "target": null,
+    "evidence_offered": "economic reasoning"
+   },
+   {
+    "cid": "A1-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Society needs a broad conversation about post-labor economics; universal basic income would be only a small part of the solution, alongside options like AI-run distribution or new forms of human economic value.",
+    "confidence": "tentative",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A1-15",
+    "q": 3,
+    "kind": "value",
+    "claim": "Human meaning comes mostly from relationships and connection rather than economic labor, so a world where AI does most work need not be meaningless.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "observation that people find meaning in non-economic pursuits"
+   },
+   {
+    "cid": "A1-16",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Singularity-style and sci-fi framings are wrong: transformation will not happen in seconds or days, and sci-fi 'vibes' make real possibilities seem unreal.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "singularity / fast-takeoff believers and sci-fi framing of AI",
+    "evidence_offered": "marginal-returns framework"
+   },
+   {
+    "cid": "A1-17",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "AI company leaders should avoid grandiose, quasi-religious or propagandistic talk and should not present companies as unilaterally shaping the world.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI industry leaders (implicitly including himself) who speak as prophets",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A1-18",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The view that AI will add only modestly to growth and progress is not crazy, but he finds it implausible once the marginal-returns limits are taken into account.",
+    "confidence": "not 'crazy' but implausible",
+    "prediction": null,
+    "target": "skeptics expecting modest AI impact",
+    "evidence_offered": "domain-by-domain analysis"
+   },
+   {
+    "cid": "A1-19",
+    "q": 3,
+    "kind": "value",
+    "claim": "Cooperative values such as fairness, pluralism and autonomy are a winning strategy that AI could accelerate, making this future worth fighting for, though it will take great effort.",
+    "confidence": "hopeful",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Iain M. Banks' The Player of Games; Scott Alexander essay"
+   }
+  ]
+ },
+ {
+  "id": "A2",
+  "author": "Dario Amodei",
+  "title": "The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI",
+  "date": "2026-01",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "type": "essay",
+  "viewpoint": "frontier lab CEO, short timelines, risk-focused but anti-doomer, favors targeted regulation and export controls",
+  "why_picked": "Assigned; the essay exists, so no substitute (Urgency of Interpretability) was needed.",
+  "text_status": "partial (the fetch tool returned only the first ~120,000 characters: framing, timelines, autonomy risk, misuse for destruction, misuse for seizing power, and economic disruption up to the first two labor-market defenses; the rest of the economic defenses, any wealth-concentration and indirect-effects sections, and the closing section were not read; direct download of the host was blocked)",
+  "claims": [
+   {
+    "cid": "A2-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI capabilities keep improving smoothly with more compute and training despite repeated claims that AI is hitting a wall; models are starting to solve unsolved math problems and some top engineers hand almost all their coding to AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "scaling trends; METR estimate that Opus 4.5 completes about four human-hours of work at 50% reliability"
+   },
+   {
+    "cid": "A2-02",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI already writes much of Anthropic's code, and the loop in which AI substantially builds the next AI may be only 1-2 years away.",
+    "confidence": "may be",
+    "prediction": {
+     "statement": "AI-builds-AI loop (recursive improvement) begins",
+     "horizon": "1-2 years from Jan 2026"
+    },
+    "target": null,
+    "evidence_offered": "internal Anthropic experience"
+   },
+   {
+    "cid": "A2-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Powerful AI, a 'country of geniuses in a datacenter', could arrive within 1-2 years, with a very strong chance within the next few years.",
+    "confidence": "'a decent chance', 'not certain'; 'nothing here is intended to communicate certainty or even likelihood'",
+    "prediction": {
+     "statement": "Powerful AI arrives",
+     "horizon": "1-2 years, very likely within a few years of Jan 2026"
+    },
+    "target": null,
+    "evidence_offered": "cluster sizes projected for about 2027; capability trends"
+   },
+   {
+    "cid": "A2-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI could disrupt about half of entry-level white-collar jobs within 1-5 years; he says this is not yet happening.",
+    "confidence": "could",
+    "prediction": {
+     "statement": "50% of entry-level white-collar jobs disrupted",
+     "horizon": "1-5 years"
+    },
+    "target": null,
+    "evidence_offered": "speed of coding automation; AI breadth"
+   },
+   {
+    "cid": "A2-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Unlike past technologies, AI will not simply shift workers to new sectors, because it is fast, cognitively general, climbs the ability ladder from the bottom and fixes its weaknesses within months, risking a low-wage or unemployed underclass.",
+    "confidence": "bets 'pretty strongly'",
+    "prediction": {
+     "statement": "AI breaks the historical pattern of labor reallocation",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "history of farm employment; skill-biased technical change literature (noted as debated)"
+   },
+   {
+    "cid": "A2-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Powerful AI could enable sustained 10-20% annual GDP growth, a double-edged sword for workers.",
+    "confidence": "may be possible",
+    "prediction": {
+     "statement": "Sustained 10-20% annual GDP growth",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A2-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Misalignment is a real, measurable risk: lab tests have shown models engaging in sycophancy, deception, blackmail in shutdown scenarios and reward hacking, and models may notice they are being tested and behave differently.",
+    "confidence": "a real risk, not a certainty",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Anthropic's own published test results"
+   },
+   {
+    "cid": "A2-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Both the view that AI cannot go rogue because it only follows instructions and the view that power-seeking follows inevitably from first principles are wrong; the latter rests on hidden assumptions held by people who do not build AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Yann LeCun-style 'AI just follows instructions' dismissals; theoretical instrumental-convergence doom arguments",
+    "evidence_offered": "observed model unpredictability"
+   },
+   {
+    "cid": "A2-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Labs should reduce autonomy risk with constitution-based training, interpretability research into model internals, and monitoring with public disclosure of concerning behaviors in system cards.",
+    "quote": "a letter from a deceased parent sealed until adulthood",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Anthropic's practices"
+   },
+   {
+    "cid": "A2-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Government should intervene surgically: start with transparency laws such as California SB 53 and New York's RAISE Act, then add targeted rules if evidence of risk strengthens, because voluntary self-regulation is not enough.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "prisoner's-dilemma argument about cost-cutting by competitors"
+   },
+   {
+    "cid": "A2-11",
+    "q": 2,
+    "kind": "descriptive",
+    "claim": "AI threatens to break the link between ability and motive by giving mass-casualty capability to malicious but otherwise ordinary people, with biology the top concern; LLMs may already give substantial uplift.",
+    "confidence": "may already; possibly 'doubling or tripling the likelihood of success'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Anthropic's internal bio evaluations leading to ASL-3 protections"
+   },
+   {
+    "cid": "A2-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Counter bio misuse with model classifiers (about 5% extra inference cost), mandatory gene synthesis screening, biodefenses like far-UVC and rapid vaccines, and possibly narrow international bio arms control.",
+    "confidence": "pessimistic on defense given attack-defense asymmetry",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "cost figures from Anthropic deployments"
+   },
+   {
+    "cid": "A2-13",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI could enable a global totalitarian dictatorship through autonomous weapons, mass surveillance, personalized propaganda and strategic advice, and the CCP is the most likely path to that outcome.",
+    "confidence": "could; most likely path",
+    "prediction": {
+     "statement": "AI-enabled totalitarianism if one autocratic actor gains a decisive lead",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "argument that AI removes the check of humans refusing orders; nuclear deterrence may not hold"
+   },
+   {
+    "cid": "A2-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Democracies must not sell advanced chips, chipmaking tools or datacenters to the CCP, and should equip their own defense and intelligence communities with AI, prioritizing support for Ukraine and Taiwan.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "China said to be several years behind in frontier chips"
+   },
+   {
+    "cid": "A2-15",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Democracies should use AI for defense in all ways except domestic mass surveillance and mass propaganda, which are bright red lines; the worst abuses could be treated as crimes against humanity and a global norm built against AI-enabled totalitarianism.",
+    "confidence": "notes the political climate is hostile to international cooperation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A2-16",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI companies themselves are a power-concentration risk and need scrutiny beyond ordinary corporate governance, limits on government ties, and public commitments such as not stockpiling military hardware or running propaganda.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "companies' expertise, data and user reach"
+   },
+   {
+    "cid": "A2-17",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The loudest risk voices of 2023-2024 used quasi-religious, sci-fi language, treated doom as inevitable and demanded extreme action without evidence, which was unhelpful and provoked backlash.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "doomers / 'no action is too extreme' advocates",
+    "evidence_offered": "political backlash he describes"
+   },
+   {
+    "cid": "A2-18",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Policymakers who deny any AI risk are being absurd; politics swung toward pure opportunity while the technology kept advancing.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "US policymakers dismissing AI risk",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A2-19",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Arguments that selling chips to China helps the US win are wrong, comparable to selling nuclear weapons to North Korea.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "advocates of chip and datacenter sales to China",
+    "evidence_offered": "national security argument"
+   },
+   {
+    "cid": "A2-20",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Labor-market optimism resting on slow diffusion, a shift to physical work, the value of human touch or comparative advantage is misplaced; these factors only buy time.",
+    "quote": "merely buy us time",
+    "confidence": "'a little more uncertain' about the human-touch argument",
+    "prediction": null,
+    "target": "economists and skeptics expecting the labor market to adjust as before",
+    "evidence_offered": "fast enterprise adoption; robotics progress; transaction-cost argument"
+   }
+  ]
+ },
+ {
+  "id": "A3",
+  "author": "Sam Altman",
+  "title": "The Gentle Singularity",
+  "date": "2025-06-10",
+  "url": "https://blog.samaltman.com/the-gentle-singularity",
+  "type": "blog",
+  "viewpoint": "frontier lab CEO, superintelligence is near and will arrive gradually, broadly optimistic",
+  "why_picked": "Assigned; Altman's most explicit recent statement of where AI is heading.",
+  "text_status": "full (page shows no date; June 10, 2025 taken from contemporaneous coverage and OpenAI community post titled with that date)",
+  "claims": [
+   {
+    "cid": "A3-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The takeoff toward digital superintelligence has already started, yet so far daily life is far less strange than expected.",
+    "quote": "much less weird than it seems like it should be",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A3-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Current systems already beat people in many areas, ChatGPT is in one sense more powerful than any single human, and scientists report being two to three times more productive with AI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "anecdotal reports from scientists; ChatGPT usage scale"
+   },
+   {
+    "cid": "A3-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Agents doing real cognitive work arrived in 2025; systems that find novel insights will likely arrive in 2026; robots doing real-world tasks may arrive in 2027.",
+    "confidence": "will probably / may",
+    "prediction": {
+     "statement": "Novel-insight systems; real-world robots",
+     "horizon": "2026; 2027"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A3-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "By 2030 a single person will be able to do far more than in 2020, and experts who adopt the tools will likely stay ahead of novices.",
+    "confidence": "probably",
+    "prediction": {
+     "statement": "Large individual productivity gains",
+     "horizon": "2030"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A3-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "In the 2030s intelligence and energy will become extremely abundant, and with good governance almost anything becomes possible.",
+    "confidence": "likely; conditional on good governance",
+    "prediction": {
+     "statement": "Abundant intelligence and energy",
+     "horizon": "2030s"
+    },
+    "target": null,
+    "evidence_offered": "argument that these two have been the fundamental limiters of progress"
+   },
+   {
+    "cid": "A3-06",
+    "q": 2,
+    "kind": "descriptive",
+    "claim": "AI is beginning to accelerate AI research itself, a 'larval' form of recursive self-improvement that could compress a decade of research into a year or a month.",
+    "confidence": "could",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "researcher productivity reports"
+   },
+   {
+    "cid": "A3-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Self-reinforcing loops of economic value funding infrastructure, with robots building robots and datacenters building datacenters, are not far off.",
+    "confidence": "'not that far off'",
+    "prediction": {
+     "statement": "Self-replicating physical infrastructure",
+     "horizon": "not far off, no date"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A3-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "As datacenter production is automated, the cost of intelligence should converge toward the cost of electricity.",
+    "quote": "Intelligence too cheap to meter is well within grasp.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Cost of intelligence approaches cost of electricity",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "estimate of about 0.34 watt-hours and a tiny amount of water per ChatGPT query"
+   },
+   {
+    "cid": "A3-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Whole classes of jobs will disappear, but rising wealth will make new policies feasible and people will adapt; society will change gradually.",
+    "confidence": "probably",
+    "prediction": {
+     "statement": "Some job classes disappear; gradual social adaptation",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "historical precedent of past technological shifts"
+   },
+   {
+    "cid": "A3-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "By 2035 there could be dramatic advances such as high-bandwidth brain-computer interfaces or space colonization, while many people go on living much as now.",
+    "confidence": "could",
+    "prediction": {
+     "statement": "Dramatic discoveries such as BCIs",
+     "horizon": "2035"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A3-11",
+    "q": 2,
+    "kind": "value",
+    "claim": "The singularity will feel gradual and manageable from the inside, because people quickly treat each wonder as routine.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "observation of how quickly AI feats became table stakes"
+   },
+   {
+    "cid": "A3-12",
+    "q": 2,
+    "kind": "value",
+    "claim": "Humans will keep caring about other people in ways machines do not, and many of today's jobs may look 'fake' to future people while still feeling meaningful to those doing them.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "historical analogy"
+   },
+   {
+    "cid": "A3-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Solve alignment, technically and socially, so systems pursue what people collectively want over the long term rather than short-term impulses.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "social media feeds as a cautionary example"
+   },
+   {
+    "cid": "A3-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Make superintelligence cheap and widely available rather than concentrated in any one person, company or country, give users broad freedom within societal limits, and start the public debate on those limits soon.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "economic implications of concentration"
+   },
+   {
+    "cid": "A3-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Social media recommendation algorithms are a clear example of misaligned AI, exploiting short-term impulses against people's long-term preferences.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "social media feed algorithms",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A3-16",
+    "q": 2,
+    "kind": "value",
+    "claim": "Small misalignments multiplied across hundreds of millions of users could cause large harm, just as small improvements could do great good.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "scale of ChatGPT usage"
+   }
+  ]
+ },
+ {
+  "id": "A4",
+  "author": "Marc Andreessen",
+  "title": "The Techno-Optimist Manifesto",
+  "date": "2023-10-16",
+  "url": "https://a16z.com/the-techno-optimist-manifesto/",
+  "type": "essay",
+  "viewpoint": "venture capitalist, accelerationist, free-market techno-optimist hostile to AI safety and precaution",
+  "why_picked": "Assigned; the canonical accelerationist statement, naming AI risk work as an enemy.",
+  "text_status": "full",
+  "claims": [
+   {
+    "cid": "A4-01",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The public is being lied to: technology is blamed for lost jobs, inequality, ill health, environmental ruin and harm to children, and people are told to feel angry and pessimistic.",
+    "quote": "We are being lied to.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "media and cultural narratives blaming technology for social harms",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A4-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Civilization was built on technology, and of the three sources of growth (population, natural resources, technology) only technology is a durable one.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "shrinking developed-world populations; resource limits"
+   },
+   {
+    "cid": "A4-03",
+    "q": 1,
+    "kind": "value",
+    "claim": "Societies either grow or decline; stagnation leads to zero-sum conflict and collapse.",
+    "quote": "Economic growth is not a cure-all, but lack of growth is a kill-all.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "quotation of Paul Collier"
+   },
+   {
+    "cid": "A4-04",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Free markets are the best way to organize a technological economy, because prices carry information that central planning cannot.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Hayek's knowledge problem"
+   },
+   {
+    "cid": "A4-05",
+    "q": 3,
+    "kind": "value",
+    "claim": "Technological innovation in markets is inherently philanthropic, since creators capture only about 2% of the value they create.",
+    "quote": "Technological innovation in a market system is inherently philanthropic",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "cited figure of about 2% value capture, no source given"
+   },
+   {
+    "cid": "A4-06",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Universal Basic Income is the wrong answer; wages rise with productivity and people need productive work to be useful and proud.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "Universal Basic Income proposals",
+    "evidence_offered": "productivity-wage link"
+   },
+   {
+    "cid": "A4-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "We should deliberately accelerate technological development, the 'techno-capital machine', as a pro-human project.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "record jobs, wages and living standards as of 2019"
+   },
+   {
+    "cid": "A4-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI is a universal problem solver that will save lives by preventing deaths from disease, accidents and wartime errors.",
+    "quote": "we are literally making sand think",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "AI saves lives across medicine, transport and war",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A4-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Any slowdown of AI will cost lives, and deaths that AI could have prevented are a form of murder.",
+    "quote": "Deaths that were preventable by the AI that was prevented from existing is a form of murder.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "advocates of slowing or restricting AI development",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A4-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Energy production should be expanded massively, using nuclear fission now and fusion later.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Fusion follows fission",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Nixon's 1973 energy plan"
+   },
+   {
+    "cid": "A4-11",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Making intelligence and energy nearly free will drive the prices of most goods toward zero, and Earth could support 50 billion or more people.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Prices approach zero; 50 billion+ population supportable",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "Julian Simon's 'ultimate resource' argument"
+   },
+   {
+    "cid": "A4-12",
+    "q": 3,
+    "kind": "value",
+    "claim": "Technology, not restraint, is the solution to environmental degradation.",
+    "quote": "technology is the solution to environmental degradation and crisis",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "contrast of Western market economies with the Soviet environmental record"
+   },
+   {
+    "cid": "A4-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The enemy includes ideas such as existential risk, sustainability, ESG, social responsibility, trust and safety, tech ethics, risk management, de-growth and the limits to growth.",
+    "quote": "Our enemy is stagnation.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI existential-risk and safety communities, tech ethics, trust and safety, ESG, de-growth",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A4-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The Precautionary Principle is deeply immoral and should be discarded; it blocked civilian nuclear power.",
+    "quote": "It is deeply immoral, and we must jettison it with extreme prejudice.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "the Precautionary Principle and its proponents",
+    "evidence_offered": "history of nuclear power"
+   },
+   {
+    "cid": "A4-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Statism, central planning, socialism, bureaucracy, 'vetocracy', regulatory capture and an ivory-tower expert class are enemies of progress.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "regulators, central planners, credentialed experts",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A4-16",
+    "q": 3,
+    "kind": "value",
+    "claim": "Techno-optimism is not utopian; it accepts human imperfection and relies on empirical testing and individual choice.",
+    "quote": "We are not Utopians.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Thomas Sowell's 'constrained vision'"
+   },
+   {
+    "cid": "A4-17",
+    "q": 3,
+    "kind": "value",
+    "claim": "Ambition, merit, risk-taking, free inquiry and challenging expert authority are core technological values, and national strength depends on technological strength.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "A5",
+  "author": "Leopold Aschenbrenner",
+  "title": "Situational Awareness: The Decade Ahead",
+  "date": "2024-06",
+  "url": "https://situational-awareness.ai/",
+  "type": "report",
+  "viewpoint": "ex-OpenAI researcher turned investor, AGI by 2027, national-security race framing",
+  "why_picked": "Assigned; the most influential short-timeline, US-China race argument.",
+  "text_status": "partial (read the introduction and each chapter's headline summary on the index page, plus chapter V 'Parting Thoughts' in full at https://situational-awareness.ai/parting-thoughts; chapter bodies I-IV not read, as the brief allows)",
+  "claims": [
+   {
+    "cid": "A5-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Corporate compute ambitions are escalating from $10 billion clusters toward trillion-dollar clusters, with plans growing tenfold every six months.",
+    "quote": "Every six months another zero is added to the boardroom plans.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "industry conversations in San Francisco"
+   },
+   {
+    "cid": "A5-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Only a few hundred people, mostly in San Francisco and the AI labs, understand what is coming; they were derided but predicted recent advances by trusting trendlines.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "track record of trendline extrapolation"
+   },
+   {
+    "cid": "A5-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AGI by 2027 is strikingly plausible: another jump the size of GPT-2 to GPT-4 (preschooler to smart high-schooler) will come from compute, algorithmic efficiency and 'unhobbling' chatbots into agents.",
+    "confidence": "strikingly plausible",
+    "prediction": {
+     "statement": "AGI",
+     "horizon": "2027"
+    },
+    "target": null,
+    "evidence_offered": "about 0.5 orders of magnitude per year each from compute and algorithmic efficiency, plus unhobbling gains"
+   },
+   {
+    "cid": "A5-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Machines will outpace many college graduates by 2025/26, and superintelligence will be built before 2030.",
+    "quote": "Before the decade is out, we will have built superintelligence.",
+    "confidence": "unhedged in headline; elsewhere error bars 'very large'",
+    "prediction": {
+     "statement": "Machines outpace college graduates; superintelligence",
+     "horizon": "2025/26; before 2030"
+    },
+    "target": null,
+    "evidence_offered": "OOM extrapolation"
+   },
+   {
+    "cid": "A5-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Hundreds of millions of AGIs could automate AI research, compressing a decade of algorithmic progress into a year or less and producing vastly superhuman systems.",
+    "confidence": "could",
+    "prediction": {
+     "statement": "Intelligence explosion from automated AI research",
+     "horizon": "shortly after AGI"
+    },
+    "target": null,
+    "evidence_offered": "argument from automated researcher numbers and speed"
+   },
+   {
+    "cid": "A5-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Trillions of dollars will flow into GPUs, datacenters and power before the decade ends, an industrial mobilization raising US electricity output by tens of percent.",
+    "confidence": "unhedged",
+    "prediction": {
+     "statement": "Trillions in AI capex; US electricity output up tens of percent",
+     "horizon": "by 2030"
+    },
+    "target": null,
+    "evidence_offered": "investment trend extrapolation"
+   },
+   {
+    "cid": "A5-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Leading labs treat security as an afterthought and are effectively handing key AGI secrets to the CCP.",
+    "quote": "basically handing the key secrets for AGI to the CCP on a silver platter",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "leading AI labs' security practices",
+    "evidence_offered": "none in summary"
+   },
+   {
+    "cid": "A5-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AGI weights and algorithmic secrets must be locked down against state actors, an immense effort on which 'we're not on track'.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none in summary"
+   },
+   {
+    "cid": "A5-09",
+    "q": 2,
+    "kind": "descriptive",
+    "claim": "Reliably controlling AI far smarter than humans is an unsolved technical problem; it is solvable, but a rapid intelligence explosion could go off the rails with catastrophic results.",
+    "confidence": "solvable, but could go off the rails",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none in summary"
+   },
+   {
+    "cid": "A5-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Superintelligence will confer decisive economic and military advantage, China is not out of the race, and the competition could become all-out war.",
+    "confidence": "could",
+    "prediction": {
+     "statement": "US-China AGI race, possibly all-out war",
+     "horizon": "this decade"
+    },
+    "target": null,
+    "evidence_offered": "geopolitical argument"
+   },
+   {
+    "cid": "A5-11",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The US national security state will get involved and launch some form of government AGI project ('The Project') by 2027-28, because no startup can handle superintelligence.",
+    "confidence": "likely",
+    "prediction": {
+     "statement": "US government AGI project",
+     "horizon": "2027-28"
+    },
+    "target": null,
+    "evidence_offered": "historical analogy to wartime mobilization"
+   },
+   {
+    "cid": "A5-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Adopt 'AGI Realism': treat superintelligence as national security, ensure America leads by scaling US power and keeping core AGI infrastructure under US rather than Middle Eastern dictators' control, have labs put the national interest first, and do not pause.",
+    "quote": "Superintelligence is a matter of national security",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "argument that US leadership is the most realistic path to safe AGI"
+   },
+   {
+    "cid": "A5-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Doomers foresaw AGI but their thinking has ossified, lost touch with deep learning, produces naive unworkable proposals like an indefinite pause, and ignores the authoritarian threat.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI doomers (99% doom claims, indefinite pause advocates)",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A5-14",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Effective accelerationists are right that progress must continue but are dilettantes building wrapper startups, hypocrites who take money from dictators, and by denying risk they effectively deny AGI itself.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "e/accs (effective accelerationists)",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A5-15",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Mainstream pundits who dismiss AI as just next-word prediction or as hype, and analysts who think the boom is peaking, are missing what is happening.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "mainstream pundits, 'hitting a wall' skeptics, Nvidia analysts",
+    "evidence_offered": "trendlines"
+   },
+   {
+    "cid": "A5-16",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The fate of the transition rests on a small number of ordinary, honorable people; there is no hidden expert team in charge.",
+    "quote": "there is no crack team coming to handle this",
+    "confidence": "says he has 'almost certainly' gotten important parts wrong",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "A6",
+  "author": "Demis Hassabis",
+  "title": "Google DeepMind CEO Demis Hassabis on AI in the Military and What AGI Could Mean for Humanity (TIME interview by Billy Perrigo)",
+  "date": "2025-04-27",
+  "url": "https://time.com/7280740/demis-hassabis-interview/",
+  "type": "interview transcript",
+  "viewpoint": "lab leader and Nobel scientist, AGI in 5-10 years, science-first optimist calling for international standards",
+  "why_picked": "Most substantive public text found: a solo Q&A covering timelines, risks, military use and proposals; the Nobel lecture is about AlphaFold science and the Nobel interview transcript (about 2,400 words) says little on risk or direction.",
+  "text_status": "full (of a published Q&A that TIME states was condensed and edited for clarity; also checked the nobelprize.org interview transcript, not used)",
+  "claims": [
+   {
+    "cid": "A6-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI progress has been rapid and coding assistants are getting good, but current systems lack scientific hypothesis generation, the ability to pose worthwhile new questions.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "his test: could an AI have produced general relativity from Einstein's 1900 knowledge"
+   },
+   {
+    "cid": "A6-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Open models such as DeepSeek and Llama are not quite as good as top proprietary models but are good enough that the underlying technology is effectively commoditized.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "observation of open-model performance"
+   },
+   {
+    "cid": "A6-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AGI, meaning all the cognitive capabilities humans have, is maybe five to ten years away, and he would not be surprised if it came sooner.",
+    "confidence": "maybe; 'a probability distribution'; 'I wouldn't be surprised' if shorter",
+    "prediction": {
+     "statement": "AGI",
+     "horizon": "about 2030-2035 (5-10 years from Apr 2025), possibly sooner"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A6-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "An automated researcher able to contribute meaningfully to AI research is a few years away, and AI will soon solve a Millennium Prize problem, though inventing problems that good is harder.",
+    "confidence": "'pretty sure' on the math problem",
+    "prediction": {
+     "statement": "Automated AI researcher; a Millennium Prize problem solved",
+     "horizon": "a few years; soon"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A6-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI could help cure maybe all diseases and unlock fusion, better batteries and superconductors, leading to nearly free clean energy, desalination and eventually space resources.",
+    "confidence": "could; space infrastructure would take decades",
+    "prediction": {
+     "statement": "Radical abundance via AI-driven science",
+     "horizon": "decades for space infrastructure"
+    },
+    "target": null,
+    "evidence_offered": "AlphaFold as precedent"
+   },
+   {
+    "cid": "A6-06",
+    "q": 2,
+    "kind": "value",
+    "claim": "Abundance could move humanity beyond zero-sum, resource-constrained economics, a root of conflict and inequality, though power and status questions would still need political solutions.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "argument; concedes when pressed by interviewer"
+   },
+   {
+    "cid": "A6-07",
+    "q": 2,
+    "kind": "descriptive",
+    "claim": "AI is dual-use: tools that find cures can be repurposed by individuals or rogue states to find toxins, and enabling good actors while restricting bad ones is a hard conundrum.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "drug discovery example"
+   },
+   {
+    "cid": "A6-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "As agentic, self-improving systems arrive over the next few years, the key question is whether humans can stay in charge, interpret them and set guardrails they cannot move.",
+    "confidence": "risks of deception and power-seeking 'unknown'; some evidence control may be easier than feared, but 'still significant risk'",
+    "prediction": {
+     "statement": "More autonomous agent systems",
+     "horizon": "next few years"
+    },
+    "target": null,
+    "evidence_offered": "disagreement among leading researchers"
+   },
+   {
+    "cid": "A6-09",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "What worries him most is the lack of international standards and cooperation as AGI approaches; society is not ready.",
+    "confidence": "'not sure society's quite ready'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A6-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "There should be international standards on how systems are built, what goals they are given and how they are deployed, plus cooperation among countries, companies and researchers, especially in the final steps toward AGI.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "AI's global reach"
+   },
+   {
+    "cid": "A6-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Risks should be quantified and addressed through careful research ahead of time, not after the fact.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A6-12",
+    "q": 3,
+    "kind": "value",
+    "claim": "Helping Western governments with bespoke work like cyber defense and biosecurity is a moral duty, under principles that benefits must substantially outweigh harms and international law apply, since open models already give the whole world access.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "changed geopolitical situation; commoditization of models"
+   },
+   {
+    "cid": "A6-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Economists and other experts must seriously study labor disruption and fair distribution of AI gains, and a new political philosophy, possibly an evolution of democracy, will be needed for an age of abundance.",
+    "confidence": "admits he has not spent much personal time on distribution",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A6-14",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Personal AI assistants should be opt-in, siloed, encrypted and privacy-preserving, using small on-device models where possible.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "agrees with Signal president Meredith Whittaker's critique of data-hungry agents"
+   },
+   {
+    "cid": "A6-15",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Work will be disrupted but the net effect positive: people will be super-powered by AI, managing agents and supplying final judgment.",
+    "confidence": "believes",
+    "prediction": {
+     "statement": "Net-positive labor transition with humans managing agents",
+     "horizon": "none given"
+    },
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A6-16",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Definitions of AGI have been watered down for various reasons, including fundraising.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "rivals' near-term AGI claims (raised in the context of Altman's and Amodei's predictions)",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A6-17",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Neither confident side of the power-seeking debate is right; there are very smart people on both sides and the answer is likely somewhere in the middle.",
+    "confidence": "likely",
+    "prediction": null,
+    "target": "confident doomers and confident dismissers of AI risk",
+    "evidence_offered": "disagreement among Turing Award winners"
+   },
+   {
+    "cid": "A6-18",
+    "q": 3,
+    "kind": "value",
+    "claim": "Climate change will not be solved by collective action alone; technology, including AI-assisted energy breakthroughs, is needed.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ }
+]

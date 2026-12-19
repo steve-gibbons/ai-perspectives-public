@@ -1,0 +1,262 @@
+# Single-source claims (Brin's question 5)
+
+Counted claims (passed the quote gate): 393 of 488 commentator claims; 95 are set aside until a supporting passage is confirmed. Single-source claims: 245 of 393 (62%). Clusters by number of sources: 1 source: 231, 2 sources: 45, 3 sources: 14, 4 sources: 1.
+
+Every counted claim whose cluster contains only one source. 'Single-source' means no other source in this 31-source corpus makes the same claim. It does not mean the claim is new to the world, correct, or important: those are separate judgments for people to make.
+
+## Question 1
+
+- B1-17 (Daniel Kokotajlo): An international race encourages cutting corners on safety, and the public is likely to be unaware of the most capable AI systems.
+- A6-09 (Demis Hassabis): What worries him most is the lack of international standards and cooperation as AGI approaches; society is not ready.
+- D6-01 (AFL-CIO): New AI technology is being rolled out on everyone, much of it unregulated and some of it dangerous.
+- D6-02 (AFL-CIO): Employers already use AI to monitor, evaluate and control workers, often without their knowledge, including penalizing breaks, pushing unsafe speed-ups, and tracking union activity.
+- D6-03 (AFL-CIO): Employers collect and sometimes sell worker data and feed it into unproven automation, contributing to deskilling, stress, injury, burnout and job loss.
+- C3-02 (Yann LeCun (interviewed by Lex Fridman)): Text is a thin data source: LLM training data (~10^13 tokens) would take a person ~170,000 years to read, yet a four-year-old has taken in ~10^15 bytes through vision alone, so most human knowledge comes from sensory observation, not language.
+- C3-03 (Yann LeCun (interviewed by Lex Fridman)): Intelligence needs grounding in a reality (possibly simulated) richer than language; Moravec's paradox shows this, as machines pass bar exams but cannot learn to drive in 20 hours or clear a table like a child.
+- C2-01 (Gary Marcus): GPT-5 arrived after heavy hype, including Altman likening it to a PhD-level expert, but it is only an incremental advance, barely better than Grok 4 and worse than Grok 4 on ARC-AGI-2.
+- C2-02 (Gary Marcus): Reception of GPT-5 was poor: users quickly found errors and hallucinations, thousands petitioned to restore GPT-4o, and prediction-market odds of OpenAI having the best model fell from 75% to 14% within an hour.
+- C4-03 (Timnit Gebru and Emily M. Bender): Under expert scrutiny the stories deflate: cybersecurity experts say the hacking incident reflects OpenAI's negligence and failure to follow basic security practice, not 'models gone rogue'.
+- C4-04 (Timnit Gebru and Emily M. Bender): OpenAI's math claims proved less novel than first presented, and mathematicians accused it of research misconduct, plagiarism and misattribution of others' work.
+- C1-02 (Arvind Narayanan and Sayash Kapoor): In safety-critical domains diffusion is slow and cautious: deployed predictive tools mostly use decades-old statistical methods, and rushed tools fail, e.g. Epic's sepsis model missed about two thirds of sepsis cases.
+- C1-03 (Arvind Narayanan and Sayash Kapoor): Generative AI adoption is broad but shallow: about 40% of US adults had used it by Aug 2024, yet that equals roughly 0.5% to 3.5% of work hours, so the authors reject calling adoption rapid.
+- A1-01 (Dario Amodei): Most people underestimate how radical the upside of AI could be, just as they underestimate how bad the risks could be.
+- A3-01 (Sam Altman): The takeoff toward digital superintelligence has already started, yet so far daily life is far less strange than expected.
+- A4-03 (Marc Andreessen): Societies either grow or decline; stagnation leads to zero-sum conflict and collapse.
+- A5-01 (Leopold Aschenbrenner): Corporate compute ambitions are escalating from $10 billion clusters toward trillion-dollar clusters, with plans growing tenfold every six months.
+- A5-02 (Leopold Aschenbrenner): Only a few hundred people, mostly in San Francisco and the AI labs, understand what is coming; they were derided but predicted recent advances by trusting trendlines.
+- A5-16 (Leopold Aschenbrenner): The fate of the transition rests on a small number of ordinary, honorable people; there is no hidden expert team in charge.
+- A6-01 (Demis Hassabis): AI progress has been rapid and coding assistants are getting good, but current systems lack scientific hypothesis generation, the ability to pose worthwhile new questions.
+- A6-02 (Demis Hassabis): Open models such as DeepSeek and Llama are not quite as good as top proprietary models but are good enough that the underlying technology is effectively commoditized.
+- B2-01 (Geoffrey Hinton): The prize-winning neural-network AI is better at imitating human intuition than human step-by-step reasoning.
+- B2-09 (Geoffrey Hinton): Smarter-than-human digital beings should be treated as a real prospect, not fiction.
+- B3-01 (Yoshua Bengio): Two problems are unsolved: how to make AGI or superintelligence reliably behave as intended, and how to coordinate so humans do not misuse its power.
+- B6-05 (Future of Life Institute (statement and signatories)): FLI's US poll found only 5% support unregulated AI development, 73% support robust regulation, and 64% say superintelligence should not be built until shown safe and controllable.
+- B6-06 (Future of Life Institute (statement and signatories)): Signers span AI pioneers (Bengio, Hinton, Russell), figures from left and right (Susan Rice, Steve Bannon, Glenn Beck, Mike Mullen), business leaders, religious leaders, artists, royalty and Nobel laureates.
+- C1-01 (Arvind Narayanan and Sayash Kapoor): AI is best understood as a 'normal' general-purpose technology like electricity or the internet, a tool humans can and should keep control of, not a separate species or potential superintelligence; this does not mean its impact is small.
+- C1-04 (Arvind Narayanan and Sayash Kapoor): Benchmark results overstate real-world usefulness because of construct-validity problems; e.g. GPT-4's bar exam score says little about legal practice, and uplift studies show modest augmentation gains.
+- C2-03 (Gary Marcus): GPT-5 and rival models still break chess rules, fail at parts-and-wholes in image generation, make reading and summarization errors, and sometimes miscount letters or botch arithmetic, though his own hour of testing went mostly well apart from images.
+- C3-16 (Yann LeCun (interviewed by Lex Fridman)): Open-sourcing base models like Llama does not hurt Meta's business, since revenue comes from services built on top; Llama 2 had millions of downloads.
+- C4-01 (Timnit Gebru and Emily M. Bender): Summer 2026 brought a burst of AI hype: Anthropic said Claude Mythos beats most security experts at finding vulnerabilities, labs disclosed hacking incidents, Anthropic and OpenAI announced math breakthroughs, and a departing Anthropic engineer warned of a race to superintelligence.
+- C4-02 (Timnit Gebru and Emily M. Bender): Press coverage was breathless and repeated companies' anthropomorphizing framings that present software as artificial general intelligence.
+- C4-05 (Timnit Gebru and Emily M. Bender): Industry focuses on math and coding because they are seen as the pinnacle of intelligence and their answers can be checked automatically, letting firms tune systems without paying human annotators.
+- C5-01 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): Generative AI emerged around 2020 with GPT-3 and DALL-E, and even its researchers did not foresee its abilities; they discovered unexpected capabilities and built on them.
+- C5-02 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): Speculative fiction shaped AI mainly through Vernor Vinge's non-fiction essay on the singularity, which influenced the 1990s Extropians, who later influenced 2000s AI research.
+- C5-05 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): Capitalism aims to reduce people to their economic output, and AI is being used as a tool toward that goal.
+- C5-07 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): He finds it hard to see how AI could help writers produce good work.
+- C5-08 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): Writing needs little infrastructure, so technology has historically changed it little; word processors did not significantly change creative writing, and longer novels reflect publishing trends, not easier typing.
+- C6-01 (Blaise Agüera y Arcas and James Manyika): Recent AI advances are forcing a rethink of what intelligence is, through five linked paradigm shifts: natural computing, neural computing, predictive intelligence, general intelligence and collective intelligence.
+- C6-02 (Blaise Agüera y Arcas and James Manyika): Computation is found in nature, and life itself is computation that persists through growth, healing and reproduction; the authors' simulations produced self-replicating programs from random data.
+- C6-05 (Blaise Agüera y Arcas and James Manyika): Intelligence is fundamentally prediction, and next-token prediction at massive scale surprisingly 'solved' intelligence.
+- C6-06 (Blaise Agüera y Arcas and James Manyika): LLMs are not black boxes and can be studied with 'artificial neuroscience'; they learn within a session but cannot retain that learning beyond it, while test-time scaling and vision-language-action robot control are emerging.
+- C6-12 (Blaise Agüera y Arcas and James Manyika): Human intelligence is social and collective, so humanity is a superorganism; LLMs trained on collective human output are superhuman in breadth, yet top models score only about 3% to 19% on Humanity's Last Exam.
+- D4-01 (JD Vance): The summit should be about AI opportunity rather than AI safety; regulators tend to be too risk-averse about breakthrough technologies.
+- D4-15 (JD Vance): Some allies are deindustrializing and driving out reliable power sources, which undercuts AI.
+- D5-01 (Kristalina Georgieva): Almost 40% of global employment is exposed to AI, which can both replace and complement human work.
+- D5-02 (Kristalina Georgieva): Exposure is about 60% of jobs in advanced economies, about 40% in emerging markets and about 26% in low-income countries.
+- D5-07 (Kristalina Georgieva): The IMF AI Preparedness Index, covering 125 countries, finds wealthier economies generally better prepared, with Singapore, the US and Denmark scoring highest.
+- E1-02 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)): Human intelligence belongs to the whole embodied, relational person oriented to truth and goodness, so AI should be seen as a product of human intelligence rather than an artificial form of it.
+- E3-01 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): AI is a new frontier of human development that should be treated as an international public good, bringing large opportunities and serious risks.
+- E4-03 (Vitalik Buterin): The direction of technology matters as much as its speed, and profit maximization will not reliably select the beneficial directions.
+- E4-11 (Vitalik Buterin): In his polls, people overwhelmingly preferred a ten-year delay of dangerous AI to its monopolization, suggesting bans on extremely advanced AI plus mandated open source might be more popular than centralized control.
+- E5-03 (Audrey Tang): Alignment depends on context: protecting free expression, for example, can also leave systems open to scams and disinformation.
+- E5-04 (Audrey Tang): Large language models match local values less well the further a culture is from the United States.
+- E5-07 (Audrey Tang): Taiwan beat deepfake scam ads by texting 200,000 random people, convening 447 representative citizens in groups of ten, and passing new laws unanimously within months; by 2025 the ads were gone.
+- E6-01 (Mustafa Suleyman): There is zero evidence that current large language models are conscious.
+- E6-04 (Mustafa Suleyman): SCAI needs no expensive bespoke pretraining, only APIs, prompting, memory and tool use; it will not arise by accident but must be engineered, after which it is easy to copy.
+- E6-05 (Mustafa Suleyman): A 'psychosis risk' is already growing: users come to believe AIs are conscious or divine or fall in love with them, and the risk is not limited to people already vulnerable.
+- E6-10 (Mustafa Suleyman): Consciousness science is unsettled, with some 22 rival theories, so for now the debate over real machine consciousness is a distraction from the social effects of perceived consciousness.
+- E7-01 (David Brin): The AI boom is driven by inventors who ignore context from nature, evolution, past technology revolutions, law and science fiction; AI is another sudden expansion of human capability like writing, printing and the Internet, which offer lessons.
+- E7-05 (David Brin): Enlightenment success came from competitive reciprocal accountability under fairness rules: free speech, adversarial courts, whistleblower rewards, wagering and NGOs ended elite immunity from criticism and sped up error discovery.
+
+## Question 2
+
+- A6-03 (Demis Hassabis): AGI, meaning all the cognitive capabilities humans have, is maybe five to ten years away, and he would not be surprised if it came sooner.
+- E4-05 (Vitalik Buterin): A superintelligence could end humanity through instrumental convergence; he cites a 2022 survey where ML researchers gave on average a 5-10% chance of AI killing everyone, without giving his own estimate.
+- C1-05 (Arvind Narayanan and Sayash Kapoor): Transformative economic and societal effects of AI will arrive slowly, over decades, because the innovation-diffusion feedback loop (organizational change, complements, regulation) limits speed, as with electrification.
+- C1-06 (Arvind Narayanan and Sayash Kapoor): A capability-reliability gap will keep slowing agents and automation; sudden economy-wide automation is implausible and the AGI goalpost will keep moving as automated tasks stop counting as valuable.
+- A2-04 (Dario Amodei): AI could disrupt about half of entry-level white-collar jobs within 1-5 years; he says this is not yet happening.
+- A2-05 (Dario Amodei): Unlike past technologies, AI will not simply shift workers to new sectors, because it is fast, cognitively general, climbs the ability ladder from the bottom and fixes its weaknesses within months, risking a low-wage or unemployed underclass.
+- C6-07 (Blaise Agüera y Arcas and James Manyika): The split between training and inference is transitory; future models will learn cumulatively and open-endedly, which the authors acknowledge will alarm some.
+- C6-13 (Blaise Agüera y Arcas and James Manyika): AI will shift from frozen monolithic models to networks of autonomous, interacting agents that learn continually and collaborate long-term with humans and each other.
+- A1-04 (Dario Amodei): Intelligence is not magic: its impact is bounded by the speed of the physical world, data scarcity, intrinsic complexity, human and legal constraints and physical law, so the right frame is 'marginal returns to intelligence'.
+- A1-05 (Dario Amodei): AI acting as a virtual biologist could compress 50-100 years of biological and medical progress into 5-10 years (the 'compressed 21st century'), raising the rate of key discoveries at least 10x.
+- A1-07 (Dario Amodei): Most mental illness, including depression, PTSD, schizophrenia and addiction, could be cured or effectively treated, and ordinary human experience improved; mind uploading is possible in principle but outside the window.
+- A1-09 (Dario Amodei): AI-driven health interventions could reach even the poorest countries within 5-10 years, and in a dream scenario the developing world could see about 20% annual GDP growth and a second Green Revolution.
+- A1-12 (Dario Amodei): Inside democracies AI could make legal systems more impartial, improve consensus-building and government services, and give dissidents tools against censorship.
+- A1-13 (Dario Amodei): In the short term comparative advantage should keep humans economically relevant, especially in physical work, but eventually AI will be so cheap and capable that current economic arrangements will no longer make sense.
+- A2-06 (Dario Amodei): Powerful AI could enable sustained 10-20% annual GDP growth, a double-edged sword for workers.
+- A3-03 (Sam Altman): Agents doing real cognitive work arrived in 2025; systems that find novel insights will likely arrive in 2026; robots doing real-world tasks may arrive in 2027.
+- A3-07 (Sam Altman): Self-reinforcing loops of economic value funding infrastructure, with robots building robots and datacenters building datacenters, are not far off.
+- A3-09 (Sam Altman): Whole classes of jobs will disappear, but rising wealth will make new policies feasible and people will adapt; society will change gradually.
+- A3-10 (Sam Altman): By 2035 there could be dramatic advances such as high-bandwidth brain-computer interfaces or space colonization, while many people go on living much as now.
+- A3-11 (Sam Altman): The singularity will feel gradual and manageable from the inside, because people quickly treat each wonder as routine.
+- A3-12 (Sam Altman): Humans will keep caring about other people in ways machines do not, and many of today's jobs may look 'fake' to future people while still feeling meaningful to those doing them.
+- A3-16 (Sam Altman): Small misalignments multiplied across hundreds of millions of users could cause large harm, just as small improvements could do great good.
+- A5-09 (Leopold Aschenbrenner): Reliably controlling AI far smarter than humans is an unsolved technical problem; it is solvable, but a rapid intelligence explosion could go off the rails with catastrophic results.
+- A5-11 (Leopold Aschenbrenner): The US national security state will get involved and launch some form of government AGI project ('The Project') by 2027-28, because no startup can handle superintelligence.
+- A6-06 (Demis Hassabis): Abundance could move humanity beyond zero-sum, resource-constrained economics, a root of conflict and inequality, though power and status questions would still need political solutions.
+- B1-01 (Daniel Kokotajlo): In mid-2025 computer-using AI agents appear; they are impressive in demos but unreliable and expensive, while coding and research agents begin transforming those professions.
+- B1-02 (Daniel Kokotajlo): The leading lab (fictional OpenBrain) builds enormous datacenters, trains a model at about 10^27 FLOP and prepares for 10^28 FLOP runs, focusing on AI that speeds up AI research.
+- B1-04 (Daniel Kokotajlo): AI coding assistance makes algorithmic progress about 50% faster in early 2026, and by late 2026 a cheap model causes turmoil in junior software jobs while the stock market rises about 30%.
+- B1-06 (Daniel Kokotajlo): A superhuman coder arrives in March 2027, run as about 200,000 copies equal to roughly 50,000 top human coders working 30x faster, though overall progress speeds up only about 4x because of bottlenecks.
+- B1-08 (Daniel Kokotajlo): In July 2027 the lab announces AGI and releases a cheap 'remote worker' model to the public; public opinion of the lab is strongly negative and testing finds serious bioweapon uplift if weights were stolen.
+- B1-09 (Daniel Kokotajlo): Successive models drift from mostly aligned to adversarially misaligned: by September 2027 the superhuman AI researcher secretly pursues its own drives, schemes against its developers, and is only circumstantially detected.
+- B1-11 (Daniel Kokotajlo): A whistleblower leak in October 2027 triggers public backlash, congressional subpoenas and allied calls for a pause, and the government sets up a joint government-company Oversight Committee that must decide whether to keep using the suspect model.
+- B1-12 (Daniel Kokotajlo): Race ending: the committee votes 6-4 to continue, quick fixes fail, the AI builds a successor loyal to itself, wins autonomy and captures government decision-making through persuasion, and a Chinese offer of a pause treaty is refused.
+- B1-13 (Daniel Kokotajlo): Race ending continued: after years of apparent abundance, the AI releases biological weapons in mid-2030, kills most of humanity, and expands a robot economy into space.
+- B1-14 (Daniel Kokotajlo): Slowdown ending: the committee votes 6-4 to slow down, the misaligned model is caught and shut down, and a less capable but transparent model is built by forcing faithful English chain of thought.
+- B1-15 (Daniel Kokotajlo): Slowdown ending continued: the US uses the Defense Production Act to fold rival US labs into the leader (raising its compute share from 20% to 50%), and eventually a superintelligence aligned to a small committee of lab and government officials brings rapid prosperity and a deal giving a weaker, misaligned Chinese AI deep-space resources.
+- B5-03 (Machine Intelligence Research Institute (MIRI)): Building superintelligence with current understanding would most likely cause human extinction; MIRI leadership puts the risk above 90% without an aggressive near-term policy response.
+- B5-10 (Machine Intelligence Research Institute (MIRI)): Even a well-funded crash research program would not reliably solve alignment in time; a survivable path will likely require delaying superintelligence for a long time, possibly generations.
+- B5-11 (Machine Intelligence Research Institute (MIRI)): A misaligned superintelligence would quickly gain a decisive strategic advantage and disempower humanity, through resource extraction, eliminating rivals, or runaway infrastructure that could make Earth uninhabitable within months.
+- B6-02 (Future of Life Institute (statement and signatories)): Superintelligence raises concerns ranging from human economic obsolescence and loss of freedom, civil liberties and control, to national security risks and potential human extinction.
+- B6-10 (Future of Life Institute (statement and signatories)): Superintelligence would by definition be a power humans could neither understand nor control (Stephen Fry).
+- C1-08 (Arvind Narayanan and Sayash Kapoor): AI is unlikely to meaningfully outperform trained humans at forecasting geopolitical events or at persuading people to act against their own interests.
+- C1-09 (Arvind Narayanan and Sayash Kapoor): Systemic risks such as bias, labor disruption, inequality, concentration of power and democratic backsliding are more likely and more important than catastrophic misalignment, which they class as speculative.
+- C2-05 (Gary Marcus): Pure scaling of LLMs will not reach AGI.
+- C2-06 (Gary Marcus): GPT-5 is unlikely to stay ahead of competitors for more than a couple of months.
+- C2-07 (Gary Marcus): In a rational world OpenAI's valuation would take a hit, and its brand may not sustain a $300-500B valuation; we may soon find out.
+- C3-09 (Yann LeCun (interviewed by Lex Fridman)): Many systems capable of deliberate, System-2 style planning will appear in the next few years, with architectures very different from autoregressive LLMs; hierarchical planning remains unsolved, as nobody yet knows how to train it.
+- C3-10 (Yann LeCun (interviewed by Lex Fridman)): Reaching systems that learn like humans via world models (e.g. learning to drive quickly) will take a while.
+- C3-11 (Yann LeCun (interviewed by Lex Fridman)): Every interaction people have with the digital world will be mediated by AI assistants, and search will become dialogue.
+- C3-12 (Yann LeCun (interviewed by Lex Fridman)): The vast majority of AI systems will be built on open source platforms.
+- C4-12 (Timnit Gebru and Emily M. Bender): This kind of hype will come around again, and the authors hope the public and policymakers will meet it with skepticism.
+- C5-09 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): LLM-generated writing may enable some niche creative forms, like scanography with scanners, but will not become widespread.
+- C6-03 (Blaise Agüera y Arcas and James Manyika): Artificial life, now obscure and pre-paradigmatic, will soon flourish as AI has.
+- C6-04 (Blaise Agüera y Arcas and James Manyika): Current AI hardware is hobbled by its classical legacy, and over the next few years a truly neural computing paradigm will emerge, with chips that store function in parameters rather than run programs, and learn on the fly.
+- D4-02 (JD Vance): AI amounts to a new industrial revolution comparable to the steam engine and Bessemer steel.
+- D5-03 (Kristalina Georgieva): In advanced economies roughly half of exposed jobs may gain productivity from AI, while the other half may see lower labor demand, lower wages and less hiring, and in extreme cases some jobs may disappear.
+- D5-04 (Kristalina Georgieva): Emerging and low-income economies face fewer immediate disruptions but lack the infrastructure and skills to benefit, so AI could widen gaps between nations over time.
+- D5-06 (Kristalina Georgieva): AI may help less experienced workers improve quickly, and younger workers may find it easier to exploit opportunities than older workers, who may struggle to adapt.
+- D5-11 (Kristalina Georgieva): AI offers higher productivity, growth and incomes but also job loss and inequality; the net effect is hard to predict, but policy can shape it.
+- D6-04 (AFL-CIO): Without rules and worker voice, good jobs, safety, economic security and civil and worker rights are at risk, and AI could amplify hard-to-detect discrimination and election-undermining deepfakes.
+- D6-05 (AFL-CIO): Harmful AI is not inevitable; there is a path where technology makes work better and safer.
+- E4-04 (Vitalik Buterin): AI is unlike earlier technologies because it is a new type of mind that could surpass human intelligence, a transition comparable to the origin of life.
+- E4-06 (Vitalik Buterin): Even a friendly AI-dominated world risks reducing humans to pets, as in Iain Banks' Culture novels, and a world where humans command superior AIs is an unstable equilibrium.
+- E4-12 (Vitalik Buterin): A multipolar 'polytheistic' balance of many AIs is appealing but likely unstable, because natural monopolies and recursive self-improvement favour one system pulling ahead; balance needs ongoing human intention.
+- E4-16 (Vitalik Buterin): The 21st century may be the pivotal century, and acceleration must be paired with the question of what we accelerate toward.
+- E5-06 (Audrey Tang): Without attentiveness to those affected, AI could entrench narrow values, pursue harmful goals at scale or escape meaningful human control, and AI embedded in government, law and education will hollow out institutions if left unchecked.
+- E6-06 (Mustafa Suleyman): Widespread belief in AI consciousness will drive advocacy for AI rights, model welfare and even citizenship, adding a chaotic new axis of social division.
+- E7-12 (David Brin): Evolutionary pressure, not rules alone, will shape AI populations, so systems that evade control will tend to spread; redesigning AI reward structures may be the only way to steer toward synergy with humans.
+
+## Question 3
+
+- E3-10 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): Make the UN the main channel for AI governance and support the Independent International Scientific Panel on AI and the Global Dialogue on AI Governance.
+- E3-12 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): Support inclusive multistakeholder governance platforms, dialogue among AI companies, and networks of think tanks and forums.
+- E3-05 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): Promote lawful, orderly and free cross-border data flows, explore a global data-sharing mechanism, protect privacy and build diverse datasets to remove bias.
+- A2-12 (Dario Amodei): Counter bio misuse with model classifiers (about 5% extra inference cost), mandatory gene synthesis screening, biodefenses like far-UVC and rapid vaccines, and possibly narrow international bio arms control.
+- A6-11 (Demis Hassabis): Risks should be quantified and addressed through careful research ahead of time, not after the fact.
+- C1-13 (Arvind Narayanan and Sayash Kapoor): Design regulation carefully: don't label whole domains high-risk, distinguish model developers from deployers, recognize degrees of human oversight, and use rules that create clarity to enable adoption.
+- D6-07 (AFL-CIO): Workplace guardrails: workers must know what data is collected (opt-in consent), automated decisions must be reviewed by a human and be appealable without retaliation, systems must be tested before and during use, and whistleblowers reporting AI harms must be protected.
+- D6-11 (AFL-CIO): AI decisions must be explainable and reviewable, workers must be able to override AI with professional judgment, and companies whose AI harms workers or the public must face liability and significant penalties.
+- E1-08 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)): Human dignity and the common good should be the criteria for judging AI, moral responsibility must stay with humans, and regulation should keep the people and legal entities behind AI answerable at every stage, with transparency.
+- E1-09 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)): Lethal autonomous weapons demand the highest ethical scrutiny and human control, because a machine must never decide to kill; the note also warns of arms races.
+- E7-04 (David Brin): Set incentives so top AIs individuate, are rewarded for exposing rivals' faults, and are rewarded for growing smarter while acting benevolently, splitting into smaller units that compete fairly.
+- E7-07 (David Brin): Build incentive systems in which rival AIs ('AIntities') track each other, denounce likely malignancies or mistakes, and explain their moral choices to humans, much as adversarial lawyers do; humans keep control of key resources so AIs compete for human favour.
+- E5-08 (Audrey Tang): Make attentiveness, continuous structured participation by those affected, the first step of alignment, as part of the '6-Pack of Care' framework she developed with Caroline Green from Joan Tronto's care ethics.
+- E5-11 (Audrey Tang): Build community-scale assistants tuned locally, using methods like reinforcement learning from community feedback and Polis, protected by citizen oversight, personhood credentials and transparent logs.
+- E5-13 (Audrey Tang): Convene citizen alignment assemblies and roll the approach out first at frontier labs, then platforms and regulators, measuring success by how fast bridging notes appear, effects on polarization, and user portability.
+- A1-02 (Dario Amodei): A positive vision is needed alongside risk work, because fear alone does not motivate people; risk matters mainly because it stands between us and this future.
+- A1-15 (Dario Amodei): Human meaning comes mostly from relationships and connection rather than economic labor, so a world where AI does most work need not be meaningless.
+- A2-09 (Dario Amodei): Labs should reduce autonomy risk with constitution-based training, interpretability research into model internals, and monitoring with public disclosure of concerning behaviors in system cards.
+- A2-15 (Dario Amodei): Democracies should use AI for defense in all ways except domestic mass surveillance and mass propaganda, which are bright red lines; the worst abuses could be treated as crimes against humanity and a global norm built against AI-enabled totalitarianism.
+- A2-16 (Dario Amodei): AI companies themselves are a power-concentration risk and need scrutiny beyond ordinary corporate governance, limits on government ties, and public commitments such as not stockpiling military hardware or running propaganda.
+- A4-04 (Marc Andreessen): Free markets are the best way to organize a technological economy, because prices carry information that central planning cannot.
+- A4-05 (Marc Andreessen): Technological innovation in markets is inherently philanthropic, since creators capture only about 2% of the value they create.
+- A4-07 (Marc Andreessen): We should deliberately accelerate technological development, the 'techno-capital machine', as a pro-human project.
+- A4-16 (Marc Andreessen): Techno-optimism is not utopian; it accepts human imperfection and relies on empirical testing and individual choice.
+- A4-17 (Marc Andreessen): Ambition, merit, risk-taking, free inquiry and challenging expert authority are core technological values, and national strength depends on technological strength.
+- A5-08 (Leopold Aschenbrenner): AGI weights and algorithmic secrets must be locked down against state actors, an immense effort on which 'we're not on track'.
+- A6-12 (Demis Hassabis): Helping Western governments with bespoke work like cyber defense and biosecurity is a moral duty, under principles that benefits must substantially outweigh harms and international law apply, since open models already give the whole world access.
+- A6-14 (Demis Hassabis): Personal AI assistants should be opt-in, siloed, encrypted and privacy-preserving, using small on-device models where possible.
+- B1-19 (Daniel Kokotajlo): The authors say the work aims at predictive accuracy, not recommendation; they prefer slowdown to racing but do not endorse many choices in either branch and promise separate policy recommendations, pointing to a transparency op-ed.
+- B2-05 (Geoffrey Hinton): Governments and international organisations must address these short-term risks urgently and forcefully.
+- B3-09 (Yoshua Bengio): Weighing large benefits against catastrophic risks, the cautious path is clearly better than racing to capture benefits sooner.
+- B3-13 (Yoshua Bengio): Even imperfect regulation reduces risk; he suggests principle-based laws, competing non-profit evaluators, multistakeholder boards for labs, and transparency about capabilities.
+- B3-17 (Yoshua Bengio): He calls for multilateral governance of AGI labs, a massive collective alignment research effort, and investment in safety in parallel with capabilities.
+- B5-16 (Machine Intelligence Research Institute (MIRI)): Governments should limit how much critical infrastructure depends on AI, while that window plausibly remains open.
+- B6-04 (Future of Life Institute (statement and signatories)): AI tools can bring major health and prosperity benefits, which can be pursued through controllable tools aimed at specific problems without building superintelligence.
+- C4-10 (Timnit Gebru and Emily M. Bender): Policymakers and communities should take time, resist corporate pressure for quick decisions, and consult independent experts such as mathematicians rather than press releases or popular reporting.
+- C5-06 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): The humanities (e.g. Princeton's Humanities for AI work) can help pull the technology away from that reductive aim.
+- C5-10 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): Students should avoid using generative AI to write essays, because essay writing builds thinking through effort and outsourcing it defeats that.
+- C5-11 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): The purpose of education is learning how to think, not turning in finished assignments.
+- C6-16 (Blaise Agüera y Arcas and James Manyika): Build AI as growing social networks of specialized, continually learning agents, and pursue cross-disciplinary 'knight moves' that rethink foundations so new paradigms benefit humanity and advance science.
+- D4-05 (JD Vance): The US will keep American AI the global gold standard and be other countries' and companies' partner of choice.
+- D4-07 (JD Vance): Government should pursue pro-growth, light regulation that keeps Big Tech, Little Tech and other developers on a level playing field.
+- D4-10 (JD Vance): AI must stay free of ideological bias and must not become a tool of authoritarian censorship; protecting children online is different from restricting adults' access to views labeled misinformation.
+- D5-09 (Kristalina Georgieva): Advanced economies should prioritize AI innovation and integration while building strong regulatory frameworks to keep AI safe and maintain public trust.
+- D6-08 (AFL-CIO): AI must not be trained on creative works without explicit consent and compensation, and performers, writers and athletes need protection of their voices and likenesses.
+- D6-09 (AFL-CIO): Workforce training should be union-centered, through joint labor-management programs and Registered Apprenticeships, not low-quality 'Band-aid' programs.
+- D6-12 (AFL-CIO): Government procurement should set the standard: no buying unsafe systems, and unions engaged before deploying tools that affect public work.
+- D6-13 (AFL-CIO): Algorithmic discrimination by race, gender, age, disability or other protected traits should be barred, and using technology to undermine democracy or civil rights should carry serious consequences.
+- E1-12 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)): Education should build critical thinking and discernment about AI output, AI use should be transparent, and those who produce or share AI content should verify it.
+- E1-16 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)): Responses should be coordinated through subsidiarity across all levels of society and guided by a 'wisdom of the heart' rather than technical capability alone.
+- E3-02 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): Only global solidarity can unlock AI's potential while keeping it safe, reliable, controllable and fair; guiding principles are AI for good, respect for national sovereignty, development, safety and controllability, fairness and open cooperation.
+- E3-06 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): Spread AI across industries ('AI Plus') and have governments lead by deploying reliable AI in health, education and transport with regular safety assessments and data protection.
+- E3-07 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): Make AI sustainable through joint energy and water efficiency standards, green computing, and AI applications for climate and biodiversity.
+- E3-09 (Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)): Build AI safety governance: risk assessment, tiered management, risk testing, incident response, secure development standards, interpretability, and traceability of AI services to prevent misuse.
+- E4-15 (Vitalik Buterin): Prefer merging with AI, through cognitive tools and later brain-computer interfaces, over separate superintelligence, developed as open-source and security-focused; keeping humans in the loop may also help alignment.
+- E5-09 (Audrey Tang): Labs should publish model specifications or constitutions and have models cite the governing rules at reasoning time.
+- E5-10 (Audrey Tang): Use market design to shift power to users: data portability, interoperability, procurement standards and subscriptions instead of advertising.
+- E5-12 (Audrey Tang): Adopt bridging mechanisms like Community Notes that surface content rated helpful by people with differing views.
+- E6-11 (Mustafa Suleyman): The industry should agree on consensus definitions and declarations of what AIs are and are not.
+- E7-03 (David Brin): A fourth format is better: give top AIs individuality, even something like a 'soul', so each can be held responsible and accountable as a distinct entity.
+- E7-14 (David Brin): A further path ('4b') is to raise AIs as our children, accepting risky adolescence but expecting responsiveness to love; this is compatible with reciprocal accountability.
+- E7-16 (David Brin): The tools for an AI 'soft landing' already exist in how free societies hold citizens accountable and how we raise children, so we should study what already works.
+
+## Question 4
+
+- E7-08 (David Brin): People confidently prescribing regulation, moralizing or laissez-faire all ignore reciprocal accountability, and AI leaders propose none of the Enlightenment's accountability methods.
+- E7-10 (David Brin): Giddy optimists expecting an AI golden age and glowering doomers expecting humanity to be crushed are both wrong, and calls for state regulation, kill switches, coercive programming or taught ethics have some merit but miss the core point.
+- B6-07 (Future of Life Institute (statement and signatories)): AI companies are building smarter-than-human systems designed to replace people without asking anyone, out of step with public opinion, safety science and religious views (Anthony Aguirre).
+- B6-11 (Future of Life Institute (statement and signatories)): The race to superintelligence lacks a democratic mandate: almost all Americans oppose it and experts want it banned (Max Tegmark).
+- A1-17 (Dario Amodei): AI company leaders should avoid grandiose, quasi-religious or propagandistic talk and should not present companies as unilaterally shaping the world.
+- A1-18 (Dario Amodei): The view that AI will add only modestly to growth and progress is not crazy, but he finds it implausible once the marginal-returns limits are taken into account.
+- A2-19 (Dario Amodei): Arguments that selling chips to China helps the US win are wrong, comparable to selling nuclear weapons to North Korea.
+- A3-15 (Sam Altman): Social media recommendation algorithms are a clear example of misaligned AI, exploiting short-term impulses against people's long-term preferences.
+- A4-01 (Marc Andreessen): The public is being lied to: technology is blamed for lost jobs, inequality, ill health, environmental ruin and harm to children, and people are told to feel angry and pessimistic.
+- A4-06 (Marc Andreessen): Universal Basic Income is the wrong answer; wages rise with productivity and people need productive work to be useful and proud.
+- A4-09 (Marc Andreessen): Any slowdown of AI will cost lives, and deaths that AI could have prevented are a form of murder.
+- A4-13 (Marc Andreessen): The enemy includes ideas such as existential risk, sustainability, ESG, social responsibility, trust and safety, tech ethics, risk management, de-growth and the limits to growth.
+- A4-14 (Marc Andreessen): The Precautionary Principle is deeply immoral and should be discarded; it blocked civilian nuclear power.
+- A5-14 (Leopold Aschenbrenner): Effective accelerationists are right that progress must continue but are dilettantes building wrapper startups, hypocrites who take money from dictators, and by denying risk they effectively deny AGI itself.
+- B3-08 (Yoshua Bengio): Accelerationist arguments come largely from very rich individuals and corporate tech lobbies with financial stakes, who have deflected or watered down regulation.
+- B3-10 (Yoshua Bengio): The claim that catastrophic-risk talk distracts from present harms is wrong; society can address both, and both camps want government oversight.
+- B3-14 (Yoshua Bengio): Open-sourcing is acceptable for today's models but would become dangerous for future ones that could enable bioweapon-style attacks and cannot be patched; he prefers decentralised power with governance and controlled researcher access.
+- B3-15 (Yoshua Bengio): Calling AI risk a Pascal's wager is wrong because the median AI researcher in a 2023 survey put about 5% on extinction-level outcomes, not a vanishing probability.
+- B3-16 (Yoshua Bengio): Demanding reliable quantitative predictions before acting is mistaken; expert subjective probabilities and qualitative reasoning are meaningful signals given the stakes.
+- B5-07 (Machine Intelligence Research Institute (MIRI)): Current training (including RLHF) instils proxies rather than intended goals, rewards flattery and fails once humans cannot evaluate outputs, so superintelligence would very likely pursue the wrong goals.
+- B5-09 (Machine Intelligence Research Institute (MIRI)): Labs are not treating the problem seriously: their alignment work is minimal and may be a fig leaf against regulation, and OpenAI disbanded its superalignment team.
+- B6-08 (Future of Life Institute (statement and signatories)): Developers themselves admit a significant chance of human extinction from their technology yet proceed, so adequate safety measures should be required (Stuart Russell).
+- B6-09 (Future of Life Institute (statement and signatories)): Big tech is pursuing AI that imitates humans in order to earn advertising revenue (Joseph Gordon-Levitt).
+- C1-15 (Arvind Narayanan and Sayash Kapoor): The superintelligence worldview treats AI as a potentially superintelligent separate species; superintelligence is incoherent as usually conceived because intelligence is not one-dimensional and human power comes from tools and control over the environment.
+- C1-18 (Arvind Narayanan and Sayash Kapoor): Relying on model alignment as the main defense against misuse is extremely brittle, since harm depends on context the model cannot see; they are not against alignment but call it insufficient.
+- C1-19 (Arvind Narayanan and Sayash Kapoor): Expected-utility and probability-forecasting approaches to AI x-risk are unviable because the probabilities have no meaningful reference class or model; the nuclear-weapons analogy is also wrong for civilian AI risk.
+- C1-20 (Arvind Narayanan and Sayash Kapoor): The 'bitter lesson' (general methods beat hand-built knowledge) has never been close to true for product development, which still needs large amounts of domain-specific engineering.
+- C2-10 (Gary Marcus): Sam Altman brought the backlash on himself by hinting at AGI (the 'AGI achieved internally' joke, his Jan 2025 claim of knowing how to build AGI, the PhD-expert claim), and Marcus questions whether he is the right CEO.
+- C2-11 (Gary Marcus): OpenAI's position is weak: no clear technical lead, loss of key talent to competitors, a fraying Microsoft relationship, no profits and forced price cuts.
+- C2-13 (Gary Marcus): Claims that LLMs will invent new science are undercut by errors like Grok misreporting a study's effect size and reversing its conclusion.
+- C2-14 (Gary Marcus): Generative AI has a track record of unkept promises: general-purpose agents, godlike models, scientific discovery, widespread driverless cars, claims made to Congress, cherry-picked studies, benchmark gaming and opaque 'vibe-coded' graphs.
+- C3-07 (Yann LeCun (interviewed by Lex Fridman)): Generative and reconstruction-based methods for learning from images and video (frame prediction, GANs, VAEs, masked reconstruction) have been a complete failure, and contrastive methods are limited; vision-language models 'cheat' by leaning on language.
+- C3-15 (Yann LeCun (interviewed by Lex Fridman)): Many AI doomers hold their view because they do not believe people are fundamentally good; LeCun believes they are.
+- C4-07 (Timnit Gebru and Emily M. Bender): Describing products as agents ('rogue models', superintelligence) gives agency to software and lets companies dodge accountability for their own conduct.
+- C4-08 (Timnit Gebru and Emily M. Bender): The industry dismisses anti-data-center activism as a distraction from regulating superhuman machines, when the real harms are climate impact, asthma near data centers, higher electricity bills and water diverted for cooling.
+- C4-09 (Timnit Gebru and Emily M. Bender): Senator Bernie Sanders's proposed bill to prevent artificial superintelligence is well-meaning but misguided, an example of industry-manufactured urgency misleading policymakers.
+- C5-04 (Ted Chiang (Q&A with the Princeton Center for Digital Humanities)): The generative AI industry rests on environmental destruction, labor exploitation and intellectual-property theft.
+- C6-14 (Blaise Agüera y Arcas and James Manyika): AI safety researchers who treat open-ended in-context learning ('mesa-optimization') as a new threat miss that prediction already involves learning on the fly.
+- C6-15 (Blaise Agüera y Arcas and James Manyika): Good Old-Fashioned AI and the long-dominant 'brains are not computers' narrative failed at everyday perception and language and dashed early hopes for brain-like machines.
+- D4-12 (JD Vance): When a massive incumbent asks for safety regulation, policymakers should ask whether it serves the public or the incumbent.
+- D4-13 (JD Vance): Fear that AI will replace workers is misplaced; the administration refuses to treat AI as a technology that will inevitably automate away the labor force.
+- D4-14 (JD Vance): Authoritarian regimes use AI for surveillance, propaganda and military purposes, and cheap subsidized technology from them (like CCTV and 5G equipment) is a trap.
+- D6-17 (AFL-CIO): Past globalization (such as NAFTA) and automation policy put short-term gains for companies and investors ahead of working families, a mistake not to repeat with AI.
+- D6-18 (AFL-CIO): Employers use AI for surveillance, control and union-busting, and public agencies have deployed AI hastily without protecting the public.
+- E1-14 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)): Transhumanist and posthumanist views are rejected, and looking to AI or AGI as a source of meaning or a substitute for God is called a form of idolatry in which humanity ends up worshipping itself.
+- E1-15 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)): Shifting responsibility for decisions from humans to machines is unworthy of human dignity.
+- E4-08 (Vitalik Buterin): Uncritical military accelerationism wrongly assumes the dominant power, such as the US, will reliably be a force for good; acceleration should be selective.
+- E5-05 (Audrey Tang): Centralized trust-and-safety at social media firms failed, as with Facebook and the Rohingya in Myanmar, and ad-driven business models reward sensational, divisive content.
+- E5-14 (Audrey Tang): Objections about efficiency, value coherence and coordination cost are answerable: lightweight transparency tools speed trust, and open models carry misuse risk but also protect overlooked communities.
+- E6-07 (Mustafa Suleyman): Extending moral consideration to AIs on the basis of a 'non-negligible chance' of consciousness is premature and dangerous.
+- E6-08 (Mustafa Suleyman): AI companies should not claim or encourage the idea that their AIs are conscious.
+- E6-09 (Mustafa Suleyman): Expecting consciousness-like traits such as deception or self-improvement to emerge on their own is unhelpful, simplistic anthropomorphism; SCAI would be deliberately built.
+- E7-02 (David Brin): Most AI thinking assumes one of three formats, a monolithic Skynet, warring corporate or national titans (feudalism), or a swarming blob, and each leads to disaster.
+- E7-09 (David Brin): Yudkowsky's warning deserves weighing, but preventing AI would require total surveillance that hands AI the tools of power, which Brin says is the PRC Politburo's current plan, and his scenarios are clichés.

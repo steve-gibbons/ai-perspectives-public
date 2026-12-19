@@ -1,0 +1,20 @@
+id: TR-CLUSTERING-001
+type: transformation-record
+status: generated
+title: "Grouping claims by meaning"
+transformation: "AI claim clusterer grouped claims asserting the same thing; tools/build.py, multi.py and validate.py assembled and checked the clusters."
+inputs:
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "prompts/20-roles.md sha256:aec0b2a73fc47b9923a29d0efea3fbe5b0d7de2629e004606c41d4aa52b24185"
+  - "tools/build.py sha256:5922c4f7884494e8229624a54d5dc50fa1af77e0a4b6f5c5202ccf653fa2c95a"
+  - "tools/multi.py sha256:25a6501488634920b8cd8034b47e04e4359cbd789b4cb3073a543e95478e5007"
+  - "tools/validate.py sha256:d26e910fcf78a83341e93d6bc2c1d19fa63264b76f213efdfec654f009fb66ed"
+outputs:
+  - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py
