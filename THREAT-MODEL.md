@@ -14,7 +14,7 @@ A pipeline that turns curated public writing about AI into a structured comparis
 - **Processing.** AI workers with different jobs extract claims (nonfiction) or scenarios, mechanisms, institutions and assumptions (fiction); map disagreements; challenge assumptions; find historical parallels; compare research with commentary; compare fiction with nonfiction; and group claims so originality can be counted by script. All of this ran on one model family (Claude).
 - **Outside checking.** Two kits let other people and other AIs check the work with free tools (ChatGPT, Gemini, Perplexity, Grok, DeepSeek, Siri): the claim cross-check kit (attribution, single-source and prediction-outcome checks on fixed-seed batches) and the plan-review pack (a short plan brief and one structured review prompt). Both end in a group cross-check: results are tallied, splits go to human review, and Steve decides what to adopt.
 - **Participation.** The participant kit lets anyone add their own angle by writing dice-chosen uniqueifiers into their prompt, followed by a shared critic pass.
-- **Outputs.** A write-up, a summary for David Brin, and this repository (private for now, public after review).
+- **Outputs.** A write-up, a summary for David Brin, and this repository (public since December 19, 2026, at https://github.com/steve-gibbons/ai-perspectives-public; the working history stays private).
 
 Assets worth protecting: accurate attribution to named people; fairness of source selection; the credibility of anything described as "the comparison found"; the record of how each result was produced; and the trust of the authors and reviewers who take part.
 

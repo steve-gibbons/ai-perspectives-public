@@ -38,7 +38,7 @@ What came out:
 
 This is a briefing for human readers, not a scorecard: it lays out claims, disagreements and evidence so people can judge them, and it does not rank authors or declare winners.
 
-Everything here, including the source list, every extracted claim, each worker's instructions and full results, is in a private GitHub repository (steve-gibbons/ai-perspectives) for review.
+Everything here, including the source list, every extracted claim, each worker's instructions and full results, is in a public GitHub repository: https://github.com/steve-gibbons/ai-perspectives-public
 
 ## How it was done
 

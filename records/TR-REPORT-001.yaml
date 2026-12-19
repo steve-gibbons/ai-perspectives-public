@@ -22,7 +22,7 @@ inputs:
   - "provenance/SUMMARY.md sha256:5e273ce870a177c966ca784efe3c1f2b13b0cc96b010050e4614611818cd1103"
   - "sources.md sha256:229ec1c8f8728296944cb20ee44adc5ddd6c58c32b2b3c2d21369e85772d3ca1"
 outputs:
-  - "REPORT.md sha256:67ea9409ce95175e99c2cd740807a200671e5b379037621e44b4848a61370055"
+  - "REPORT.md sha256:6138d5fb2a5a74bd011096e0f3a50daa85e0834cc1c31d4f6f553e9c032eca22"
   - "results/REPORT_CHANGES_2026-12-19.md sha256:495c01274bb2305aec9f65e0d1560bdbbabfd7efc7eb190bad63eb265c8a277f"
 provenance:
   created_by: agent
