@@ -1,6 +1,6 @@
 # Jobs for the other AI tools (Phase 1, step 4)
 
-Every extraction in this pilot so far was done by one model family (Claude). These two packs let other families do the same work independently, in free tiers, so the results can be compared mechanically. Steve suggested both jobs on Dec 19.
+Every extraction in this pilot so far was done by one model family (Claude). These packs let other families do the same work independently, in free tiers, so the results can be compared mechanically. Steve suggested both jobs on Dec 19.
 
 Ground rules from the cross-check kit still apply: paste the prompt exactly as written, log every run (crosscheck/RUN_LOG.csv), paste only public material, and use tools that can open web pages (a tool that can't should answer CAN'T OPEN, and that answer is logged too).
 
@@ -27,6 +27,19 @@ Rules, fixed before any run:
 - Agreement between tools only flags a claim for Steve: two or more independent model families saying FOUND and restore yes. Tools on the same model count as one family (ChatGPT, Duck.ai, Copilot and Siri as OpenAI).
 - A tool saying NOT FOUND where Claude had claimed something is worth a look too: it may mean the extraction drifted.
 
+## Pack F: blind re-clustering (added Dec 22, after the second review round)
+
+Files: `crosscheck/recluster/recluster-Q1-fine.md` to `recluster-Q4-broad.md`: one batch per question and per granularity, eight in all, each 2,300 to 3,100 words.
+
+The 62 percent single-source figure rests on Claude's clustering alone. Each batch gives another model family the counted commentator claims for one question, under neutral ids in a fixed shuffled order, with no source, author or viewpoint group, and asks it to group them by meaning. The **fine** batches group only near paraphrases; the **broad** batches group statements that take the same underlying position. Running both gives a range rather than one figure.
+
+How to record: save the reply as `INTAKE/raw/other-ai/clusters/<tool>-Q<n>-<fine|broad>.txt` (for example `gemini-Q2-broad.txt`), then run `python3 tools/compare_clusters.py .`. It writes `crosscheck/recluster/COMPARISON.md`: the single-source share under each tool's grouping beside Claude's, and agreement with Claude's clusters (pair precision and recall, and the adjusted Rand index).
+
+Rules, fixed before any run:
+- The single-source figure in the report is restated as a range only once at least one other family has done all four questions at one granularity.
+- Agreement with Claude is not correctness: two clusterers can share a bias. A large gap between families is a finding to report, not a vote to settle.
+- Tools on the same model count as one family, as for Pack E.
+
 ## Sizing
 
 Each extraction prompt is under 250 words plus the page the tool reads. Gem batches run 100 to 650 words. If a free tier truncates, split the batch and log both halves.
@@ -34,4 +47,5 @@ Each extraction prompt is under 250 words plus the page the tool reads. Gem batc
 ## Suggested order
 
 1. Pack D for A3 and C2 in two or three tools from different families (for example Gemini, Grok, DeepSeek or Perplexity, and one OpenAI-based tool).
-2. Pack E for B2 first (Hinton's talk transcript, 9 claims; the page blocked the browser here, so other tools may reach it), then the arXiv papers still open (F3, F4, F5, F6, F9: one or two weak claims each), then the eight web pages with one weak claim each. PDF sources (B4, D1, D2, D3, E2, F1, F2) can be run too, but a passage found there can't be checked here until the local snapshot step, so those gems stay flagged but pending.
+2. Pack F, all eight batches, in one tool from another family (for example Gemini or Grok), then the same in a second family. This is the test the second review round asked for most.
+3. Pack E for B2 first (Hinton's talk transcript, 9 claims; the page blocked the browser here, so other tools may reach it), then the arXiv papers still open (F3, F4, F5, F6, F9: one or two weak claims each), then the eight web pages with one weak claim each. PDF sources (D1, D2, D3, E2, F1, F2) can be run too, but a passage found there can't be checked here until the local snapshot step, so those gems stay flagged but pending.

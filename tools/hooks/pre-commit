@@ -3,6 +3,8 @@
 set -e
 [ -f lore/TOOLS/lore_validate.py ] || { echo "lore/ submodule missing: git submodule update --init"; exit 1; }
 python3 tools/freeze_raw.py . --check
+python3 tools/sources.py . --check
+python3 tools/status_counts.py . --check
 python3 tools/lore_records.py . --check
 python3 tools/lore_export.py . >/dev/null
 python3 lore/TOOLS/lore_validate.py --dir . --path .lore-build | tail -1 | grep -q " 0 failed" || {

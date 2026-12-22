@@ -1,0 +1,26 @@
+id: TR-RECLUSTER-PACK-001
+type: transformation-record
+status: derived
+title: "Pack F: blind re-clustering batches"
+transformation: "python3 tools/make_recluster_pack.py . (deterministic): counted commentator claims per question under neutral ids in a seeded shuffled order; fine and broad prompts."
+inputs:
+  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "tools/make_recluster_pack.py sha256:69bfdfa2732c7b10f0941c025fbaf654c9f3a2d46f015e9cb4883535d5e90a92"
+outputs:
+  - "crosscheck/recluster/recluster-Q1-broad.md sha256:de6b5e053ed386c31ed029ac42df78ee379edd9fc2bd09677995bb1e63b226b6"
+  - "crosscheck/recluster/recluster-Q1-fine.md sha256:89762ea19a0b0e4ce76efb625e1765d118c99bd78773e5571e0a4849fa9d5acb"
+  - "crosscheck/recluster/recluster-Q2-broad.md sha256:cd12a351c8144c9be08c0ed51a53e3461a36a13462302ce1b8b0e6902ef4ce4b"
+  - "crosscheck/recluster/recluster-Q2-fine.md sha256:f624a27158cf9cc3a1f3df420c6c0e9bc22e5ffe3794f3d33eb37365cb830aff"
+  - "crosscheck/recluster/recluster-Q3-broad.md sha256:33e1a201ef0573dd9b78689f8370005d850c73767243ea0acd7784ac620f206d"
+  - "crosscheck/recluster/recluster-Q3-fine.md sha256:16976f976b105d1eb2c682dc5fddd24156e2486feb5ddedb5191c602bf158320"
+  - "crosscheck/recluster/recluster-Q4-broad.md sha256:51f97a24c65a2270685958c98b6913e00e06235e38a2dfc934f67abc4b0911fc"
+  - "crosscheck/recluster/recluster-Q4-fine.md sha256:a8eb3eaf56cb08c5dd856b126de3f11489d9fa0c877771cec41109ac835ecdba"
+  - "crosscheck/recluster/key.json sha256:47b0800779b4c383e9e7a30711c02dacf57ec8e4339e1e115606f5025c561c8b"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

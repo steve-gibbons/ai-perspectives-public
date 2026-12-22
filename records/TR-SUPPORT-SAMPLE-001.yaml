@@ -1,0 +1,21 @@
+id: TR-SUPPORT-SAMPLE-001
+type: transformation-record
+status: derived
+title: "Sample for the human support check"
+transformation: "python3 tools/make_support_sample.py . --redraw (deterministic): stratified by group and evidence kind, at most 2 claims per source, ordered by SHA-256 of a fixed seed plus claim id. Frozen: drawn Dec 22, 2026 from the gate status at commit 593b3b4 (453 counted claims), before the International AI Safety Report's 15 claims passed. Not redrawn when the gate changes, because people may already be coding it; the tool refuses to overwrite without --redraw."
+inputs:
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "extractions/F.json sha256:3d86a7c3e1723997a014c9895839078d86e246c480b4a1a3b9185f4e9bbac9ed"
+  - "extractions/S1.json sha256:52da46a5c20a0c3bc1f3c13bb33f6ad0a874bd12adcc2a5a5c65efcadaf43ee8"
+  - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
+  - "tools/make_support_sample.py sha256:7f5c8f2035feb52809d70a3537bac33cf707911d8773b5fbac0db7dbaa6af2ca"
+outputs:
+  - "human_check/support_sample.json sha256:ff96a20f1b4384e01dd621def2d46b95b501302a81a661f65d576b55ae132d0e"
+  - "human_check/SUPPORT_SAMPLE.md sha256:016c4fdeea7dc6eafda0438814bbd0bd6445c5c7088e9cc03976e9c178624806"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

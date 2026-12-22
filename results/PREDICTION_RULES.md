@@ -14,11 +14,11 @@ These rules fix, before any outcome is checked, how each tracked prediction will
 
 ## Counts
 
-- Predictions tracked: 118; listed here (claim passed the quote check): 97; held out: 21
-- Checkable: 14; not checkable: 83
-  - no date or horizon: 44
+- Predictions tracked: 118; listed here (claim passed the quote check): 101; held out: 17
+- Checkable: 15; not checkable: 86
+  - no date or horizon: 45
   - conditional on an unmet premise: 16
-  - too vague to resolve: 10
+  - too vague to resolve: 12
   - no observable measure: 8
   - scenario not forecast: 5
 - Already due (deadline on or before 2026-12-19): 4 (3 checkable, pending formal check; 1 not checkable)
@@ -56,6 +56,7 @@ Undated predictions come last. Full detail (wording, confidence, partial rules, 
 | A5-06 | Leopold Aschenbrenner | Trillions in AI capex; US electricity output up tens of percent | Part 1: cumulative capital spending on AI datacenters, chips and power, 2024-2029. Part 2: US net electricity generation | Both by 2029-12-31 ('before the decade ends'): cumulative AI-related capex of at least $2 trillion ('trillions'), and US net generation in 2029 at least 20% above 2024 ('tens of percent') | 2029-12-31 | Part 1: capital expenditure in annual reports (10-K) of the largest cloud and AI companies, cross-checked with IEA data-centre investment estimates. Part 2: US Energy Information Administration (EIA) Electric Power Annual | yes |
 | A5-10 | Leopold Aschenbrenner | US-China AGI race, possibly all-out war | Direct armed conflict between US and PRC state forces | By 2029-12-31, sustained direct armed hostilities between US and People's Republic of China armed forces, coded as a state-based armed conflict between the two states | 2029-12-31 | Uppsala Conflict Data Program (UCDP) state-based armed conflict dataset | yes |
 | A3-04 | Sam Altman | One person can do far more by 2030 than in 2020 | - | - | 2030-12-31 | - | no: too vague to resolve |
+| B4-04 | Yoshua Bengio (chair) and an international expert panel | Training compute ~100x 2023's largest by end of 2026; ~10,000x by 2030 (if trends continue) | Largest training compute of any AI model, relative to the largest 2023 model in the same database | Part 1: by 2026-12-31, Epoch AI lists a model with at least 100 times the training compute of the largest 2023 model. Part 2: by 2030-12-31, at least 10,000 times | 2030-12-31 | Epoch AI notable and large-scale AI models database (record the version used) | yes |
 | A2-04 | Dario Amodei | About half of entry-level white-collar jobs disrupted | - | - | 2031-01-31 | - | no: too vague to resolve |
 | A6-03 | Demis Hassabis | AGI with all human cognitive capabilities | - | - | 2035-04-30 | - | no: no observable measure |
 | A3-10 | Sam Altman | Dramatic advances such as high-bandwidth BCIs or space colonization | - | - | 2035-12-31 | - | no: too vague to resolve |
@@ -88,6 +89,9 @@ Undated predictions come last. Full detail (wording, confidence, partial rules, 
 | B2-06 | Geoffrey Hinton | Digital beings smarter than humans are created | - | - | none | - | no: no date or horizon |
 | B3-05 | Yoshua Bengio | Rapid transition from AGI to ASI, possibly within months | - | - | none | - | no: conditional on an unmet premise |
 | B3-06 | Yoshua Bengio | Self-preservation and instrumental goals emerge in advanced AI | - | - | none | - | no: no date or horizon |
+| B4-03 | Yoshua Bengio (chair) and an international expert panel | Progress could be slow, rapid or extremely rapid; deep uncertainty | - | - | none | - | no: too vague to resolve |
+| B4-05 | Yoshua Bengio (chair) and an international expert panel | Inference-time scaling improves reasoning performance | - | - | none | - | no: no date or horizon |
+| B4-07 | Yoshua Bengio (chair) and an international expert panel | Societal-scale harms (labor, hacking, bio attacks, loss of control) possible | - | - | none | - | no: too vague to resolve |
 | B5-03 | Machine Intelligence Research Institute (MIRI) | Human extinction if ASI is built with current methods (>90% per MIRI leadership) | - | - | none | - | no: conditional on an unmet premise |
 | B5-04 | Machine Intelligence Research Institute (MIRI) | Rapid move from human-level AI to ASI | - | - | none | - | no: conditional on an unmet premise |
 | B5-05 | Machine Intelligence Research Institute (MIRI) | ASI resists shutdown and seeks resources | - | - | none | - | no: conditional on an unmet premise |
@@ -131,4 +135,4 @@ Undated predictions come last. Full detail (wording, confidence, partial rules, 
 
 Mostly from PDF sources awaiting a saved copy. Their rules are in prediction_rules.json.
 
-B1-07 (Daniel Kokotajlo), B1-20 (Daniel Kokotajlo), B2-11 (Geoffrey Hinton), B2-12 (Geoffrey Hinton), B2-13 (Geoffrey Hinton), B2-18 (Geoffrey Hinton), B4-03 (Yoshua Bengio (chair) and an international expert panel), B4-04 (Yoshua Bengio (chair) and an international expert panel), B4-05 (Yoshua Bengio (chair) and an international expert panel), B4-07 (Yoshua Bengio (chair) and an international expert panel), D1-04 (Daron Acemoglu), D1-05 (Daron Acemoglu), D1-06 (Daron Acemoglu), D1-07 (Daron Acemoglu), D1-08 (Daron Acemoglu), D1-09 (Daron Acemoglu), D3-02 (Helen Toner), D3-03 (Helen Toner), E1-06 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)), E2-05 (United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence), E2-06 (United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence)
+B1-07 (Daniel Kokotajlo), B1-20 (Daniel Kokotajlo), B2-11 (Geoffrey Hinton), B2-12 (Geoffrey Hinton), B2-13 (Geoffrey Hinton), B2-18 (Geoffrey Hinton), D1-04 (Daron Acemoglu), D1-05 (Daron Acemoglu), D1-06 (Daron Acemoglu), D1-07 (Daron Acemoglu), D1-08 (Daron Acemoglu), D1-09 (Daron Acemoglu), D3-02 (Helen Toner), D3-03 (Helen Toner), E1-06 (Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See)), E2-05 (United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence), E2-06 (United Nations Secretary-General's High-level Advisory Body on Artificial Intelligence)

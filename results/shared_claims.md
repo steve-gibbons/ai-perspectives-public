@@ -1,10 +1,13 @@
 # Most widely shared claims (the 'sea of sameness')
 
-Counted claims (passed the quote gate): 393 of 488 commentator claims; 95 are set aside until a supporting passage is confirmed. Single-source claims: 245 of 393 (62%). Clusters by number of sources: 1 source: 231, 2 sources: 45, 3 sources: 14, 4 sources: 1.
+Counted claims (passed the quote gate): 408 of 488 commentator claims; 80 are set aside until a supporting passage is confirmed. Single-source claims: 255 of 408 (62%). Clusters by number of sources: 1 source: 240, 2 sources: 43, 3 sources: 17, 4 sources: 1.
 
 Clusters whose counted claims come from 3 or more sources, most-shared first.
 
 - **Q2-005** (4 sources, groups A): AI will soon automate AI research itself, compressing years of progress into months. Sources: Dario Amodei, Sam Altman, Leopold Aschenbrenner, Demis Hassabis. Claims: A2-02, A3-06, A5-05, A6-04
+- **Q1-001** (3 sources, groups AB): AI capabilities are advancing rapidly and steadily, with no sign of hitting a wall. Sources: Dario Amodei, Yoshua Bengio, Yoshua Bengio (chair) and an international expert panel. Claims: A2-01, B3-02, B4-01
+- **Q1-006** (3 sources, groups B): The science of evaluating, interpreting and aligning AI is immature, and current safety techniques cannot verify what models have learned. Sources: Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean, Yoshua Bengio (chair) and an international expert panel, Machine Intelligence Research Institute (MIRI). Claims: B1-03, B4-12, B5-06
+- **Q1-010** (3 sources, groups BE): AI is already causing concrete harms today, such as scams, deepfakes, surveillance, bias and manipulation. Sources: Geoffrey Hinton, Yoshua Bengio (chair) and an international expert panel, Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See), approved by Pope Francis. Claims: B2-03, B4-06, E1-05
 - **Q2-001** (3 sources, groups AB): Powerful AI or AGI could plausibly arrive within the next one to three years (around 2026-2027). Sources: Dario Amodei, Leopold Aschenbrenner, Machine Intelligence Research Institute (MIRI). Claims: A1-03, A2-03, A5-03, B5-02
 - **Q2-010** (3 sources, groups AB): AI will give malicious actors the ability to create biological and other mass-casualty weapons. Sources: Dario Amodei, Demis Hassabis, Geoffrey Hinton. Claims: A2-11, A6-07, B2-04
 - **Q2-011** (3 sources, groups ABE): AI could enable totalitarian control or an unprecedented concentration of power, and does not inherently favour democracy. Sources: Dario Amodei, Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean, Vitalik Buterin. Claims: A1-10, A2-13, B1-16, E4-07

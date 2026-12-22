@@ -1,0 +1,54 @@
+[
+ {"cid":"C3-09","calls":[
+  {"on":"deadline","source_said":"next few years (interview, March 2024)","call":"through 2027-12-31","alternative":"through 2029 (five years)","leans":"harder to meet"},
+  {"on":"threshold","source_said":"planning-capable systems with architectures unlike autoregressive LLMs","call":"at least three systems from at least two developers, beyond toy benchmarks","alternative":"any one system","leans":"harder to meet"},
+  {"on":"what counts","source_said":"not autoregressive LLMs","call":"hybrids with a non-autoregressive planner as a major component count only as partial","alternative":"hybrids count fully","leans":"harder to meet"}]},
+ {"cid":"A5-10","calls":[
+  {"on":"what is scored","source_said":"an AGI race with China, possibly all-out war","call":"only the war part is scored: sustained US-PRC armed hostilities coded by UCDP","alternative":"score the race as well (no agreed measure)","leans":"narrower"},
+  {"on":"deadline","source_said":"this decade","call":"2029-12-31","alternative":"2030-12-31","leans":"harder to meet"}]},
+ {"cid":"B1-01","calls":[
+  {"on":"deadline","source_said":"mid-2025","call":"2025-08-31","alternative":"2025-06-30 or 2025-09-30","leans":"neutral"},
+  {"on":"threshold","source_said":"stumbling but useful agents","call":"a paid general computer-using agent exists and the best OSWorld score is below the human baseline","alternative":"a qualitative judgment of 'useful'","leans":"easier to meet"},
+  {"on":"what is scored","source_said":"coding agents start changing jobs","call":"not scored (no threshold)","alternative":"use developer employment data","leans":"narrower"}]},
+ {"cid":"B1-02","calls":[
+  {"on":"threshold","source_said":"a training run of about 10^27 FLOP","call":"Epoch AI estimate of at least 1e27 FLOP; 3e26 to 1e27 is partial","alternative":"within a factor of 3 either way counts as met","leans":"harder to meet"},
+  {"on":"what is scored","source_said":"datacenters for 10^28 FLOP; labs prioritise AI R&D","call":"not scored","alternative":"score from datacenter announcements","leans":"narrower"}]},
+ {"cid":"C2-06","calls":[
+  {"on":"premise","source_said":"GPT-5 will lose any lead","call":"first check GPT-5 led LMArena at release; if not, record the premise unmet and do not score","alternative":"score as met if any model beats it","leans":"neutral"},
+  {"on":"deadline","source_said":"within a couple of months (August 2025)","call":"2025-10-31","alternative":"2025-11-30 (three months)","leans":"harder to meet"},
+  {"on":"measure","source_said":"lead (unspecified)","call":"LMArena overall text score; other benchmark suites are partial only","alternative":"Artificial Analysis index","leans":"neutral"}]},
+ {"cid":"C6-04","calls":[
+  {"on":"deadline","source_said":"over the next few years (April 2025)","call":"2028-12-31","alternative":"2030","leans":"harder to meet"},
+  {"on":"threshold","source_said":"a truly neural computing paradigm emerges","call":"a chip sold commercially and used in production AI, with on-device learning documented","alternative":"research prototypes count","leans":"harder to meet"}]},
+ {"cid":"B1-04","calls":[
+  {"on":"threshold","source_said":"stock market up about 30% in 2026","call":"S&P 500 2026 close at least 25% above its 2025 close; 15% to under 25% is partial","alternative":"Nasdaq, or a world index","leans":"neutral"},
+  {"on":"what is scored","source_said":"AI R&D about 1.5x faster","call":"not scored (no public measure)","alternative":"none available","leans":"narrower"},
+  {"on":"partial","source_said":"junior software jobs disrupted","call":"falling employment of software developers aged 22 to 25 counts only as a partial","alternative":"score it as a separate part","leans":"easier to meet partially"}]},
+ {"cid":"A3-03","calls":[
+  {"on":"threshold, part 1","source_said":"systems that can figure out novel insights (2026)","call":"a peer-reviewed or expert-accepted result whose authors credit an AI system with the key insight","alternative":"any AI-assisted discovery","leans":"harder to meet"},
+  {"on":"threshold, part 2","source_said":"robots that can do tasks in the real world (2027)","call":"commercial deployment of robots doing varied, unscripted physical tasks outside pilots","alternative":"any commercial robot deployment","leans":"harder to meet"},
+  {"on":"what is scored","source_said":"agents doing real cognitive work arrived in 2025","call":"stated as already true; not scored","alternative":"score it","leans":"narrower"}]},
+ {"cid":"B1-05","calls":[
+  {"on":"deadline, part 1","source_said":"mid-2026","call":"2026-08-31","alternative":"2026-06-30","leans":"easier to meet"},
+  {"on":"threshold, part 2","source_said":"China steals US frontier model weights","call":"only public US government attribution counts (indictment, FBI or intelligence statement)","alternative":"credible press reports","leans":"harder to meet"}]},
+ {"cid":"B4-04","calls":[
+  {"on":"condition","source_said":"if recent trends continue","call":"the quantity is checked, not whether trends continued","alternative":"score only if trends continued (circular)","leans":"neutral"},
+  {"on":"baseline","source_said":"2023's most compute-intensive models","call":"the largest 2023 model in Epoch AI's database, as estimated in the version used at checking","alternative":"the estimate as of January 2025","leans":"neutral; record both if they differ"},
+  {"on":"partial","source_said":"roughly 100x; 10,000x","call":"within a factor of 3 below counts as partial (33x by end 2026; 3,300x by 2030)","alternative":"'roughly' read as met within a factor of 2","leans":"harder to meet"}]},
+ {"cid":"B1-08","calls":[
+  {"on":"threshold","source_said":"a lab announces AGI and releases a cheap remote-worker model","call":"a leading developer states officially that a system it built is AGI and makes it publicly available","alternative":"a release described as able to do remote work, without the word AGI","leans":"harder to meet"},
+  {"on":"partial","source_said":"lab approval about -35%","call":"scored separately: net favorability of -25 or lower in a national poll from July to August 2027","alternative":"-35 or lower","leans":"easier to meet"}]},
+ {"cid":"B1-11","calls":[
+  {"on":"threshold","source_said":"about 20% name AI as the top problem","call":"at least 20% in a Gallup 'most important problem' poll by 2027-10-31","alternative":"any national poll","leans":"harder to meet"},
+  {"on":"threshold","source_said":"a government-company Oversight Committee","call":"a joint committee created by the US government with authority over a frontier model's use","alternative":"an advisory committee","leans":"harder to meet"},
+  {"on":"what is scored","source_said":"leak, subpoenas, allied pause calls","call":"not scored","alternative":"score the leak","leans":"narrower"}]},
+ {"cid":"A5-11","calls":[
+  {"on":"deadline","source_said":"2027-2028","call":"2028-12-31","alternative":"2027-12-31","leans":"easier to meet"},
+  {"on":"threshold","source_said":"the US government launches its own AGI project","call":"established by executive order, statute or national-security directive, and runs or directs frontier training","alternative":"a large federal AI initiative","leans":"harder to meet"}]},
+ {"cid":"D4-03","calls":[
+  {"on":"threshold","source_said":"roughly $700 billion, over half in the US","call":"IDC's 2028 figure between $525B and $875B (within 25%) and a US share above 50%","alternative":"another tracker (definitions of 'AI spending' differ a lot)","leans":"depends on the tracker"}]},
+ {"cid":"A5-06","calls":[
+  {"on":"deadline","source_said":"before the decade ends","call":"2029-12-31","alternative":"2030-12-31","leans":"harder to meet"},
+  {"on":"threshold","source_said":"trillions in capex","call":"cumulative AI-related capex of at least $2 trillion from the largest companies' 10-Ks","alternative":"$1 trillion, or all companies","leans":"harder to meet"},
+  {"on":"threshold","source_said":"US electricity output up tens of percent","call":"2029 net generation at least 20% above 2024; 10% to under 20% is partial","alternative":"10% is met","leans":"harder to meet"}]}
+]

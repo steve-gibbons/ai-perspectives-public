@@ -31,11 +31,11 @@ Seven outside AI reviews plus a fresh Claude review were collated into 36 points
 
 ## Where it stands
 
-- P01: done for web pages (394 of 571 claims pass); PDF sources wait for the local snapshot step.
+- P01: done for web pages and arXiv papers (<!--n:claims_counted-->468<!--/n--> of <!--n:claims_total-->571<!--/n--> claims pass); PDF sources wait for the local snapshot step.
 - P02: coding sheet ready; the author's coding is deferred (Dec 19).
 - P03: done; counts are by author and gated.
 - P05: packs for other AI tools ready; no runs yet.
-- P07: rules written for all 118 predictions; 19 checkable.
+- P07: rules written for all <!--n:predictions_total-->118<!--/n--> predictions; <!--n:predictions_listed-->101<!--/n--> are listed (their claim passed the quote check), and <!--n:predictions_checkable-->15<!--/n--> of those are checkable.
 - P08: done in REPORT.md and the Brin Doc.
 
 ## Still uncertain

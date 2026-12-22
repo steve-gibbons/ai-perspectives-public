@@ -1,0 +1,30 @@
+id: TR-CONTESTED-AUDIT-001
+type: transformation-record
+status: derived
+title: "Audit sheet and mechanical check for the contested propositions"
+transformation: "python3 tools/make_contested_audit.py . (deterministic): checks every placed claim ID exists and passed the gate, checks the names in REPORT's disagreements table against the placed claims' authors, and writes the audit sheet."
+inputs:
+  - "results/disagreements.md sha256:6814cfa6f5044d49e76856983d725df62eaf23300dfb346578d87406c1bf5c44"
+  - "REPORT.md sha256:c7033da961916025327cda79d3807960af715745c2a668777a61ab42087712bd"
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "extractions/F.json sha256:3d86a7c3e1723997a014c9895839078d86e246c480b4a1a3b9185f4e9bbac9ed"
+  - "extractions/S1.json sha256:52da46a5c20a0c3bc1f3c13bb33f6ad0a874bd12adcc2a5a5c65efcadaf43ee8"
+  - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
+  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "provenance/spans_batch1.json sha256:3aeb033ead2f9b8567903d6725cb98c7ccba5390727215cb9835f200e987632a"
+  - "provenance/spans_batch2.json sha256:8c197c2cdba230bdf8b8c2cbe0a680ca769829bf507decbba5dbf9628814e186"
+  - "provenance/spans_batch3.json sha256:71b12816856d1fa50228e47d5ffca14abeeddd07ec7ba564511c2949f7f6830a"
+  - "provenance/spans_batch4.json sha256:6224630e23f04d570908d6b7a960035634690c5e3e728b75ea7c287eed3e2fa4"
+  - "provenance/spans_corrections.json sha256:b530d87518daa356c781c3b5b518a7a066628286fbd0e995bd473d1ed937406b"
+  - "provenance/browser_quote_check.json sha256:6216eb20de20c94d367dff0031726d9d116cb2302fd71bc3963d21f7434668ea"
+  - "tools/make_contested_audit.py sha256:02bf81a4866e3256553563dbd959b53b3134ec9b53e8de61295d2026808d8f7e"
+outputs:
+  - "human_check/CONTESTED_AUDIT.md sha256:384591912009e8f93ef17ae8145493f05bddc8010ea8998a811cbdcbe3d0503f"
+  - "results/CONTESTED_CHECK.md sha256:7e07d71e38e50b8ca576f9593eff5d708f91ad9c8514e1d25a8efe1f92248028"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

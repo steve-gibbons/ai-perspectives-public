@@ -1,14 +1,14 @@
 # Quote-before-counting gate
 
-Claims: 571. Counted: 453. Set aside (status quarantined): 118.
-Commentator claims (A to E): 488, of which counted: 393.
+Claims: 571. Counted: 468. Set aside (status quarantined): 103.
+Commentator claims (A to E): 488, of which counted: 408.
 
 | Evidence | Claims |
 |---|---|
-| browser-verified span (provisional) | 356 |
+| browser-verified span (provisional) | 371 |
 | browser text filter (provisional) | 97 |
-| no quote | 66 |
-| browser: unverifiable_here | 29 |
+| no quote | 55 |
+| browser: unverifiable_here | 25 |
 | span check: weak | 12 |
 | span check: unverifiable_here | 7 |
 | browser: not_found | 4 |
@@ -24,7 +24,7 @@ Commentator claims (A to E): 488, of which counted: 393.
 | B1 | 18 | 2 |
 | B2 | 9 | 9 |
 | B3 | 18 | 0 |
-| B4 | 0 | 15 |
+| B4 | 15 | 0 |
 | B5 | 17 | 0 |
 | B6 | 11 | 0 |
 | C1 | 19 | 1 |

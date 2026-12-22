@@ -11,7 +11,7 @@ provenance:
 
 > **Candidate.** Agent-written from the pilot's results; not accepted by the author. Findings are claims about this corpus.
 >
-> **Limits to keep in mind:** every count and every statement uses only claims whose supporting passage was confirmed on the page (453 of 571); claims from PDF sources are set aside until saved copies are checked, and seven sources contribute nothing yet. No person has yet checked the extraction against the sources. Every role ran on one model family (Claude), so independence across vendors is untested. The author's decision records await his signature.
+> **Limits to keep in mind:** every count and every statement uses only claims whose supporting passage was confirmed on the page (<!--n:claims_counted-->468<!--/n--> of <!--n:claims_total-->571<!--/n-->); claims from PDF sources are set aside until saved copies are checked, and <!--n:sources_no_checked-->6<!--/n--> sources contribute nothing yet. No person has yet checked whether the confirmed passages actually support the claims, or what the extraction missed. Every role ran on one model family (Claude), so independence across vendors is untested. The author's decision records await his signature.
 
 # Comparing what people are saying about AI: a working pilot of David Brin's proposal
 
@@ -25,18 +25,22 @@ This pilot tests that idea on 41 public sources: 31 essays, speeches, testimony,
 
 What came out:
 
-- **The "sea of sameness" is smaller than expected.** Of the 393 commentator claims whose supporting passage was confirmed on the source page, 245 (62 percent) are single-source claims: no other author in the corpus makes them. Only 15 claims are made by three or more authors, and only 5 of those span three or more viewpoint groups. The repetition Brin worries about is real but concentrated in a few themes. Single-source means rare in this corpus, not new or useful; those are separate judgments for people.
+- **Most checked claims are rare in this corpus, which is not the same as new.** Of the <!--n:commentator_counted-->408<!--/n--> commentator claims whose supporting passage was confirmed on the source page, <!--n:single_source-->255<!--/n--> (<!--n:single_source_pct-->62<!--/n--> percent) are made by only one author in this corpus. That figure depends on who is in the pool and on one AI's grouping of claims by meaning; a blind regrouping by another model family has not been run yet, so it is one point in a range still to be measured. Only <!--n:shared_3plus-->18<!--/n--> claims are made by three or more authors, and only <!--n:shared_3plus_3groups-->5<!--/n--> of those span three or more viewpoint groups, so the repetition Brin worries about is real but concentrated in a few themes. Whether a rare claim is also original or useful is a separate judgment for people.
 - **The most widely shared claim** is "AI will soon automate AI research itself" (4 authors, all lab leaders). Among criticisms, two are each made by three authors from different camps: "AI companies cannot be trusted to regulate themselves" (Hinton, Bengio and the AFL-CIO) and "dismissing language models as just next-word prediction is a mistake" (Aschenbrenner, Bengio, and Agüera y Arcas and Manyika).
 - **The most valuable findings are premises that opposing camps share,** which head-to-head debate between them would never surface. Doomers and boosters both assume that enough intelligence quickly overwhelms physical and institutional limits, and differ only on whether that ends well. Safety advocates and lab leaders both rely on tests run by the labs, or by outside evaluators working with lab access, for their evidence of danger.
-- **Transparency is the one near-universal consensus,** from lab leaders to the Vatican to Beijing, and nobody in the corpus examines its costs.
+- **Nearly everyone endorses "transparency", but they mean different things.** The kind with the widest support in checked claims is developers disclosing capabilities, testing and incidents (Amodei, Bengio, and Narayanan and Kapoor, from three viewpoint groups). Others want AI decisions explained to the people they affect (the AFL-CIO, and Brin for AIs explaining their choices), model rules published (Tang) or AI use disclosed (the Vatican). No checked claim asks for disclosure of training data or commercial terms, open model weights are disputed rather than agreed, and no checked claim weighs transparency's costs, though sources still set aside might.
 - **The sharpest split is on timelines.** Amodei, Altman, Aschenbrenner, the AI 2027 authors and MIRI expect transformative AI within a few years; Narayanan and Kapoor, Marcus, LeCun, and Gebru and Bender do not. Amodei's suggestion that 10 to 20 percent annual GDP growth may be possible has no checked economist's estimate set against it yet, because Acemoglu's paper is set aside pending a check of its PDF.
 - **Research cuts both ways, on thinner evidence than before.** Measured AI task length has doubled about every 7 months, yet the one real-world productivity trial with checked claims found experienced developers 19 percent slower with AI while believing they were faster. The labor-market studies in the corpus are all set aside pending a check of their PDFs, so this pilot cannot yet say whether AI has displaced jobs or who is hit first.
 - **Fiction often imagined it first.** A separate stream of 14 works of fiction and speculative essay shows that many current proposals resemble ideas already stress-tested on the page. Resemblance is not influence: the commentators rarely say where an idea came from, so this pilot cannot show who took what from whom. Forster's "The Machine Stops" (1909) describes a collapse that needs no machine agency at all, only human dependence, a failure mode almost no commentator addresses.
 - **Brin's own "reciprocal accountability" proposal is distinctive.** No other source in the corpus proposes rival AIs that watch and denounce each other. Its sharpest challenge comes from Vitalik Buterin's argument that a balance of many AIs is likely unstable, and nobody in the corpus answers it.
 
-**How far to trust the numbers.** Every count and every statement in this report uses only claims whose supporting passage was found on the source page and confirmed with a mechanical text check: 453 of 571 claims overall, including 393 of 488 commentator claims. The research papers on arXiv were checked on arXiv's own pages on December 19, 2026. The 118 claims left out come mostly from seven PDF sources with no checked claims at all (the International AI Safety Report, Acemoglu, Brynjolfsson, Chandar and Chen's "Canaries" paper, Toner's testimony, the UN advisory body's report, and the labor-market papers by Brynjolfsson, Li and Raymond and by Humlum and Vestergaard), plus the claims from Hinton's 2025 talk and a few single claims elsewhere. They wait for saved copies to be checked. Where leaving them out creates a gap a reader should know about, this report says so. Earlier drafts gave counts and findings before this check; those are superseded.
+**How far to trust the numbers.** Every count and every statement in this report uses only claims whose supporting passage was found on the source page and confirmed with a mechanical text check: <!--n:claims_counted-->468<!--/n--> of <!--n:claims_total-->571<!--/n--> claims overall, including <!--n:commentator_counted-->408<!--/n--> of <!--n:commentator_total-->488<!--/n--> commentator claims. The research papers on arXiv were checked on arXiv's own pages on December 19, 2026. The <!--n:claims_set_aside-->103<!--/n--> claims left out come mostly from <!--n:sources_no_checked-->6<!--/n--> PDF sources with no checked claims at all (Acemoglu, Brynjolfsson, Chandar and Chen's "Canaries" paper, Toner's testimony, the UN advisory body's report, and the labor-market papers by Brynjolfsson, Li and Raymond and by Humlum and Vestergaard), plus the claims from Hinton's 2025 talk and a few single claims elsewhere. They wait for saved copies to be checked; none of the six has an official web edition. The International AI Safety Report was set aside the same way until December 22, when all 15 of its claims were confirmed on the report's own web edition. Its claims now enter every count, but the findings below were written before that, so they don't yet draw on it. Where leaving them out creates a gap a reader should know about, this report says so. Earlier drafts gave counts and findings before this check; those are superseded.
 
 This is a briefing for human readers, not a scorecard: it lays out claims, disagreements and evidence so people can judge them, and it does not rank authors or declare winners.
+
+**Brin's own frame.** This pilot tests David Brin's proposal, using his five questions, and Brin is also one of the 31 commentators and the author of one of the 14 works of fiction. Findings about his work, above all that his "reciprocal accountability" proposal is distinctive, come from a process built around his idea and should be read with that in mind.
+
+**Two hypotheses, tested to different degrees.** The pilot bears on two separate claims. The first is Brin's: several AIs with different jobs, set to critique each other, give a more useful synthesis than one AI. That is not tested yet, because every role ran on one model family (Claude); the packs for other families are ready but not run. The second is the method's: a governed, provenance-preserving process (here, a LORE deployment) can make AI-generated analysis inspectable without handing final authority to the machines. The pilot gives some evidence for the second, in that every count can be traced to checked passages and named transformations, but it does not yet show that the analysis is accurate: people haven't checked whether the passages support the claims.
 
 Everything here, including the source list, every extracted claim, each worker's instructions and full results, is in a public GitHub repository: https://github.com/steve-gibbons/ai-perspectives-public
 
@@ -88,7 +92,7 @@ Everything here, including the source list, every extracted claim, each worker's
 
 | Proposal | Who proposes it |
 |---|---|
-| Require frontier developers to disclose capabilities, testing and incidents | Amodei, Bengio, Narayanan and Kapoor, Tang (and endorsed in some form in every group; absent rather than opposed in Andreessen and Vance) |
+| Require frontier developers to disclose capabilities, testing and incidents | Amodei, Bengio, Narayanan and Kapoor (other kinds of transparency are listed below the table; absent rather than opposed in Andreessen and Vance) |
 | Secure a democratic lead and deny adversaries advanced chips | Amodei, Aschenbrenner, Vance |
 | Extend AI capacity to developing countries | Amodei, IMF, China's action plan |
 | Keep companies and people legally answerable for AI harms | AFL-CIO, Vatican |
@@ -97,6 +101,19 @@ Everything here, including the source list, every extracted claim, each worker's
 | Keep AI widely distributed rather than concentrated | Altman, LeCun, China |
 
 **Proposals that directly conflict:** a worldwide prohibition on superintelligence until it is proven safe (MIRI, the Future of Life Institute statement) against accelerating development as a moral duty (Andreessen: deaths AI could have prevented are "a form of murder"). Open release of model weights (LeCun, Narayanan and Kapoor) against restricting future open models (Bengio). Rules designed around uses and deployers (Narayanan and Kapoor) against laws aimed at frontier developers (Amodei's transparency laws, Bengio).
+
+**What "transparency" covers.** Agreement on the word hides different demands. Sorted by what would be disclosed, and to whom, from checked claims only:
+
+| What is disclosed | To whom | Who asks for it |
+|---|---|---|
+| Capabilities, safety testing, concerning behavior and incidents | The public and government | Amodei (system cards; transparency laws such as SB 53), Bengio (capabilities), Narayanan and Kapoor (incident reporting) |
+| Wrongdoing and harms, through protected whistleblowers | Regulators and the public | Narayanan and Kapoor, the AFL-CIO |
+| The reasons for a decision about a person, with review and appeal | The person affected | The AFL-CIO; Brin, for AIs explaining their moral choices; China's action plan asks for traceability of AI services |
+| The rules a model is trained to follow | The public | Tang (published model specifications) |
+| That AI was used | Readers and users | The Vatican (which also asks those who share AI content to verify it) |
+| Logs of community-run assistants | Citizen overseers | Tang |
+
+Not in any checked claim: disclosure of training data, of model weights as a transparency measure (open weights are argued over as a security and openness question, between LeCun and Bengio), or of commercial terms. Calling this a consensus overstates it: the first row has support from three viewpoint groups, the next two from two each, and the last three from one source each. The rows can also pull against each other and against security: Aschenbrenner wants weights and algorithmic secrets locked down, and Bengio prefers controlled researcher access to open release.
 
 **Distinctive proposals worth a look:**
 
@@ -107,7 +124,7 @@ Everything here, including the source list, every extracted claim, each worker's
 
 ## Question 4: How they criticize each other
 
-100 of the 453 checked claims are criticisms, from 27 sources. Most target categories ("AI companies", "doomers", "skeptics") rather than named people or specific arguments.
+100 of the <!--n:claims_counted-->468<!--/n--> checked claims are criticisms, from 27 sources. Most target categories ("AI companies", "doomers", "skeptics") rather than named people or specific arguments.
 
 | Target | Criticisms | From how many sources |
 |---|---|---|
@@ -192,7 +209,7 @@ These are the most useful findings for Brin's purpose, because critique between 
 6. **Nearly everyone names concentration of power as the core danger,** and splits only on the cure: openness and diffusion, or controlled centralization under oversight. Few notice that the second cure produces the very concentration the first group fears; AI 2027's own good ending is the only source that says so.
 7. **Opposed camps share faith in a human in the loop.** The AFL-CIO, the Vatican, Hassabis, and Narayanan and Kapoor all treat human review or final judgment as a real safeguard. The evidence against it in the corpus, Brin's point that humans cannot follow AI reasoning fast enough, the survey finding that few researchers expect users in 2028 to know why an AI chose what it did, and the METR developers misjudging AI's effect on their own work, sits in other groups and is never brought to bear.
 
-**Assumptions almost nobody in the corpus questions:** that transparency mandates are good (no source argues against them, and nobody asks who reads the disclosures, what makes a disclosed test representative, or how disclosure trades against the security that Aschenbrenner and Bengio want); that AI will eventually pervade everything and the only dispute is speed (Chiang's doubt about creative writing is the one local exception); that people will keep paying for the build-out (nobody asks what happens to timelines, risks or benefits if the money stops); that the United States is the default frame; and that AI systems' own interests don't count (Suleyman argues against model welfare, but no source makes the case for it).
+**Assumptions almost nobody in the corpus questions:** that transparency mandates are good (no checked claim argues against them, the word covers several different demands, as Question 3 shows, and nobody asks who reads the disclosures, what makes a disclosed test representative, or how disclosure trades against the security that Aschenbrenner and Bengio want); that AI will eventually pervade everything and the only dispute is speed (Chiang's doubt about creative writing is the one local exception); that people will keep paying for the build-out (nobody asks what happens to timelines, risks or benefits if the money stops); that the United States is the default frame; and that AI systems' own interests don't count (Suleyman argues against model welfare, but no source makes the case for it).
 
 ## What the research says versus what commentators claim
 
@@ -224,7 +241,7 @@ This history is the standard account from outside the corpus; some details were 
 
 ## Tracked predictions
 
-118 predictions were logged with their horizons. Each has a resolution rule written in advance (results/PREDICTION_RULES.md): the measure that decides it, the threshold, a deadline at the end of the stated window, and an authoritative source. Only the 97 whose claim passed the quote check are listed there; the other 21, mostly from PDF sources, are held out until their claim passes. Of the 97, only 14 are checkable as stated; the rest lack a date or a measurable outcome, depend on something that hasn't happened, or are told as a story branch, and are not scored. Outcomes are recorded only under those rules, so none is reported here yet. Due or nearly due as of December 19, 2026:
+<!--n:predictions_total-->118<!--/n--> predictions were logged with their horizons. Each has a resolution rule written in advance (results/PREDICTION_RULES.md): the measure that decides it, the threshold, a deadline at the end of the stated window, and an authoritative source. Only the <!--n:predictions_listed-->101<!--/n--> whose claim passed the quote check are listed there; the other <!--n:predictions_held_out-->17<!--/n-->, mostly from PDF sources, are held out until their claim passes. Of the <!--n:predictions_listed-->101<!--/n-->, only <!--n:predictions_checkable-->15<!--/n--> are checkable as stated; the rest lack a date or a measurable outcome, depend on something that hasn't happened, or are told as a story branch, and are not scored. Outcomes are recorded only under those rules, so none is reported here yet. Every judgment call behind those rules is listed in results/PREDICTION_INTERPRETATIONS.md. Four of the checkable predictions (three in AI 2027 and Marcus's GPT-5 prediction) had a deadline, or a first-part deadline, before the rules were written on December 19, 2026, so those rules were not written blind to the outcome. Due or nearly due as of December 19, 2026:
 
 | Prediction | Source | Deadline | Status |
 |---|---|---|---|
@@ -233,6 +250,7 @@ This history is the standard account from outside the corpus; some details were 
 | A frontier training run of about 10^27 FLOP | AI 2027 | December 31, 2025 | Pending formal check |
 | AIs feign sapience convincingly before real sapience | Brin | End of 2023 (from a comment) | Not checkable as stated: too vague |
 | China centralizes its AI research (first part of a two-part prediction) | AI 2027 | August 31, 2026 for this part; February 28, 2027 overall | Pending formal check at the final deadline |
+| Some model trained with about 100 times the compute of 2023's largest (first part, conditional on trends continuing) | International AI Safety Report | December 31, 2026 for this part; December 31, 2030 overall | Pending formal check |
 | Stock market up about 30% in 2026 | AI 2027 | December 31, 2026 | Not yet due |
 | Powerful AI "as early as 2026" | Amodei | No window end given | Not checkable as stated: too vague |
 
@@ -254,7 +272,7 @@ Limits: five of the seven post-2000 works were read only through synopses, revie
 
 ## Where Brin's own proposal sits
 
-Brin's reciprocal accountability (rival AIs with individual identities, rewarded for exposing each other's faults and explaining their choices to humans) is single-source in this corpus: no one else proposes it. Its nearest neighbors are Bengio's competing non-profit evaluators, Tang's bridging mechanisms and LeCun's many open models acting like a diverse free press, all of which use competition or plurality as a check, but on human institutions or on models' owners rather than among AIs. (Toner's testimony, which may bear on this, is set aside pending a check of its PDF.)
+Brin's reciprocal accountability (rival AIs with individual identities, rewarded for exposing each other's faults and explaining their choices to humans) is single-source in this corpus: no one else proposes it. The corpus and the questions were chosen to test his proposal, so this finding is the least independent in the report. Its nearest neighbors are Bengio's competing non-profit evaluators, Tang's bridging mechanisms and LeCun's many open models acting like a diverse free press, all of which use competition or plurality as a check, but on human institutions or on models' owners rather than among AIs. (Toner's testimony, which may bear on this, is set aside pending a check of its PDF.)
 
 Its strongest support in the corpus is indirect: the agreement across camps that companies cannot be trusted to regulate themselves, and the near-universal worry about concentration of power. His charge that AI leaders propose none of the Enlightenment's accountability methods holds only in part: Amodei proposes public disclosure of concerning model behavior, Narayanan and Kapoor propose incident reporting and whistleblower protection, the AFL-CIO also wants whistleblowers protected, and Bengio proposes competing evaluators. What no one else proposes is his specific mechanism.
 
@@ -357,7 +375,7 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 
 - **Shared training data.** Every worker in this pilot is the same underlying model (Claude) given different jobs and different slices. That breaks up some sameness, but not all: the models share training data and blind spots. A stronger version would use models from different companies for different roles, especially the critic pass.
 - **Source selection shapes everything.** 31 commentators and 10 papers is a small, hand-picked set. Someone else would pick differently, and the "single-source" counts depend entirely on who is in the pool. The source list and the reason for each pick are published so the choices can be contested.
-- **Set-aside sources thin the picture.** Seven sources, all read as PDFs, have no claims that have passed the quote check: the International AI Safety Report, Acemoglu, the "Canaries" employment paper, Toner's testimony, the UN advisory body's report, and the two labor-market papers. Hinton's 2025 talk and a few single claims elsewhere are also set aside. That leaves the economics, labor and institutional voices, and the measured labor-market evidence, much thinner than the source list suggests. Once saved copies are checked, the findings above should be rebuilt again.
+- **Set-aside sources thin the picture.** <!--n:sources_no_checked-->6<!--/n--> sources, all read as PDFs, have no claims that have passed the quote check: Acemoglu, the "Canaries" employment paper, Toner's testimony, the UN advisory body's report, and the two labor-market papers. Hinton's 2025 talk and a few single claims elsewhere are also set aside. That leaves the economics, labor and institutional voices, and the measured labor-market evidence, much thinner than the source list suggests. Once saved copies are checked, the findings above should be rebuilt again.
 - **Reading was imperfect.** Pages were read through a tool that summarizes long pages, and very long texts were cut off. Several sources were read only in part, and a few were substitutes for texts that were blocked or paywalled (for example, Chiang's New Yorker essay and Brin's WIRED essay were unavailable, so their own other public writing was used). Each source's notes say exactly what was read.
 - **Extraction and clustering are model judgments.** The single-source count is mechanical once claims are grouped, but the grouping itself was done by a model. The grouping is published and can be edited and recounted.
 - **No ground truth for the future.** Forecasts can't be checked yet. That is why predictions are logged with dates and checks rather than judged.
@@ -366,7 +384,7 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 
 ## Sources
 
-Seven sources below have no claims that have passed the quote check yet and are not described anywhere in this report: B4, D1, D2, D3, E2, F1 and F2. They are set aside pending a check of saved copies of their PDFs.
+<!--n:sources_no_checked-->6<!--/n--> sources below have no claims that have passed the quote check yet and are not described anywhere in this report: <!--n:sources_no_checked_ids-->D1, D2, D3, E2, F1, F2<!--/n-->. B4's claims passed on December 22 but are not yet described in the findings. They are set aside pending a check of saved copies of their PDFs.
 
 **A. Lab leaders and accelerationists**
 - A1 Dario Amodei, "Machines of Loving Grace" (Oct 2024): https://darioamodei.com/machines-of-loving-grace

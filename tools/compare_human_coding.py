@@ -23,6 +23,9 @@ Deterministic checks (no model involved):
   letters, stopwords removed) appear in an AI claim's text, quote or span;
   otherwise 'not in AI claims'.
 - Q5: whether the matched AI claim sits in a single-source cluster.
+- Recall (Part B of the coding guide): per source, the share of the coder's
+  Q1 to Q4 lines the AI also has, as a range (same passage only, then with
+  same idea added).
 """
 import glob, json, os, re, sys
 root = sys.argv[1] if len(sys.argv) > 1 else "."
@@ -102,7 +105,7 @@ for path in sorted(glob.glob(os.path.join(root, "INTAKE", "raw", "human-coding",
             f"- Only the person marked: {sorted(hum_q - ai_q) or 'none'}",
             f"- Only the AI marked: {sorted(ai_q - hum_q) or 'none'}", "",
             "| Q | On the page | In the AI's claims | AI claim | Same question |", "|---|---|---|---|---|"]
-    seen = {}
+    seen, tally = {}, {"same passage": 0, "same idea": 0, "not in AI claims": 0}
     for qn, line in sorted(lines, key=lambda x: x[0]):
         k = seen.get(qn, 0); seen[qn] = k + 1
         if not line: out.append(f"| Q{qn} {QN[qn]} | none given | | | |"); continue
@@ -114,6 +117,14 @@ for path in sorted(glob.glob(os.path.join(root, "INTAKE", "raw", "human-coding",
         else:
             same = ("yes" if c["q"] == qn else f"no (AI: Q{c['q']})") if c else ""
         out.append(f"| Q{qn} {QN[qn]} | {page} | {how} | {c['cid'] if c else ''} | {same} |")
+        if qn <= 4: tally[how] += 1
+    n = sum(tally.values())
+    if n:
+        lo, hi = tally["same passage"], tally["same passage"] + tally["same idea"]
+        out += ["", f"Recall (Part B, Q1 to Q4): of {n} lines, the AI has {lo} as the same passage and {tally['same idea']} more as possibly the same idea, "
+                f"so between {round(100 * lo / n)}% and {round(100 * hi / n)}% of what the coder found. 'Same idea' is a word-overlap guess: "
+                "confirm or reject each one by hand. Lines 'not in AI claims' are candidate misses. Recall means something only when the coder listed "
+                f"every claim in the source, as Part B asks. The AI made {len([c for c in ai.get(sid, []) if c['q'] in (1, 2, 3, 4)])} claims on Q1 to Q4 for this source."]
     out.append("")
 if todo: out += ["Lines still waiting for a page check: " + ", ".join(todo), ""]
 open(os.path.join(root, "human_check", "COMPARISON.md"), "w").write("\n".join(out) + "\n")

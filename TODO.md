@@ -9,7 +9,7 @@
 ## Gap 2: test independence from Claude
 - [ ] Run the cross-check kit on a random sample of claims with at least three non-Claude tools (planned: ChatGPT, Gemini, Perplexity, Grok, DeepSeek free tiers; Siri noted as possibly not independent of ChatGPT).
 - [ ] Re-run one extraction slice (suggest slice C, six sources) entirely on a non-Claude model and compare the claim sets: what each found that the other missed.
-- [ ] Re-cluster a sample of claims with a non-Claude model and compare single-source counts.
+- [ ] Re-cluster the counted claims with a non-Claude model and compare single-source counts. Pack F is ready (crosscheck/recluster/, tools/compare_clusters.py); waiting on runs.
 - [ ] Report the agreement rates, and the splits, in `results/cross_check_summary.md`.
 
 ## Other follow-ups from the threat model
@@ -27,7 +27,7 @@
 
 ## From the adopted review fixes (Dec 19)
 
-- [ ] Run `python3 tools/snapshot_sources.py .` on a normal computer (Steve's Mac, once it's back after the move). Until then the claims from PDF sources (B4, D1, D2, D3, E2, F1, F2) stay quarantined, along with B2's dig.watch transcript, which blocked the cloud browser.
+- [ ] Run `python3 tools/snapshot_sources.py .` on a normal computer (Steve's Mac, once it's back after the move). Until then the claims from PDF sources (D1, D2, D3, E2, F1, F2) stay quarantined; none has an official web edition (searched Dec 22). B4, the International AI Safety Report, passed on Dec 22 through its own web edition, along with B2's dig.watch transcript, which blocked the cloud browser.
 - [ ] Review the 14 claims whose supporting passage was only weak (provenance/spans_batch*.json, match "weak").
 - [x] Check the F group (arXiv papers) for spans on arXiv's own abstract and HTML pages (Dec 19: 59 of 64 matched).
 - [ ] Fill predictions' stated wording from verified spans and review the thresholds set for words like "about".

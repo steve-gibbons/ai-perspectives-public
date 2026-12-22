@@ -5,8 +5,8 @@ This repository is a curated public export of a private working repository, made
 | Field | Value |
 |---|---|
 | Transformation | TR-PUBLIC-EXPORT-001 |
-| Source commit (private) | `3123f7425fd7100b52e0a0e06a7f9f4d3ec4a445` |
-| Exported | 2026-12-19 |
+| Source commit (private) | `002be15cfb7e10e667208e07a8adbb01d9a88ce6` |
+| Exported | 2026-12-22 |
 | Custody | the private working repository (not publicly resolvable) |
 
 ## Withheld
@@ -24,6 +24,7 @@ The raw outside AI reviews of the plan, because vendors' terms on publishing out
 | `8a2cd05275d0f9a5db8b2c73ddce593f820adf50711d0b3706b2bb398f684150` | outside-reviews/grok-4-5-20261219-run1.md |
 | `68a1046f1ea88d931c96e9eefbcf4546e8abc40216492cb738edc944d6bf49c1` | outside-reviews/m365-copilot-gpt6-20261219-run1.md |
 | `e29228f8d254675e87ad1544b73c4adc391b693b960a99ddb1287f86546fa3a8` | outside-reviews/perplexity-20261219-run1.md |
+| `1f2f6df7f6d960927bece47b99c1e50d716695b42f88e70850d65a5e9b826375` | outside-reviews/round2/round2-paste-20261220.md |
 | `d0c673094f71a369d7b0b8ae114d81db916522a16ed25fc1c6c2889bc5f5e8cf` | outside-reviews/siri-20261219-no-response.md |
 
 ## Genericized
@@ -31,6 +32,7 @@ The raw outside AI reviews of the plan, because vendors' terms on publishing out
 Working-folder paths were made repo-relative, app message IDs were removed from decision records (the author's words and dates are kept), and an internal tool name in the worker prompts was replaced with a description. Files changed this way:
 
 - DECISION-HANDS-MODE.proposed.md
+- HANDS-MODE-LOG.md
 - prompts/00-extractor-brief.md
 - prompts/10-role-shared-rules.md
 - prompts/30-speculative-extractor-brief.md

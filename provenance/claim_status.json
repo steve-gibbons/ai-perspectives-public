@@ -973,93 +973,93 @@
  },
  "B4-01": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-02": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-03": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-04": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-05": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-06": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-07": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "browser: unverifiable_here"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-08": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-09": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-10": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-11": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "browser: unverifiable_here"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-12": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "browser: unverifiable_here"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-13": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-14": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "no quote"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B4-15": {
   "source": "B4",
-  "status": "quarantined",
-  "gate": "set_aside",
-  "evidence": "browser: unverifiable_here"
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
  },
  "B5-01": {
   "source": "B5",

@@ -13,8 +13,8 @@ The five questions:
 
 **Status: pilot, December 2026. Candidate, not accepted.** Read the findings with these limits:
 
-- **Quote check:** a claim counts only when a supporting passage was confirmed on the source page. 453 of 571 claims pass; the rest, mostly from seven PDF sources, are set aside until saved copies can be checked. The write-ups and the report are built from checked claims only.
-- **Human check not done:** no person has yet coded the sources to measure what the AI extraction missed or misread (human_check/).
+- **Quote check:** a claim counts only when a supporting passage was confirmed on the source page. <!--n:claims_counted-->468<!--/n--> of <!--n:claims_total-->571<!--/n--> claims pass; the rest, mostly from <!--n:sources_no_checked-->6<!--/n--> PDF sources, are set aside until saved copies can be checked. The write-ups and the report are built from checked claims only.
+- **Human check not done:** the quote check shows a passage is on the page, not that it supports the claim or represents the author fairly in context. People have checked support for <!--n:support_checked-->0<!--/n--> claims so far. The coding guide (human_check/CODING_GUIDE.md, version 2) measures support, fidelity in context and recall, and keeps the three states separate for every claim (provenance/verification_states.json).
 - **Independence untested:** every extraction and analysis role ran on one model family (Claude). Packs for other families are ready (kit/OTHER_AI_PACKS.md) but haven't been run.
 - **Decisions pending signature:** the decision records (DECISION-*.proposed.md) record the author's choices but await his signature.
 - **Fiction stream ungated:** the speculative stream describes fiction and isn't put through the quote check.
@@ -51,7 +51,13 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 | `kit/CROSS_CHECK_KIT.md` | Copy-paste prompts for checking the results with other AI tools, plus how to combine their answers |
 | `crosscheck/` | Paste-ready batches sized for free tiers, a results template and a tally sheet |
 | `provenance/` | The quote-before-counting gate: which claims pass, which are quarantined and why |
-| `human_check/` | The people check of the AI extraction: coding guide, coded files and the comparison |
+| `crosscheck/recluster/` | Pack F: the counted claims for another AI family to re-cluster blind, at two granularities, and the comparison with Claude's clusters |
+| `human_check/` | The people check of the AI's work: coding guide (support check on a 43-claim sample, whole-source coding for recall, a second coder), the sample, and the results |
+| `human_check/CONTESTED_AUDIT.md` | A sheet for people or other AI tools to judge each of the 264 placements on the 14 contested propositions; `results/CONTESTED_CHECK.md` is the mechanical check of those placements and of the report's table |
+| `results/POOL_SENSITIVITY.md` | How the single-source share changes when authors or whole viewpoint groups are left out, and with random smaller pools |
+| `results/PREDICTION_INTERPRETATIONS.md` | Every judgment call behind the checkable prediction rules, and which rules were written after their deadline |
+| `baseline/` | The frozen Phase 1 baseline (counts and data-file hashes) that later runs compare against |
+| `CONTRIBUTING.md`, `.github/` | How to report a misquote, a missed claim or a source; CI that reruns every check (`sh tools/ci_check.sh`) |
 | `review/` | The handoff for outside AI review (`HANDOFF.md`, one paste per tool), their responses and the group-evaluation tally |
 | `plan-review/` | A short plan brief, one review prompt for other AI tools, a log template, and the group cross-check procedure for their reviews |
 | `kit/OTHER_AI_PACKS.md` | Two jobs for other AI tools: independent extraction, and a search for missed gems |
@@ -67,7 +73,7 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 | `ROADMAP.md` | The phases: what is in the pilot core and what comes after |
 | `THREAT-MODEL.md` | What could undermine the project's integrity, and what is done about it |
 | `TODO.md` | Open work, starting with the two gaps the threat model found |
-| `tools/` | Scripts that rebuild the source list, the single-source counts and the cross-check batches |
+| `tools/` | Scripts that rebuild the source list, the single-source counts, the status counts and the cross-check batches |
 
 ## Reproducing the counts
 
@@ -75,8 +81,9 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 python3 tools/check_quotes.py .
 python3 tools/single_source.py .
 python3 tools/sources.py .
+python3 tools/status_counts.py . --write
 ```
-The source-class columns in `sources.csv` and `sources.md` are maintained by hand; rerunning `sources.py` drops them. `single_source.py` reads `extractions/`, `results/clusters.json` and the gate results in `provenance/claim_status.json`, and rewrites the three single-source files in `results/`. The cluster-building scripts (`tools/build.py`, `multi.py`, `validate.py`) run from the repository root.
+The source-class columns in `sources.csv` (`astra_source_class`, `class_note`) are kept by hand. `sources.py` reads them back by source id and writes them out again, so a rerun keeps them; a new source shows as "not yet classed" until someone fills them in. `status_counts.py` computes every headline count (claims checked and set aside, single-source claims, predictions) into `results/STATUS.json` and refreshes each count that README, REPORT, METHODS, THREAT-MODEL, ROADMAP, TODO and the decision records carry in a status marker (`<!--n:claims_counted-->468<!--/n-->`, which shows as plain 453). With `--check`, it fails on a stale count or on an unmarked "N of 571" count in those documents. `single_source.py` reads `extractions/`, `results/clusters.json` and the gate results in `provenance/claim_status.json`, and rewrites the three single-source files in `results/`. The cluster-building scripts (`tools/build.py`, `multi.py`, `validate.py`) run from the repository root.
 
 ## Copyright and use
 

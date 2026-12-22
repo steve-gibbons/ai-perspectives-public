@@ -1,0 +1,237 @@
+{
+ "seed": "ai-perspectives pool sensitivity v1 2026-12-22",
+ "draws": 2000,
+ "authors": 26,
+ "full": [
+  255,
+  408
+ ],
+ "leave_one_out": [
+  {
+   "author": "Timnit Gebru and Emily M. Bender",
+   "source": "C4",
+   "single": 245,
+   "counted": 397,
+   "pct": 61.7
+  },
+  {
+   "author": "Ted Chiang (Q&A with the Princeton Center for Digital Humanities)",
+   "source": "C5",
+   "single": 245,
+   "counted": 397,
+   "pct": 61.7
+  },
+  {
+   "author": "Audrey Tang",
+   "source": "E5",
+   "single": 245,
+   "counted": 394,
+   "pct": 62.2
+  },
+  {
+   "author": "Yoshua Bengio (chair) and an international expert panel",
+   "source": "B4",
+   "single": 245,
+   "counted": 393,
+   "pct": 62.3
+  },
+  {
+   "author": "Blaise Agüera y Arcas and James Manyika",
+   "source": "C6",
+   "single": 245,
+   "counted": 393,
+   "pct": 62.3
+  },
+  {
+   "author": "Future of Life Institute (statement and signatories)",
+   "source": "B6",
+   "single": 248,
+   "counted": 397,
+   "pct": 62.5
+  },
+  {
+   "author": "AFL-CIO",
+   "source": "D6",
+   "single": 244,
+   "counted": 390,
+   "pct": 62.6
+  },
+  {
+   "author": "Government of the People's Republic of China (released at the 2025 World Artificial Intelligence Conference and High-Level Meeting on Global AI Governance; published by the Ministry of Foreign Affairs)",
+   "source": "E3",
+   "single": 248,
+   "counted": 396,
+   "pct": 62.6
+  },
+  {
+   "author": "Kristalina Georgieva",
+   "source": "D5",
+   "single": 249,
+   "counted": 397,
+   "pct": 62.7
+  },
+  {
+   "author": "Mustafa Suleyman",
+   "source": "E6",
+   "single": 248,
+   "counted": 395,
+   "pct": 62.8
+  },
+  {
+   "author": "David Brin",
+   "source": "E7",
+   "single": 247,
+   "counted": 393,
+   "pct": 62.8
+  },
+  {
+   "author": "Gary Marcus",
+   "source": "C2",
+   "single": 248,
+   "counted": 394,
+   "pct": 62.9
+  },
+  {
+   "author": "Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean",
+   "source": "B1",
+   "single": 246,
+   "counted": 390,
+   "pct": 63.1
+  },
+  {
+   "author": "Sam Altman",
+   "source": "A3",
+   "single": 250,
+   "counted": 392,
+   "pct": 63.8
+  },
+  {
+   "author": "Arvind Narayanan and Sayash Kapoor",
+   "source": "C1",
+   "single": 248,
+   "counted": 389,
+   "pct": 63.8
+  },
+  {
+   "author": "Vitalik Buterin",
+   "source": "E4",
+   "single": 250,
+   "counted": 392,
+   "pct": 63.8
+  },
+  {
+   "author": "Marc Andreessen",
+   "source": "A4",
+   "single": 250,
+   "counted": 391,
+   "pct": 63.9
+  },
+  {
+   "author": "Geoffrey Hinton",
+   "source": "B2",
+   "single": 255,
+   "counted": 399,
+   "pct": 63.9
+  },
+  {
+   "author": "JD Vance",
+   "source": "D4",
+   "single": 251,
+   "counted": 393,
+   "pct": 63.9
+  },
+  {
+   "author": "Yoshua Bengio",
+   "source": "B3",
+   "single": 250,
+   "counted": 390,
+   "pct": 64.1
+  },
+  {
+   "author": "Leopold Aschenbrenner",
+   "source": "A5",
+   "single": 252,
+   "counted": 392,
+   "pct": 64.3
+  },
+  {
+   "author": "Yann LeCun (interviewed by Lex Fridman)",
+   "source": "C3",
+   "single": 252,
+   "counted": 392,
+   "pct": 64.3
+  },
+  {
+   "author": "Demis Hassabis",
+   "source": "A6",
+   "single": 253,
+   "counted": 390,
+   "pct": 64.9
+  },
+  {
+   "author": "Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See), approved by Pope Francis",
+   "source": "E1",
+   "single": 256,
+   "counted": 393,
+   "pct": 65.1
+  },
+  {
+   "author": "Dario Amodei",
+   "source": "A1",
+   "single": 242,
+   "counted": 370,
+   "pct": 65.4
+  },
+  {
+   "author": "Machine Intelligence Research Institute (MIRI)",
+   "source": "B5",
+   "single": 256,
+   "counted": 391,
+   "pct": 65.5
+  }
+ ],
+ "leave_group_out": {
+  "A": [
+   222,
+   303
+  ],
+  "B": [
+   218,
+   320
+  ],
+  "C": [
+   200,
+   322
+  ],
+  "D": [
+   231,
+   364
+  ],
+  "E": [
+   207,
+   323
+  ]
+ },
+ "random_pools": {
+  "8": {
+   "median": 87.0,
+   "p5": 76.3,
+   "p95": 94.8
+  },
+  "12": {
+   "median": 79.7,
+   "p5": 71.4,
+   "p95": 88.2
+  },
+  "16": {
+   "median": 73.8,
+   "p5": 67.6,
+   "p95": 80.5
+  },
+  "20": {
+   "median": 68.4,
+   "p5": 64.1,
+   "p95": 74.0
+  }
+ }
+}

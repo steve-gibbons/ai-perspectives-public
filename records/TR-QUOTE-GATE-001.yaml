@@ -16,11 +16,12 @@ inputs:
   - "provenance/spans_batch1.json sha256:3aeb033ead2f9b8567903d6725cb98c7ccba5390727215cb9835f200e987632a"
   - "provenance/spans_batch2.json sha256:8c197c2cdba230bdf8b8c2cbe0a680ca769829bf507decbba5dbf9628814e186"
   - "provenance/spans_batch3.json sha256:71b12816856d1fa50228e47d5ffca14abeeddd07ec7ba564511c2949f7f6830a"
+  - "provenance/spans_batch4.json sha256:6224630e23f04d570908d6b7a960035634690c5e3e728b75ea7c287eed3e2fa4"
   - "provenance/spans_corrections.json sha256:b530d87518daa356c781c3b5b518a7a066628286fbd0e995bd473d1ed937406b"
   - "tools/check_quotes.py sha256:712c3e783b1c34262ee016dd28158b1da354b0f673ed5d293a402e0d8c32bdc2"
 outputs:
-  - "provenance/claim_status.json sha256:71261e618b1cd3196c0f5f0abd6f4183d5f19203949d7bf953a24dedf8bc35e4"
-  - "provenance/SUMMARY.md sha256:5e273ce870a177c966ca784efe3c1f2b13b0cc96b010050e4614611818cd1103"
+  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "provenance/SUMMARY.md sha256:0d0126c05712e56c7bd95314d967bce2f8fe813302c7aea8e6494300610cf146"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

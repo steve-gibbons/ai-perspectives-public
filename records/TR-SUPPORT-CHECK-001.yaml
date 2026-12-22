@@ -1,0 +1,15 @@
+id: TR-SUPPORT-CHECK-001
+type: transformation-record
+status: derived
+title: "Three verification states per claim"
+transformation: "python3 tools/score_support_check.py . (deterministic): exists from the quote gate; supports and fidelity only from people's Part A coding, unchecked otherwise, disputed when coders disagree."
+inputs:
+  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "human_check/support_sample.json sha256:ff96a20f1b4384e01dd621def2d46b95b501302a81a661f65d576b55ae132d0e"
+  - "tools/score_support_check.py sha256:1f1b71c3d7a6ec78a32c7cb5fce9b8b0ccf9d55df3ae8581c95fed24a75cc3fb"
+outputs:
+  - "provenance/verification_states.json sha256:67a2d37c788cd86ba820a1efbc4cc7de8c75c7adb1ec40284fdfe2b94fc17244"
+  - "human_check/SUPPORT_RESULTS.md sha256:9a55b44980d2cabed7e0ecd0e9fd32547b9a14ce739bc0abe31a9d8c021b702c"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

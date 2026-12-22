@@ -30,6 +30,7 @@ REPL = [
     (re.compile(r",\s*" + MSG + r"[A-Za-z0-9]+"), ""),
     (re.compile(r"\s*\(" + MSG + r"[A-Za-z0-9]+\)"), ""),
     (re.compile(r"Do not call any " + TOOL + r" tool\."), "Do not use the app's messaging tools."),
+    (re.compile(r"\b" + MSG + r"[A-Za-z0-9]+"), "(message in the author's chat)"),
 ]
 changed = []
 for f in tracked:

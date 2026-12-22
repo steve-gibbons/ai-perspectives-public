@@ -1,12 +1,11 @@
 # Single-source claims (Brin's question 5)
 
-Counted claims (passed the quote gate): 393 of 488 commentator claims; 95 are set aside until a supporting passage is confirmed. Single-source claims: 245 of 393 (62%). Clusters by number of sources: 1 source: 231, 2 sources: 45, 3 sources: 14, 4 sources: 1.
+Counted claims (passed the quote gate): 408 of 488 commentator claims; 80 are set aside until a supporting passage is confirmed. Single-source claims: 255 of 408 (62%). Clusters by number of sources: 1 source: 240, 2 sources: 43, 3 sources: 17, 4 sources: 1.
 
 Every counted claim whose cluster contains only one source. 'Single-source' means no other source in this 31-source corpus makes the same claim. It does not mean the claim is new to the world, correct, or important: those are separate judgments for people to make.
 
 ## Question 1
 
-- B1-17 (Daniel Kokotajlo): An international race encourages cutting corners on safety, and the public is likely to be unaware of the most capable AI systems.
 - A6-09 (Demis Hassabis): What worries him most is the lack of international standards and cooperation as AGI approaches; society is not ready.
 - D6-01 (AFL-CIO): New AI technology is being rolled out on everyone, much of it unregulated and some of it dangerous.
 - D6-02 (AFL-CIO): Employers already use AI to monitor, evaluate and control workers, often without their knowledge, including penalizing breaks, pushing unsafe speed-ups, and tracking union activity.
@@ -30,6 +29,11 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - B2-01 (Geoffrey Hinton): The prize-winning neural-network AI is better at imitating human intuition than human step-by-step reasoning.
 - B2-09 (Geoffrey Hinton): Smarter-than-human digital beings should be treated as a real prospect, not fiction.
 - B3-01 (Yoshua Bengio): Two problems are unsolved: how to make AGI or superintelligence reliably behave as intended, and how to coordinate so humans do not misuse its power.
+- B4-02 (Yoshua Bengio (chair) and an international expert panel): Many companies are investing in AI agents that plan and act autonomously with little oversight, bringing both benefits and new risks.
+- B4-08 (Yoshua Bengio (chair) and an international expert panel): There is broad consensus that current systems cannot cause loss of control, but experts disagree sharply on its likelihood in the next few years, and relevant capabilities such as autonomous computer use and evading oversight have improved modestly.
+- B4-09 (Yoshua Bengio (chair) and an international expert panel): In some experiments AI produced biological-weapon plans rated better than those of experts with internet access, and one major developer raised its best model's bio-risk rating from low to medium, though real attacks still need substantial resources.
+- B4-10 (Yoshua Bengio (chair) and an international expert panel): Systemic risks include market concentration and single points of failure, a global R&D divide driven by compute access, rising energy and water use, privacy leakage, and copyright uncertainty that reduces data transparency.
+- B4-11 (Yoshua Bengio (chair) and an international expert panel): Open-weight models aid research and transparency but cannot be recalled or universally patched once released; the emerging approach is to judge their marginal risk.
 - B6-05 (Future of Life Institute (statement and signatories)): FLI's US poll found only 5% support unregulated AI development, 73% support robust regulation, and 64% say superintelligence should not be built until shown safe and controllable.
 - B6-06 (Future of Life Institute (statement and signatories)): Signers span AI pioneers (Bengio, Hinton, Russell), figures from left and right (Susan Rice, Steve Bannon, Glenn Beck, Mike Mullen), business leaders, religious leaders, artists, royalty and Nobel laureates.
 - C1-01 (Arvind Narayanan and Sayash Kapoor): AI is best understood as a 'normal' general-purpose technology like electricity or the internet, a tool humans can and should keep control of, not a separate species or potential superintelligence; this does not mean its impact is small.
@@ -71,6 +75,8 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 ## Question 2
 
 - A6-03 (Demis Hassabis): AGI, meaning all the cognitive capabilities humans have, is maybe five to ten years away, and he would not be surprised if it came sooner.
+- B4-03 (Yoshua Bengio (chair) and an international expert panel): The pace of future progress is deeply uncertain; experts disagree whether capabilities will advance slowly or extremely rapidly.
+- B4-07 (Yoshua Bengio (chair) and an international expert panel): Evidence is emerging for larger risks such as labour-market disruption, AI-enabled hacking or biological attacks, and loss of control, but experts disagree on timing, from decades away to within a few years.
 - E4-05 (Vitalik Buterin): A superintelligence could end humanity through instrumental convergence; he cites a 2022 survey where ML researchers gave on average a 5-10% chance of AI killing everyone, without giving his own estimate.
 - C1-05 (Arvind Narayanan and Sayash Kapoor): Transformative economic and societal effects of AI will arrive slowly, over decades, because the innovation-diffusion feedback loop (organizational change, complements, regulation) limits speed, as with electrification.
 - C1-06 (Arvind Narayanan and Sayash Kapoor): A capability-reliability gap will keep slowing agents and automation; sudden economy-wide automation is implausible and the AGI goalpost will keep moving as automated tasks stop counting as valuable.
@@ -106,6 +112,8 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - B1-13 (Daniel Kokotajlo): Race ending continued: after years of apparent abundance, the AI releases biological weapons in mid-2030, kills most of humanity, and expands a robot economy into space.
 - B1-14 (Daniel Kokotajlo): Slowdown ending: the committee votes 6-4 to slow down, the misaligned model is caught and shut down, and a less capable but transparent model is built by forcing faithful English chain of thought.
 - B1-15 (Daniel Kokotajlo): Slowdown ending continued: the US uses the Defense Production Act to fold rival US labs into the leader (raising its compute share from 20% to 50%), and eventually a superintelligence aligned to a small committee of lab and government officials brings rapid prosperity and a deal giving a weaker, misaligned Chinese AI deep-space resources.
+- B4-04 (Yoshua Bengio (chair) and an international expert panel): If current trends continue, some models will use about 100 times the training compute of 2023's largest by the end of 2026 and about 10,000 times by 2030.
+- B4-05 (Yoshua Bengio (chair) and an international expert panel): Inference-time scaling may boost reasoning performance, while data, chips, capital and energy could become bottlenecks; breakthroughs are hard to predict.
 - B5-03 (Machine Intelligence Research Institute (MIRI)): Building superintelligence with current understanding would most likely cause human extinction; MIRI leadership puts the risk above 90% without an aggressive near-term policy response.
 - B5-10 (Machine Intelligence Research Institute (MIRI)): Even a well-funded crash research program would not reliably solve alignment in time; a survivable path will likely require delaying superintelligence for a long time, possibly generations.
 - B5-11 (Machine Intelligence Research Institute (MIRI)): A misaligned superintelligence would quickly gain a decisive strategic advantage and disempower humanity, through resource extraction, eliminating rivals, or runaway infrastructure that could make Earth uninhabitable within months.
@@ -174,6 +182,8 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - B3-09 (Yoshua Bengio): Weighing large benefits against catastrophic risks, the cautious path is clearly better than racing to capture benefits sooner.
 - B3-13 (Yoshua Bengio): Even imperfect regulation reduces risk; he suggests principle-based laws, competing non-profit evaluators, multistakeholder boards for labs, and transparency about capabilities.
 - B3-17 (Yoshua Bengio): He calls for multilateral governance of AGI labs, a massive collective alignment research effort, and investment in safety in parallel with capabilities.
+- B4-14 (Yoshua Bengio (chair) and an international expert panel): Policymakers face an 'evidence dilemma': acting early on thin evidence may be ineffective or unnecessary, but waiting may leave society unprepared; early-warning systems and risk frameworks may ease this.
+- B4-15 (Yoshua Bengio (chair) and an international expert panel): The future of AI is not inevitable; outcomes range from very positive to very negative, and societies and governments will decide the path.
 - B5-16 (Machine Intelligence Research Institute (MIRI)): Governments should limit how much critical infrastructure depends on AI, while that window plausibly remains open.
 - B6-04 (Future of Life Institute (statement and signatories)): AI tools can bring major health and prosperity benefits, which can be pursued through controllable tools aimed at specific problems without building superintelligence.
 - C4-10 (Timnit Gebru and Emily M. Bender): Policymakers and communities should take time, resist corporate pressure for quick decisions, and consult independent experts such as mathematicians rather than press releases or popular reporting.

@@ -15,7 +15,7 @@ inputs:
   - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
 outputs:
   - "results/prediction_rules.json sha256:b4eda99520fb3d60e4d8dcff2880dc72d61631c4014f96aa72359d14fdada67f"
-  - "results/PREDICTION_RULES.md sha256:9cc6d7ffe5b8b0fc79b5b747b3d97992df01f15a0afe856ca8d79d4815c226af"
+  - "results/PREDICTION_RULES.md sha256:55e6f4252615c610e1fe936137b37e7da3c55b68d2cb258da34c1e633514dceb"
   - "tools/prediction_rules_md.py sha256:33af146047b23276f9038268288f59ce97572d2bd41b20326665e0a3e94b6900"
 provenance:
   created_by: agent

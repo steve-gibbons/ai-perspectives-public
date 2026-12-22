@@ -1,0 +1,12 @@
+id: TR-BASELINE-001
+type: transformation-record
+status: generated
+title: "Phase 1 baseline"
+transformation: "python3 tools/baseline.py . --freeze phase1-baseline-2026-12-22, run once on Dec 22, 2026. Never overwritten; the baseline file itself carries the frozen counts and the data-file hashes it was made from."
+inputs:
+  - "tools/baseline.py sha256:0e9ecadfeda4def499f5a95118120822d117ac10cb7fbbf598cb4d01bd4a5b40"
+outputs:
+  - "baseline/phase1-baseline-2026-12-22.json sha256:63fc0f35134811c1aca3c936d6e776b754e3a085f40a20f9f506d361db535e69"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

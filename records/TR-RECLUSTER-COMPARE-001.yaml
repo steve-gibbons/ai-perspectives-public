@@ -1,0 +1,20 @@
+id: TR-RECLUSTER-COMPARE-001
+type: transformation-record
+status: derived
+title: "Re-clustering comparison and single-source range"
+transformation: "python3 tools/compare_clusters.py . (deterministic): single-source share under each other family's grouping, pair precision and recall and adjusted Rand index against Claude's clusters."
+inputs:
+  - "crosscheck/recluster/key.json sha256:47b0800779b4c383e9e7a30711c02dacf57ec8e4339e1e115606f5025c561c8b"
+  - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
+  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "tools/compare_clusters.py sha256:27d1d0c1c9693286b00765cbe46d4727b682a1ecef86f25ac106a8b3b6fb6c8b"
+outputs:
+  - "crosscheck/recluster/COMPARISON.md sha256:fe621b511841a5d84589a1aad3bee645795544f7013df66e28b2a9d0b28fca7a"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

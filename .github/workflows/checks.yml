@@ -1,0 +1,19 @@
+# Runs on every push and pull request. Read-only: it changes nothing and needs no secrets.
+name: checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Pin to a full commit SHA before relying on this for a protected branch.
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+      - name: Checks and reproducibility
+        run: sh tools/ci_check.sh

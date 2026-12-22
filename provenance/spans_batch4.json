@@ -1,0 +1,137 @@
+[
+ {
+  "cid": "B4-01",
+  "span": "Today, general-purpose AI can write computer programs, generate custom photorealistic images, and engage in extended open-ended conversations. Since the publication of the Interim Report (May 2024), new models have shown markedly better performance at tests of scientific reasoning and programming.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Key findings. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-02",
+  "span": "Many companies are now investing in the development of general-purpose AI agents, as a potential direction for further advancement. AI agents are general-purpose AI systems which can autonomously act, plan, and delegate to achieve goals with little to no human oversight.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Key findings. The benefits-and-risks part is the next sentence. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-03",
+  "span": "Experts variously support the possibility of general-purpose AI capabilities advancing slowly, rapidly, or extremely rapidly.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 1. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-04",
+  "span": "If recent trends continue, by the end of 2026 some general-purpose AI models will be trained using roughly 100x more training compute than 2023's most compute-intensive models, growing to 10,000x more training compute by 2030",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 1. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-05",
+  "span": "However, there are potential bottlenecks to further increasing both data and compute rapidly, such as the availability of data, AI chips, capital, and local energy capacity.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 1. Inference scaling is in the same paragraph; 'new research breakthroughs, which are hard to predict' is in Key findings. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-06",
+  "span": "Researchers have developed mitigation techniques for these problems, but so far no combination of techniques can fully resolve them.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Key findings. The list of established harms is the sentence before. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-07",
+  "span": "Experts interpret the existing evidence on these risks differently: some think that such risks are decades away, while others think that general-purpose AI could lead to societal-scale harm within the next few years.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Key findings. The list of risks (labour market, hacking, biological attacks, loss of control) is the sentence before. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-08",
+  "span": "There is broad consensus that current general-purpose AI lacks the capabilities to pose this risk. However, expert opinion on the likelihood of loss of control within the next several years varies greatly",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 2. 'Modest further advancements' in relevant capabilities is two paragraphs later. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-09",
+  "span": "In new experiments that tested for the ability to generate plans for producing biological weapons, a general-purpose AI system sometimes performed better than human experts with access to the internet.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 2. The low-to-medium rating change and 'substantial additional resources' follow in the same item. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-10",
+  "span": "A small number of companies currently dominate the market for general-purpose AI. This market concentration could make societies more vulnerable to several systemic risks.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 2. R&D divide, environment, privacy and copyright are neighbouring items of the same list. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-11",
+  "span": "Once model weights are available for public download, there is no way to implement a wholesale rollback of all existing copies or ensure that all existing copies receive safety updates.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, open-weight models. Marginal risk is in the same paragraph. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-12",
+  "span": "However, adversaries can still find new ways ('attacks') to circumvent these safeguards with low to moderate effort.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 3. Spot checks, interpretability and hardware-enabled monitoring are in neighbouring items. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-13",
+  "span": "Both AI companies and governments often face strong competitive pressure, which may lead them to deprioritise risk management.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Section 3. The information gap is the item before. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-14",
+  "span": "On the one hand, pre-emptive risk mitigation measures based on limited evidence might turn out to be ineffective or unnecessary. On the other hand, waiting for stronger evidence of impending risk could leave society unprepared or even make mitigation impossible",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Key findings. Early warning systems and risk frameworks follow. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B4-15",
+  "span": "But nothing about the future of general-purpose AI is inevitable.",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025",
+  "note": "Executive Summary, Conclusion. Very positive and very negative outcomes is the sentence before. Official HTML edition of the report on its own site (same report as the arXiv PDF in the source list). Found Dec 22 by reading the live page in the cloud browser and confirmed with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ }
+]

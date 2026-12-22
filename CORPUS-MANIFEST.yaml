@@ -33,14 +33,23 @@ registries:
   - REGISTRIES/artifact-statuses.yaml
   - REGISTRIES/trusted-signers.txt
 records:
+  - records/TR-BASELINE-001.yaml
   - records/TR-CLUSTERING-001.yaml
+  - records/TR-CONTESTED-AUDIT-001.yaml
   - records/TR-EXTRACTION-001.yaml
   - records/TR-OTHER-AI-PACKS-001.yaml
+  - records/TR-POOL-SENSITIVITY-001.yaml
+  - records/TR-PREDICTION-LOG-001.yaml
   - records/TR-PREDICTION-RULES-001.yaml
   - records/TR-QUOTE-GATE-001.yaml
+  - records/TR-RECLUSTER-COMPARE-001.yaml
+  - records/TR-RECLUSTER-PACK-001.yaml
   - records/TR-REPORT-001.yaml
   - records/TR-ROLES-001.yaml
   - records/TR-SINGLE-SOURCE-001.yaml
+  - records/TR-STATUS-001.yaml
+  - records/TR-SUPPORT-CHECK-001.yaml
+  - records/TR-SUPPORT-SAMPLE-001.yaml
 capabilities:
   - records/CAPABILITY-HANDS-MODE-001.yaml
 decisions:

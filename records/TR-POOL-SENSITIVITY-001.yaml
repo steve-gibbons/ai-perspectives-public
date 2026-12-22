@@ -1,0 +1,20 @@
+id: TR-POOL-SENSITIVITY-001
+type: transformation-record
+status: derived
+title: "Source-pool sensitivity of the single-source share"
+transformation: "python3 tools/pool_sensitivity.py . (deterministic, seeded): leave-one-author-out, leave-one-group-out and random pools of 8 to 20 authors, clusters held fixed."
+inputs:
+  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
+  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
+  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
+  - "tools/pool_sensitivity.py sha256:09e84201d930a6fc3bf09fa23fff9b1fd820ae55b171f4cdcad7844d0743e373"
+outputs:
+  - "results/POOL_SENSITIVITY.md sha256:9eb083c268fe7e89af3d6b2a01af386b1e0969ca6681a90229525144a38092d0"
+  - "results/pool_sensitivity.json sha256:4c0ff7856f44ab4c173ae7258466d2f4728daaff1809ee194cc1a5a2cafd0560"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py
