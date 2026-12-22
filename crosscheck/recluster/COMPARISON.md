@@ -1,6 +1,6 @@
 # Re-clustering by other model families (Pack F)
 
-Claude's clustering: 245 of 393 counted commentator claims are single-source (62%). By question: Q1 61 of 81; Q2 68 of 111; Q3 62 of 106; Q4 54 of 95.
+Claude's clustering: 255 of 408 counted commentator claims are single-source (62%). By question: Q1 65 of 90; Q2 72 of 115; Q3 64 of 108; Q4 54 of 95.
 
 No re-clustering runs yet. Pack F is in crosscheck/recluster/; paste replies into the chat as "<tool>, recluster Q<n> <fine|broad>".
 

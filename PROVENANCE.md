@@ -5,7 +5,7 @@ This repository is a curated public export of a private working repository, made
 | Field | Value |
 |---|---|
 | Transformation | TR-PUBLIC-EXPORT-001 |
-| Source commit (private) | `002be15cfb7e10e667208e07a8adbb01d9a88ce6` |
+| Source commit (private) | `aad68ad83ff2b9f60c67714e273784251af49a77` |
 | Exported | 2026-12-22 |
 | Custody | the private working repository (not publicly resolvable) |
 

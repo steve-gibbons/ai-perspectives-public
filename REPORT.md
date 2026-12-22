@@ -145,10 +145,10 @@ Claims were grouped by meaning, then counted by how many authors make each one (
 
 | Authors making the claim | Claim groups |
 |---|---|
-| 1 | 231 (245 single-source claims) |
-| 2 | 45 |
-| 3 | 14 |
-| 4 | 1 |
+| 1 | <!--n:clusters_1_author-->240<!--/n--> (<!--n:single_source-->255<!--/n--> single-source claims) |
+| 2 | <!--n:clusters_2_authors-->43<!--/n--> |
+| 3 | <!--n:clusters_3_authors-->17<!--/n--> |
+| 4 | <!--n:clusters_4plus_authors-->1<!--/n--> |
 
 **Share of each source's counted claims that no one else makes** (highest and lowest; the full table is in the repository):
 
@@ -163,7 +163,7 @@ Claims were grouped by meaning, then counted by how many authors make each one (
 
 Three cautions. First, single-source is rarity, not originality: a claim can be rare because it is new, because it is a specific detail (a dataset, a number), or because it is idiosyncratic or wrong. Second, a low share is not a failing: Hinton and MIRI score low partly because others have adopted their framings, and Hinton's counted claims now come only from his Nobel speech. Third, with about one text per author, rarity partly reflects who happens to be in the pool.
 
-**Single-source claims that stand out** (this short list is a judgment call about novelty and usefulness, separate from the count; the full mechanical list of 245 is in the repository):
+**Single-source claims that stand out** (this short list is a judgment call about novelty and usefulness, separate from the count; the full mechanical list of <!--n:single_source-->255<!--/n--> is in the repository):
 
 - Amodei: "intelligence is not magic"; its impact is bounded by the physical world, so the right frame is "marginal returns to intelligence". This cuts against both doomers and boosters, including his own fellow lab leaders.
 - Hinton: the prize-winning kind of AI is better at imitating human intuition than human step-by-step reasoning.

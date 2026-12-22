@@ -5,7 +5,7 @@ title: "Audit sheet and mechanical check for the contested propositions"
 transformation: "python3 tools/make_contested_audit.py . (deterministic): checks every placed claim ID exists and passed the gate, checks the names in REPORT's disagreements table against the placed claims' authors, and writes the audit sheet."
 inputs:
   - "results/disagreements.md sha256:6814cfa6f5044d49e76856983d725df62eaf23300dfb346578d87406c1bf5c44"
-  - "REPORT.md sha256:c7033da961916025327cda79d3807960af715745c2a668777a61ab42087712bd"
+  - "REPORT.md sha256:a36a6c5d91291ad0d6581d05a58fd7c7499641e1f8d0da34a5e1e47bad124f59"
   - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
   - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
   - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"

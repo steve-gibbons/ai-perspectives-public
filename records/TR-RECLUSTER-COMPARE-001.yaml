@@ -14,7 +14,7 @@ inputs:
   - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
   - "tools/compare_clusters.py sha256:27d1d0c1c9693286b00765cbe46d4727b682a1ecef86f25ac106a8b3b6fb6c8b"
 outputs:
-  - "crosscheck/recluster/COMPARISON.md sha256:fe621b511841a5d84589a1aad3bee645795544f7013df66e28b2a9d0b28fca7a"
+  - "crosscheck/recluster/COMPARISON.md sha256:205ced4915fdec9b02cdc5fd41e169d1c40a5adf9eec5d6047d827b1f86fb2de"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

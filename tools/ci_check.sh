@@ -13,6 +13,7 @@ python3 tools/prediction_rules_md.py . >/dev/null
 python3 tools/mark_set_aside.py . >/dev/null
 python3 tools/make_other_ai_packs.py . >/dev/null
 python3 tools/make_recluster_pack.py . >/dev/null
+python3 tools/compare_clusters.py . >/dev/null
 python3 tools/pool_sensitivity.py . >/dev/null
 python3 tools/prediction_log.py . >/dev/null
 python3 tools/make_contested_audit.py . >/dev/null

@@ -47,12 +47,14 @@ def compute():
     for sid, s in src.items():
         auth[sid] = next((o for o in auth if src[o]["author"] == s["author"]), sid)
     single = groups = shared3 = shared3_g3 = 0
+    by_authors = {}
     for k in J("results/clusters.json"):
         mem = [m for m in k["members"] if m in ok and m in comm]
         if not mem:
             continue
         groups += 1
         authors = {auth[m.split("-")[0]] for m in mem}
+        by_authors[len(authors)] = by_authors.get(len(authors), 0) + 1
         if len(authors) == 1:
             single += len(mem)
         if len(authors) >= 3:
@@ -74,6 +76,10 @@ def compute():
         "commentator_total": len(comm),
         "commentator_counted": comm_ok,
         "single_source": single,
+        "clusters_1_author": by_authors.get(1, 0),
+        "clusters_2_authors": by_authors.get(2, 0),
+        "clusters_3_authors": by_authors.get(3, 0),
+        "clusters_4plus_authors": sum(n for k, n in by_authors.items() if k >= 4),
         "shared_3plus": shared3,
         "shared_3plus_3groups": shared3_g3,
         "single_source_pct": round(100 * single / comm_ok) if comm_ok else 0,
