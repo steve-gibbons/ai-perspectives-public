@@ -1,0 +1,272 @@
+[
+ {
+  "cid": "F11-01",
+  "span": "We find precise null effects of AI chatbots on earnings and hours, both for workers who use the tools and for the workplaces that adopt them, ruling out average effects larger than 2%.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Key points box at the top of the article. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-02",
+  "span": "43% of workers in our 11 occupations work for employers that explicitly encourage chatbot use, while only 6% are prohibited from using them.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Section 'The currents'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-03",
+  "span": "AI chatbots are creating new job tasks, both for the people who use them and for colleagues who never have.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Key points box. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-04",
+  "span": "chatbot adopters are more likely to have switched occupations, moving into better-paying roles where chatbots are more relevant.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Key points box. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-05",
+  "span": "while AI-exposed occupations have seen falls in early-career jobs, firms adopting generative AI are not what is driving them.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Section 'The exception: Occupational mobility'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-06",
+  "span": "They signal how adjustment is happening: inside workplaces, through the reorganization of work, rather than in the external labor market of wages and hiring.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Section 'The surface'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-07",
+  "span": "Statistical agencies should track these new margins jointly.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Section 'What this means for policy', first recommendation ('Measuring AI's labor market effects requires both administrative data and surveys'). Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-08",
+  "span": "Getting the diagnosis right matters: a policy aimed at AI will do little good if AI is not what is driving the decline.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Section 'What this means for policy', second recommendation. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-09",
+  "span": "if the mobility channel scales as adoption deepens, it is a plausible route by which generative AI’s benefits reach paychecks.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Section 'The exception: Occupational mobility'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F11-10",
+  "span": "To the extent these fears rest on the belief that AI is already eliminating entry-level jobs, that belief runs ahead of what our evidence shows firms actually adopting the tools are doing.",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "note": "Section 'What this means for policy', second recommendation. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-01",
+  "span": "Overall, our metrics indicate that the broader labor market has not experienced a discernible disruption since ChatGPT’s release 33 months ago, undercutting fears that AI automation is currently eroding the demand for cognitive labor across the economy.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Introduction. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-02",
+  "span": "While the occupational mix is changing more quickly than it has in the past, it is not a large difference and predates the widespread introduction of AI in the workforce.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Key takeaways. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-03",
+  "span": "Currently, measures of exposure, automation, and augmentation show no sign of being related to changes in employment or unemployment.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Key takeaways. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-04",
+  "span": "It could also simply reflect a slowing labor market. However, our results should be interpreted with caution particularly given small sample sizes.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Subsection 'Recent College Graduates'; the preceding sentence names the Brynjolfsson et al. early-career paper. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-05",
+  "span": "Even if new AI technologies will go on to impact the labor market as much, or more, dramatically, it is reasonable to expect that widespread effects will take longer than 33 months to materialize.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Introduction. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-06",
+  "span": "In reality, actual AI usage and workplace diffusion has varied dramatically between sectors and occupations with similar levels of “exposure.”",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Section 'Data Limitations'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-07",
+  "span": "To accurately measure AI’s impact on the labor force, the most important data needed is comprehensive usage data from all the leading AI companies at the individual and enterprise level, including APIs.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Section 'Data Limitations'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-08",
+  "span": "While anxiety over the effects of AI on today’s labor market is widespread, our data suggests it remains largely speculative.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Section 'Summary'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-09",
+  "span": "While generative AI looks likely to join the ranks of transformative, general purpose technologies, it is too soon to tell how disruptive the technology will be to jobs.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Section 'Summary'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F12-10",
+  "span": "Preregistering areas where we would expect to see the impact and continuing to monitor monthly impacts will help us distinguish rumor from fact.",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "note": "Section 'Summary'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-01",
+  "span": "we find that freelancers providing services such as copyediting, proofreading, and other text-heavy tasks experienced a decline of approximately 2% in the number of new monthly contracts.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'AI in online labor markets'; the next sentence gives the roughly 5% earnings fall. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-02",
+  "span": "Despite the fact that these tools were released at different times and affected a distinct set of services, the magnitude of the impact was identical to what we observe in text-based models.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'AI in online labor markets'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-03",
+  "span": "Not only are high-skill freelancers not insulated from the adverse effects but they are, in fact, disproportionately affected.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'The role of worker experience'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-04",
+  "span": "Generative AI appears to be “leveling the playing field” by compressing performance differences across the skill spectrum.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'The role of worker experience'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-05",
+  "span": "In fact, rather than fading after the initial release, the declines in both employment and compensation continue to grow, suggesting our findings represent more than merely short-term shocks or transitional responses.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'AI in online labor markets'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-06",
+  "span": "We conjecture that as AI capabilities improve and adoption expands, these trends will not only persist but may accelerate, potentially leading to broader reductions in employment and earnings across occupations.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'AI in online labor markets'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-07",
+  "span": "As a result, early adoption of AI might not be reflected in conventional employment statistics.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'How might AI affect employment?'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-08",
+  "span": "As the nature of work continues to evolve, policies may need to be rethought to account for more fast-moving and AI-enhanced freelancer markets, especially in sectors highly vulnerable to automation.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'Implications for policy'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-09",
+  "span": "Realizing these long-term benefits will require sustained investment in education, training, and institutional reform that promotes human-AI complementarity.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'Implications for policy'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F13-10",
+  "span": "As its capabilities grow, AI is likely to be adopted across a wider range of industries, including those once thought resistant to automation, further reshaping the relationship between labor and technology.",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "note": "Section 'Implications for policy'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ }
+]

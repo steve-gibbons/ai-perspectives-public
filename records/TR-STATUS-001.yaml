@@ -4,22 +4,22 @@ status: derived
 title: "Headline status counts"
 transformation: "python3 tools/status_counts.py . --write (deterministic). Documents carry each count in a status marker; --check fails on any marked count that differs and on unmarked 'N of 571' or 'N of 488' counts in live status documents."
 inputs:
-  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "provenance/claim_status.json sha256:f9d4bd5f81f8d3f66ba10491cee0d3549ae0b9d6aff3d350cdcbbaf0863c35f5"
   - "provenance/verification_states.json sha256:67a2d37c788cd86ba820a1efbc4cc7de8c75c7adb1ec40284fdfe2b94fc17244"
   - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
   - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
   - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
   - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
   - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
-  - "extractions/F.json sha256:3d86a7c3e1723997a014c9895839078d86e246c480b4a1a3b9185f4e9bbac9ed"
+  - "extractions/F.json sha256:2801c80cb7ba5848f6be98389bfd29b3a236dcf38606eadbaa4757cb142a2c55"
   - "extractions/S1.json sha256:52da46a5c20a0c3bc1f3c13bb33f6ad0a874bd12adcc2a5a5c65efcadaf43ee8"
   - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
   - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
   - "results/predictions.json sha256:8f7c3eea5413e14ec181688ff8ffda0ef3b804a16e93b0045b48162968b43f3a"
   - "results/prediction_rules.json sha256:b4eda99520fb3d60e4d8dcff2880dc72d61631c4014f96aa72359d14fdada67f"
-  - "tools/status_counts.py sha256:eebf6d14dba60534c35587ac25064dd2b84266909bcdd4d7a6f604317b7d21bf"
+  - "tools/status_counts.py sha256:a0c4527e0202795e3a5ca926f68e3a38d212cf0faadebaf054e4246166395d03"
 outputs:
-  - "results/STATUS.json sha256:fabfb8c072d49b27e16d627b473d1bee8e1a8128fcf3964d6422a284df57030c"
+  - "results/STATUS.json sha256:b63a9e8ba726c2bfb2473899c2b54016ff66357a4ee3d6d886448b507a7c4ddd"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

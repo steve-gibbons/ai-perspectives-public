@@ -21,13 +21,13 @@
 
 ## From the revised threat model (Dec 19)
 - [ ] When the cross-checks run, report agreement as independent voices (Siri plus ChatGPT as one; note any tool that relays another vendor's model).
-- [ ] Re-check the six monitored sources (B1, B4, B5, B6, D2, E7) before the first outside release.
+- [ ] Re-check the seven monitored sources (B1, B4, B5, B6, D2, E7, F12) before the first outside release.
 - [ ] Decide how to handle public participants in the tally (identity, one entry per person per run) before opening the kit widely.
 - [ ] Widen the speculative stream beyond Anglophone, mostly dystopian works, including at least one work that stages a market-governed AI world going well.
 
 ## From the adopted review fixes (Dec 19)
 
-- [ ] Run `python3 tools/snapshot_sources.py .` on a normal computer (Steve's Mac, once it's back after the move). Until then the claims from PDF sources (D1, D2, D3, E2, F1, F2) stay quarantined; none has an official web edition (searched Dec 22). B4, the International AI Safety Report, passed on Dec 22 through its own web edition, along with B2's dig.watch transcript, which blocked the cloud browser.
+- [ ] Run `python3 tools/snapshot_sources.py .` on a normal computer (Steve's Mac, once it's back after the move). Until then the claims from PDF sources (D1, D2, D3, E2, F2) stay quarantined; none has an official web edition of the same text (searched Dec 22). B4, the International AI Safety Report, passed on Dec 22 through its own web edition, and F1 through the authors' version on arXiv, along with B2's dig.watch transcript, which blocked the cloud browser.
 - [ ] Review the 14 claims whose supporting passage was only weak (provenance/spans_batch*.json, match "weak").
 - [x] Check the F group (arXiv papers) for spans on arXiv's own abstract and HTML pages (Dec 19: 59 of 64 matched).
 - [ ] Fill predictions' stated wording from verified spans and review the thresholds set for words like "about".

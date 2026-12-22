@@ -9,7 +9,7 @@ inputs:
   - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
   - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
   - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
-  - "extractions/F.json sha256:3d86a7c3e1723997a014c9895839078d86e246c480b4a1a3b9185f4e9bbac9ed"
+  - "extractions/F.json sha256:2801c80cb7ba5848f6be98389bfd29b3a236dcf38606eadbaa4757cb142a2c55"
   - "extractions/S1.json sha256:52da46a5c20a0c3bc1f3c13bb33f6ad0a874bd12adcc2a5a5c65efcadaf43ee8"
   - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
   - "provenance/browser_quote_check.json sha256:6216eb20de20c94d367dff0031726d9d116cb2302fd71bc3963d21f7434668ea"
@@ -17,11 +17,13 @@ inputs:
   - "provenance/spans_batch2.json sha256:8c197c2cdba230bdf8b8c2cbe0a680ca769829bf507decbba5dbf9628814e186"
   - "provenance/spans_batch3.json sha256:71b12816856d1fa50228e47d5ffca14abeeddd07ec7ba564511c2949f7f6830a"
   - "provenance/spans_batch4.json sha256:6224630e23f04d570908d6b7a960035634690c5e3e728b75ea7c287eed3e2fa4"
+  - "provenance/spans_batch5.json sha256:14c5d4a4fed958c58d543ae5d7e8e21bdae7f79248bfaffd5dc2e33239470238"
+  - "provenance/spans_batch6.json sha256:2864014f8e948a6ce94691bbd89bf3df14ed0c56d91aaf3b8fac57fd26b9ce69"
   - "provenance/spans_corrections.json sha256:b530d87518daa356c781c3b5b518a7a066628286fbd0e995bd473d1ed937406b"
   - "tools/check_quotes.py sha256:712c3e783b1c34262ee016dd28158b1da354b0f673ed5d293a402e0d8c32bdc2"
 outputs:
-  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
-  - "provenance/SUMMARY.md sha256:0d0126c05712e56c7bd95314d967bce2f8fe813302c7aea8e6494300610cf146"
+  - "provenance/claim_status.json sha256:f9d4bd5f81f8d3f66ba10491cee0d3549ae0b9d6aff3d350cdcbbaf0863c35f5"
+  - "provenance/SUMMARY.md sha256:4daa1a8a9a38247a8272d79ef77896905c80c84d0fa4fb3c2d7c10e77645d18b"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

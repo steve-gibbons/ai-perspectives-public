@@ -1,0 +1,13 @@
+id: TR-CANDIDATES-001
+type: transformation-record
+status: candidate
+title: "Labor and economics candidate list"
+transformation: "Written by Claude on Dec 22, 2026 after web searches and opening each candidate page; proposed for the author, none in the corpus."
+inputs:
+  - "SOURCE-SELECTION.proposed.md sha256:2e553a50d4e6a19fb5df67cb088e7e206dd5ea0e762ac4e881651677b5f4c11c"
+outputs:
+  - "candidates/LABOR-ECON-CANDIDATES.md sha256:627c3dbc0e5051ffeb7b6994e3aafbbfca90a993634b423459a592cb43a81928"
+  - "candidates/SELECTION-LOG.csv sha256:039dd08b978687d312a2f2648ce8c7fb45b0c4c9cf95fea8d1aed25750da6cd7"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

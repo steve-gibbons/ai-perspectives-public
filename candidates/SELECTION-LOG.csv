@@ -1,0 +1,7 @@
+date,candidate,nominated_by,rule_check,decision,reason
+2026-12-22,"Humlum and Vestergaard, Still Waters Rapid Currents (Brookings)",Claude (asked to widen the labor pool),1-5 pass; rule 12 stand-in for F2,accepted on instruction (proposed until signed),"author: ""All three"" (Dec 22); added as F11"
+2026-12-22,"Gimbel Kinder Kendall Lee, Budget Lab at Yale labor-market analysis",Claude,1-5 pass; rule 2 research,accepted on instruction (proposed until signed),"author: ""All three"" (Dec 22); added as F12"
+2026-12-22,"Hui and Reshef, Is generative AI a job killer? (Brookings)",Claude,1-5 pass; rule 2 research,accepted on instruction (proposed until signed),"author: ""All three"" (Dec 22); added as F13"
+2026-12-22,MIT News Q&A with Acemoglu,Claude,rule 5 fails as edition; rule 12 partial,optional,short; interview not the paper
+2026-12-22,Stanford DEL news post on Canaries,Claude,rule 12 fails (not by the authors),not recommended,lab summary
+2026-12-22,Tech Policy Press transcript of Toner hearing,Claude,rule 5 different text; third-party transcript,not recommended,oral statement and lightly edited transcript

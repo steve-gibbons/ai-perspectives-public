@@ -990,5 +990,344 @@
     "evidence_offered": "Authors' stated limitations."
    }
   ]
+ },
+ {
+  "id": "F11",
+  "author": "Anders Humlum, Emilie Vestergaard",
+  "title": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI (Brookings article)",
+  "date": "2026-10",
+  "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+  "type": "article",
+  "viewpoint": "labor economists; linked survey and administrative evidence of flat earnings and hours but reorganized work and more occupational switching",
+  "why_picked": "Stand-in for F2 (rule 12 of SOURCE-SELECTION.proposed.md): the same authors and data, in their own words, on a web page the quote check can read. Added Dec 22, 2026 on the author's instruction ('All three').",
+  "text_status": "full (Brookings HTML article by the authors, Oct 6, 2026, read in the browser Dec 22, 2026). Stand-in for F2, whose working-paper PDF stays set aside; claims extracted fresh from this text.",
+  "claims": [
+   {
+    "cid": "F11-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Among about 25,000 surveyed Danish workers in 11 AI-exposed occupations, linked to administrative records through December 2024, chatbot adoption had precisely null effects on earnings and hours, for workers and for adopting workplaces, ruling out average effects above 2%.",
+    "confidence": "precise null (authors' term)",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Difference-in-differences around ChatGPT's launch, with pre-trends checked; holds for daily users, early adopters and each occupation."
+   },
+   {
+    "cid": "F11-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Employers have quickly embraced chatbots: 43% of workers in the exposed occupations say their employer encourages use and 6% say it is banned, and adoption roughly doubles where encouragement comes with enterprise tools and training.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "2024 survey round; 93% have used chatbots where employers pair encouragement with tools and training, versus about 41% where employers take no steps."
+   },
+   {
+    "cid": "F11-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Chatbots are creating new job tasks, such as producing content with AI, checking its output and building it into workflows, including for colleagues who never use the tools.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Workers' free-text descriptions classified into six categories; about 4% of non-users and 10% of non-using teachers report new AI-related work."
+   },
+   {
+    "cid": "F11-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The one recorded outcome that moves is occupational mobility: chatbot adopters are more likely to have switched occupations, mostly into better-paying roles where chatbots matter more.",
+    "confidence": "unhedged; no pre-trend before ChatGPT",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Adopters put about 4% of a full-time equivalent more hours into their latest occupation; switchers' earnings growth runs 12 percentage points ahead; no excess moves into licensed occupations."
+   },
+   {
+    "cid": "F11-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Falls in early-career jobs in AI-exposed occupations are not being driven by the firms that adopt generative AI, so those trends should not be read as AI displacing entry-level work.",
+    "confidence": "unhedged; estimates rule out differences above a third of a percentage point",
+    "prediction": null,
+    "target": "claims that AI is already displacing entry-level jobs, including readings of Brynjolfsson, Chandar and Chen (2025)",
+    "evidence_offered": "Early-career share evolves no differently at workplaces that encourage chatbot use; other studies point to pre-existing trends and remote work."
+   },
+   {
+    "cid": "F11-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The null wage results do not mean nothing is happening: adjustment is taking place inside workplaces, through reorganized work, rather than in wages and hiring, as with earlier general-purpose technologies.",
+    "confidence": "authors' interpretation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Workers with the largest time savings are the most likely to take on new tasks; productivity J-curve literature."
+   },
+   {
+    "cid": "F11-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Statistical agencies should link administrative records with surveys and track two new margins: firms' complementary investments around AI, and the reorganization of work and new tasks.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Administrative data miss adoption and task changes; surveys alone may overstate AI's reach."
+   },
+   {
+    "cid": "F11-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Policymakers should be careful about attributing aggregate labor-market trends to AI and should measure the separate effect of actual adoption, since a policy aimed at AI does little if AI is not the cause.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "The early-career case: aggregate declines are consistent with displacement, but splitting by adoption shows adopters are not driving them."
+   },
+   {
+    "cid": "F11-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "If the occupational mobility channel grows as adoption deepens, it is a plausible route by which generative AI's benefits reach workers' pay.",
+    "confidence": "conditional; 'plausible'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Switchers are still too few to move average earnings; job moves are a core source of career wage growth."
+   },
+   {
+    "cid": "F11-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Public fears resting on the belief that AI is already eliminating entry-level jobs run ahead of the evidence; the early record is more hopeful than the 'white-collar bloodbath' framing.",
+    "confidence": "'cautiously optimistic'; early evidence",
+    "prediction": null,
+    "target": "the 'white-collar bloodbath' framing in public media (attributed in the article to Amodei's 2025 warning)",
+    "evidence_offered": "Adopters' firms are not driving early-career declines; adopters move into better-paying occupations."
+   }
+  ]
+ },
+ {
+  "id": "F12",
+  "author": "Martha Gimbel, Molly Kinder, Joshua Kendall, Maddie Lee (The Budget Lab at Yale, with Brookings Metro)",
+  "title": "Evaluating the Impact of AI on the Labor Market: Current State of Affairs",
+  "date": "2025-10",
+  "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "type": "report",
+  "viewpoint": "labor economists; economy-wide US data showing no discernible labor-market disruption since ChatGPT",
+  "why_picked": "Economy-wide evidence on the displacement question, complementing firm- and worker-level studies (F1, F11, F13). Added Dec 22, 2026 on the author's instruction ('All three'), from candidates/LABOR-ECON-CANDIDATES.md.",
+  "text_status": "full (Budget Lab HTML report, Oct 1, 2025, read in the browser Dec 22, 2026; the Lab says it updates the analysis regularly, so the version read is the one live on that date).",
+  "claims": [
+   {
+    "cid": "F12-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "In the 33 months after ChatGPT's release, the broader US labor market showed no discernible disruption, undercutting fears that AI is already eroding demand for cognitive labor across the economy.",
+    "confidence": "unhedged for the period studied",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Current Population Survey occupational-mix dissimilarity index, compared with the computer, internet and a control period."
+   },
+   {
+    "cid": "F12-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The US mix of occupations is changing somewhat faster than in past technology periods, but not by much, and the shift began before generative AI was widely used.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "About 1 percentage point above the internet-era path; shifts already under way in 2021; similar pattern within the most exposed industries."
+   },
+   {
+    "cid": "F12-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Measures of AI exposure, automation and augmentation show no relationship so far with changes in employment or unemployment.",
+    "confidence": "'currently'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "OpenAI exposure scores and Anthropic Economic Index usage data, by occupation and by unemployment duration."
+   },
+   {
+    "cid": "F12-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Recent college graduates' occupations have diverged slightly faster from older graduates' lately, which may fit an early-career AI effect but may also reflect a slowing labor market; samples are small.",
+    "confidence": "hedged: 'could', 'interpreted with caution'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Dissimilarity between graduates aged 20-24 and 25-34; the authors say the trend may predate ChatGPT."
+   },
+   {
+    "cid": "F12-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Even if AI ends up changing the labor market as much as earlier technologies or more, widespread effects should be expected to take longer than 33 months to appear.",
+    "confidence": "'reasonable to expect'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Historical precedent: computers took about a decade to become common in offices and longer to change workflows."
+   },
+   {
+    "cid": "F12-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI exposure scores describe what AI could do, not what it is used for; actual adoption differs sharply between occupations with similar exposure, such as fast-adopting software developers and slow-adopting clerical workers.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Limited correlation between OpenAI exposure and Anthropic usage measures (Figure 20)."
+   },
+   {
+    "cid": "F12-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Measuring AI's labor impact needs comprehensive usage data from all leading AI companies, at individual and enterprise level and including APIs, shared transparently and with privacy protections.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Usage data from a single tool is skewed toward coding and writing and isn't representative of workers."
+   },
+   {
+    "cid": "F12-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Widespread anxiety about AI's effect on today's labor market is, on the data so far, largely speculative.",
+    "confidence": "'our data suggests'",
+    "prediction": null,
+    "target": "widespread public anxiety and alarming headlines about AI job losses",
+    "evidence_offered": "Stability in occupational mix and in exposure and usage measures."
+   },
+   {
+    "cid": "F12-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Generative AI looks likely to become a transformative general-purpose technology, but it is too soon to tell how disruptive it will be to jobs.",
+    "confidence": "'looks likely'; 'too soon to tell'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Pace of earlier general-purpose technologies."
+   },
+   {
+    "cid": "F12-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Researchers should preregister where they expect AI's labor-market effects to appear and keep monitoring monthly, to tell rumor from fact.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "The authors commit to monthly updates."
+   }
+  ]
+ },
+ {
+  "id": "F13",
+  "author": "Xiang Hui, Oren Reshef",
+  "title": "Is generative AI a job killer? Evidence from the freelance market",
+  "date": "2025-07",
+  "url": "https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/",
+  "type": "article",
+  "viewpoint": "economists; online freelance-market evidence of measurable displacement, hitting top-rated freelancers hardest",
+  "why_picked": "Measured displacement evidence that pulls against the null results of F2, F11 and F12, and against F1's finding that novices gain most. The authors' own summary of their Organization Science paper. Added Dec 22, 2026 on the author's instruction ('All three').",
+  "text_status": "full (Brookings HTML article by the authors, July 8, 2025, read in the browser Dec 22, 2026). Summarizes Hui, Reshef and Zhou, Organization Science (2024), which was not read.",
+  "claims": [
+   {
+    "cid": "F13-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "After ChatGPT's release, freelancers on a large online platform in text-heavy, AI-exposed work such as copyediting saw about 2% fewer new monthly contracts and about 5% lower monthly earnings.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Difference-in-differences on Upwork, comparing exposed and less-exposed occupations around the ChatGPT launch."
+   },
+   {
+    "cid": "F13-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Image generators (DALL-E 2, Midjourney) had an effect of the same size on the image-based freelance services they affected.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Separate natural experiment on a different launch date and set of services."
+   },
+   {
+    "cid": "F13-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Freelancers with the strongest past performance in their occupation lost the most contracts and earnings, contrary to the expectation that higher-skill work is shielded.",
+    "confidence": "unhedged; 'somewhat surprising'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Within-occupation comparison by client feedback, contract history and reputation scores."
+   },
+   {
+    "cid": "F13-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Generative AI seems to compress performance differences, letting less experienced freelancers approach top-tier quality, so clients pay less of a premium for reputation.",
+    "confidence": "'appears'; one potential explanation",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Pattern of losses by reputation; consistent with experimental findings that low performers gain most."
+   },
+   {
+    "cid": "F13-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The declines are sizable, comparable to the employment effects of industrial robots or minimum-wage changes, and grew rather than faded over the six to eight months observed.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Comparison with published estimates; trend over the post-launch window."
+   },
+   {
+    "cid": "F13-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "As AI capabilities improve and adoption spreads, these freelance-market declines will persist and may accelerate, possibly reducing employment and earnings across more occupations.",
+    "confidence": "'we conjecture'; 'may'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Growing declines in the observed window."
+   },
+   {
+    "cid": "F13-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Early AI adoption may not show up in conventional employment statistics, because jobs bundle many tasks and contracts adjust slowly; flexible freelance markets reveal effects sooner.",
+    "confidence": "'may', 'might'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Argument about task bundling and contract rigidity."
+   },
+   {
+    "cid": "F13-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Labor policy needs rethinking for freelancers and other nontraditional workers, who lack formal protections, safety nets and bargaining power and are especially exposed to AI disruption.",
+    "confidence": "'may thus not be well equipped'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Freelancers' lack of employer retirement plans and unemployment insurance, and legal hurdles to unionizing."
+   },
+   {
+    "cid": "F13-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Policymakers should invest in education, training and institutional reform that promote human-AI complementarity, and give firms incentives to adopt AI in ways that raise rather than erode the value of human labor.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Historical evidence that longer-term gains from general-purpose technologies come through reorganization, reskilling and new roles."
+   },
+   {
+    "cid": "F13-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI is likely to be adopted across a wider range of industries, including ones once thought resistant to automation, and may reach complex, collaborative professional work.",
+    "confidence": "'likely'; trajectory 'difficult' to predict",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Dell'Acqua et al. (2025) on AI substituting for team-based problem-solving."
+   }
+  ]
  }
 ]

@@ -1,0 +1,74 @@
+[
+ {
+  "cid": "F1-01",
+  "span": "We find that access to AI assistance increases the productivity of agents by 15%, as measured by the number of customer issues they are able to resolve per hour.",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Introduction. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F1-02",
+  "span": "We find that less-skilled and less-experienced workers improve significantly across all productivity measures we consider, including approximate increase of 30% in the number of issues they are able to resolve per hour.",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Introduction. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F1-03",
+  "span": "the most experienced and highest-skilled workers see small gains in speed and small declines in quality",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Abstract. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F1-04",
+  "span": "We show that access to AI assistance markedly improves how customers treat agents, as measured by the sentiment of their chat messages. We also find that customers are less likely to question the competence of agents by requesting to speak to a supervisor.",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Introduction. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F1-05",
+  "span": "These changes come alongside a decrease in worker attrition, which is driven by the retention of newer workers.",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Introduction. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F1-06",
+  "span": "we show that workers see productivity gains relative to their pre-AI baseline even when recommendations are unavailable.",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Introduction; the same sentence attributes it to durable learning. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F1-07",
+  "span": "This finding suggests that generative AI systems may be capable of capturing and disseminating the behaviors of the most productive agents.",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Introduction. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F1-08",
+  "span": "We emphasize, however, that these findings capture medium run impacts within a single firm: our paper is not designed to shed light on the aggregate employment or wage effects of generative AI tools.",
+  "url": "https://arxiv.org/html/2304.11771v2",
+  "note": "Introduction. Covers the one-firm limit; the GPT-based tool is described in the setting paragraph. Read on arXiv's HTML edition of v2 (Nov 6, 2024), the authors' version of the Quarterly Journal of Economics article (journal reference on the arXiv page). The source list cites the MIT-hosted PDF of the same article; wording may differ slightly from the typeset journal version. Confirmed Dec 22 with the browser text filter.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ }
+]

@@ -4,7 +4,7 @@ status: derived
 title: "Pack F: blind re-clustering batches"
 transformation: "python3 tools/make_recluster_pack.py . (deterministic): counted commentator claims per question under neutral ids in a seeded shuffled order; fine and broad prompts."
 inputs:
-  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "provenance/claim_status.json sha256:f9d4bd5f81f8d3f66ba10491cee0d3549ae0b9d6aff3d350cdcbbaf0863c35f5"
   - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
   - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
   - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"

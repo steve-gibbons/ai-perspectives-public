@@ -1,11 +1,11 @@
 # Sources
 
-41 public sources (31 commentators in groups A to E, plus 10 research papers in group F), and a separate speculative stream of 14 works of fiction and speculative essay in group S. Each was read from the public link shown on 2026-12-19. 'Text read' says whether the whole text was read; see sources.csv for full notes and the reason each was picked.
+44 public sources (31 commentators in groups A to E, plus 13 research papers in group F), and a separate speculative stream of 14 works of fiction and speculative essay in group S. Each was read from the public link shown on 2026-12-19. 'Text read' says whether the whole text was read; see sources.csv for full notes and the reason each was picked.
 
 
 Source classes follow the data-source inventory step of the ASTRA framework (steve-gibbons/astra-threat-modeling-framework):
-- **Reference / read-only:** a fixed publication. Read once; re-read only if a correction is issued. (35 sources)
-- **Monitored / event-driven:** the text changes over time (revisions, new editions, growing signatory lists, edited blog posts). Re-check before each release and record the version read. (6 sources: B1, B4, B5, B6, D2, E7; reasons in sources.csv)
+- **Reference / read-only:** a fixed publication. Read once; re-read only if a correction is issued. (37 sources)
+- **Monitored / event-driven:** the text changes over time (revisions, new editions, growing signatory lists, edited blog posts). Re-check before each release and record the version read. (7 sources: B1, B4, B5, B6, D2, E7, F12; reasons in sources.csv)
 - **Live / on-demand:** none of the analyzed sources. The tools used to check predictions (market data, trackers, search) are in this class, which is why their results are dated and must be re-verified.
 
 ## A. Lab leaders and accelerationists
@@ -78,6 +78,9 @@ Source classes follow the data-source inventory step of the ASTRA framework (ste
 | F8 | Parshin Shojaee, Iman Mirzadeh, Keivan Alizadeh, Maxwell Horton, Samy  | [The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoni](https://arxiv.org/abs/2506.06941) | 2025-06 | partial | reference |
 | F9 | A. Lawsen (with Claude Opus credited in the text as a major contributo | [The Illusion of the Illusion of Thinking: A Comment on Shojaee et al. (2025)](https://arxiv.org/abs/2506.09250) | 2025-06 | partial | reference |
 | F10 | Anson Ho, Tamay Besiroglu, Ege Erdil, David Owen, Robi Rahman, Zifan C | [Algorithmic progress in language models](https://arxiv.org/abs/2403.05812) | 2024-03 | partial | reference |
+| F11 | Anders Humlum, Emilie Vestergaard | [Still Waters, Rapid Currents: Early Labor Market Transformation under Generative](https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/) | 2026-10 | full | reference |
+| F12 | Martha Gimbel, Molly Kinder, Joshua Kendall, Maddie Lee (The Budget La | [Evaluating the Impact of AI on the Labor Market: Current State of Affairs](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs) | 2025-10 | full | monitored |
+| F13 | Xiang Hui, Oren Reshef | [Is generative AI a job killer? Evidence from the freelance market](https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/) | 2025-07 | full | reference |
 
 ## S. Fiction and speculative work (not scored as forecasts)
 

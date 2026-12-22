@@ -34,6 +34,7 @@ registries:
   - REGISTRIES/trusted-signers.txt
 records:
   - records/TR-BASELINE-001.yaml
+  - records/TR-CANDIDATES-001.yaml
   - records/TR-CLUSTERING-001.yaml
   - records/TR-CONTESTED-AUDIT-001.yaml
   - records/TR-EXTRACTION-001.yaml

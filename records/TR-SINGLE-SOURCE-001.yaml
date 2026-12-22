@@ -10,7 +10,7 @@ inputs:
   - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
   - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
   - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
-  - "provenance/claim_status.json sha256:1cf26ade8d04965f0398af0178c2faec8f9739b4088f408976b6f583021ee5c2"
+  - "provenance/claim_status.json sha256:f9d4bd5f81f8d3f66ba10491cee0d3549ae0b9d6aff3d350cdcbbaf0863c35f5"
   - "tools/single_source.py sha256:3fb07623a717e9357224ca16e4ff71a9787e717192676cea12cc83f80ee6e6b3"
 outputs:
   - "results/single_source_claims.md sha256:6e2f630beb056f8aa33a892e19f29ba45ab3c109e5ffe18ec4b7b261ad56e457"

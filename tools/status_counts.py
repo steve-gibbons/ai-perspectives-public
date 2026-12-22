@@ -21,7 +21,7 @@ Inputs: provenance/claim_status.json, provenance/verification_states.json,
         results/prediction_rules.json
 Output: results/STATUS.json
 """
-import json, os, re, sys, glob
+import csv, json, os, re, sys, glob
 
 root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("--") else ".")
 J = lambda p: json.load(open(os.path.join(root, p), encoding="utf-8"))
@@ -87,6 +87,10 @@ def compute():
         "evidence_browser_filter": ev.get("browser text filter (provisional)", 0),
         "evidence_local_snapshot": sum(n for e, n in ev.items() if "provisional" not in e),
         "sources_total": len(src),
+        "sources_commentator": sum(1 for sid in src if sid[0] in "ABCDE"),
+        "sources_research": sum(1 for sid in src if sid[0] == "F"),
+        "sources_reference": sum(1 for r in csv.DictReader(open(os.path.join(root, "sources.csv"), encoding="utf-8")) if r["astra_source_class"].startswith("reference")),
+        "sources_monitored": sum(1 for r in csv.DictReader(open(os.path.join(root, "sources.csv"), encoding="utf-8")) if r["astra_source_class"].startswith("monitored")),
         "sources_no_checked": len(no_checked),
         "sources_no_checked_ids": ", ".join(no_checked),
         "support_checked": sum(1 for v in vs.values() if v["supports"] != "unchecked"),
