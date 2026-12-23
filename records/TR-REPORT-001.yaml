@@ -11,12 +11,12 @@ inputs:
   - "results/PREDICTION_RULES.md sha256:55e6f4252615c610e1fe936137b37e7da3c55b68d2cb258da34c1e633514dceb"
   - "results/PREDICTION_VERDICTS.md sha256:b7c5d705505f53543b17aae0154e90ca32dcaf1e4d1ea6fd021a41508e71e758"
   - "results/REPORT_CHANGES_2026-12-19.md sha256:495c01274bb2305aec9f65e0d1560bdbbabfd7efc7eb190bad63eb265c8a277f"
-  - "results/REPORT_CHANGES_2026-12-22.md sha256:c1d326522907353fe9af1d7d65bd3e8de793baf04a4bb8f49192d240ea3df8d4"
-  - "results/assumptions.md sha256:615df9a878644c9dcffdeff016ba1edb5bda3ef9d730d3291867c8b954712f5f"
+  - "results/REPORT_CHANGES_2026-12-22.md sha256:41743989b6b20784e7b38a3ac2e7fe6b74d741aa63c7a906b394dfd4cf902d6b"
+  - "results/assumptions.md sha256:fb5478d20976e43c8c59ae58f7d48186e7d1a9211e6188b2f61bfe1834947d1c"
   - "results/book_candidates.md sha256:adcd7641605e640236088ab5a46d2bbace96e73ce400116324a3109a4f1c0596"
   - "results/disagreements.md sha256:f8cea3c81f1ad532cdc130af49003a5b5a475fe32c014e75dbf8eda32385a93e"
-  - "results/history.md sha256:d2463f14423abdade730fd09b37eae8b3a860e53df4391c0745c7b58b53d798e"
-  - "results/research_vs_commentary.md sha256:a5a1f1a3542eadc288c4ae610b99f12c665e766dc54209c29bbb09ef88622ebf"
+  - "results/history.md sha256:2bda8eac15d0814bbb9f39b8ac9c758580e67eeace5d5cd58f5d410f764f31a6"
+  - "results/research_vs_commentary.md sha256:03c6c6e6836193d04338ad6345e0366470f5971c45b0d4ab4e3f5ee16bb828c4"
   - "results/shared_claims.md sha256:542614b3478b581455eb0650bb6432ffcaa0badcd2c6f0e38bb52318ea02eefe"
   - "results/single_source_by_source.md sha256:0c78e971a87c4b052f4c7d17edb3ed4f9669be0b560966775f523aaa230a8d7d"
   - "results/single_source_claims.md sha256:bf33207a0e72e311f3add71e9bd7180c99602095220982e9bb65770429efb08f"
@@ -34,7 +34,7 @@ inputs:
 outputs:
   - "REPORT.md sha256:2b6a38ba02dae8618da191181bf361d46b53ba1e6aa4c5153ff3b80f0609a057"
   - "results/REPORT_CHANGES_2026-12-19.md sha256:495c01274bb2305aec9f65e0d1560bdbbabfd7efc7eb190bad63eb265c8a277f"
-  - "results/REPORT_CHANGES_2026-12-22.md sha256:c1d326522907353fe9af1d7d65bd3e8de793baf04a4bb8f49192d240ea3df8d4"
+  - "results/REPORT_CHANGES_2026-12-22.md sha256:41743989b6b20784e7b38a3ac2e7fe6b74d741aa63c7a906b394dfd4cf902d6b"
 provenance:
   created_by: agent
   generator: tools/lore_records.py
