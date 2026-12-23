@@ -2,9 +2,9 @@ id: TR-JOB-BOARD-001
 type: transformation-record
 status: derived
 title: "Job board for the other AI tools"
-transformation: "python3 tools/job_board.py . (deterministic): lists Pack D, E and F jobs from the pack files, the replies returned under INTAKE/raw/other-ai/ and the model families they come from. crosscheck/HANDOFF.md, written by Claude on Dec 22, 2026 on the author's instruction, says how to take and return a job."
+transformation: "python3 tools/job_board.py . (deterministic): lists Pack D, E, F and P jobs from the pack files, the replies returned under INTAKE/raw/other-ai/ and the model families they come from, and writes the Pack R retrieval jobs for PDF sources with no counted claims, with their status from crosscheck/RETRIEVALS.csv and the snapshot manifest. crosscheck/HANDOFF.md, written by Claude on Dec 22 and 23, 2026 on the author's instruction, says how to take and return a job."
 inputs:
-  - "crosscheck/FAMILIES.csv sha256:839a329cf625da9987838d63f20813abb619e396068a466f598cbd4e2ad02288"
+  - "crosscheck/FAMILIES.csv sha256:697f795ec28938265bce8dfc2319980f8abf79e469d1f6112524c656219843a7"
   - "crosscheck/batches/attribution-01.md sha256:2db2ac04b2d7279f89aa18e8d1eb3382231bf0fa281e659cdaf6fd735fb7c4fa"
   - "crosscheck/batches/attribution-02.md sha256:e0465528ba7e02f2afa6b4f872c69f993bae7f01d90c324cb5efdb62f90d3360"
   - "crosscheck/batches/attribution-03.md sha256:b081307337f233709e39e9a5440fc6e082320c56d6e1e34f75ae3b59a4302a9a"
@@ -36,6 +36,13 @@ inputs:
   - "crosscheck/batches/gems-F6.md sha256:82c4bb417746e67236d0021ff15a558bc2c9a5d699e30c3360107e806d5516d6"
   - "crosscheck/batches/gems-F9.md sha256:f47baa87fb1551fe86329823b0649fc47a7d32fb925826e765087183d41b5e0d"
   - "crosscheck/batches/predictions-due.md sha256:b3879e97d71dff5dc1457bb167c6acd13f431eb2e377b562202e8d3151df9e56"
+  - "crosscheck/batches/score-A3-03.md sha256:c600350e01e04e817449809a98d92b8fd0c99e13804616105a0c4c2773204129"
+  - "crosscheck/batches/score-B1-01.md sha256:438b5d633fc5d7d14af49e5c7202045c545859adad3b644a6d35792da1bc0017"
+  - "crosscheck/batches/score-B1-02.md sha256:e73c6daf25fd36ec872480bc4743a8e3e70b5805fa06afb9a92fd9d76053cb02"
+  - "crosscheck/batches/score-B1-04.md sha256:3c2779f680e63ea5fcd9307b6c3d5d1410e375c926f319442e131509b00eec0d"
+  - "crosscheck/batches/score-B1-05.md sha256:3ba38f382fee2d85a781c6ec65a93f6f264528c04b5a6fc6607b88562b862fc6"
+  - "crosscheck/batches/score-B4-04.md sha256:907e464637254bc2988c69a4618238b79a835495f0ba01380840b771db0fa901"
+  - "crosscheck/batches/score-C2-06.md sha256:646bfd1a4c40f7e714f9375f83d1a181e2628b89c6d8200805a8c0118de1608f"
   - "crosscheck/batches/single-source-01.md sha256:73a3c479575d2f2e7cb20e0e083a250b92eb644a5f43f5b2a5cde114dfedd800"
   - "crosscheck/batches/single-source-02.md sha256:35d3702f094069fa8c3bbceb7551e011b6b41f33d763294610359c5a08c4f896"
   - "crosscheck/batches/single-source-03.md sha256:485c6500567243f00d8c8eebb2df92cfa65ffc0cec37e63007ee6ceb821c34d8"
@@ -48,10 +55,23 @@ inputs:
   - "crosscheck/recluster/recluster-Q3-fine.md sha256:89aab42d334285cc64700ea09c241ae0e994faee614716f28919e43c5aa5cf7f"
   - "crosscheck/recluster/recluster-Q4-broad.md sha256:5a68f9b9e47a241a44d167f30d8c6c333e322f0a5d4d1fd2657240f474bf93f1"
   - "crosscheck/recluster/recluster-Q4-fine.md sha256:4a2ea6ef9ad6a4a546a86af6a5fe1c03f0268bda54665a5365305d176290ad6b"
-  - "tools/job_board.py sha256:3bb6ac7364f9db9560228ff37188f39bc3d06e73e698ed76d35f9686405da3e3"
+  - "INTAKE/raw/other-ai/extraction/copilot-A3.txt sha256:de93e64abffe9b245baef3508e109c069bf59a4cc5bb79f1c884e6dcb6c8ed63"
+  - "INTAKE/raw/other-ai/extraction/copilot-B3.txt sha256:de93e64abffe9b245baef3508e109c069bf59a4cc5bb79f1c884e6dcb6c8ed63"
+  - "INTAKE/raw/other-ai/extraction/copilot-C2.txt sha256:de93e64abffe9b245baef3508e109c069bf59a4cc5bb79f1c884e6dcb6c8ed63"
+  - "INTAKE/raw/other-ai/extraction/copilot-D4.txt sha256:de93e64abffe9b245baef3508e109c069bf59a4cc5bb79f1c884e6dcb6c8ed63"
+  - "INTAKE/raw/other-ai/extraction/copilot-E6.txt sha256:de93e64abffe9b245baef3508e109c069bf59a4cc5bb79f1c884e6dcb6c8ed63"
+  - "crosscheck/RETRIEVALS.csv sha256:bbc6178c3b4c4fed7ecc1d1e1dd93d474125bfafa4a46739a016d3e111040c35"
+  - "sources.csv sha256:b2e6ed772b8b918d67e1c195c0a32d73b2362565aa564cbd82807e9459fee678"
+  - "provenance/claim_status.json sha256:afac860ae69a028a4e2a3bf10109b72e90766e54700bcaebbcb6a7e9c906a16c"
+  - "tools/job_board.py sha256:939ca2ec18d777e3ee825d6996478c32a071740ef0835f4ff9395619beea0c10"
 outputs:
-  - "crosscheck/JOBS.md sha256:db837ad11adcbc958b4f268bbf1b3580ab6b93aabf16ea53e20f85f8c637c581"
-  - "crosscheck/jobs.json sha256:dad6b3932d2f51275995de79d4bb3991c9b0d308a5e2f29d6600fde8359f992e"
+  - "crosscheck/JOBS.md sha256:d033801e2b044688004d9ec7f6ba141cd7d8830e421e1bbc257724507c860789"
+  - "crosscheck/jobs.json sha256:68143dcf31a5d8a3069c7f48ad2ec892abf172f3acdce5d2333761f4c050c2b1"
+  - "crosscheck/retrieve/retrieve-D1.md sha256:dbe570139e0a4988bff434bf1c76efb9c6c56f1ec772583c910139b75e1b2021"
+  - "crosscheck/retrieve/retrieve-D2.md sha256:9451980cf6ddc31ca6aff6556ff71ffb9e5d6d52d57db899bbb905449e08e8f2"
+  - "crosscheck/retrieve/retrieve-D3.md sha256:ccc3b606f9b178178aa3f1f0a502aeeee01e2ddf0b489f0e9ded21255d83c702"
+  - "crosscheck/retrieve/retrieve-E2.md sha256:38a5f699390c6535d02d2e72396984ef8b962ea3fce02d1cd663450d30bfd9b5"
+  - "crosscheck/retrieve/retrieve-F2.md sha256:2562a7aae58236e3c00229bce8c6122ffaaf99416f994c52b22bef1d6c285824"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

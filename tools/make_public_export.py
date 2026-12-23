@@ -20,7 +20,11 @@ git = lambda *a: subprocess.run(["git", "-C", root, *a], capture_output=True, te
 commit = git("rev-parse", "HEAD").strip()
 tracked = [f for f in git("ls-files").splitlines() if f != "lore"]
 WITHHELD_DIR = "INTAKE/raw/outside-reviews/"
-withheld = [f for f in tracked if f.startswith(WITHHELD_DIR) and not f.endswith("README.md")]
+# Saved copies of sources (full PDFs and their text) stay private too; the quote-check results
+# they produce are kept in provenance/snapshot_results.json, so the public copy reproduces the gate.
+COPIES = ("INTAKE/raw/sources/", "INTAKE/raw/retrieved/", "INTAKE/normalized/sources/")
+withheld = [f for f in tracked if (f.startswith(WITHHELD_DIR) and not f.endswith("README.md"))
+            or (f.startswith(COPIES) and not f.endswith(("README.md", "MANIFEST.csv")))]
 # Patterns are assembled from pieces so this file passes through its own replacements unchanged.
 WORK = "/mnt/" + "project-files/brin-pilot/"
 MSG = "c" + "msg_"
@@ -55,8 +59,10 @@ open(os.path.join(out, WITHHELD_DIR, "README.md"), "w").write(
     "Their SHA-256 hashes are listed in PROVENANCE.md; the collated points are in review/GROUP-EVAL-INPUT.md.\n")
 man_src = os.path.join(root, "INTAKE", "RAW-MANIFEST.sha256")
 lines = open(man_src).read().splitlines()
-kept = [l for l in lines if not l.split("  ", 1)[-1].startswith("outside-reviews/")]
-gone = [l for l in lines if l.split("  ", 1)[-1].startswith("outside-reviews/")]
+HELD = ("outside-reviews/", "sources/", "retrieved/")
+held = lambda l: l.split("  ", 1)[-1].startswith(HELD) and not l.endswith("README.md")
+kept = [l for l in lines if not held(l)]
+gone = [l for l in lines if held(l)]
 open(os.path.join(out, "INTAKE", "RAW-MANIFEST.sha256"), "w").write("\n".join(kept) + "\n")
 today = datetime.date.today().isoformat()
 prov = [
@@ -66,7 +72,7 @@ prov = [
     "| Transformation | TR-PUBLIC-EXPORT-001 |", f"| Source commit (private) | `{commit}` |", f"| Exported | {today} |",
     "| Custody | the private working repository (not publicly resolvable) |", "",
     "## Withheld", "",
-    "The raw outside AI reviews of the plan, because vendors' terms on publishing outputs differ. The collated points are in review/GROUP-EVAL-INPUT.md. Hashes, for verification by anyone with access to the private repository:", "",
+    "The raw outside AI reviews of the plan, because vendors' terms on publishing outputs differ. The collated points are in review/GROUP-EVAL-INPUT.md. Also any saved full copies of sources (INTAKE/raw/sources/, INTAKE/raw/retrieved/ and their text in INTAKE/normalized/sources/), because the publishers hold the rights; the quote-check results they produced are in provenance/snapshot_results.json. Hashes, for verification by anyone with access to the private repository:", "",
     "| SHA-256 | File |", "|---|---|"] + [f"| `{l.split('  ',1)[0]}` | {l.split('  ',1)[1]} |" for l in gone if not l.startswith("#")] + [
     "", "## Genericized", "",
     "Working-folder paths were made repo-relative, app message IDs were removed from decision records (the author's words and dates are kept), and an internal tool name in the worker prompts was replaced with a description. Files changed this way:", ""] + [f"- {f}" for f in changed] + [

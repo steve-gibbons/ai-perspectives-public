@@ -15,7 +15,7 @@ inputs:
   - "prompts/10-role-shared-rules.md sha256:00b48f155f93b19eb1d03ae77a6212c07bbed08b0ac5bd4b5728415a7bfa1186"
   - "prompts/20-roles.md sha256:aec0b2a73fc47b9923a29d0efea3fbe5b0d7de2629e004606c41d4aa52b24185"
 outputs:
-  - "results/disagreements.md sha256:6814cfa6f5044d49e76856983d725df62eaf23300dfb346578d87406c1bf5c44"
+  - "results/disagreements.md sha256:f8cea3c81f1ad532cdc130af49003a5b5a475fe32c014e75dbf8eda32385a93e"
   - "results/assumptions.md sha256:615df9a878644c9dcffdeff016ba1edb5bda3ef9d730d3291867c8b954712f5f"
   - "results/history.md sha256:d2463f14423abdade730fd09b37eae8b3a860e53df4391c0745c7b58b53d798e"
   - "results/research_vs_commentary.md sha256:a5a1f1a3542eadc288c4ae610b99f12c665e766dc54209c29bbb09ef88622ebf"

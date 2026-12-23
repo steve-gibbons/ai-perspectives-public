@@ -1,1 +1,6 @@
 date,tool,model_shown,pack,batch,could_open_page,complete,saved_as,notes
+2026-12-23,copilot,GitHub Copilot,D-A3,crosscheck/batches/extract-A3.md,no,yes,INTAKE/raw/other-ai/extraction/copilot-A3.txt,Source host could not resolve in this environment.
+2026-12-23,copilot,GitHub Copilot,D-C2,crosscheck/batches/extract-C2.md,no,yes,INTAKE/raw/other-ai/extraction/copilot-C2.txt,Source host could not resolve in this environment.
+2026-12-23,copilot,GitHub Copilot,D-B3,crosscheck/batches/extract-B3.md,no,yes,INTAKE/raw/other-ai/extraction/copilot-B3.txt,Source host could not resolve in this environment.
+2026-12-23,copilot,GitHub Copilot,D-D4,crosscheck/batches/extract-D4.md,no,yes,INTAKE/raw/other-ai/extraction/copilot-D4.txt,Source host could not resolve in this environment.
+2026-12-23,copilot,GitHub Copilot,D-E6,crosscheck/batches/extract-E6.md,no,yes,INTAKE/raw/other-ai/extraction/copilot-E6.txt,Source host could not resolve in this environment.

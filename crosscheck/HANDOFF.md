@@ -24,8 +24,15 @@ Save the tool's whole reply, unedited, under the name the job board gives, with 
 
 Replies are raw intake at reduced trust (INTAKE/README.md): saved exactly as received, hashed in INTAKE/RAW-MANIFEST.sha256, never edited. The scoring scripts read them: `tools/compare_human_coding.py` (Pack D), `tools/check_gems.py` (Pack E), `tools/compare_clusters.py` (Pack F). No reply changes a count by itself: a claim comes back only when its passage passes the quote check, and the single-source figure becomes a range only once one other family has done all four questions at one granularity (kit/OTHER_AI_PACKS.md).
 
+## Saving the set-aside PDFs (Pack R, people rather than AI tools)
+
+Five sources (D1, D2, D3, E2, F2) are PDFs the pilot's cloud computer can't download, so none of their claims can be counted yet. The job board lists one retrieval job for each (`crosscheck/retrieve/retrieve-<ID>.md`). Anyone on an ordinary computer can take one: save the file from its official address, compute its SHA-256, and report the hash in `crosscheck/RETRIEVALS.csv` or with the "Report a retrieval" issue template. The file itself goes to the maintainer privately, never into the public repository, because the publishers hold the rights.
+
+Two saves by different people with the same hash (or one by the author) settle that the file is the official one; that check is what makes it safe to accept a file from a helper. The maintainer then runs `tools/land_retrieval.py`, freezes the intake and reruns the quote check. Each claim comes back only if its passage is in the file.
+
 ## Ground rules
 
 - Paste only what the batch file holds. Never paste anything private.
 - Don't tell the tool what Claude found; the point is an independent run.
 - If a tool can't open a page, keep its "CAN'T OPEN" reply: that is a result too.
+- **Agents that work inside the repository** (GitHub Copilot's coding agent, for example) can read Claude's extractions, groupings and draft verdicts, so their runs are blind only if they work from the batch prompt alone and are told not to open other files. Their sandbox may also be unable to reach the source pages: a CAN'T OPEN reply is kept and logged but counts toward nothing. Record the model the agent used in the run log's model_shown column (`GitHub Copilot, <model>`); until a model is recorded, the run's family is unknown.

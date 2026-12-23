@@ -5,13 +5,13 @@ This repository is a curated public export of a private working repository, made
 | Field | Value |
 |---|---|
 | Transformation | TR-PUBLIC-EXPORT-001 |
-| Source commit (private) | `f91d4a60eee573106812bb825b517797b7a088dc` |
+| Source commit (private) | `5b0987142142fbab69dbd74786bb522376edcfd7` |
 | Exported | 2026-12-23 |
 | Custody | the private working repository (not publicly resolvable) |
 
 ## Withheld
 
-The raw outside AI reviews of the plan, because vendors' terms on publishing outputs differ. The collated points are in review/GROUP-EVAL-INPUT.md. Hashes, for verification by anyone with access to the private repository:
+The raw outside AI reviews of the plan, because vendors' terms on publishing outputs differ. The collated points are in review/GROUP-EVAL-INPUT.md. Also any saved full copies of sources (INTAKE/raw/sources/, INTAKE/raw/retrieved/ and their text in INTAKE/normalized/sources/), because the publishers hold the rights; the quote-check results they produced are in provenance/snapshot_results.json. Hashes, for verification by anyone with access to the private repository:
 
 | SHA-256 | File |
 |---|---|

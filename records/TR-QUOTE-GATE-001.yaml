@@ -21,7 +21,7 @@ inputs:
   - "provenance/spans_batch6.json sha256:2864014f8e948a6ce94691bbd89bf3df14ed0c56d91aaf3b8fac57fd26b9ce69"
   - "provenance/spans_batch7.json sha256:f8de8b015e03bfe7e952f311c5dc16f6c3ba5866ff5f076f9bbc00d3f1f9d8cc"
   - "provenance/spans_corrections.json sha256:b530d87518daa356c781c3b5b518a7a066628286fbd0e995bd473d1ed937406b"
-  - "tools/check_quotes.py sha256:712c3e783b1c34262ee016dd28158b1da354b0f673ed5d293a402e0d8c32bdc2"
+  - "tools/check_quotes.py sha256:aff8a7341b511007dce0e79c16af91d2b1460903d17230f7c2325bcb18686a9d"
 outputs:
   - "provenance/claim_status.json sha256:afac860ae69a028a4e2a3bf10109b72e90766e54700bcaebbcb6a7e9c906a16c"
   - "provenance/SUMMARY.md sha256:afffa0b424dd809bfca4e942bd7c218c6dad13c5c36cfcec3f310c2d6d8d63ae"

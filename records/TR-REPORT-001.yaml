@@ -4,16 +4,17 @@ status: generated
 title: "Write-up"
 transformation: "Rebuilt Dec 19 from the quote-checked write-ups. Written by Claude from the results files; status candidate until the author accepts it."
 inputs:
-  - "results/CONTESTED_CHECK.md sha256:7e07d71e38e50b8ca576f9593eff5d708f91ad9c8514e1d25a8efe1f92248028"
+  - "results/CONTESTED_CHECK.md sha256:da076115b0da185f42e7d4b55fc8a4d62501ea2d9995cfa8b9d11bab3b4148b5"
   - "results/LINKED_VOICES.md sha256:999af1f9979942b71fddedd8c891ac0d3d4fac3583223f3d4c472e603277edfa"
   - "results/POOL_SENSITIVITY.md sha256:689a96893c223dc3db0c3aacbaa9685a0480c80943844685c3a4bb3430fad8d9"
   - "results/PREDICTION_INTERPRETATIONS.md sha256:663c88ac7bc6fb18eb24084af5858c7ee0f467c335adba6192f204adfb10c64b"
   - "results/PREDICTION_RULES.md sha256:55e6f4252615c610e1fe936137b37e7da3c55b68d2cb258da34c1e633514dceb"
+  - "results/PREDICTION_VERDICTS.md sha256:b7c5d705505f53543b17aae0154e90ca32dcaf1e4d1ea6fd021a41508e71e758"
   - "results/REPORT_CHANGES_2026-12-19.md sha256:495c01274bb2305aec9f65e0d1560bdbbabfd7efc7eb190bad63eb265c8a277f"
-  - "results/REPORT_CHANGES_2026-12-22.md sha256:e6a19752dbac2ac3eea94a5d63ad086f59550fcec79deb9d21ec219670404f6b"
+  - "results/REPORT_CHANGES_2026-12-22.md sha256:c1d326522907353fe9af1d7d65bd3e8de793baf04a4bb8f49192d240ea3df8d4"
   - "results/assumptions.md sha256:615df9a878644c9dcffdeff016ba1edb5bda3ef9d730d3291867c8b954712f5f"
   - "results/book_candidates.md sha256:adcd7641605e640236088ab5a46d2bbace96e73ce400116324a3109a4f1c0596"
-  - "results/disagreements.md sha256:6814cfa6f5044d49e76856983d725df62eaf23300dfb346578d87406c1bf5c44"
+  - "results/disagreements.md sha256:f8cea3c81f1ad532cdc130af49003a5b5a475fe32c014e75dbf8eda32385a93e"
   - "results/history.md sha256:d2463f14423abdade730fd09b37eae8b3a860e53df4391c0745c7b58b53d798e"
   - "results/research_vs_commentary.md sha256:a5a1f1a3542eadc288c4ae610b99f12c665e766dc54209c29bbb09ef88622ebf"
   - "results/shared_claims.md sha256:542614b3478b581455eb0650bb6432ffcaa0badcd2c6f0e38bb52318ea02eefe"
@@ -26,13 +27,14 @@ inputs:
   - "results/pool_sensitivity.json sha256:4e0dd98a3de5c35293ba84eba2880bb545a84e8902a8a7dbd65c009dca708989"
   - "results/prediction_interpretations.json sha256:6b39d6e285acbd79c134e92f389e97cb4b0df46791729e68a724b723102f6894"
   - "results/prediction_rules.json sha256:b4eda99520fb3d60e4d8dcff2880dc72d61631c4014f96aa72359d14fdada67f"
+  - "results/prediction_verdicts.json sha256:aff89d88b4ca74893b017c31e684f06a390722fc3fc82d2be6cf28d62ab3b5d5"
   - "results/predictions.json sha256:8f7c3eea5413e14ec181688ff8ffda0ef3b804a16e93b0045b48162968b43f3a"
   - "provenance/SUMMARY.md sha256:afffa0b424dd809bfca4e942bd7c218c6dad13c5c36cfcec3f310c2d6d8d63ae"
   - "sources.md sha256:158ef91f91d15b0b8a1780e1b7c5d7598f1c553c08c29f6ceb9ac8c2e7de6260"
 outputs:
-  - "REPORT.md sha256:ae45719863e083af2eb8392d87ab4c7e19a4a981b6c8cfd8752d02ffaf37c0b4"
+  - "REPORT.md sha256:2b6a38ba02dae8618da191181bf361d46b53ba1e6aa4c5153ff3b80f0609a057"
   - "results/REPORT_CHANGES_2026-12-19.md sha256:495c01274bb2305aec9f65e0d1560bdbbabfd7efc7eb190bad63eb265c8a277f"
-  - "results/REPORT_CHANGES_2026-12-22.md sha256:e6a19752dbac2ac3eea94a5d63ad086f59550fcec79deb9d21ec219670404f6b"
+  - "results/REPORT_CHANGES_2026-12-22.md sha256:c1d326522907353fe9af1d7d65bd3e8de793baf04a4bb8f49192d240ea3df8d4"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

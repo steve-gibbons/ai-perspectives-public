@@ -7,7 +7,14 @@
   "return_as": "INTAKE/raw/other-ai/extraction/<tool>-A3.txt",
   "families_wanted": 2,
   "independent_families": [],
-  "returns": [],
+  "returns": [
+   {
+    "tool": "github-copilot",
+    "family": "unknown",
+    "file": "INTAKE/raw/other-ai/extraction/copilot-A3.txt",
+    "could_open": false
+   }
+  ],
   "status": "open"
  },
  {
@@ -18,7 +25,14 @@
   "return_as": "INTAKE/raw/other-ai/extraction/<tool>-B3.txt",
   "families_wanted": 2,
   "independent_families": [],
-  "returns": [],
+  "returns": [
+   {
+    "tool": "github-copilot",
+    "family": "unknown",
+    "file": "INTAKE/raw/other-ai/extraction/copilot-B3.txt",
+    "could_open": false
+   }
+  ],
   "status": "open"
  },
  {
@@ -29,7 +43,14 @@
   "return_as": "INTAKE/raw/other-ai/extraction/<tool>-C2.txt",
   "families_wanted": 2,
   "independent_families": [],
-  "returns": [],
+  "returns": [
+   {
+    "tool": "github-copilot",
+    "family": "unknown",
+    "file": "INTAKE/raw/other-ai/extraction/copilot-C2.txt",
+    "could_open": false
+   }
+  ],
   "status": "open"
  },
  {
@@ -40,7 +61,14 @@
   "return_as": "INTAKE/raw/other-ai/extraction/<tool>-D4.txt",
   "families_wanted": 2,
   "independent_families": [],
-  "returns": [],
+  "returns": [
+   {
+    "tool": "github-copilot",
+    "family": "unknown",
+    "file": "INTAKE/raw/other-ai/extraction/copilot-D4.txt",
+    "could_open": false
+   }
+  ],
   "status": "open"
  },
  {
@@ -51,7 +79,14 @@
   "return_as": "INTAKE/raw/other-ai/extraction/<tool>-E6.txt",
   "families_wanted": 2,
   "independent_families": [],
-  "returns": [],
+  "returns": [
+   {
+    "tool": "github-copilot",
+    "family": "unknown",
+    "file": "INTAKE/raw/other-ai/extraction/copilot-E6.txt",
+    "could_open": false
+   }
+  ],
   "status": "open"
  },
  {
@@ -347,6 +382,138 @@
   "batch": "crosscheck/recluster/recluster-Q4-fine.md",
   "return_as": "INTAKE/raw/other-ai/clusters/<tool>-Q4-fine.txt",
   "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "P-A3-03",
+  "pack": "P",
+  "pack_name": "independent scoring of due predictions",
+  "batch": "crosscheck/batches/score-A3-03.md",
+  "return_as": "INTAKE/raw/other-ai/scoring/<tool>-A3-03.txt",
+  "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "P-B1-01",
+  "pack": "P",
+  "pack_name": "independent scoring of due predictions",
+  "batch": "crosscheck/batches/score-B1-01.md",
+  "return_as": "INTAKE/raw/other-ai/scoring/<tool>-B1-01.txt",
+  "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "P-B1-02",
+  "pack": "P",
+  "pack_name": "independent scoring of due predictions",
+  "batch": "crosscheck/batches/score-B1-02.md",
+  "return_as": "INTAKE/raw/other-ai/scoring/<tool>-B1-02.txt",
+  "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "P-B1-04",
+  "pack": "P",
+  "pack_name": "independent scoring of due predictions",
+  "batch": "crosscheck/batches/score-B1-04.md",
+  "return_as": "INTAKE/raw/other-ai/scoring/<tool>-B1-04.txt",
+  "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "P-B1-05",
+  "pack": "P",
+  "pack_name": "independent scoring of due predictions",
+  "batch": "crosscheck/batches/score-B1-05.md",
+  "return_as": "INTAKE/raw/other-ai/scoring/<tool>-B1-05.txt",
+  "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "P-B4-04",
+  "pack": "P",
+  "pack_name": "independent scoring of due predictions",
+  "batch": "crosscheck/batches/score-B4-04.md",
+  "return_as": "INTAKE/raw/other-ai/scoring/<tool>-B4-04.txt",
+  "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "P-C2-06",
+  "pack": "P",
+  "pack_name": "independent scoring of due predictions",
+  "batch": "crosscheck/batches/score-C2-06.md",
+  "return_as": "INTAKE/raw/other-ai/scoring/<tool>-C2-06.txt",
+  "families_wanted": 2,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "R-D1",
+  "pack": "R",
+  "pack_name": "save a set-aside PDF",
+  "batch": "crosscheck/retrieve/retrieve-D1.md",
+  "return_as": "a row in crosscheck/RETRIEVALS.csv; the file itself privately",
+  "families_wanted": 0,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "R-D2",
+  "pack": "R",
+  "pack_name": "save a set-aside PDF",
+  "batch": "crosscheck/retrieve/retrieve-D2.md",
+  "return_as": "a row in crosscheck/RETRIEVALS.csv; the file itself privately",
+  "families_wanted": 0,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "R-D3",
+  "pack": "R",
+  "pack_name": "save a set-aside PDF",
+  "batch": "crosscheck/retrieve/retrieve-D3.md",
+  "return_as": "a row in crosscheck/RETRIEVALS.csv; the file itself privately",
+  "families_wanted": 0,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "R-E2",
+  "pack": "R",
+  "pack_name": "save a set-aside PDF",
+  "batch": "crosscheck/retrieve/retrieve-E2.md",
+  "return_as": "a row in crosscheck/RETRIEVALS.csv; the file itself privately",
+  "families_wanted": 0,
+  "independent_families": [],
+  "returns": [],
+  "status": "open"
+ },
+ {
+  "job": "R-F2",
+  "pack": "R",
+  "pack_name": "save a set-aside PDF",
+  "batch": "crosscheck/retrieve/retrieve-F2.md",
+  "return_as": "a row in crosscheck/RETRIEVALS.csv; the file itself privately",
+  "families_wanted": 0,
   "independent_families": [],
   "returns": [],
   "status": "open"

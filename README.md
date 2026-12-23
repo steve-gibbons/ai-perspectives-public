@@ -52,6 +52,7 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 | `crosscheck/` | Paste-ready batches sized for free tiers, a results template and a tally sheet |
 | `provenance/` | The quote-before-counting gate: which claims pass, which are quarantined and why |
 | `crosscheck/HANDOFF.md`, `crosscheck/JOBS.md` | Start here for runs by other AI families: how to take a job and return it, and the generated board of open and finished jobs |
+| `crosscheck/retrieve/`, `crosscheck/RETRIEVALS.csv` | Retrieval jobs for the five set-aside PDFs: how to save the official file and report its SHA-256; saved copies stay private |
 | `crosscheck/recluster/` | Pack F: the counted claims for another AI family to re-cluster blind, at two granularities, and the comparison with Claude's clusters |
 | `human_check/` | The people check of the AI's work: coding guide (support check on a 43-claim sample, whole-source coding for recall, a second coder), the sample, and the results |
 | `human_check/CONTESTED_AUDIT.md` | A sheet for people or other AI tools to judge each of the 264 placements on the 14 contested propositions; `results/CONTESTED_CHECK.md` is the mechanical check of those placements and of the report's table |

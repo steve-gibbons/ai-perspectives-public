@@ -11,3 +11,4 @@ mistral,Mistral,
 llama,Meta,
 qwen,Alibaba,
 claude,Anthropic,same family as the pipeline: never counts as independent
+github-copilot,unknown,"GitHub Copilot coding agent; it can run OpenAI, Anthropic or Google models, so record the model it used. A Claude model is not independent. It works inside the repository, so it can read Claude's outputs unless given the batch prompt alone."

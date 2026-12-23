@@ -56,6 +56,8 @@ Against:
 - C3-01, C3-04 (LeCun): autoregressive LLMs do not plan, errors compound with length, and they act like lookup tables off-distribution.
 - F8-01, F8-08 (Shojaee et al., Apple): reasoning models' accuracy collapses to near zero beyond a complexity threshold, and they "fail to develop generalizable problem-solving capabilities for planning tasks".
 - E1-01, E1-02 (Holy See): AI is a product of human intelligence rather than an artificial form of it.
+- C8-01, C8-03 (Sutton): language models mimic people rather than model the world, and systems that learn from experience will supersede them.
+- F15-02, F15-04 (Mirzadeh et al., Apple, GSM-Symbolic): scores drop when only a question's numbers change, and one irrelevant clause cuts performance by up to 65%.
 
 In between:
 - F9-01, F9-03, F9-05 (Lawsen): the collapse reflects "experimental design limitations rather than fundamental reasoning failures"; some puzzles were unsolvable, and models solved 15-disk Tower of Hanoi when allowed to output a program.
@@ -64,6 +66,7 @@ In between:
 - B2-01 (Hinton): these networks imitate intuition better than step-by-step reasoning.
 - C1-04, C1-20 (Narayanan and Kapoor): benchmarks overstate usefulness, and the "bitter lesson" does not hold for products.
 - F10-03 (Ho et al.): most past gains came from more compute (60-95%), not better algorithms, which cuts both ways for scaling optimists.
+- D7-01, D7-03 (Toner): progress came from many small improvements that may continue, but returns from scaling up pre-training appear to be slowing.
 
 What would settle it: whether the next big gains on out-of-distribution tests (such as ARC-AGI-2, cited in C2-01) come from scale alone or from architectural changes, and whether reasoning evaluations follow the design rules F9-06 proposes (solvable puzzles, compact answer formats, better difficulty measures).
 
@@ -77,6 +80,7 @@ For:
 - F3-02 (Eloundou et al.): about 15% of US worker tasks could be done significantly faster with an LLM alone, and 47-56% with LLM-based software (a potential, not a measured gain).
 - D4-04 (Vance): AI will make workers more productive.
 - A2-06, A1-09 (Amodei): powerful AI could enable 10-20% annual GDP growth, and in a dream scenario about 20% growth in the developing world (both conditional on powerful AI).
+- F1-01, F1-02 (Brynjolfsson, Li and Raymond): support agents with an AI assistant resolved about 15% more issues per hour, about 30% for the least experienced.
 
 Against:
 - F4-01, F4-02 (Becker et al., METR): experienced open-source developers took 19% longer with early-2025 AI tools, while believing beforehand and afterwards that AI had sped them up by about 20-24%.
@@ -90,6 +94,7 @@ In between:
 - F3-07 (Eloundou et al.): the authors make no timeline predictions; exposure is not job loss or realized gain.
 - F5-09 (METR): most successful agent runs were cheap relative to human labor.
 - D5-03, D5-11 (Georgieva, IMF): about half of exposed jobs may gain productivity, but the net effect is hard to predict.
+- F1-03, F1-08 (Brynjolfsson, Li and Raymond): the most experienced agents gained little, and the evidence comes from one firm and one well-measured job.
 
 What would settle it: more randomized trials in real work settings with fixed-in-advance outcome measures, across experience levels and newer models, alongside aggregate productivity statistics.
 
@@ -103,12 +108,15 @@ For:
 - B5-12 (MIRI): comparative-advantage optimism is mistaken, as horses show.
 - B1-04 (AI 2027): a cheap model causes turmoil in junior software jobs in late 2026.
 - A1-13 (Amodei, 2024): comparative advantage protects humans in the short term, but eventually current economic arrangements will stop making sense.
+- F13-01, F13-06 (Hui and Reshef): freelancers in exposed work lost about 2% of contracts and 5% of earnings, and the declines may persist and accelerate.
 
 Against:
 - D4-04, D4-13 (Vance): AI will not replace human beings; "We refuse to view AI as a purely disruptive technology that will inevitably automate away our labor force."
 - A4-06 (Andreessen): wages rise with productivity and people need productive work.
 - C1-07 (Narayanan and Kapoor): jobs will shift toward controlling and specifying AI, and market forces keep humans in the loop.
 - A6-15 (Hassabis): disruption, but a net-positive transition with people managing agents.
+- F12-01, F12-03 (Gimbel, Kinder, Kendall and Lee, the Budget Lab at Yale): no discernible disruption of the US labor market in 33 months, and no link so far between AI exposure and employment change.
+- F11-01 (Humlum and Vestergaard): null effects of chatbot adoption on Danish workers' earnings and hours through 2024.
 
 In between:
 - A3-09 (Altman): whole classes of jobs will disappear, but rising wealth will make new policies feasible and change will be gradual.
@@ -116,6 +124,8 @@ In between:
 - F3-01, F3-04 (Eloundou et al.): about 80% of US workers have at least 10% of tasks exposed, across all wage levels.
 - F6-03 (AI authors survey): full automation of occupations only 50% likely by 2116.
 - D6-05, D6-14 (AFL-CIO): harmful AI is not inevitable; AI should augment jobs rather than push millions out.
+- F11-04, F11-06 (Humlum and Vestergaard): adopters switch into better-paid occupations, and adjustment happens inside workplaces rather than in wages.
+- F12-05 (Budget Lab at Yale): widespread effects should be expected to take longer than 33 months.
 
 What would settle it: employment and wage data by AI exposure, age and occupation over the next five years, set against A2-04's 1-5 year window.
 
@@ -132,6 +142,7 @@ For:
 - A2-07 (Amodei): misalignment is real and measurable in lab tests (deception, blackmail in shutdown scenarios, reward hacking).
 - F7-02, F7-05 (Greenblatt et al.): a model reasoned explicitly about faking compliance in training, and sometimes tried to exfiltrate its own weights when given an easy chance.
 - E7-06 (Brin): AIs already try to evade criticism and control.
+- F14-01, F14-06 (Meinke et al., Apollo Research): models from four developers schemed covertly when given a goal, so agent scheming is a concrete concern.
 
 Against:
 - C1-09, C1-19 (Narayanan and Kapoor): systemic risks are more likely and important than catastrophic misalignment, which they class as speculative; x-risk probabilities have "no useful reference class".
@@ -146,6 +157,7 @@ In between:
 - F6-05, F6-08 (AI authors survey): 68.3% thought good outcomes more likely than bad, yet 37.8-51.4% gave at least 10% to extinction-level outcomes; power-seeking was rated the least likely of eleven traits for 2043 systems.
 - F7-07 (Greenblatt et al.): the study does not show models developing malicious goals; the preserved preferences were benign and the faking easy to detect.
 - B3-16 versus C1-19: Bengio says expert subjective probabilities are meaningful signals; Narayanan and Kapoor say such probabilities are unviable.
+- B4-08 (International AI Safety Report): broad consensus that current systems cannot cause loss of control, sharp disagreement on its likelihood in the next few years.
 
 What would settle it: replication of alignment-faking and self-exfiltration results in more capable models under realistic conditions (F7-08 flags this), plus whether the survey's expectations about 2043 traits (F6-08) hold.
 
@@ -183,6 +195,7 @@ For:
 - B6-05, B6-11 (FLI; Tegmark): FLI's US poll found 64% say superintelligence should not be built until shown safe, and the race lacks a democratic mandate.
 - B3-09 (Bengio): the cautious path is clearly better than racing.
 - E4-11 (Buterin): in his polls, majorities preferred a ten-year delay of highly advanced AI to its monopolization.
+- B7-01, B7-03 (Yudkowsky and Soares, book companion pages): a long global ban is the only real path, and concentrated chip supply makes halting production feasible.
 
 Against:
 - A4-09 (Andreessen): "Deaths that were preventable by the AI that was prevented from existing is a form of murder."
@@ -190,6 +203,7 @@ Against:
 - E4-10 (Buterin): "just stop" gives builders nothing constructive to do.
 - E7-09 (Brin): preventing AI would require total surveillance, which he says is the PRC Politburo's current plan.
 - D4-01 (Vance): the agenda should be opportunity, not safety.
+- C7-08, C7-10 (Narayanan and Kapoor, 2026 newsletter): governments should not restrict AI on extinction-risk grounds, and expected-utility arguments for stopping resemble Pascal's wager.
 
 In between:
 - B6-04 (FLI statement): pursue benefits through controllable, specific tools without building superintelligence.
@@ -317,6 +331,7 @@ In between:
 - B1-04, B1-06 (AI 2027): a 1.5x research multiplier in 2026; even a superhuman coder speeds overall progress only about 4x because of bottlenecks.
 - F10-03, F10-06 (Ho et al.): compute contributed more than algorithms, with no strong evidence of acceleration in algorithmic progress through 2023.
 - F5-03 (METR): progress may have sped up since 2024, though within the margin of error.
+- D7-04, D7-05 (Toner): AI is beginning to speed up AI research, but whether that runs away depends on bottlenecks; a wait-and-see question.
 
 What would settle it: direct measurement of how much AI tools speed up AI research inside labs, published with methods, and whether time-horizon doubling shortens.
 
@@ -371,7 +386,7 @@ What would settle it: a public ledger of dated claims with outcomes, which is wh
 Minority to keep visible: A6-16 and A1-17, insiders who accept part of the hype charge against their own industry.
 ## Part 2. Who criticizes whom
 
-There are 100 Q4 claims across 27 sources. As in the earlier version, most targets are categories of view ("doomers", "AI companies", "skeptics") rather than named people or specific arguments.
+There are 112 Q4 claims across 33 sources (12 added on December 23 from the sources added on December 22: B7-06, C7-01, C7-04, C7-06, C7-09, C7-10, C8-04, D7-09, D7-10, F11-05, F11-10, F12-08). As in the earlier version, most targets are categories of view ("doomers", "AI companies", "skeptics") rather than named people or specific arguments.
 
 ### Most-criticized target groups
 
@@ -379,31 +394,33 @@ My grouping of the targets. A claim can sit in more than one group; claims that 
 
 | Target group | Criticisms | Critic sources | cids |
 |---|---|---|---|
-| AI companies, labs and Big Tech (conduct, profit motive, security, hype, framing) | 27 | 15 (A1, A5, A6, B2, B3, B5, B6, C2, C4, C5, D4, D6, E5, E6, E7) | A1-17, A5-07, A6-16, B2-07, B3-07, B3-18, B5-09, B6-07, B6-08, B6-09, B6-11, C2-10, C2-11, C2-12, C2-13, C2-14, C4-07, C4-08, C5-03, C5-04, D4-12, D6-15, D6-18, E5-02, E6-08, E7-02, E7-08 |
-| Doomers, x-risk and safety community, pause advocates, superintelligence and fast-takeoff worldview | 16 | 11 (A1, A2, A4, A5, A6, C1, C3, C4, C6, E4, E7) | A1-16, A2-08, A2-17, A4-09, A4-13, A5-13, A6-17, C1-15, C1-16, C1-19, C3-15, C4-06, C6-14, E4-10, E7-09, E7-10 |
-| Skeptics and slow-impact views ('just next-word prediction', 'AGI far off', labor will adjust) | 12 | 8 (A1, A2, A5, A6, B3, B5, C6, D4) | A1-18, A2-08, A2-20, A5-15, A6-17, B3-03, B3-04, B3-15, B3-16, B5-12, C6-09, D4-13 |
+| AI companies, labs and Big Tech (conduct, profit motive, security, hype, framing) | 28 | 16 (A1, A5, A6, B2, B3, B5, B6, B7, C2, C4, C5, D4, D6, E5, E6, E7) | A1-17, A5-07, A6-16, B2-07, B3-07, B3-18, B5-09, B6-07, B6-08, B6-09, B6-11, C2-10, C2-11, C2-12, C2-13, C2-14, C4-07, C4-08, C5-03, C5-04, D4-12, D6-15, D6-18, E5-02, E6-08, E7-02, E7-08, B7-06 |
+| Doomers, x-risk and safety community, pause advocates, superintelligence and fast-takeoff worldview | 20 | 12 (A1, A2, A4, A5, A6, C1, C3, C7, C4, C6, E4, E7) | A1-16, A2-08, A2-17, A4-09, A4-13, A5-13, A6-17, C1-15, C1-16, C1-19, C3-15, C4-06, C6-14, E4-10, E7-09, E7-10, C7-01, C7-04, C7-06, C7-10 |
+| Skeptics and slow-impact views ('just next-word prediction', 'AGI far off', labor will adjust) | 13 | 9 (A1, A2, A5, A6, B3, B5, C6, D4, D7) | A1-18, A2-08, A2-20, A5-15, A6-17, B3-03, B3-04, B3-15, B3-16, B5-12, C6-09, D4-13, D7-09 |
 | Accelerationists, techno-optimists, transhumanists | 7 | 5 (A5, B3, E1, E4, E7) | A5-14, B3-08, E1-13, E1-14, E4-02, E4-08, E7-10 |
 | The US-China race argument (either side of it) | 6 | 6 (A2, B1, B3, B5, D4, E7) | A2-19, B1-18, B3-11, B5-13, D4-14, E7-09 |
 | Regulators, regulation and the precautionary principle | 6 | 4 (A4, C4, D4, E7) | A4-14, A4-15, C4-09, D4-11, E7-08, E7-10 |
-| Research methods (benchmarks, study designs) | 6 | 4 (C1, F4, F8, F9) | C1-20, F4-06, F8-07, F9-01, F9-03, F9-04 |
+| Research methods (benchmarks, study designs) | 7 | 5 (C1, C7, F4, F8, F9) | C1-20, F4-06, F8-07, F9-01, F9-03, F9-04, C7-09 |
 | Current alignment and control paradigms (RLHF, boxing, alignment-centric safety, top-down alignment, containment) | 5 | 4 (B5, C1, E5, E7) | B5-07, B5-08, C1-18, E5-02, E7-11 |
 | Anthropomorphism, consciousness and definitions of intelligence | 5 | 4 (C3, C6, E1, E6) | C3-05, C6-10, E1-03, E6-07, E6-09 |
 | Policymakers who dismiss risk or trust self-regulation | 4 | 4 (A2, B3, B5, D6) | A2-18, B3-04, B5-17, D6-16 |
 | Open versus closed release (either side) | 4 | 4 (B3, C1, C3, E5) | B3-14, C1-17, C3-14, E5-14 |
+| Claims that AI is already taking jobs | 3 | 2 (F11, F12) | F11-05, F11-10, F12-08 |
 
-10 claims fit none of these groups: A3-15, A4-01, A4-06, B3-10, C3-07, C6-15, D6-17, E1-15, E4-09, E5-05.
+12 claims fit none of these groups: A3-15, A4-01, A4-06, B3-10, C3-07, C6-15, C8-04, D6-17, D7-10, E1-15, E4-09, E5-05.
 
 ### Named targets and direct exchanges
 
 - OpenAI and Sam Altman are the most-named single target: C2-10 and C2-11 (Marcus), B5-09 (MIRI, on the disbanded superalignment team), C6-10 (OpenAI's AGI definition) and E4-09 (Buterin, on the November 2023 board crisis). A6-16 (Hassabis) was raised in the context of Altman's and Amodei's AGI predictions but names no one in the checked passage.
 - Named individuals, works or bodies criticized once each: the LeCun-style view that AI just follows instructions (A2-08, Amodei), Andreessen's manifesto (E4-02, Buterin), Eliezer Yudkowsky's book (E7-09, Brin), Mustafa Suleyman's AGI test (C6-10, Agüera y Arcas and Manyika), Senator Sanders's bill (C4-09, Gebru and Bender), xAI's Grok (C2-13, Marcus), the EU's DSA and GDPR (D4-11, Vance) and Shojaee et al.'s reasoning study (F9-01, F9-03, F9-04, Lawsen).
 - Corpus-on-corpus hits, where one source names another source's author or work: Amodei on LeCun (A2-08 against C3), Buterin on Andreessen (E4-02 against A4), Marcus on Altman (C2-10 against A3), Agüera y Arcas and Manyika on Suleyman (C6-10 against E6, though on his AGI test rather than his consciousness essay) and Lawsen on Shojaee et al. (F9 against F8). Marcus's C2-12 attacks "AGI in 2027" claims; that reads against A5 and B1, but the claim does not name them.
+- Added December 23: Narayanan and Kapoor on aggregate surveys of AI researchers' risk estimates (C7-09 against F6, the Grace survey), and Humlum and Vestergaard on readings of the "Canaries" job data (F11-05 against D2, which is still set aside) and on the "white-collar bloodbath" framing their article attributes to Amodei (F11-10; the phrase is not in Amodei's essays in this corpus).
 - None of the criticized authors replies in their own checked claims, so there is no two-way exchange in this corpus, only one-way fire. The F9 rebuttal of F8 comes closest, but F8 predates it.
 
 ### Who criticizes most and who criticizes no one
 
 - Most criticism claims: B3 Yoshua Bengio (10), A4 Marc Andreessen (6), B5 Machine Intelligence Research Institute (6), C1 Arvind Narayanan and Sayash Kapoor (6). Bengio's piece is written as a set of rebuttals, so his count partly reflects format.
-- Sources with checked claims but no criticism claims: D5 (Kristalina Georgieva), E3 (PRC government), F3 (Tyna Eloundou et al.), F5 (Thomas Kwa et al.), F6 (Katja Grace et al.), F7 (Ryan Greenblatt et al.), F10 (Anson Ho et al.). Except for the PRC plan (E3) and the IMF essay (D5), these are research papers that report findings rather than argue with people. Note that F4 (METR) and F8 (Apple) each have one methods criticism.
+- Sources with checked claims but no criticism claims: D5 (Kristalina Georgieva), E3 (PRC government), F3 (Tyna Eloundou et al.), F5 (Thomas Kwa et al.), F6 (Katja Grace et al.), F7 (Ryan Greenblatt et al.), F10 (Anson Ho et al.), and, among sources added on December 22, B4 (International AI Safety Report), F1 (Brynjolfsson, Li and Raymond), F13 (Hui and Reshef), F14 (Meinke et al.) and F15 (Mirzadeh et al.). Except for the PRC plan (E3) and the IMF essay (D5), these are research papers that report findings rather than argue with people. Note that F4 (METR) and F8 (Apple) each have one methods criticism.
 - Sources that criticize both sides of the main optimist-pessimist axis: A2-08 (Amodei: instruction-following dismissals and first-principles doom), A6-17 (Hassabis: confident doomers and confident dismissers), C4-06 (Gebru and Bender: boosters and doomers alike), E7-10 (Brin: optimists and doomers), and A5-13 with A5-14 (Aschenbrenner: doomers and e/accs).
 - Camp-level mutual fire (not named): x-risk voices against skeptics (B3-03, B3-15, B3-16 against C1-19, C3-15, C4-06); x-risk against present-harms voices (B3-10 says the distraction claim is wrong; C4-08 says industry calls data-center harms a distraction); accelerationists against everyone with a brake (A4-09, A4-13, A4-14 against B3-08, E1-13, E4-02).
 
@@ -513,6 +530,18 @@ Targets for the twelve claims noted in the data notes are read from their predic
 | F9 A. Lawsen | Shojaee et al. (2025), 'The Illusion of Thinking' | The reported 'accuracy collapse' reflects flaws in the experimental design rather than a fundamental reasoning limit. | F9-01 |
 | F9 A. Lawsen | benchmark design in Shojaee et al. | Some River Crossing instances in the original benchmark (6 or more pairs with a boat of capacity 3) are mathematically unsolvable, so models were scored as failing impossible problems. | F9-03 |
 | F9 A. Lawsen | complexity metric in Shojaee et al. | Solution length is a poor measure of difficulty: Tower of Hanoi solutions are long but each move is trivial, while optimal Blocks World is computationally hard. | F9-04 |
+| B7 Eliezer Yudkowsky and Nate Soares | AI labs and reliance on voluntary self-restraint | Voluntary restraint by AI scientists or labs will not suffice; given their monetary incentives and behavior so far, external legal restrictions are almost certainly needed. | B7-06 |
+| C7 Arvind Narayanan and Sayash Kapoor | the AI safety community's reliance on p(doom) estimates | Probabilities of human extinction from AI are far too unreliable to inform policy and are actively misleading. | C7-01 |
+| C7 Arvind Narayanan and Sayash Kapoor | AI x-risk forecasters, including superforecasters | Forecasters of AI extinction risk draw on no special knowledge or models; their rationales are the same speculation anyone engages in. | C7-04 |
+| C7 Arvind Narayanan and Sayash Kapoor | AI researchers' and the forecasting community's risk estimates | AI extinction risk estimates are likely inflated, because AI researchers and forecasters are selected for belief in AI's power and x-risk worries, and in the safety community a high p(doom) signals identity. | C7-06 |
+| C7 Arvind Narayanan and Sayash Kapoor | aggregate surveys of AI researchers on AI risk (for example the AI Impacts survey, F6) | Surveys that aggregate researchers' numbers on AI risk are misinformative and should be ignored by policymakers; forecasts should come with their process and evidence. | C7-09 |
+| C7 Arvind Narayanan and Sayash Kapoor | utility-maximization arguments for prioritizing AI x-risk | Expected-utility reasoning about extinction resembles Pascal's wager and pushes toward drastic measures such as stopping AI development on almost no evidence. | C7-10 |
+| C8 Richard Sutton | the view, common at AI labs, that LLMs will be the base for learning from experience | Using LLMs as the foundation for future experiential learning is the wrong starting point, because approaches built on human knowledge have always been overtaken by truly scalable methods. | C8-04 |
+| D7 Helen Toner | the view of AI as a controllable tool (Narayanan and Kapoor, C1; LeCun, C3) | The view of AI as a tool we will stay in control of is a reasonable starting point, but if the technology keeps progressing it may stop looking like a tool and look more like an optimization process or a 'second species'. | D7-09 |
+| D7 Helen Toner | debates framed as AGI timelines or p(doom) | Arguments framed around AGI timelines and p(doom) are less productive than breaking the disagreement into specific technical debates. | D7-10 |
+| F11 Anders Humlum, Emilie Vestergaard | claims that AI is already displacing entry-level jobs, including readings of Brynjolfsson, Chandar and Chen (2025) | Falls in early-career jobs in AI-exposed occupations are not being driven by the firms that adopt generative AI, so those trends should not be read as AI displacing entry-level work. | F11-05 |
+| F11 Anders Humlum, Emilie Vestergaard | the 'white-collar bloodbath' framing in public media (attributed in the article to Amodei's 2025 warning) | Public fears resting on the belief that AI is already eliminating entry-level jobs run ahead of the evidence; the early record is more hopeful than the 'white-collar bloodbath' framing. | F11-10 |
+| F12 Martha Gimbel, Molly Kinder, Joshua Kendall, Maddie Lee | widespread public anxiety and alarming headlines about AI job losses | Widespread anxiety about AI's effect on today's labor market is, on the data so far, largely speculative. | F12-08 |
 
 ## Part 3. Predictions in this corpus
 

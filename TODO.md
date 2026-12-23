@@ -29,6 +29,8 @@
 ## From the adopted review fixes (Dec 19)
 
 - [ ] Run `python3 tools/snapshot_sources.py .` on a normal computer (Steve's Mac, once it's back after the move). Until then the claims from PDF sources (D1, D2, D3, E2, F2) stay quarantined; none has an official web edition of the same text (searched Dec 22). B4, the International AI Safety Report, passed on Dec 22 through its own web edition, and F1 through the authors' version on arXiv, along with B2's dig.watch transcript, which blocked the cloud browser.
+- [ ] Delegated Dec 23 (author: "delegate the retrieval via handoff"): five retrieval jobs, R-D1 to R-F2, on crosscheck/JOBS.md. Each needs two matching saves by different people (or one by the author), then `tools/land_retrieval.py`, `tools/freeze_raw.py` and the quote check. Saved copies stay private.
 - [ ] Review the 14 claims whose supporting passage was only weak (provenance/spans_batch*.json, match "weak").
 - [x] Check the F group (arXiv papers) for spans on arXiv's own abstract and HTML pages (Dec 19: 59 of 64 matched).
 - [ ] Fill predictions' stated wording from verified spans and review the thresholds set for words like "about".
+- [ ] Rerun the role outputs that still reflect only the Phase 1 sources (results/assumptions.md, results/research_vs_commentary.md, results/history.md) on all checked sources; REPORT.md and results/disagreements.md were rebuilt on Dec 23.

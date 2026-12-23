@@ -36,6 +36,9 @@ if os.path.exists(bp):
 spans = {}
 for sp in sorted(glob.glob(os.path.join(root, "provenance", "spans*.json"))):
     for r in json.load(open(sp)): spans[r["cid"]] = r
+rec_path = os.path.join(root, "provenance", "snapshot_results.json")
+recorded = json.load(open(rec_path)) if os.path.exists(rec_path) else {}
+new_rec = {}
 status = {}
 for f in sorted(glob.glob(os.path.join(root, "extractions", "[A-F].json"))):
     for s in json.load(open(f)):
@@ -64,9 +67,18 @@ for f in sorted(glob.glob(os.path.join(root, "extractions", "[A-F].json"))):
                 st, how = "quarantined", "browser: " + browser[c["cid"]]["match"]
             else:
                 st, how = "quarantined", "not checked"
+            if text is not None and how in ("span in local snapshot", "span not in local snapshot", "local snapshot", "quote not in local snapshot"):
+                new_rec[c["cid"]] = how
+            elif text is None and c["cid"] in recorded:
+                # The source text is withheld from this copy (public export); use the result recorded where it was read.
+                how = recorded[c["cid"]]
+                st = "counted" if how in ("span in local snapshot", "local snapshot") else "quarantined"
+                new_rec[c["cid"]] = how
             status[c["cid"]] = {"source": s["id"], "status": "derived" if st == "counted" else "quarantined",
                                 "gate": "counted" if st == "counted" else "set_aside", "evidence": how}
 json.dump(status, open(os.path.join(root, "provenance", "claim_status.json"), "w"), indent=1)
+if new_rec or recorded:
+    json.dump(dict(sorted(new_rec.items())), open(rec_path, "w"), indent=1)
 tot = collections.Counter(v["gate"] for v in status.values())
 why = collections.Counter(v["evidence"] for v in status.values())
 com = [v for k, v in status.items() if k[0] in "ABCDE"]
