@@ -1,11 +1,11 @@
 # Sources
 
-44 public sources (31 commentators in groups A to E, plus 13 research papers in group F), and a separate speculative stream of 14 works of fiction and speculative essay in group S. Each was read from the public link shown on 2026-12-19. 'Text read' says whether the whole text was read; see sources.csv for full notes and the reason each was picked.
+50 public sources (35 commentators in groups A to E, plus 15 research papers in group F), and a separate speculative stream of 14 works of fiction and speculative essay in group S. Each was read from the public link shown on 2026-12-19. 'Text read' says whether the whole text was read; see sources.csv for full notes and the reason each was picked.
 
 
 Source classes follow the data-source inventory step of the ASTRA framework (steve-gibbons/astra-threat-modeling-framework):
 - **Reference / read-only:** a fixed publication. Read once; re-read only if a correction is issued. (37 sources)
-- **Monitored / event-driven:** the text changes over time (revisions, new editions, growing signatory lists, edited blog posts). Re-check before each release and record the version read. (7 sources: B1, B4, B5, B6, D2, E7, F12; reasons in sources.csv)
+- **Monitored / event-driven:** the text changes over time (revisions, new editions, growing signatory lists, edited blog posts). Re-check before each release and record the version read. (13 sources: B1, B4, B5, B6, B7, C7, C8, D2, D7, E7, F12, F14, F15; reasons in sources.csv)
 - **Live / on-demand:** none of the analyzed sources. The tools used to check predictions (market data, trackers, search) are in this class, which is why their results are dated and must be re-verified.
 
 ## A. Lab leaders and accelerationists
@@ -29,6 +29,7 @@ Source classes follow the data-source inventory step of the ASTRA framework (ste
 | B4 | Yoshua Bengio (chair) and an international expert panel | [International AI Safety Report](https://arxiv.org/pdf/2501.17805) | 2025-01 | partial | monitored |
 | B5 | Machine Intelligence Research Institute (MIRI) | [The Problem](https://intelligence.org/the-problem) | 2024-12-18 | full | monitored |
 | B6 | Future of Life Institute (statement and signatories) | [Statement on Superintelligence](https://superintelligence-statement.org/) | 2025-10 | full | monitored |
+| B7 | Eliezer Yudkowsky and Nate Soares | [If Anyone Builds It, Everyone Dies: online resources for Chapter 13, 'Shut It Do](https://ifanyonebuildsit.com/13) | 2025-09 | partial | monitored |
 
 ## C. Skeptics and 'normal technology'
 
@@ -40,6 +41,8 @@ Source classes follow the data-source inventory step of the ASTRA framework (ste
 | C4 | Timnit Gebru and Emily M. Bender | [Don't be fooled by this summer of AI hype](https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/) | 2026-09-22 | full | reference |
 | C5 | Ted Chiang (Q&A with the Princeton Center for Digital Humanities) | [The Incompatibilities Between Generative AI and Art: Q&A with Ted Chiang](https://cdh.princeton.edu/blog/ted-chiang/) | 2025-08-12 | substitute | reference |
 | C6 | Blaise Agüera y Arcas and James Manyika | [AI Is Evolving: And Changing Our Understanding Of Intelligence](https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/) | 2025-04-08 | full. | reference |
+| C7 | Arvind Narayanan and Sayash Kapoor | [AI existential risk probabilities are (still) too unreliable to inform policy (A](https://www.normaltech.ai/p/p-doom) | 2026-09 | full | monitored |
+| C8 | Richard Sutton (interviewed by Dwarkesh Patel) | [Richard Sutton – Father of RL thinks LLMs are a dead end (Dwarkesh Podcast trans](https://www.dwarkesh.com/p/richard-sutton) | 2025-09 | full | monitored |
 
 ## D. Economics, labor and US policy
 
@@ -51,6 +54,7 @@ Source classes follow the data-source inventory step of the ASTRA framework (ste
 | D4 | JD Vance | [Remarks by the Vice President at the Artificial Intelligence Action Summit in Pa](https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france) | 2025-02-11 | full | reference |
 | D5 | Kristalina Georgieva | [AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity.](https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity) | 2024-01-14 | full | reference |
 | D6 | AFL-CIO | [Artificial Intelligence: Principles to Protect Workers](https://aflcio.org/reports/workers-first-ai) | 2025-10-15 | full | reference |
+| D7 | Helen Toner | [Unresolved debates about the future of AI (Rising Tide newsletter; lightly edite](https://helentoner.substack.com/p/unresolved-debates-about-the-future) | 2025-06 | full | monitored |
 
 ## E. Non-US, pluralist, religious, and Brin
 
@@ -81,6 +85,8 @@ Source classes follow the data-source inventory step of the ASTRA framework (ste
 | F11 | Anders Humlum, Emilie Vestergaard | [Still Waters, Rapid Currents: Early Labor Market Transformation under Generative](https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/) | 2026-10 | full | reference |
 | F12 | Martha Gimbel, Molly Kinder, Joshua Kendall, Maddie Lee (The Budget La | [Evaluating the Impact of AI on the Labor Market: Current State of Affairs](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs) | 2025-10 | full | monitored |
 | F13 | Xiang Hui, Oren Reshef | [Is generative AI a job killer? Evidence from the freelance market](https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/) | 2025-07 | full | reference |
+| F14 | Alexander Meinke, Bronson Schoen, Jérémy Scheurer, Mikita Balesni, Rus | [Frontier Models are Capable of In-context Scheming (preprint)](https://arxiv.org/abs/2412.04984) | 2024-12 | abstract | monitored |
+| F15 | Iman Mirzadeh, Keivan Alizadeh, Hooman Shahrokhi, Oncel Tuzel, Samy Be | [GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large L](https://arxiv.org/abs/2410.05229) | 2024-10 | abstract | monitored |
 
 ## S. Fiction and speculative work (not scored as forecasts)
 

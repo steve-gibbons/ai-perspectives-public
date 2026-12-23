@@ -1,0 +1,15 @@
+id: TR-STREAMS-001
+type: transformation-record
+status: candidate
+title: "New fair-use streams, first batch, and the cluster extension"
+transformation: "Written by Claude on Dec 22, 2026 on the author's instruction: six sources from streams 1, 2, 3 and 5, every passage confirmed on the page with the browser text filter; cluster joins are Claude's judgment, status candidate until a person checks them."
+inputs:
+  - "SOURCE-SELECTION.proposed.md sha256:bc883f219f7436c63cd143b3fd17aec14e4864b0f3d8b915a9012419c2895b2b"
+  - "provenance/spans_batch7.json sha256:f8de8b015e03bfe7e952f311c5dc16f6c3ba5866ff5f076f9bbc00d3f1f9d8cc"
+outputs:
+  - "candidates/STREAMS-2026-12-22.md sha256:f23c031af5d1b59f00d6ecee1736badb5196569a0bd58f563f42e8cbdd9ad25b"
+  - "candidates/BATCH2-CANDIDATES.md sha256:efdc3ae375495cf0f5ad41e3f6f3852e995a7925fc7d57fbd615bcb6f7c342fd"
+  - "tools/multi_ext.py sha256:7b0d9b68185551249a1a985e0588a393641a743a5fd674ecd4fc3873d3f807d9"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

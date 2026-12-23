@@ -33,19 +33,24 @@ BARE = re.compile(r"\b\d{1,3} of (571|488)\b")
 
 
 def compute():
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import linked
     status = J("provenance/claim_status.json")
-    src, claims = {}, {}
+    src, claims, kinds = {}, {}, {}
     for L in "ABCDEF":
         for s in J(f"extractions/{L}.json"):
             src[s["id"]] = s
             for c in s["claims"]:
                 claims[c["cid"]] = s["id"]
+                kinds[c["cid"]] = c["kind"]
+    # sources added after the frozen Phase 1 baseline (tools/multi_ext.py)
+    ext_src = sorted((sid for sid, s in src.items() if s.get("added_in")), key=lambda x: (x[0], int(x[1:])))
+    ext_cids = {cid for cid, sid in claims.items() if sid in ext_src}
     ok = {cid for cid, v in status.items() if v["gate"] == "counted"}
     comm = {cid for cid, sid in claims.items() if sid[0] in "ABCDE"}
     # single-source, same rule as tools/single_source.py (one author = one source)
-    auth = {}
-    for sid, s in src.items():
-        auth[sid] = next((o for o in auth if src[o]["author"] == s["author"]), sid)
+    auth = linked.author_ids(src, root)  # the counting rule: one voice per person or organization
+    auth_exact = linked.author_ids(src, root, tier=0)
     single = groups = shared3 = shared3_g3 = 0
     by_authors = {}
     for k in J("results/clusters.json"):
@@ -61,6 +66,29 @@ def compute():
             shared3 += 1
             shared3_g3 += len({m[0] for m in mem}) >= 3
     comm_ok = len(comm & ok)
+    # the same single-source count on the Phase 1 sources alone (extension claims left out)
+    single_p1 = 0
+    for k in J("results/clusters.json"):
+        mem = [m for m in k["members"] if m in ok and m in comm and m not in ext_cids]
+        if mem and len({auth[m.split("-")[0]] for m in mem}) == 1:
+            single_p1 += len(mem)
+    comm_ok_p1 = len((comm & ok) - ext_cids)
+    crit = [cid for cid in ok if kinds[cid] == "criticism"]
+    # the same count if linked voices (provenance/linked_voices.csv) up to a tier were one author
+    links = linked.load(root)
+    # measured from the exact-author rule, so all four measures are shown side by side
+    src_of_author = {}
+    for sid, a in auth_exact.items():
+        src_of_author.setdefault(a, set()).add(sid)
+    single_tier = {}
+    for tier in (0, 1, 2, 3):
+        e = linked.edges(links, tier) if tier else set()
+        n = 0
+        for k in J("results/clusters.json"):
+            mem = [m for m in k["members"] if m in ok and m in comm]
+            if mem and linked.voices({auth_exact[m.split("-")[0]] for m in mem}, src_of_author, e) == 1:
+                n += len(mem)
+        single_tier[tier] = n
     ev = {}
     for cid in ok:
         ev[status[cid]["evidence"]] = ev.get(status[cid]["evidence"], 0) + 1
@@ -83,6 +111,26 @@ def compute():
         "shared_3plus": shared3,
         "shared_3plus_3groups": shared3_g3,
         "single_source_pct": round(100 * single / comm_ok) if comm_ok else 0,
+        "commentator_counted_phase1": comm_ok_p1,
+        "single_source_phase1": single_p1,
+        "single_source_pct_phase1": round(100 * single_p1 / comm_ok_p1) if comm_ok_p1 else 0,
+        "linked_voice_links": len(links),
+        "linked_voice_links_commentator": sum(1 for r in links if "research" not in r["kind"]),
+        "single_source_exact": single_tier[0],
+        "single_source_pct_exact": round(100 * single_tier[0] / comm_ok) if comm_ok else 0,
+        "voices_commentator": len({auth[s] for s in src if s[0] in "ABCDE"}),
+        "authors_exact_commentator": len({auth_exact[s] for s in src if s[0] in "ABCDE"}),
+        "single_source_linked_t1": single_tier[1],
+        "single_source_pct_linked_t1": round(100 * single_tier[1] / comm_ok) if comm_ok else 0,
+        "single_source_linked_t2": single_tier[2],
+        "single_source_pct_linked_t2": round(100 * single_tier[2] / comm_ok) if comm_ok else 0,
+        "single_source_linked_t3": single_tier[3],
+        "single_source_pct_linked_t3": round(100 * single_tier[3] / comm_ok) if comm_ok else 0,
+        "sources_added_ext": len(ext_src),
+        "sources_added_ext_ids": ", ".join(ext_src),
+        "claims_added_ext": len(ext_cids),
+        "criticisms_counted": len(crit),
+        "criticisms_sources": len({claims[c] for c in crit}),
         "evidence_browser_span": ev.get("browser-verified span (provisional)", 0),
         "evidence_browser_filter": ev.get("browser text filter (provisional)", 0),
         "evidence_local_snapshot": sum(n for e, n in ev.items() if "provisional" not in e),
@@ -91,6 +139,7 @@ def compute():
         "sources_research": sum(1 for sid in src if sid[0] == "F"),
         "sources_reference": sum(1 for r in csv.DictReader(open(os.path.join(root, "sources.csv"), encoding="utf-8")) if r["astra_source_class"].startswith("reference")),
         "sources_monitored": sum(1 for r in csv.DictReader(open(os.path.join(root, "sources.csv"), encoding="utf-8")) if r["astra_source_class"].startswith("monitored")),
+        "sources_monitored_ids": ", ".join(r["id"] for r in csv.DictReader(open(os.path.join(root, "sources.csv"), encoding="utf-8")) if r["astra_source_class"].startswith("monitored")),
         "sources_no_checked": len(no_checked),
         "sources_no_checked_ids": ", ".join(no_checked),
         "support_checked": sum(1 for v in vs.values() if v["supports"] != "unchecked"),

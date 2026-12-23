@@ -13,7 +13,7 @@ The five questions:
 
 **Status: pilot, December 2026. Candidate, not accepted.** Read the findings with these limits:
 
-- **Quote check:** a claim counts only when a supporting passage was confirmed on the source page. <!--n:claims_counted-->506<!--/n--> of <!--n:claims_total-->601<!--/n--> claims pass; the rest, mostly from <!--n:sources_no_checked-->5<!--/n--> PDF sources, are set aside until saved copies can be checked. The write-ups and the report are built from checked claims only.
+- **Quote check:** a claim counts only when a supporting passage was confirmed on the source page. <!--n:claims_counted-->553<!--/n--> of <!--n:claims_total-->648<!--/n--> claims pass; the rest, mostly from <!--n:sources_no_checked-->5<!--/n--> PDF sources, are set aside until saved copies can be checked. The write-ups and the report are built from checked claims only.
 - **Human check not done:** the quote check shows a passage is on the page, not that it supports the claim or represents the author fairly in context. People have checked support for <!--n:support_checked-->0<!--/n--> claims so far. The coding guide (human_check/CODING_GUIDE.md, version 2) measures support, fidelity in context and recall, and keeps the three states separate for every claim (provenance/verification_states.json).
 - **Independence untested:** every extraction and analysis role ran on one model family (Claude). Packs for other families are ready (kit/OTHER_AI_PACKS.md) but haven't been run.
 - **Decisions pending signature:** the decision records (DECISION-*.proposed.md) record the author's choices but await his signature.
@@ -27,14 +27,14 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 ## Start here
 
 - **[REPORT.md](REPORT.md)**: the full write-up (summary, one section per question, disagreements map, shared blind spots, research vs commentary, historical parallels, tracked predictions, candidate books, participant kit, methods and limits).
-- **[sources.md](sources.md)** / [sources.csv](sources.csv): the <!--n:sources_total-->44<!--/n--> sources, with links, dates, why each was picked and how much was read.
+- **[sources.md](sources.md)** / [sources.csv](sources.csv): the <!--n:sources_total-->50<!--/n--> sources, with links, dates, why each was picked and how much was read.
 - **[kit/PARTICIPANT_KIT.md](kit/PARTICIPANT_KIT.md)**: how anyone with a chat AI can add their own angle and have it checked by a shared critic prompt.
 
 ## What's in the repository
 
 | Path | Contents |
 |---|---|
-| `extractions/A.json` to `F.json` | Every extracted claim (<!--n:claims_total-->601<!--/n--> nonfiction claims), with question, kind, paraphrase, short quote, the author's hedging, any dated prediction, and the evidence offered |
+| `extractions/A.json` to `F.json` | Every extracted claim (<!--n:claims_total-->648<!--/n--> nonfiction claims), with question, kind, paraphrase, short quote, the author's hedging, any dated prediction, and the evidence offered |
 | `prompts/` | The instructions each AI worker received |
 | `extractions/S1.json`, `S2.json` | The speculative stream: scenarios, mechanisms, imagined institutions and assumptions from 14 works of fiction and speculative essay |
 | `results/speculative_comparison.md` | The dreamers set against the commentators: ideas that resemble earlier fiction, proposals fiction stress-tested, failure modes nobody addresses |
@@ -51,6 +51,7 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 | `kit/CROSS_CHECK_KIT.md` | Copy-paste prompts for checking the results with other AI tools, plus how to combine their answers |
 | `crosscheck/` | Paste-ready batches sized for free tiers, a results template and a tally sheet |
 | `provenance/` | The quote-before-counting gate: which claims pass, which are quarantined and why |
+| `crosscheck/HANDOFF.md`, `crosscheck/JOBS.md` | Start here for runs by other AI families: how to take a job and return it, and the generated board of open and finished jobs |
 | `crosscheck/recluster/` | Pack F: the counted claims for another AI family to re-cluster blind, at two granularities, and the comparison with Claude's clusters |
 | `human_check/` | The people check of the AI's work: coding guide (support check on a 43-claim sample, whole-source coding for recall, a second coder), the sample, and the results |
 | `human_check/CONTESTED_AUDIT.md` | A sheet for people or other AI tools to judge each of the 264 placements on the 14 contested propositions; `results/CONTESTED_CHECK.md` is the mechanical check of those placements and of the report's table |
@@ -83,7 +84,7 @@ python3 tools/single_source.py .
 python3 tools/sources.py .
 python3 tools/status_counts.py . --write
 ```
-The source-class columns in `sources.csv` (`astra_source_class`, `class_note`) are kept by hand. `sources.py` reads them back by source id and writes them out again, so a rerun keeps them; a new source shows as "not yet classed" until someone fills them in. `status_counts.py` computes every headline count (claims checked and set aside, single-source claims, predictions) into `results/STATUS.json` and refreshes each count that README, REPORT, METHODS, THREAT-MODEL, ROADMAP, TODO and the decision records carry in a status marker (`<!--n:claims_counted-->506<!--/n-->`, which shows as plain 453). With `--check`, it fails on a stale count or on an unmarked "N of 571" count in those documents. `single_source.py` reads `extractions/`, `results/clusters.json` and the gate results in `provenance/claim_status.json`, and rewrites the three single-source files in `results/`. The cluster-building scripts (`tools/build.py`, `multi.py`, `validate.py`) run from the repository root.
+The source-class columns in `sources.csv` (`astra_source_class`, `class_note`) are kept by hand. `sources.py` reads them back by source id and writes them out again, so a rerun keeps them; a new source shows as "not yet classed" until someone fills them in. `status_counts.py` computes every headline count (claims checked and set aside, single-source claims, predictions) into `results/STATUS.json` and refreshes each count that README, REPORT, METHODS, THREAT-MODEL, ROADMAP, TODO and the decision records carry in a status marker (`<!--n:claims_counted-->553<!--/n-->`, which shows as plain 453). With `--check`, it fails on a stale count or on an unmarked "N of 571" count in those documents. `single_source.py` reads `extractions/`, `results/clusters.json` and the gate results in `provenance/claim_status.json`, and rewrites the three single-source files in `results/`. The cluster-building scripts (`tools/build.py`, `multi.py`, `validate.py`) run from the repository root.
 
 ## Copyright and use
 

@@ -4,17 +4,17 @@ status: derived
 title: "Re-clustering comparison and single-source range"
 transformation: "python3 tools/compare_clusters.py . (deterministic): single-source share under each other family's grouping, pair precision and recall and adjusted Rand index against Claude's clusters."
 inputs:
-  - "crosscheck/recluster/key.json sha256:47b0800779b4c383e9e7a30711c02dacf57ec8e4339e1e115606f5025c561c8b"
-  - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
-  - "provenance/claim_status.json sha256:f9d4bd5f81f8d3f66ba10491cee0d3549ae0b9d6aff3d350cdcbbaf0863c35f5"
+  - "crosscheck/recluster/key.json sha256:ce6c4ab605f364860ba2431f60d625e9760652a39c85f3948f696b92b1a2a390"
+  - "results/clusters.json sha256:2ef0938f8438e79693113c2cb879572af6259ea34361cb794b15134e421a3b93"
+  - "provenance/claim_status.json sha256:afac860ae69a028a4e2a3bf10109b72e90766e54700bcaebbcb6a7e9c906a16c"
   - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
-  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
-  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
-  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/B.json sha256:11332d2b897c1edfdad22d67ebdd41aa177d1578852c1467df3cd4811cadb201"
+  - "extractions/C.json sha256:60516a6c7b765d3086aa2e42b7df6ba6a8a1d1cd57b7b354189ec514bc46477d"
+  - "extractions/D.json sha256:291dcff87bff7a2c3fc40223e13df3f6548fbe64289a84177e56af37dd60ecfb"
   - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
-  - "tools/compare_clusters.py sha256:27d1d0c1c9693286b00765cbe46d4727b682a1ecef86f25ac106a8b3b6fb6c8b"
+  - "tools/compare_clusters.py sha256:fb4031b33481dce3a6332f02cecaee57347bfabcdefb60975750a600a04b6241"
 outputs:
-  - "crosscheck/recluster/COMPARISON.md sha256:205ced4915fdec9b02cdc5fd41e169d1c40a5adf9eec5d6047d827b1f86fb2de"
+  - "crosscheck/recluster/COMPARISON.md sha256:87ce91f8715525b164d49f3603908599412220289c76cc81105211241c4953e0"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

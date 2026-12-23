@@ -28,3 +28,37 @@ Wording changes to REPORT.md after the second outside review round (review/GROUP
 On the author's instruction ("All three"), three research sources from candidates/LABOR-ECON-CANDIDATES.md were added: F11, Humlum and Vestergaard's Brookings article (a stand-in for F2 under draft rule 12; F2's working-paper claims stay set aside), F12, the Budget Lab at Yale's labor-market analysis (classed as monitored, because the Lab updates it), and F13, Hui and Reshef's Brookings article. Ten claims were extracted from each, fresh from the page, and all 30 supporting passages were confirmed on the page with the browser text filter (provenance/spans_batch6.json).
 
 Counts: 44 sources, 601 claims, 506 checked, 95 set aside. The commentator counts and the 62% single-source share do not change, because those are computed on groups A to E only. (An earlier message said the share would move; that was wrong.) The research-versus-commentary write-up and the findings were written before these sources and don't draw on them. REPORT's opening paragraph also said seven sources had no checked claims; that was left over from before the B4 and F1 unlocks and is now a generated count (five).
+
+## Late evening Dec 22: first batch from four new streams (fresh run against the baseline)
+
+On the author's instruction ("You can progress 1-3,5 now"), six sources were added from four new public streams: Helen Toner's blog (D7) and Narayanan and Kapoor's newsletter (C7) for author blogs, the host's transcript of Richard Sutton's interview with Dwarkesh Patel (C8), the free companion pages for Chapter 13 of Yudkowsky and Soares's book (B7, quotes kept to 25 words), and two arXiv preprints labeled as such (F14 Apollo Research on scheming, F15 Apple's GSM-Symbolic). All 47 supporting passages were confirmed on the page (provenance/spans_batch7.json). Streams 4 and 6 were not approved and nothing was collected from them.
+
+This is a fresh run against the frozen Phase 1 baseline, not a change to it: Phase 1 cluster numbers are unchanged, new claims join existing clusters through tools/multi_ext.py or get new numbers, and the Phase 1 figure is still reported (STATUS.json single_source_phase1).
+
+Counts: 50 sources, 648 claims, 553 checked. Single-source share 62% on the Phase 1 sources (255 of 408), 64% with the new commentator sources (282 of 444). 9 of the 36 new commentator claims joined existing clusters. Details and open decisions (B7 and MIRI's B5) are in candidates/STREAMS-2026-12-22.md. New generated counts replace hand-typed ones in REPORT.md (commentator and paper totals, criticisms) and in the monitored-source lists in THREAT-MODEL.md and TODO.md (now 13).
+
+## Night of Dec 22: merged, and a control for linked voices
+
+Private main now includes the new-streams batch (on the author's instruction, logged in HANDS-MODE-LOG.md). The author also asked to "take special note of any further double dippers so they can be controlled".
+
+- **Register:** provenance/linked_voices.csv lists 17 documented links (10 among commentators), each with the public page it rests on: Bengio (B3, B4); MIRI and its leaders (B5, B7); Narayanan and Kapoor (C1, C7), Hinton (B2) and Acemoglu (D1) as advisers or writers of the International AI Safety Report (B4); Manyika (C6) as co-chair of the UN body behind E2; Hinton, Bengio and Soares as signatories of the FLI statement (B6); six shared members of the UN body and the Safety Report panel; Google (A6, C6) and the IMF (D5, B4) as shared employers; and links among the research papers.
+- **Check:** tools/linked_voices.py runs on every commit and in CI. It blocks any source whose author list shares a name with another source, or names a registered person or organization, until a person records the link. Draft selection rule 15 describes it.
+- **Effect on the figure:** the counting rule is unchanged (one exact author string per author). Merging linked voices leaves the share at 64% for the same person or organization, 64% when contributors and signatories are added (282 to 285 claims), and 65% when shared employers are added too (287). Two clusters change: the call for a worldwide ban on superintelligence (B5, B6, B7) and the claim that labs' AGI definitions are diluted (A6, C6). Which tier, if any, becomes the rule is the author's decision.
+
+## Late night Dec 22: second-batch candidates and the repo as the handoff
+
+On the author's instruction ("5a identify potential specific sources now; 2 use the repo as the handoff and coordination mechanism"):
+
+- **Candidates, nothing collected:** candidates/BATCH2-CANDIDATES.md lists five recommended sources from the approved streams (Zuckerberg's letter, Sutskever's interview transcript, a Mollick post, excerpts from Harari's "Nexus" and Hao's "Empire of AI"), four alternates and three not recommended, each checked against the linked-voices register. Three need register rows before collection (Meta, an OpenAI co-founder tie, Harari as an FLI signatory). Logged in candidates/SELECTION-LOG.csv.
+- **Handoff:** crosscheck/HANDOFF.md says how to take a job and return the reply (paste in the chat, commit the file, or open a "Return a run" issue). crosscheck/JOBS.md is a generated board of the 32 Pack D, E and F jobs, which replies came back and from which model family (crosscheck/FAMILIES.csv). The board is checked on every commit and in CI. Outside tools can read the batch files only from the public repository.
+
+## Last on Dec 22: the four linkage measures shown side by side
+
+On the author's instruction ("Use Harvey balls to show each of the four linkage measures (or individual binary columns)"), results/LINKED_VOICES.md now has one row per linked pair of commentator sources with a column for each measure (exact author, same person or organization, adviser or signer, shared employer), ● or ○, a Harvey ball for the strongest link, and how many single-source claims merging that pair would add. REPORT.md gains a four-row table of the single-source count under each measure (282, 282, 285, 287 of 444), from generated markers. The counting rule in the report stays exact author only until the author picks one.
+
+Also fixed: the hand-typed "highest share" column in REPORT.md's per-source table still showed Agüera y Arcas and Manyika at 80% and Brin at 80%. After the Dec 22 batch C6 is at 67%, and the new C7 and D7 sources (90%) enter the top six, so Brin drops out of it.
+
+## Dec 22, closing: the counting rule decided
+
+The author ruled: "Same person or organization leads and the others head off whataboutists". The single-source count now treats one person or organization behind two sources as one voice (tools/linked.py, RULE_TIER = 1; DECISION-LINKED-VOICES-RULE.proposed.md). Bengio's essay and the Safety Report he chaired count once, and so do MIRI and its leaders' book pages. The headline stays 282 of 444 (64 percent), because those links make no claim single-voice; commentator voices fall from 32 to 30, and the claim-group table shifts (two-voice groups 41 to 43, three-voice 18 to 16). The other three measures stay in REPORT.md and results/LINKED_VOICES.md so readers can check the choice. The pool-sensitivity test now draws from 27 voices.
+- The four-measure table is now labeled as a sensitivity test of the counting rule (the author: "Doesn't that count as sensitivity analysis too?"), one of three beside the pool test and the regrouping test.

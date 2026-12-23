@@ -4,7 +4,7 @@ status: derived
 title: "Three verification states per claim"
 transformation: "python3 tools/score_support_check.py . (deterministic): exists from the quote gate; supports and fidelity only from people's Part A coding, unchecked otherwise, disputed when coders disagree."
 inputs:
-  - "provenance/claim_status.json sha256:f9d4bd5f81f8d3f66ba10491cee0d3549ae0b9d6aff3d350cdcbbaf0863c35f5"
+  - "provenance/claim_status.json sha256:afac860ae69a028a4e2a3bf10109b72e90766e54700bcaebbcb6a7e9c906a16c"
   - "human_check/support_sample.json sha256:ff96a20f1b4384e01dd621def2d46b95b501302a81a661f65d576b55ae132d0e"
   - "tools/score_support_check.py sha256:1f1b71c3d7a6ec78a32c7cb5fce9b8b0ccf9d55df3ae8581c95fed24a75cc3fb"
 outputs:

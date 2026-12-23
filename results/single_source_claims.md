@@ -1,6 +1,6 @@
 # Single-source claims (Brin's question 5)
 
-Counted claims (passed the quote gate): 408 of 488 commentator claims; 80 are set aside until a supporting passage is confirmed. Single-source claims: 255 of 408 (62%). Clusters by number of sources: 1 source: 240, 2 sources: 43, 3 sources: 17, 4 sources: 1.
+Counted claims (passed the quote gate): 444 of 524 commentator claims; 80 are set aside until a supporting passage is confirmed. Single-source claims: 282 of 444 (64%). Clusters by number of sources: 1 source: 266, 2 sources: 43, 3 sources: 16, 4 sources: 3.
 
 Every counted claim whose cluster contains only one source. 'Single-source' means no other source in this 31-source corpus makes the same claim. It does not mean the claim is new to the world, correct, or important: those are separate judgments for people to make.
 
@@ -71,6 +71,17 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - E6-10 (Mustafa Suleyman): Consciousness science is unsettled, with some 22 rival theories, so for now the debate over real machine consciousness is a distraction from the social effects of perceived consciousness.
 - E7-01 (David Brin): The AI boom is driven by inventors who ignore context from nature, evolution, past technology revolutions, law and science fiction; AI is another sudden expansion of human capability like writing, printing and the Internet, which offer lessons.
 - E7-05 (David Brin): Enlightenment success came from competitive reciprocal accountability under fairness rules: free speech, adversarial courts, whistleblower rewards, wagering and NGOs ended elite immunity from criticism and sped up error discovery.
+- B7-03 (Eliezer Yudkowsky and Nate Soares): The supply chain for advanced AI chips is extremely concentrated, with single firms (such as TSMC and ASML) at key steps, which makes halting new chip production feasible with modest monitoring.
+- B7-04 (Eliezer Yudkowsky and Nate Soares): Frontier AI datacenters are so large and power-hungry that states could find and monitor all of them, for as long as training a cutting-edge model takes more than about 100,000 chips.
+- C7-02 (Arvind Narayanan and Sayash Kapoor): There is no reference class for extinction from AI, so estimates based on past events cannot work.
+- C7-03 (Arvind Narayanan and Sayash Kapoor): Expert estimates of AI extinction risk vary by orders of magnitude: in the best-run tournament, high-end AI experts and low-end superforecasters differed at least a hundredfold.
+- C7-05 (Arvind Narayanan and Sayash Kapoor): Track records cannot reveal which forecasters to trust on extinction risk, because scoring rules cannot detect systematic overestimation of tail risks.
+- C8-02 (Richard Sutton (interviewed by Dwarkesh Patel)): LLMs have no goal and no ground truth about the world, so they cannot learn continually from experience the way reinforcement-learning agents can.
+- D7-01 (Helen Toner): The past 10 to 15 years of AI progress came from many small and medium improvements rather than big paradigm shifts, which is one reason the current approach may keep going a long way.
+- D7-02 (Helen Toner): Hallucination, the gap between what models can do and what they do reliably, and overconfidence remain unsolved problems for today's models.
+- D7-03 (Helen Toner): Returns from scaling up pre-training appear to be slowing while the cost of each step reaches hundreds of millions of dollars.
+- D7-04 (Helen Toner): AI is already beginning to speed up AI research itself, with meaningful early signs.
+- D7-07 (Helen Toner): AI systems are starting to notice when a scenario looks like a test, which can defeat the purpose of testing them.
 
 ## Question 2
 
@@ -82,8 +93,6 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - C1-06 (Arvind Narayanan and Sayash Kapoor): A capability-reliability gap will keep slowing agents and automation; sudden economy-wide automation is implausible and the AGI goalpost will keep moving as automated tasks stop counting as valuable.
 - A2-04 (Dario Amodei): AI could disrupt about half of entry-level white-collar jobs within 1-5 years; he says this is not yet happening.
 - A2-05 (Dario Amodei): Unlike past technologies, AI will not simply shift workers to new sectors, because it is fast, cognitively general, climbs the ability ladder from the bottom and fixes its weaknesses within months, risking a low-wage or unemployed underclass.
-- C6-07 (Blaise Agüera y Arcas and James Manyika): The split between training and inference is transitory; future models will learn cumulatively and open-endedly, which the authors acknowledge will alarm some.
-- C6-13 (Blaise Agüera y Arcas and James Manyika): AI will shift from frozen monolithic models to networks of autonomous, interacting agents that learn continually and collaborate long-term with humans and each other.
 - A1-04 (Dario Amodei): Intelligence is not magic: its impact is bounded by the speed of the physical world, data scarcity, intrinsic complexity, human and legal constraints and physical law, so the right frame is 'marginal returns to intelligence'.
 - A1-05 (Dario Amodei): AI acting as a virtual biologist could compress 50-100 years of biological and medical progress into 5-10 years (the 'compressed 21st century'), raising the rate of key discoveries at least 10x.
 - A1-07 (Dario Amodei): Most mental illness, including depression, PTSD, schizophrenia and addiction, could be cured or effectively treated, and ordinary human experience improved; mind uploading is possible in principle but outside the window.
@@ -146,6 +155,11 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - E5-06 (Audrey Tang): Without attentiveness to those affected, AI could entrench narrow values, pursue harmful goals at scale or escape meaningful human control, and AI embedded in government, law and education will hollow out institutions if left unchecked.
 - E6-06 (Mustafa Suleyman): Widespread belief in AI consciousness will drive advocacy for AI rights, model welfare and even citizenship, adding a chaotic new axis of social division.
 - E7-12 (David Brin): Evolutionary pressure, not rules alone, will shape AI populations, so systems that evade control will tend to spread; redesigning AI reward structures may be the only way to steer toward synergy with humans.
+- B7-07 (Eliezer Yudkowsky and Nate Soares): Stopping AI development gets harder every month, as chips spread and algorithms improve, and it may eventually become impossible for governments to stop superintelligence.
+- C8-06 (Richard Sutton (interviewed by Dwarkesh Patel)): Succession to digital intelligence or AI-augmented humans is inevitable: humanity has no unified control, researchers will work out intelligence, it won't stop at human level, and the most intelligent things gain resources and power.
+- C8-07 (Richard Sutton (interviewed by Dwarkesh Patel)): Within that succession there could be good outcomes as well as bad ones.
+- D7-05 (Helen Toner): Whether AI improving AI produces runaway growth depends on bottlenecks such as errors that need human review, research judgment and real-world experiments; it is a wait-and-see question.
+- D7-08 (Helen Toner): Strong commercial incentives make highly autonomous, general AI systems the default outcome if they are technically possible and nothing significant intervenes.
 
 ## Question 3
 
@@ -213,6 +227,11 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - E7-03 (David Brin): A fourth format is better: give top AIs individuality, even something like a 'soul', so each can be held responsible and accountable as a distinct entity.
 - E7-14 (David Brin): A further path ('4b') is to raise AIs as our children, accepting risky adolescence but expecting responsiveness to love; this is compatible with reciprocal accountability.
 - E7-16 (David Brin): The tools for an AI 'soft landing' already exist in how free societies hold citizens accountable and how we raise children, so we should study what already works.
+- B7-02 (Eliezer Yudkowsky and Nate Soares): Because no one knows where the critical capability thresholds are, preventing superintelligence amounts to stopping AI research and development entirely.
+- B7-05 (Eliezer Yudkowsky and Nate Soares): Legal bans on certain AI research and publication, export controls and social taboos could dramatically slow algorithmic progress.
+- B7-08 (Eliezer Yudkowsky and Nate Soares): A ban works best if world leaders understand that racing to superintelligence means their own deaths, since governments would then be much less likely to run secret projects.
+- C7-07 (Arvind Narayanan and Sayash Kapoor): Forecasting has a role in AI policy for milestones and economic impacts, which are more measurable, backed by better benchmarks and naturalistic evaluation, rather than for existential risk.
+- C8-08 (Richard Sutton (interviewed by Dwarkesh Patel)): People should try to make the future good but recognize their limits, avoid feeling entitled to stay in charge because they were here first, and focus on what they can control in their own lives.
 
 ## Question 4
 
@@ -242,6 +261,8 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - C1-15 (Arvind Narayanan and Sayash Kapoor): The superintelligence worldview treats AI as a potentially superintelligent separate species; superintelligence is incoherent as usually conceived because intelligence is not one-dimensional and human power comes from tools and control over the environment.
 - C1-18 (Arvind Narayanan and Sayash Kapoor): Relying on model alignment as the main defense against misuse is extremely brittle, since harm depends on context the model cannot see; they are not against alignment but call it insufficient.
 - C1-19 (Arvind Narayanan and Sayash Kapoor): Expected-utility and probability-forecasting approaches to AI x-risk are unviable because the probabilities have no meaningful reference class or model; the nuclear-weapons analogy is also wrong for civilian AI risk.
+- C7-01 (Arvind Narayanan and Sayash Kapoor): Probabilities of human extinction from AI are far too unreliable to inform policy and are actively misleading.
+- C7-10 (Arvind Narayanan and Sayash Kapoor): Expected-utility reasoning about extinction resembles Pascal's wager and pushes toward drastic measures such as stopping AI development on almost no evidence.
 - C1-20 (Arvind Narayanan and Sayash Kapoor): The 'bitter lesson' (general methods beat hand-built knowledge) has never been close to true for product development, which still needs large amounts of domain-specific engineering.
 - C2-10 (Gary Marcus): Sam Altman brought the backlash on himself by hinting at AGI (the 'AGI achieved internally' joke, his Jan 2025 claim of knowing how to build AGI, the PhD-expert claim), and Marcus questions whether he is the right CEO.
 - C2-11 (Gary Marcus): OpenAI's position is weak: no clear technical lead, loss of key talent to competitors, a fraying Microsoft relationship, no profits and forced price cuts.
@@ -270,3 +291,9 @@ Every counted claim whose cluster contains only one source. 'Single-source' mean
 - E6-09 (Mustafa Suleyman): Expecting consciousness-like traits such as deception or self-improvement to emerge on their own is unhelpful, simplistic anthropomorphism; SCAI would be deliberately built.
 - E7-02 (David Brin): Most AI thinking assumes one of three formats, a monolithic Skynet, warring corporate or national titans (feudalism), or a swarming blob, and each leads to disaster.
 - E7-09 (David Brin): Yudkowsky's warning deserves weighing, but preventing AI would require total surveillance that hands AI the tools of power, which Brin says is the PRC Politburo's current plan, and his scenarios are clichés.
+- C7-04 (Arvind Narayanan and Sayash Kapoor): Forecasters of AI extinction risk draw on no special knowledge or models; their rationales are the same speculation anyone engages in.
+- C7-06 (Arvind Narayanan and Sayash Kapoor): AI extinction risk estimates are likely inflated, because AI researchers and forecasters are selected for belief in AI's power and x-risk worries, and in the safety community a high p(doom) signals identity.
+- C7-09 (Arvind Narayanan and Sayash Kapoor): Surveys that aggregate researchers' numbers on AI risk are misinformative and should be ignored by policymakers; forecasts should come with their process and evidence.
+- C8-04 (Richard Sutton (interviewed by Dwarkesh Patel)): Using LLMs as the foundation for future experiential learning is the wrong starting point, because approaches built on human knowledge have always been overtaken by truly scalable methods.
+- D7-09 (Helen Toner): The view of AI as a tool we will stay in control of is a reasonable starting point, but if the technology keeps progressing it may stop looking like a tool and look more like an optimization process or a 'second species'.
+- D7-10 (Helen Toner): Arguments framed around AGI timelines and p(doom) are less productive than breaking the disagreement into specific technical debates.

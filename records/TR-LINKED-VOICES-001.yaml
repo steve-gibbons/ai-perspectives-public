@@ -1,0 +1,24 @@
+id: TR-LINKED-VOICES-001
+type: transformation-record
+status: derived
+title: "Linked-voices register, check and sensitivity"
+transformation: "Register drafted by Claude on Dec 22, 2026 from public pages named in each row (status proposed). python3 tools/linked_voices.py . (deterministic) writes the report; --check, run on every commit and in CI, fails on any unregistered shared name or registered person outside their row."
+inputs:
+  - "provenance/linked_voices.csv sha256:7f6bd88ac504e4c03aee8fbce14eaee38c66ba5a3af51f6608d4455c6c754b64"
+  - "provenance/claim_status.json sha256:afac860ae69a028a4e2a3bf10109b72e90766e54700bcaebbcb6a7e9c906a16c"
+  - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
+  - "extractions/B.json sha256:11332d2b897c1edfdad22d67ebdd41aa177d1578852c1467df3cd4811cadb201"
+  - "extractions/C.json sha256:60516a6c7b765d3086aa2e42b7df6ba6a8a1d1cd57b7b354189ec514bc46477d"
+  - "extractions/D.json sha256:291dcff87bff7a2c3fc40223e13df3f6548fbe64289a84177e56af37dd60ecfb"
+  - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
+  - "extractions/F.json sha256:f692cd06096c0fde1826bd7f66a18cf48c0dad60c0143ab962d48b7380701835"
+  - "extractions/S1.json sha256:52da46a5c20a0c3bc1f3c13bb33f6ad0a874bd12adcc2a5a5c65efcadaf43ee8"
+  - "extractions/S2.json sha256:ac158afe9e37cc7c9cf0ec49a80b791f887af58cd43f6ddfbe554c191b43c787"
+  - "results/clusters.json sha256:2ef0938f8438e79693113c2cb879572af6259ea34361cb794b15134e421a3b93"
+  - "tools/linked.py sha256:b71bacdca96b8ca43c20f0e04b34ecf9666e0543f63e0759671e95a45414ee72"
+  - "tools/linked_voices.py sha256:f859a948be1026c3b9c6d46f30780346a820887e7ecb88127419b78ec021a841"
+outputs:
+  - "results/LINKED_VOICES.md sha256:999af1f9979942b71fddedd8c891ac0d3d4fac3583223f3d4c472e603277edfa"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

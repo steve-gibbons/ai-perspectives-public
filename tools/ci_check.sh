@@ -9,6 +9,8 @@ sh tools/hooks/pre-commit
 python3 tools/check_quotes.py . >/dev/null
 python3 tools/single_source.py . >/dev/null
 python3 tools/status_counts.py . --write >/dev/null
+python3 tools/linked_voices.py . >/dev/null
+python3 tools/job_board.py . >/dev/null
 python3 tools/prediction_rules_md.py . >/dev/null
 python3 tools/mark_set_aside.py . >/dev/null
 python3 tools/make_other_ai_packs.py . >/dev/null

@@ -38,6 +38,8 @@ records:
   - records/TR-CLUSTERING-001.yaml
   - records/TR-CONTESTED-AUDIT-001.yaml
   - records/TR-EXTRACTION-001.yaml
+  - records/TR-JOB-BOARD-001.yaml
+  - records/TR-LINKED-VOICES-001.yaml
   - records/TR-OTHER-AI-PACKS-001.yaml
   - records/TR-POOL-SENSITIVITY-001.yaml
   - records/TR-PREDICTION-LOG-001.yaml
@@ -49,12 +51,14 @@ records:
   - records/TR-ROLES-001.yaml
   - records/TR-SINGLE-SOURCE-001.yaml
   - records/TR-STATUS-001.yaml
+  - records/TR-STREAMS-001.yaml
   - records/TR-SUPPORT-CHECK-001.yaml
   - records/TR-SUPPORT-SAMPLE-001.yaml
 capabilities:
   - records/CAPABILITY-HANDS-MODE-001.yaml
 decisions:
   - DECISION-HANDS-MODE.proposed.md
+  - DECISION-LINKED-VOICES-RULE.proposed.md
   - DECISION-LORE-DEPLOYMENT.proposed.md
   - DECISION-PARTICIPANT-KIT-NO-HASH.proposed.md
   - DECISION-PEOPLE-CHECK-MIDDLE-OPTION.proposed.md

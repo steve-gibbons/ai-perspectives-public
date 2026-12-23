@@ -31,7 +31,7 @@ Seven outside AI reviews plus a fresh Claude review were collated into 36 points
 
 ## Where it stands
 
-- P01: done for web pages and arXiv papers (<!--n:claims_counted-->506<!--/n--> of <!--n:claims_total-->601<!--/n--> claims pass); PDF sources wait for the local snapshot step.
+- P01: done for web pages and arXiv papers (<!--n:claims_counted-->553<!--/n--> of <!--n:claims_total-->648<!--/n--> claims pass); PDF sources wait for the local snapshot step.
 - P02: coding sheet ready; the author's coding is deferred (Dec 19).
 - P03: done; counts are by author and gated.
 - P05: packs for other AI tools ready; no runs yet.

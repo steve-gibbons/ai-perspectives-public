@@ -5,17 +5,17 @@ title: "Single-source and shared claim counts"
 transformation: "python3 tools/single_source.py . (deterministic): counts authors per cluster over counted claims only."
 inputs:
   - "extractions/A.json sha256:7c1b6c133430c6ceb36bb5b25f10492659660b4231230bb35203d82f3a3de038"
-  - "extractions/B.json sha256:859ff2618a298fb63f0884721d6cfe86e5b6554e45454ec12ed7fd34c409215b"
-  - "extractions/C.json sha256:caa59b6d7f9b439c718c6f9d37ac11024d10a50793a864d730d13445fce1b92a"
-  - "extractions/D.json sha256:cbc3bb4b3756aabcb1684ae2b2535f723ee29779dda4f7b30296266a4c236a05"
+  - "extractions/B.json sha256:11332d2b897c1edfdad22d67ebdd41aa177d1578852c1467df3cd4811cadb201"
+  - "extractions/C.json sha256:60516a6c7b765d3086aa2e42b7df6ba6a8a1d1cd57b7b354189ec514bc46477d"
+  - "extractions/D.json sha256:291dcff87bff7a2c3fc40223e13df3f6548fbe64289a84177e56af37dd60ecfb"
   - "extractions/E.json sha256:1085038f569e77814c813d2b91604435cdc7561a3e4b6933ef9edeedee33c1af"
-  - "results/clusters.json sha256:80f5b16c50089192faaf1a1cf41a6dd165763aa4d1371c5c432c0612589bc25c"
-  - "provenance/claim_status.json sha256:f9d4bd5f81f8d3f66ba10491cee0d3549ae0b9d6aff3d350cdcbbaf0863c35f5"
-  - "tools/single_source.py sha256:3fb07623a717e9357224ca16e4ff71a9787e717192676cea12cc83f80ee6e6b3"
+  - "results/clusters.json sha256:2ef0938f8438e79693113c2cb879572af6259ea34361cb794b15134e421a3b93"
+  - "provenance/claim_status.json sha256:afac860ae69a028a4e2a3bf10109b72e90766e54700bcaebbcb6a7e9c906a16c"
+  - "tools/single_source.py sha256:9bcc38bbf021ceaab23908ef1651ff6c06a135f5260885a982fe2bff833370e0"
 outputs:
-  - "results/single_source_claims.md sha256:6e2f630beb056f8aa33a892e19f29ba45ab3c109e5ffe18ec4b7b261ad56e457"
-  - "results/single_source_by_source.md sha256:d0cbed23e27688b645f9b6a2bb8fbd03519a8048c66abb58642c1dc1f5eb2b2a"
-  - "results/shared_claims.md sha256:0fd3effe61cf98a410ca92d0a71f10876a2370f3c673cea37d7d8576b627a4d3"
+  - "results/single_source_claims.md sha256:bf33207a0e72e311f3add71e9bd7180c99602095220982e9bb65770429efb08f"
+  - "results/single_source_by_source.md sha256:0c78e971a87c4b052f4c7d17edb3ed4f9669be0b560966775f523aaa230a8d7d"
+  - "results/shared_claims.md sha256:542614b3478b581455eb0650bb6432ffcaa0badcd2c6f0e38bb52318ea02eefe"
 provenance:
   created_by: agent
   generator: tools/lore_records.py

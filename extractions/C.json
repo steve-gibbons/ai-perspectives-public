@@ -1047,5 +1047,215 @@
     "evidence_offered": "none beyond the essay's argument"
    }
   ]
+ },
+ {
+  "id": "C7",
+  "author": "Arvind Narayanan and Sayash Kapoor",
+  "title": "AI existential risk probabilities are (still) too unreliable to inform policy (AI as Normal Technology newsletter)",
+  "date": "2026-09",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "type": "blog",
+  "viewpoint": "computer scientists; argue that AI x-risk probabilities lack any validated method and should not drive policy",
+  "why_picked": "Stream 1 (author blogs): the C1 authors' newsletter, taking on the p(doom) estimates that groups B and F6 rely on. Same authors as C1, so it counts as one author (rule 9). Added Dec 22, 2026 on the author's instruction ('You can progress 1-3,5 now').",
+  "text_status": "full (authors' own newsletter post, Sep 28, 2026, reposting their 2024 essay with a new preface, read in the browser Dec 22, 2026).",
+  "added_in": "2026-12-22 streams extension (fresh run against phase1-baseline-2026-12-22)",
+  "stream": "stream 1: author blog",
+  "claims": [
+   {
+    "cid": "C7-01",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Probabilities of human extinction from AI are far too unreliable to inform policy and are actively misleading.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "the AI safety community's reliance on p(doom) estimates",
+    "evidence_offered": "None of the three forecasting methods (inductive, deductive, subjective) can yield credible estimates."
+   },
+   {
+    "cid": "C7-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "There is no reference class for extinction from AI, so estimates based on past events cannot work.",
+    "confidence": "'a matter of degree, not kind'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Proposed reference classes (animal extinction, the industrial revolution, mass-casualty accidents) say nothing about superintelligence or loss of control."
+   },
+   {
+    "cid": "C7-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Expert estimates of AI extinction risk vary by orders of magnitude: in the best-run tournament, high-end AI experts and low-end superforecasters differed at least a hundredfold.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Forecasting Research Institute's Existential Risk Persuasion Tournament (2022): AI-expert median 3%, superforecaster median 0.38% by 2100."
+   },
+   {
+    "cid": "C7-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Forecasters of AI extinction risk draw on no special knowledge or models; their rationales are the same speculation anyone engages in.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "AI x-risk forecasters, including superforecasters",
+    "evidence_offered": "Rationales in the tournament report."
+   },
+   {
+    "cid": "C7-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Track records cannot reveal which forecasters to trust on extinction risk, because scoring rules cannot detect systematic overestimation of tail risks.",
+    "confidence": "stated as a result of a stylized model",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Thought experiment: about a hundred million forecasts (log score) or a trillion (Brier) to tell an accurate forecaster from one with a 1% floor."
+   },
+   {
+    "cid": "C7-06",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "AI extinction risk estimates are likely inflated, because AI researchers and forecasters are selected for belief in AI's power and x-risk worries, and in the safety community a high p(doom) signals identity.",
+    "confidence": "'might', 'likely'",
+    "prediction": null,
+    "target": "AI researchers' and the forecasting community's risk estimates",
+    "evidence_offered": "Selection effects, echo chambers, few minds changed in the tournament, asymmetric scoring penalties."
+   },
+   {
+    "cid": "C7-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Forecasting has a role in AI policy for milestones and economic impacts, which are more measurable, backed by better benchmarks and naturalistic evaluation, rather than for existential risk.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Exam-based AGI definitions lack construct validity."
+   },
+   {
+    "cid": "C7-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Governments should not restrict AI development on x-risk grounds but should adopt policies that help across the whole range of risk estimates and make policymaking more responsive to new evidence.",
+    "confidence": "unhedged; argument promised in a later essay",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Restrictions may themselves increase risk."
+   },
+   {
+    "cid": "C7-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Surveys that aggregate researchers' numbers on AI risk are misinformative and should be ignored by policymakers; forecasts should come with their process and evidence.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "aggregate surveys of AI researchers on AI risk (for example the AI Impacts survey, F6)",
+    "evidence_offered": "Non-response bias and shared biases among respondents."
+   },
+   {
+    "cid": "C7-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Expected-utility reasoning about extinction resembles Pascal's wager and pushes toward drastic measures such as stopping AI development on almost no evidence.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "utility-maximization arguments for prioritizing AI x-risk",
+    "evidence_offered": "Even a 1% catastrophic risk implies orders-of-magnitude spending and draconian measures."
+   }
+  ]
+ },
+ {
+  "id": "C8",
+  "author": "Richard Sutton (interviewed by Dwarkesh Patel)",
+  "title": "Richard Sutton – Father of RL thinks LLMs are a dead end (Dwarkesh Podcast transcript)",
+  "date": "2025-09",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "type": "interview transcript",
+  "viewpoint": "reinforcement-learning pioneer; argues LLMs are a dead end for intelligence, yet expects succession to AI or augmented humans",
+  "why_picked": "Stream 3 (host-published transcripts): a new voice, a Turing Award winner skeptical of LLMs but not of superintelligence, which no source in the corpus combines. Only Sutton's own turns are used. Added Dec 22, 2026 on the author's instruction ('You can progress 1-3,5 now').",
+  "text_status": "full (transcript published by the host on the podcast's own site with the episode, Sep 26, 2025, read in the browser Dec 22, 2026; claims taken only from Sutton's turns).",
+  "added_in": "2026-12-22 streams extension (fresh run against phase1-baseline-2026-12-22)",
+  "stream": "stream 3: host-published transcript",
+  "claims": [
+   {
+    "cid": "C8-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Large language models mimic people rather than model the world: they can predict what a person would say, not what will happen.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Argument from what next-token training rewards."
+   },
+   {
+    "cid": "C8-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "LLMs have no goal and no ground truth about the world, so they cannot learn continually from experience the way reinforcement-learning agents can.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Definition of intelligence as the ability to achieve goals (McCarthy)."
+   },
+   {
+    "cid": "C8-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Systems that learn from experience will perform much better and scale further than LLMs, superseding them as another instance of the bitter lesson.",
+    "confidence": "'I expect'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "History of human-knowledge methods being overtaken by scalable ones."
+   },
+   {
+    "cid": "C8-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Using LLMs as the foundation for future experiential learning is the wrong starting point, because approaches built on human knowledge have always been overtaken by truly scalable methods.",
+    "confidence": "'now I'm speculating why it is'",
+    "prediction": null,
+    "target": "the view, common at AI labs, that LLMs will be the base for learning from experience",
+    "evidence_offered": "Track record of the bitter lesson."
+   },
+   {
+    "cid": "C8-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Current deep learning generalizes poorly out of distribution: there are no automated methods that promote good transfer, and new training often wipes out old knowledge.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Catastrophic interference; generalization in current models attributed to researchers' choices."
+   },
+   {
+    "cid": "C8-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Succession to digital intelligence or AI-augmented humans is inevitable: humanity has no unified control, researchers will work out intelligence, it won't stop at human level, and the most intelligent things gain resources and power.",
+    "confidence": "'inevitable', 'clear and sure to happen'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "A four-part argument."
+   },
+   {
+    "cid": "C8-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Within that succession there could be good outcomes as well as bad ones.",
+    "confidence": "'could'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C8-08",
+    "q": 3,
+    "kind": "value",
+    "claim": "People should try to make the future good but recognize their limits, avoid feeling entitled to stay in charge because they were here first, and focus on what they can control in their own lives.",
+    "confidence": "framed as questions and attitudes",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Most people already have little influence over nation states or nuclear weapons."
+   }
+  ]
  }
 ]

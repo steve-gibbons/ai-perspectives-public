@@ -481,5 +481,100 @@
        "quote": "95% of Americans don't want a race to superintelligence, and experts want to ban it.", "confidence": "unhedged", "prediction": null,
        "target": "the industry race to superintelligence", "evidence_offered": "FLI polling"}
     ]
+  },
+  {
+    "id": "B7",
+    "author": "Eliezer Yudkowsky and Nate Soares",
+    "title": "If Anyone Builds It, Everyone Dies: online resources for Chapter 13, 'Shut It Down' (companion pages to the 2025 book)",
+    "date": "2025-09",
+    "url": "https://ifanyonebuildsit.com/13",
+    "type": "book companion",
+    "viewpoint": "existential-risk voices; argue for a long global ban on advanced AI development and sketch how it could be enforced",
+    "why_picked": "Stream 5 (book excerpts and companion material): the corpus's first book-stream source, from the authors' own free companion site for a 2025 book. Quotes kept to 25 words or fewer under the book limit. Added Dec 22, 2026 on the author's instruction ('You can progress 1-3,5 now').",
+    "text_status": "partial (the authors' free companion pages for Chapter 13, read in the browser Dec 22, 2026: the chapter index and the extended discussion 'What Would It Take to Shut Down Global AI Development?'; assembled with MIRI's communications and technical governance teams; the book text itself was not read). Open decision: B5 is MIRI's essay 'The Problem', from the same organization.",
+    "added_in": "2026-12-22 streams extension (fresh run against phase1-baseline-2026-12-22)",
+    "stream": "stream 5: book companion pages",
+    "claims": [
+      {
+        "cid": "B7-01",
+        "q": 3,
+        "kind": "proposal",
+        "claim": "The only real path forward is for humanity to ban advanced AI development globally for a long period.",
+        "confidence": "'we believe'",
+        "prediction": null,
+        "target": null,
+        "evidence_offered": "Arguments from earlier chapters of the book."
+      },
+      {
+        "cid": "B7-02",
+        "q": 3,
+        "kind": "proposal",
+        "claim": "Because no one knows where the critical capability thresholds are, preventing superintelligence amounts to stopping AI research and development entirely.",
+        "confidence": "unhedged",
+        "prediction": null,
+        "target": null,
+        "evidence_offered": "Uncertainty about thresholds."
+      },
+      {
+        "cid": "B7-03",
+        "q": 1,
+        "kind": "descriptive",
+        "claim": "The supply chain for advanced AI chips is extremely concentrated, with single firms (such as TSMC and ASML) at key steps, which makes halting new chip production feasible with modest monitoring.",
+        "confidence": "unhedged; replication of the chain 'likely taking over a decade'",
+        "prediction": null,
+        "target": null,
+        "evidence_offered": "CSIS and CSET supply-chain analyses."
+      },
+      {
+        "cid": "B7-04",
+        "q": 1,
+        "kind": "descriptive",
+        "claim": "Frontier AI datacenters are so large and power-hungry that states could find and monitor all of them, for as long as training a cutting-edge model takes more than about 100,000 chips.",
+        "confidence": "'looks quite possible'",
+        "prediction": null,
+        "target": null,
+        "evidence_offered": "Power use comparable to a small city; satellite visibility; above-ground transmission lines."
+      },
+      {
+        "cid": "B7-05",
+        "q": 3,
+        "kind": "proposal",
+        "claim": "Legal bans on certain AI research and publication, export controls and social taboos could dramatically slow algorithmic progress.",
+        "confidence": "'could likely'",
+        "prediction": null,
+        "target": null,
+        "evidence_offered": "Most people obey the law; the 1975 Asilomar recombinant DNA moratorium."
+      },
+      {
+        "cid": "B7-06",
+        "q": 4,
+        "kind": "criticism",
+        "claim": "Voluntary restraint by AI scientists or labs will not suffice; given their monetary incentives and behavior so far, external legal restrictions are almost certainly needed.",
+        "confidence": "'seem extremely likely to be necessary'",
+        "prediction": null,
+        "target": "AI labs and reliance on voluntary self-restraint",
+        "evidence_offered": "Observed behavior of the labs."
+      },
+      {
+        "cid": "B7-07",
+        "q": 2,
+        "kind": "forecast",
+        "claim": "Stopping AI development gets harder every month, as chips spread and algorithms improve, and it may eventually become impossible for governments to stop superintelligence.",
+        "confidence": "'may'",
+        "prediction": null,
+        "target": null,
+        "evidence_offered": "Falling chip requirements; AI automating AI research; models are cheap to copy and run."
+      },
+      {
+        "cid": "B7-08",
+        "q": 3,
+        "kind": "proposal",
+        "claim": "A ban works best if world leaders understand that racing to superintelligence means their own deaths, since governments would then be much less likely to run secret projects.",
+        "confidence": "unhedged",
+        "prediction": null,
+        "target": null,
+        "evidence_offered": "Noncompliance is likeliest where governments see superintelligence as a strategic asset."
+      }
+    ]
   }
 ]

@@ -1,11 +1,11 @@
 # Quote-before-counting gate
 
-Claims: 601. Counted: 506. Set aside (status quarantined): 95.
-Commentator claims (A to E): 488, of which counted: 408.
+Claims: 648. Counted: 553. Set aside (status quarantined): 95.
+Commentator claims (A to E): 524, of which counted: 444.
 
 | Evidence | Claims |
 |---|---|
-| browser-verified span (provisional) | 409 |
+| browser-verified span (provisional) | 456 |
 | browser text filter (provisional) | 97 |
 | no quote | 47 |
 | browser: unverifiable_here | 25 |
@@ -27,18 +27,22 @@ Commentator claims (A to E): 488, of which counted: 408.
 | B4 | 15 | 0 |
 | B5 | 17 | 0 |
 | B6 | 11 | 0 |
+| B7 | 8 | 0 |
 | C1 | 19 | 1 |
 | C2 | 14 | 0 |
 | C3 | 16 | 0 |
 | C4 | 11 | 1 |
 | C5 | 11 | 0 |
 | C6 | 15 | 1 |
+| C7 | 10 | 0 |
+| C8 | 8 | 0 |
 | D1 | 0 | 17 |
 | D2 | 0 | 13 |
 | D3 | 0 | 15 |
 | D4 | 15 | 0 |
 | D5 | 11 | 0 |
 | D6 | 18 | 0 |
+| D7 | 10 | 0 |
 | E1 | 15 | 1 |
 | E2 | 0 | 17 |
 | E3 | 12 | 1 |
@@ -51,6 +55,8 @@ Commentator claims (A to E): 488, of which counted: 408.
 | F11 | 10 | 0 |
 | F12 | 10 | 0 |
 | F13 | 10 | 0 |
+| F14 | 6 | 0 |
+| F15 | 5 | 0 |
 | F2 | 0 | 10 |
 | F3 | 6 | 1 |
 | F4 | 7 | 1 |

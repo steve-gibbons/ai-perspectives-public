@@ -5,3 +5,21 @@ date,candidate,nominated_by,rule_check,decision,reason
 2026-12-22,MIT News Q&A with Acemoglu,Claude,rule 5 fails as edition; rule 12 partial,optional,short; interview not the paper
 2026-12-22,Stanford DEL news post on Canaries,Claude,rule 12 fails (not by the authors),not recommended,lab summary
 2026-12-22,Tech Policy Press transcript of Toner hearing,Claude,rule 5 different text; third-party transcript,not recommended,oral statement and lightly edited transcript
+2026-12-22,"Helen Toner, Unresolved debates about the future of AI (her blog)","Claude (stream 1, author blogs)",1-5 pass; author's own site,accepted on instruction (proposed until signed),"author: ""You can progress 1-3,5 now"" (Dec 22); added as D7"
+2026-12-22,"Narayanan and Kapoor, AI existential risk probabilities are (still) too unreliable (their newsletter)","Claude (stream 1, author blogs)",1-5 pass; authors' own newsletter,accepted on instruction (proposed until signed),"author: ""You can progress 1-3,5 now"" (Dec 22); added as C7"
+2026-12-22,"Richard Sutton interview, transcript on dwarkesh.com","Claude (stream 3, host transcripts)",1-5 pass; transcript published by the host; Sutton's turns only,accepted on instruction (proposed until signed),"author: ""You can progress 1-3,5 now"" (Dec 22); added as C8"
+2026-12-22,"Yudkowsky and Soares, IABIED Chapter 13 online resources (ifanyonebuildsit.com)","Claude (stream 5, book material)",1-5 pass; authors' free companion pages; 25-word limit,accepted on instruction (proposed until signed),"author: ""You can progress 1-3,5 now"" (Dec 22); added as B7; possible overlap with B5 (MIRI)"
+2026-12-22,"Apollo Research, Frontier Models are Capable of In-context Scheming (arXiv)","Claude (stream 2, labeled preprints)",1-5 pass; preprint labeled,accepted on instruction (proposed until signed),"author: ""You can progress 1-3,5 now"" (Dec 22); added as F14"
+2026-12-22,"Apple, GSM-Symbolic (arXiv)","Claude (stream 2, labeled preprints)",1-5 pass; preprint labeled,accepted on instruction (proposed until signed),"author: ""You can progress 1-3,5 now"" (Dec 22); added as F15"
+2026-12-22,Anthropic-authored preprints,Claude,conflict of interest (extraction is by Claude),not recommended,would need an extractor from another model family
+2026-12-22,hedweb.com copy of the IABIED book,Claude,rule 4 fails (appears to be an unauthorized copy),rejected,use the authors' own companion pages instead
+2026-12-22,"Zuckerberg, Personal Superintelligence (meta.com)","Claude (batch 2, stream 1)",1-5 pass; group A has room,candidate (proposed),see candidates/BATCH2-CANDIDATES.md; Meta link to C3 to register
+2026-12-22,Sutskever interview transcript (dwarkesh.com),"Claude (batch 2, stream 3)",1-5 pass,candidate (proposed),OpenAI co-founder tie with A3 to document
+2026-12-22,"Mollick, The Organizational AI Gap (One Useful Thing)","Claude (batch 2, stream 1)",1-5 pass,candidate (proposed),no link found
+2026-12-22,"Harari, Nexus excerpt (CBS News)","Claude (batch 2, stream 5)",1-5 pass; 25-word limit,candidate (proposed),FLI signatory link to register
+2026-12-22,"Hao, Empire of AI excerpt (Porchlight Books)","Claude (batch 2, stream 5)",rule 4 to confirm (permission not stated),candidate (proposed),prefer the publisher's own excerpt page
+2026-12-22,"Mitchell, Magical Thinking on AI (her Substack)","Claude (batch 2, stream 1)",1-5 pass; group C full,alternate,swap only
+2026-12-22,Karpathy interview transcript (dwarkesh.com),"Claude (batch 2, stream 3)",1-5 pass,alternate,OpenAI tie to document
+2026-12-22,"Fei-Fei Li, From Words to Worlds (her Substack)","Claude (batch 2, stream 1)",1-5 pass; group A would exceed 8,alternate,
+2026-12-22,"Nilekani, Unlocking India's Potential with AI (IMF F&D)",Claude,outside the four approved streams,alternate (needs approval),non-US voice
+2026-12-22,"Jack Clark, Import AI",Claude,conflict of interest (Anthropic co-founder; extraction by Claude),not recommended,

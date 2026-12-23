@@ -4,6 +4,8 @@ Every extraction in this pilot so far was done by one model family (Claude). The
 
 Ground rules from the cross-check kit still apply: paste the prompt exactly as written, log every run (crosscheck/RUN_LOG.csv), paste only public material, and use tools that can open web pages (a tool that can't should answer CAN'T OPEN, and that answer is logged too).
 
+Where to start: `crosscheck/HANDOFF.md` (how to take a job and return it) and `crosscheck/JOBS.md` (what is open, generated from the files in this repository).
+
 ## Pack D: independent extraction
 
 Files: `crosscheck/batches/extract-A3.md`, `-B3`, `-C2`, `-D4`, `-E6` (the same five sources as the people check).

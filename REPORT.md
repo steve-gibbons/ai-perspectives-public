@@ -11,7 +11,7 @@ provenance:
 
 > **Candidate.** Agent-written from the pilot's results; not accepted by the author. Findings are claims about this corpus.
 >
-> **Limits to keep in mind:** every count and every statement uses only claims whose supporting passage was confirmed on the page (<!--n:claims_counted-->506<!--/n--> of <!--n:claims_total-->601<!--/n-->); claims from PDF sources are set aside until saved copies are checked, and <!--n:sources_no_checked-->5<!--/n--> sources contribute nothing yet. No person has yet checked whether the confirmed passages actually support the claims, or what the extraction missed. Every role ran on one model family (Claude), so independence across vendors is untested. The author's decision records await his signature.
+> **Limits to keep in mind:** every count and every statement uses only claims whose supporting passage was confirmed on the page (<!--n:claims_counted-->553<!--/n--> of <!--n:claims_total-->648<!--/n-->); claims from PDF sources are set aside until saved copies are checked, and <!--n:sources_no_checked-->5<!--/n--> sources contribute nothing yet. No person has yet checked whether the confirmed passages actually support the claims, or what the extraction missed. Every role ran on one model family (Claude), so independence across vendors is untested. The author's decision records await his signature.
 
 # Comparing what people are saying about AI: a working pilot of David Brin's proposal
 
@@ -21,11 +21,11 @@ Prepared December 19, 2026. Built with Claude (Anthropic) for Steve Gibbons, fol
 
 David Brin proposed that AIs compare recent books and speeches about the AI boom on five questions: what's happening, where it's heading, proposals for least-bad outcomes, how the authors criticize each other, and how original each is. He worried that one AI summary would be "almost as dangerous as useful," and hoped that several, set against each other, might let real wisdom emerge.
 
-This pilot tests that idea on <!--n:sources_total-->44<!--/n--> public sources: <!--n:sources_commentator-->31<!--/n--> essays, speeches, testimony, reports and open letters from 2023 to 2026, plus <!--n:sources_research-->13<!--/n--> research papers and reports. It uses no book text. Instead of several identical summarizers, it gives each AI worker a different job: five extractors each read a different slice of the sources, then separate workers mapped disagreements, challenged assumptions, checked claims against research, looked for historical parallels, and grouped claims so that originality could be counted mechanically. <!--n:sources_no_checked-->5<!--/n--> of the sources, all read as PDFs, have no claims that have passed the quote check yet, so this report says nothing about what they argue.
+This pilot tests that idea on <!--n:sources_total-->50<!--/n--> public sources: <!--n:sources_commentator-->35<!--/n--> essays, speeches, testimony, reports and open letters from 2023 to 2026, plus <!--n:sources_research-->15<!--/n--> research papers and reports. It uses no book text. Instead of several identical summarizers, it gives each AI worker a different job: five extractors each read a different slice of the sources, then separate workers mapped disagreements, challenged assumptions, checked claims against research, looked for historical parallels, and grouped claims so that originality could be counted mechanically. <!--n:sources_no_checked-->5<!--/n--> of the sources, all read as PDFs, have no claims that have passed the quote check yet, so this report says nothing about what they argue.
 
 What came out:
 
-- **Most checked claims are rare in this corpus, which is not the same as new.** Of the <!--n:commentator_counted-->408<!--/n--> commentator claims whose supporting passage was confirmed on the source page, <!--n:single_source-->255<!--/n--> (<!--n:single_source_pct-->62<!--/n--> percent) are made by only one author in this corpus. That figure depends on who is in the pool and on one AI's grouping of claims by meaning; a blind regrouping by another model family has not been run yet, so it is one point in a range still to be measured. Only <!--n:shared_3plus-->18<!--/n--> claims are made by three or more authors, and only <!--n:shared_3plus_3groups-->5<!--/n--> of those span three or more viewpoint groups, so the repetition Brin worries about is real but concentrated in a few themes. Whether a rare claim is also original or useful is a separate judgment for people.
+- **Most checked claims are rare in this corpus, which is not the same as new.** Of the <!--n:commentator_counted-->444<!--/n--> commentator claims whose supporting passage was confirmed on the source page, <!--n:single_source-->282<!--/n--> (<!--n:single_source_pct-->64<!--/n--> percent) are made by only one voice in this corpus: one author, with a person or organization behind two sources counted once (Bengio's essay and the Safety Report he chaired; MIRI and its leaders' book pages). On the Phase 1 sources alone the share is <!--n:single_source_pct_phase1-->62<!--/n--> percent (<!--n:single_source_phase1-->255<!--/n--> of <!--n:commentator_counted_phase1-->408<!--/n-->); the sources added on December 22 brought mostly claims no one else in the pool makes. Counting by exact author only gives <!--n:single_source_pct_exact-->64<!--/n--> percent; looser links (advisers and signatories, then shared employers) give <!--n:single_source_pct_linked_t2-->64<!--/n--> and <!--n:single_source_pct_linked_t3-->65<!--/n--> percent. All four are shown so readers can check the choice (results/LINKED_VOICES.md). That figure depends on who is in the pool and on one AI's grouping of claims by meaning; a blind regrouping by another model family has not been run yet, so it is one point in a range still to be measured. Only <!--n:shared_3plus-->19<!--/n--> claims are made by three or more authors, and only <!--n:shared_3plus_3groups-->5<!--/n--> of those span three or more viewpoint groups, so the repetition Brin worries about is real but concentrated in a few themes. Whether a rare claim is also original or useful is a separate judgment for people.
 - **The most widely shared claim** is "AI will soon automate AI research itself" (4 authors, all lab leaders). Among criticisms, two are each made by three authors from different camps: "AI companies cannot be trusted to regulate themselves" (Hinton, Bengio and the AFL-CIO) and "dismissing language models as just next-word prediction is a mistake" (Aschenbrenner, Bengio, and Agüera y Arcas and Manyika).
 - **The most valuable findings are premises that opposing camps share,** which head-to-head debate between them would never surface. Doomers and boosters both assume that enough intelligence quickly overwhelms physical and institutional limits, and differ only on whether that ends well. Safety advocates and lab leaders both rely on tests run by the labs, or by outside evaluators working with lab access, for their evidence of danger.
 - **Nearly everyone endorses "transparency", but they mean different things.** The kind with the widest support in checked claims is developers disclosing capabilities, testing and incidents (Amodei, Bengio, and Narayanan and Kapoor, from three viewpoint groups). Others want AI decisions explained to the people they affect (the AFL-CIO, and Brin for AIs explaining their choices), model rules published (Tang) or AI use disclosed (the Vatican). No checked claim asks for disclosure of training data or commercial terms, open model weights are disputed rather than agreed, and no checked claim weighs transparency's costs, though sources still set aside might.
@@ -34,11 +34,11 @@ What came out:
 - **Fiction often imagined it first.** A separate stream of 14 works of fiction and speculative essay shows that many current proposals resemble ideas already stress-tested on the page. Resemblance is not influence: the commentators rarely say where an idea came from, so this pilot cannot show who took what from whom. Forster's "The Machine Stops" (1909) describes a collapse that needs no machine agency at all, only human dependence, a failure mode almost no commentator addresses.
 - **Brin's own "reciprocal accountability" proposal is distinctive.** No other source in the corpus proposes rival AIs that watch and denounce each other. Its sharpest challenge comes from Vitalik Buterin's argument that a balance of many AIs is likely unstable, and nobody in the corpus answers it.
 
-**How far to trust the numbers.** Every count and every statement in this report uses only claims whose supporting passage was found on the source page and confirmed with a mechanical text check: <!--n:claims_counted-->506<!--/n--> of <!--n:claims_total-->601<!--/n--> claims overall, including <!--n:commentator_counted-->408<!--/n--> of <!--n:commentator_total-->488<!--/n--> commentator claims. The research papers on arXiv were checked on arXiv's own pages on December 19, 2026. The <!--n:claims_set_aside-->95<!--/n--> claims left out come mostly from <!--n:sources_no_checked-->5<!--/n--> PDF sources with no checked claims at all (Acemoglu, Brynjolfsson, Chandar and Chen's "Canaries" paper, Toner's testimony, the UN advisory body's report, and Humlum and Vestergaard's labor-market paper), plus the claims from Hinton's 2025 talk and a few single claims elsewhere. They wait for saved copies to be checked; none of them has an official web edition of the same text. Two sources were set aside the same way until December 22: the International AI Safety Report, whose 15 claims were confirmed on the report's own web edition, and Brynjolfsson, Li and Raymond's "Generative AI at Work", whose 8 claims were confirmed on the authors' version on arXiv. Their claims now enter every count, but the findings below were written before that, so they don't yet draw on them. Where leaving them out creates a gap a reader should know about, this report says so. Earlier drafts gave counts and findings before this check; those are superseded.
+**How far to trust the numbers.** Every count and every statement in this report uses only claims whose supporting passage was found on the source page and confirmed with a mechanical text check: <!--n:claims_counted-->553<!--/n--> of <!--n:claims_total-->648<!--/n--> claims overall, including <!--n:commentator_counted-->444<!--/n--> of <!--n:commentator_total-->524<!--/n--> commentator claims. The research papers on arXiv were checked on arXiv's own pages on December 19, 2026. The <!--n:claims_set_aside-->95<!--/n--> claims left out come mostly from <!--n:sources_no_checked-->5<!--/n--> PDF sources with no checked claims at all (Acemoglu, Brynjolfsson, Chandar and Chen's "Canaries" paper, Toner's testimony, the UN advisory body's report, and Humlum and Vestergaard's labor-market paper), plus the claims from Hinton's 2025 talk and a few single claims elsewhere. They wait for saved copies to be checked; none of them has an official web edition of the same text. Two sources were set aside the same way until December 22: the International AI Safety Report, whose 15 claims were confirmed on the report's own web edition, and Brynjolfsson, Li and Raymond's "Generative AI at Work", whose 8 claims were confirmed on the authors' version on arXiv. Their claims now enter every count, but the findings below were written before that, so they don't yet draw on them. Where leaving them out creates a gap a reader should know about, this report says so. Earlier drafts gave counts and findings before this check; those are superseded.
 
 This is a briefing for human readers, not a scorecard: it lays out claims, disagreements and evidence so people can judge them, and it does not rank authors or declare winners.
 
-**Brin's own frame.** This pilot tests David Brin's proposal, using his five questions, and Brin is also one of the 31 commentators and the author of one of the 14 works of fiction. Findings about his work, above all that his "reciprocal accountability" proposal is distinctive, come from a process built around his idea and should be read with that in mind.
+**Brin's own frame.** This pilot tests David Brin's proposal, using his five questions, and Brin is also one of the <!--n:sources_commentator-->35<!--/n--> commentator sources and the author of one of the 14 works of fiction. Findings about his work, above all that his "reciprocal accountability" proposal is distinctive, come from a process built around his idea and should be read with that in mind.
 
 **Two hypotheses, tested to different degrees.** The pilot bears on two separate claims. The first is Brin's: several AIs with different jobs, set to critique each other, give a more useful synthesis than one AI. That is not tested yet, because every role ran on one model family (Claude); the packs for other families are ready but not run. The second is the method's: a governed, provenance-preserving process (here, a LORE deployment) can make AI-generated analysis inspectable without handing final authority to the machines. The pilot gives some evidence for the second, in that every count can be traced to checked passages and named transformations, but it does not yet show that the analysis is accurate: people haven't checked whether the passages support the claims.
 
@@ -46,10 +46,10 @@ Everything here, including the source list, every extracted claim, each worker's
 
 ## How it was done
 
-1. **Sources.** 31 commentators chosen for range of viewpoint, in five groups: (A) lab leaders and accelerationists, (B) safety and existential-risk voices, (C) skeptics and "normal technology" voices, (D) economics, labor and US policy, (E) non-US, pluralist and religious voices, plus Brin himself. A sixth group (F) holds <!--n:sources_research-->13<!--/n--> research papers and reports on the empirical questions the commentators argue about most (three labor studies were added on December 22 under the draft source-selection rules). Each source's link, date and the reason it was picked are in the source list at the end.
+1. **Sources.** <!--n:sources_commentator-->35<!--/n--> commentator sources chosen for range of viewpoint, in five groups: (A) lab leaders and accelerationists, (B) safety and existential-risk voices, (C) skeptics and "normal technology" voices, (D) economics, labor and US policy, (E) non-US, pluralist and religious voices, plus Brin himself. A sixth group (F) holds <!--n:sources_research-->15<!--/n--> research papers and reports on the empirical questions the commentators argue about most (three labor studies were added on December 22 under the draft source-selection rules). Also on December 22, <!--n:sources_added_ext-->6<!--/n--> sources (<!--n:sources_added_ext_ids-->B7, C7, C8, D7, F14, F15<!--/n-->) were added from four new public streams: posts on authors' own blogs, an interview transcript published by its host, a book's free companion pages, and preprints labeled as not peer reviewed. They are a fresh run against the frozen Phase 1 baseline: Phase 1 cluster numbers are unchanged, and each new claim either joins an existing cluster or starts a new one (tools/multi_ext.py). Each source's link, date and the reason it was picked are in the source list at the end.
 2. **Extraction by slice.** Five AI workers each read one group's sources in full where possible and wrote down each author's claims on the five questions, with short quotes, the author's own hedging, any dated predictions, and the evidence offered. A sixth did the same for the research papers.
 3. **Different jobs, not identical summaries.** Separate workers then took the whole set with one job each: a disagreement mapper and prediction tracker, an assumption challenger, a historical-parallels finder, a research-versus-commentary checker, and a claim clusterer.
-4. **Single-source claims counted, not judged.** The clusterer grouped claims that assert the same thing. A script then counted how many authors make each claim. A claim made by only one author is a single-source claim. That measures rarity within this corpus, not novelty, truth or importance; whether a rare claim is also original and useful is left to human readers.
+4. **Single-source claims counted, not judged.** The clusterer grouped claims that assert the same thing. A script then counted how many voices make each claim: one author, with a person or organization behind two sources counted once. A claim made by only one voice is a single-source claim. That measures rarity within this corpus, not novelty, truth or importance; whether a rare claim is also original and useful is left to human readers.
 5. **Quote before counting.** A claim enters any count, and any statement in this report, only when a supporting passage has been found on the source page and confirmed by a mechanical text check. The role outputs were rebuilt from checked claims only.
 6. **Disagreement kept, not resolved.** No worker was asked to reach a verdict. Minority positions are kept visible on purpose.
 
@@ -124,7 +124,7 @@ Not in any checked claim: disclosure of training data, of model weights as a tra
 
 ## Question 4: How they criticize each other
 
-100 of the <!--n:claims_counted-->506<!--/n--> checked claims are criticisms, from 27 sources. Most target categories ("AI companies", "doomers", "skeptics") rather than named people or specific arguments.
+<!--n:criticisms_counted-->112<!--/n--> of the <!--n:claims_counted-->553<!--/n--> checked claims are criticisms, from <!--n:criticisms_sources-->33<!--/n--> sources. Most target categories ("AI companies", "doomers", "skeptics") rather than named people or specific arguments.
 
 | Target | Criticisms | From how many sources |
 |---|---|---|
@@ -141,14 +141,25 @@ Several sources criticize both extremes at once: Amodei (instruction-following d
 
 ## Question 5: Single-source claims, counted mechanically
 
-Claims were grouped by meaning, then counted by how many authors make each one (Amodei's two essays count as one author). Only claims that passed the quote check are counted.
+Claims were grouped by meaning, then counted by how many authors make each one (Amodei's two essays count as one voice, and so do Bengio's essay and the Safety Report he chaired, and MIRI and its leaders' book pages). Only claims that passed the quote check are counted.
 
 | Authors making the claim | Claim groups |
 |---|---|
-| 1 | <!--n:clusters_1_author-->240<!--/n--> (<!--n:single_source-->255<!--/n--> single-source claims) |
+| 1 | <!--n:clusters_1_author-->266<!--/n--> (<!--n:single_source-->282<!--/n--> single-source claims) |
 | 2 | <!--n:clusters_2_authors-->43<!--/n--> |
-| 3 | <!--n:clusters_3_authors-->17<!--/n--> |
-| 4 | <!--n:clusters_4plus_authors-->1<!--/n--> |
+| 3 | <!--n:clusters_3_authors-->16<!--/n--> |
+| 4 | <!--n:clusters_4plus_authors-->3<!--/n--> |
+
+**Sensitivity to the counting rule.** This is one of three sensitivity tests of the single-source share: to who is in the pool (results/POOL_SENSITIVITY.md), to how claims are grouped (the blind regrouping by other AI families, crosscheck/JOBS.md, not yet run), and here to what counts as one voice. Some sources share a person, an organization or an employer, so one voice can be counted as two authors. The register (provenance/linked_voices.csv) records each link with its public source, and results/LINKED_VOICES.md shows every linked pair under four measures, marked with Harvey balls. The single-source count under each measure, each one including those above it:
+
+| Measure | Single-source claims | Share |
+|---|---|---|
+| ● Exact author only | <!--n:single_source_exact-->282<!--/n--> | <!--n:single_source_pct_exact-->64<!--/n-->% |
+| ◕ Also the same person or organization (the rule used in this report) | <!--n:single_source-->282<!--/n--> | <!--n:single_source_pct-->64<!--/n-->% |
+| ◑ Also advisers, co-chairs, signatories and shared panel members | <!--n:single_source_linked_t2-->285<!--/n--> | <!--n:single_source_pct_linked_t2-->64<!--/n-->% |
+| ◔ Also a shared employer | <!--n:single_source_linked_t3-->287<!--/n--> | <!--n:single_source_pct_linked_t3-->65<!--/n-->% |
+
+The report leads with the second measure. The other three are shown so that a reader who would draw the line elsewhere can see exactly what changes.
 
 **Share of each source's counted claims that no one else makes** (highest and lowest; the full table is in the repository):
 
@@ -156,14 +167,14 @@ Claims were grouped by meaning, then counted by how many authors make each one (
 |---|---|---|---|
 | Gebru and Bender | 91% | Hinton | 33% |
 | Ted Chiang | 91% | MIRI | 35% |
-| Audrey Tang | 86% | Amodei, "Adolescence of Technology" | 40% |
-| Future of Life Institute statement | 82% | Aschenbrenner | 44% |
-| Agüera y Arcas and Manyika | 80% | Hassabis | 44% |
-| Brin | 80% | Vatican, Antiqua et Nova | 47% |
+| Narayanan and Kapoor, newsletter on extinction-risk estimates | 90% | Amodei, "Adolescence of Technology" | 40% |
+| Toner, "Unresolved debates" blog post | 90% | Aschenbrenner | 44% |
+| Audrey Tang | 86% | Hassabis | 44% |
+| Future of Life Institute statement | 82% | Vatican, Antiqua et Nova | 47% |
 
 Three cautions. First, single-source is rarity, not originality: a claim can be rare because it is new, because it is a specific detail (a dataset, a number), or because it is idiosyncratic or wrong. Second, a low share is not a failing: Hinton and MIRI score low partly because others have adopted their framings, and Hinton's counted claims now come only from his Nobel speech. Third, with about one text per author, rarity partly reflects who happens to be in the pool.
 
-**Single-source claims that stand out** (this short list is a judgment call about novelty and usefulness, separate from the count; the full mechanical list of <!--n:single_source-->255<!--/n--> is in the repository):
+**Single-source claims that stand out** (this short list is a judgment call about novelty and usefulness, separate from the count; the full mechanical list of <!--n:single_source-->282<!--/n--> is in the repository):
 
 - Amodei: "intelligence is not magic"; its impact is bounded by the physical world, so the right frame is "marginal returns to intelligence". This cuts against both doomers and boosters, including his own fellow lab leaders.
 - Hinton: the prize-winning kind of AI is better at imitating human intuition than human step-by-step reasoning.
@@ -374,7 +385,7 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 ## Methods and limits
 
 - **Shared training data.** Every worker in this pilot is the same underlying model (Claude) given different jobs and different slices. That breaks up some sameness, but not all: the models share training data and blind spots. A stronger version would use models from different companies for different roles, especially the critic pass.
-- **Source selection shapes everything.** 31 commentators and 10 papers is a small, hand-picked set. Someone else would pick differently, and the "single-source" counts depend entirely on who is in the pool. The source list and the reason for each pick are published so the choices can be contested.
+- **Source selection shapes everything.** <!--n:sources_commentator-->35<!--/n--> commentator sources and <!--n:sources_research-->15<!--/n--> papers is a small, hand-picked set. Someone else would pick differently, and the "single-source" counts depend entirely on who is in the pool. The source list and the reason for each pick are published so the choices can be contested. Some sources are linked voices: the same person or organization, or one source's author contributing to another (for example, Narayanan, Kapoor, Hinton and Acemoglu all advised or helped write the International AI Safety Report). A register of <!--n:linked_voice_links_commentator-->10<!--/n--> such links among the commentators is checked automatically for every new source (provenance/linked_voices.csv).
 - **Set-aside sources thin the picture.** <!--n:sources_no_checked-->5<!--/n--> sources, all read as PDFs, have no claims that have passed the quote check: Acemoglu, the "Canaries" employment paper, Toner's testimony, the UN advisory body's report, and Humlum and Vestergaard's labor-market paper. Hinton's 2025 talk and a few single claims elsewhere are also set aside. That leaves the economics, labor and institutional voices, and the measured labor-market evidence, much thinner than the source list suggests. Once saved copies are checked, the findings above should be rebuilt again.
 - **Reading was imperfect.** Pages were read through a tool that summarizes long pages, and very long texts were cut off. Several sources were read only in part, and a few were substitutes for texts that were blocked or paywalled (for example, Chiang's New Yorker essay and Brin's WIRED essay were unavailable, so their own other public writing was used). Each source's notes say exactly what was read.
 - **Extraction and clustering are model judgments.** The single-source count is mechanical once claims are grouped, but the grouping itself was done by a model. The grouping is published and can be edited and recounted.
@@ -384,7 +395,7 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 
 ## Sources
 
-<!--n:sources_no_checked-->5<!--/n--> sources below have no claims that have passed the quote check yet and are not described anywhere in this report: <!--n:sources_no_checked_ids-->D1, D2, D3, E2, F2<!--/n-->. B4's and F1's claims passed on December 22, and three labor studies (F11 to F13) were added the same day, but none of them is yet described in the findings. They are set aside pending a check of saved copies of their PDFs.
+<!--n:sources_no_checked-->5<!--/n--> sources below have no claims that have passed the quote check yet and are not described anywhere in this report: <!--n:sources_no_checked_ids-->D1, D2, D3, E2, F2<!--/n-->. B4's and F1's claims passed on December 22, and three labor studies (F11 to F13) and six sources from new streams (B7, C7, C8, D7, F14, F15) were added the same day, but none of them is yet described in the findings beyond the counts. The five sources with no checked claims are set aside pending a check of saved copies of their PDFs.
 
 **A. Lab leaders and accelerationists**
 - A1 Dario Amodei, "Machines of Loving Grace" (Oct 2024): https://darioamodei.com/machines-of-loving-grace
@@ -401,6 +412,7 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 - B4 Yoshua Bengio (chair) and an international expert panel, "International AI Safety Report" (2025-01): https://arxiv.org/pdf/2501.17805
 - B5 Machine Intelligence Research Institute (MIRI), "The Problem" (2024-12-18): https://intelligence.org/the-problem
 - B6 Future of Life Institute (statement and signatories), "Statement on Superintelligence" (2025-10): https://superintelligence-statement.org/
+- B7 Eliezer Yudkowsky and Nate Soares, online resources for Chapter 13 ('Shut It Down') of "If Anyone Builds It, Everyone Dies" (companion pages to the 2025 book; added Dec 22, book stream, quotes kept to 25 words): https://ifanyonebuildsit.com/13
 
 **C. Skeptics and 'normal technology'**
 - C1 Arvind Narayanan and Sayash Kapoor, "AI as Normal Technology" (2025-04-15): https://knightcolumbia.org/research/ai-as-normal-technology
@@ -409,6 +421,8 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 - C4 Timnit Gebru and Emily M. Bender, "Don't be fooled by this summer of AI hype" (2026-09-22): https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/amp/
 - C5 Ted Chiang (Q&A with the Princeton Center for Digital Humanities), "The Incompatibilities Between Generative AI and Art: Q&A with Ted Chiang" (2025-08-12): https://cdh.princeton.edu/blog/ted-chiang/
 - C6 Blaise Agüera y Arcas and James Manyika, "AI Is Evolving: And Changing Our Understanding Of Intelligence" (2025-04-08): https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/
+- C7 Arvind Narayanan and Sayash Kapoor, "AI existential risk probabilities are (still) too unreliable to inform policy" (newsletter, Sep 2026; added Dec 22, author-blog stream): https://www.normaltech.ai/p/p-doom
+- C8 Richard Sutton, interviewed by Dwarkesh Patel (transcript published by the host, Sep 2025; Sutton's own turns only; added Dec 22): https://www.dwarkesh.com/p/richard-sutton
 
 **D. Economics, labor and US policy**
 - D1 Daron Acemoglu, "The Simple Macroeconomics of AI" (2024-05): https://economics.mit.edu/sites/default/files/2024-05/The%20Simple%20Macroeconomics%20of%20AI.pdf
@@ -417,6 +431,7 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 - D4 JD Vance, "Remarks by the Vice President at the Artificial Intelligence Action Summit in Paris, France" (2025-02-11): https://presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france
 - D5 Kristalina Georgieva, "AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity." (2024-01-14): https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity
 - D6 AFL-CIO, "Artificial Intelligence: Principles to Protect Workers" (2025-10-15): https://aflcio.org/reports/workers-first-ai
+- D7 Helen Toner, "Unresolved debates about the future of AI" (blog, Jun 2025; added Dec 22, author-blog stream): https://helentoner.substack.com/p/unresolved-debates-about-the-future
 
 **E. Non-US, pluralist, religious, and Brin**
 - E1 Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education (Holy See), approved by Pope Francis, "Antiqua et nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence" (2025-01-28): https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html
@@ -441,6 +456,8 @@ Cost is not the barrier. This pilot ran on a single AI subscription in an aftern
 - F11 Anders Humlum, Emilie Vestergaard, "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI" (Brookings article, 2026-10; stand-in for F2, added Dec 22): https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/
 - F12 Martha Gimbel, Molly Kinder, Joshua Kendall, Maddie Lee (The Budget Lab at Yale), "Evaluating the Impact of AI on the Labor Market: Current State of Affairs" (2025-10; added Dec 22): https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs
 - F13 Xiang Hui, Oren Reshef, "Is generative AI a job killer? Evidence from the freelance market" (Brookings article, 2025-07; added Dec 22): https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market/
+- F14 Alexander Meinke, Bronson Schoen, Jérémy Scheurer, Mikita Balesni, Rusheb Shah, Marius Hobbhahn (Apollo Research), "Frontier Models are Capable of In-context Scheming" (preprint, not peer reviewed as read; 2024-12; abstract read; added Dec 22): https://arxiv.org/abs/2412.04984
+- F15 Iman Mirzadeh, Keivan Alizadeh, Hooman Shahrokhi, Oncel Tuzel, Samy Bengio, Mehrdad Farajtabar (Apple), "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models" (arXiv preprint, 2024-10, marked there as the ICLR camera-ready version; abstract read; added Dec 22): https://arxiv.org/abs/2410.05229
 
 Full notes on each source (why it was picked, what was read, substitutions) are in sources.csv in the repository.
 

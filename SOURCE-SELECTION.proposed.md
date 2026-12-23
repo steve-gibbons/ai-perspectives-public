@@ -24,7 +24,7 @@ Why rules at all: three outside reviews in two rounds said the source list is ha
 6. **Viewpoint groups.** Each commentator source is placed in one group: A lab leaders and builders, B safety and risk, C skeptics and critics, D economics, labor and policy, E non-US, pluralist and religious voices. Each group gets between 5 and 8 sources, so no group outweighs another by more than about 1.6 to 1. Research sources (F) are counted separately.
 7. **Beyond the obvious names.** In each group, at least one source comes from outside the five most-cited voices for that group, so the corpus isn't only the people already famous for the argument.
 8. **Geography and institution.** At least a quarter of commentator sources come from outside the United States or from international bodies, and no single organization supplies more than two sources.
-9. **One author, one voice.** Works by the same author count as one author in every single-source count (as Amodei's two essays do now). A report written by a panel counts as the panel's, even when a corpus author chairs it, and the report says so where it matters. (Open decision for the author: the International AI Safety Report, chaired by Bengio, is counted separately from Bengio's own essay; the alternative is to count them as one.)
+9. **One author, one voice.** Works by the same author count as one author in every single-source count (as Amodei's two essays do now). A report written by a panel counts as the panel's, even when a corpus author chairs it, and the report says so where it matters. (Decided Dec 22, 2026, DECISION-LINKED-VOICES-RULE.proposed.md: the same person or organization counts as one voice, so Bengio's essay and the Safety Report he chaired count once, as do MIRI and its leaders' book pages. Looser links are shown beside the count, never merged.)
 
 ## How sources are added, swapped or dropped
 
@@ -33,6 +33,8 @@ Why rules at all: three outside reviews in two rounds said the source list is ha
 12. **Stand-ins.** A source that fails rule 1 or 5 can be replaced by a stand-in only if it is by the same author or authors and reports the same evidence or argument. A stand-in is marked as one in sources.csv, and its claims are extracted fresh from the stand-in's own text, never carried over from the original.
 13. **Fixed before extraction.** The source list for a run is fixed before extraction starts. A change after that is logged with its date and reason, and the results are compared with the frozen baseline (baseline/) rather than silently replaced.
 14. **Dropping a source.** A source is dropped only if it fails rules 1 to 4 (for example, the page disappears or turns out not to be the author's). Its claims are set aside, not deleted, and the drop is logged.
+
+15. **Linked voices.** Before a source is added, it is checked against the register of linked voices (provenance/linked_voices.csv): same person or organization, contributors and signatories, same employer. The check runs on every commit and in CI (tools/linked_voices.py) and blocks a source whose authors share a name with another source or with a registered link until a person records the link or marks the pair as reviewed. Whether a link merges two sources into one author for counting is decided separately and recorded here.
 
 ## What these rules don't settle
 

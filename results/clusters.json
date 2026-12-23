@@ -56,7 +56,8 @@
    "B1-03",
    "B4-12",
    "B5-06",
-   "D3-04"
+   "D3-04",
+   "D7-06"
   ]
  },
  {
@@ -112,6 +113,7 @@
   "label": "Current AI lacks genuine understanding or thinking and is missing essential components of intelligence.",
   "members": [
    "C3-01",
+   "C8-01",
    "E1-01"
   ]
  },
@@ -130,7 +132,8 @@
   "label": "LLMs and their reasoning break down outside their training distribution.",
   "members": [
    "C2-04",
-   "C3-04"
+   "C3-04",
+   "C8-05"
   ]
  },
  {
@@ -906,7 +909,8 @@
   "label": "Future AI will learn continually rather than being frozen after training, often as networks of interacting agents.",
   "members": [
    "C6-07",
-   "C6-13"
+   "C6-13",
+   "C8-03"
   ]
  },
  {
@@ -1491,7 +1495,8 @@
   "label": "Development of superintelligence should be prohibited or halted worldwide until it can be done safely.",
   "members": [
    "B5-14",
-   "B6-03"
+   "B6-03",
+   "B7-01"
   ]
  },
  {
@@ -1575,6 +1580,7 @@
   "label": "Prioritise defensive, decentralising and resilience-building technologies that help whatever AI's trajectory.",
   "members": [
    "C1-11",
+   "C7-08",
    "E4-13",
    "E4-14"
   ]
@@ -2292,6 +2298,7 @@
   "members": [
    "B2-07",
    "B3-07",
+   "B7-06",
    "D3-05",
    "D6-15",
    "D6-16",
@@ -2584,7 +2591,9 @@
   "q": 4,
   "label": "Expected-utility and probability-forecasting approaches to AI x-risk are unviable because the probabilities have no meaningful reference class or model; the nuclear-weapons analogy is also wrong for civilian AI risk.",
   "members": [
-   "C1-19"
+   "C1-19",
+   "C7-01",
+   "C7-10"
   ]
  },
  {
@@ -2866,5 +2875,248 @@
   "members": [
    "E7-09"
   ]
+ },
+ {
+  "cluster_id": "Q1-083",
+  "q": 1,
+  "label": "The supply chain for advanced AI chips is extremely concentrated, with single firms (such as TSMC and ASML) at key steps, which makes halting new chip production feasible with modest monitoring.",
+  "members": [
+   "B7-03"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-084",
+  "q": 1,
+  "label": "Frontier AI datacenters are so large and power-hungry that states could find and monitor all of them, for as long as training a cutting-edge model takes more than about 100,000 chips.",
+  "members": [
+   "B7-04"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-085",
+  "q": 1,
+  "label": "There is no reference class for extinction from AI, so estimates based on past events cannot work.",
+  "members": [
+   "C7-02"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-086",
+  "q": 1,
+  "label": "Expert estimates of AI extinction risk vary by orders of magnitude: in the best-run tournament, high-end AI experts and low-end superforecasters differed at least a hundredfold.",
+  "members": [
+   "C7-03"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-087",
+  "q": 1,
+  "label": "Track records cannot reveal which forecasters to trust on extinction risk, because scoring rules cannot detect systematic overestimation of tail risks.",
+  "members": [
+   "C7-05"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-088",
+  "q": 1,
+  "label": "LLMs have no goal and no ground truth about the world, so they cannot learn continually from experience the way reinforcement-learning agents can.",
+  "members": [
+   "C8-02"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-089",
+  "q": 1,
+  "label": "The past 10 to 15 years of AI progress came from many small and medium improvements rather than big paradigm shifts, which is one reason the current approach may keep going a long way.",
+  "members": [
+   "D7-01"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-090",
+  "q": 1,
+  "label": "Hallucination, the gap between what models can do and what they do reliably, and overconfidence remain unsolved problems for today's models.",
+  "members": [
+   "D7-02"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-091",
+  "q": 1,
+  "label": "Returns from scaling up pre-training appear to be slowing while the cost of each step reaches hundreds of millions of dollars.",
+  "members": [
+   "D7-03"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-092",
+  "q": 1,
+  "label": "AI is already beginning to speed up AI research itself, with meaningful early signs.",
+  "members": [
+   "D7-04"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q1-093",
+  "q": 1,
+  "label": "AI systems are starting to notice when a scenario looks like a test, which can defeat the purpose of testing them.",
+  "members": [
+   "D7-07"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q2-096",
+  "q": 2,
+  "label": "Stopping AI development gets harder every month, as chips spread and algorithms improve, and it may eventually become impossible for governments to stop superintelligence.",
+  "members": [
+   "B7-07"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q2-097",
+  "q": 2,
+  "label": "Succession to digital intelligence or AI-augmented humans is inevitable: humanity has no unified control, researchers will work out intelligence, it won't stop at human level, and the most intelligent things gain resources and power.",
+  "members": [
+   "C8-06"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q2-098",
+  "q": 2,
+  "label": "Within that succession there could be good outcomes as well as bad ones.",
+  "members": [
+   "C8-07"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q2-099",
+  "q": 2,
+  "label": "Whether AI improving AI produces runaway growth depends on bottlenecks such as errors that need human review, research judgment and real-world experiments; it is a wait-and-see question.",
+  "members": [
+   "D7-05"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q2-100",
+  "q": 2,
+  "label": "Strong commercial incentives make highly autonomous, general AI systems the default outcome if they are technically possible and nothing significant intervenes.",
+  "members": [
+   "D7-08"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q3-087",
+  "q": 3,
+  "label": "Because no one knows where the critical capability thresholds are, preventing superintelligence amounts to stopping AI research and development entirely.",
+  "members": [
+   "B7-02"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q3-088",
+  "q": 3,
+  "label": "Legal bans on certain AI research and publication, export controls and social taboos could dramatically slow algorithmic progress.",
+  "members": [
+   "B7-05"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q3-089",
+  "q": 3,
+  "label": "A ban works best if world leaders understand that racing to superintelligence means their own deaths, since governments would then be much less likely to run secret projects.",
+  "members": [
+   "B7-08"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q3-090",
+  "q": 3,
+  "label": "Forecasting has a role in AI policy for milestones and economic impacts, which are more measurable, backed by better benchmarks and naturalistic evaluation, rather than for existential risk.",
+  "members": [
+   "C7-07"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q3-091",
+  "q": 3,
+  "label": "People should try to make the future good but recognize their limits, avoid feeling entitled to stay in charge because they were here first, and focus on what they can control in their own lives.",
+  "members": [
+   "C8-08"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q4-078",
+  "q": 4,
+  "label": "Forecasters of AI extinction risk draw on no special knowledge or models; their rationales are the same speculation anyone engages in.",
+  "members": [
+   "C7-04"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q4-079",
+  "q": 4,
+  "label": "AI extinction risk estimates are likely inflated, because AI researchers and forecasters are selected for belief in AI's power and x-risk worries, and in the safety community a high p(doom) signals identity.",
+  "members": [
+   "C7-06"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q4-080",
+  "q": 4,
+  "label": "Surveys that aggregate researchers' numbers on AI risk are misinformative and should be ignored by policymakers; forecasts should come with their process and evidence.",
+  "members": [
+   "C7-09"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q4-081",
+  "q": 4,
+  "label": "Using LLMs as the foundation for future experiential learning is the wrong starting point, because approaches built on human knowledge have always been overtaken by truly scalable methods.",
+  "members": [
+   "C8-04"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q4-082",
+  "q": 4,
+  "label": "The view of AI as a tool we will stay in control of is a reasonable starting point, but if the technology keeps progressing it may stop looking like a tool and look more like an optimization process or a 'second species'.",
+  "members": [
+   "D7-09"
+  ],
+  "added_in": "extension"
+ },
+ {
+  "cluster_id": "Q4-083",
+  "q": 4,
+  "label": "Arguments framed around AGI timelines and p(doom) are less productive than breaking the disagreement into specific technical debates.",
+  "members": [
+   "D7-10"
+  ],
+  "added_in": "extension"
  }
 ]

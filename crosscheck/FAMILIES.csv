@@ -1,0 +1,13 @@
+tool,family,note
+chatgpt,OpenAI,
+copilot,OpenAI,Microsoft 365 Copilot runs OpenAI models
+duckai,OpenAI,Duck.ai model as shown in the app; change the row if another model was picked
+siri,OpenAI,Apple's ChatGPT hand-off
+gemini,Google,
+grok,xAI,
+deepseek,DeepSeek,
+perplexity,Perplexity (model varies),record the model shown in RUN_LOG.csv; count it under that model's family if it names one
+mistral,Mistral,
+llama,Meta,
+qwen,Alibaba,
+claude,Anthropic,same family as the pipeline: never counts as independent

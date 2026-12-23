@@ -69,7 +69,7 @@ for q in (1, 2, 3, 4):
         body = PROMPT.format(n=len(ids), topic=QN[q], rule=RULE[g], items=items)
         words = len(body.split())
         md = [f"# Pack F: re-cluster Q{q}, {g} grouping", "",
-              f"{len(ids)} counted claims, about {words} words. Paste everything inside the box into a tool from another model family. Then paste its whole reply into the chat, starting with the tool's name and this batch, for example \"Gemini, recluster Q{q} {g}\".", "",
+              f"{len(ids)} counted claims, about {words} words. Paste everything inside the box into a tool from another model family. Then return its whole reply as crosscheck/HANDOFF.md says: job F-Q{q}-{g}, saved as INTAKE/raw/other-ai/clusters/<tool>-Q{q}-{g}.txt, or pasted in the chat starting with the tool's name and the job, for example \"Gemini, F-Q{q}-{g}\".", "",
               "````", body.rstrip(), "````", ""]
         open(os.path.join(out, f"recluster-Q{q}-{g}.md"), "w", encoding="utf-8").write("\n".join(md))
 with open(os.path.join(out, "key.json"), "w", encoding="utf-8") as fh:

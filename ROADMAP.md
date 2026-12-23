@@ -8,7 +8,7 @@ The five fixes adopted from the outside review, in the order Steve chose, plus o
 
 | Step | What | Status |
 |---|---|---|
-| 1 | Quote before counting: a claim enters counts only with a supporting passage confirmed on the page | Web pages and arXiv papers done (<!--n:claims_counted-->506<!--/n--> of <!--n:claims_total-->601<!--/n--> claims pass, Dec 19); write-ups and report rebuilt from checked claims only; the PDF sources wait for the local snapshot step on Steve's Mac |
+| 1 | Quote before counting: a claim enters counts only with a supporting passage confirmed on the page | Web pages and arXiv papers done (<!--n:claims_counted-->553<!--/n--> of <!--n:claims_total-->648<!--/n--> claims pass, Dec 19); write-ups and report rebuilt from checked claims only; the PDF sources wait for the local snapshot step on Steve's Mac |
 | 2 | Human check of the extraction. Version 2 (Dec 22, after the second review round): support and fidelity on a 43-claim stratified sample, whole-source coding of A3 and C2 for recall, a second coder for agreement | Guide, sample and scoring scripts ready; waiting on coding |
 | 3 | Rename "originality candidates" to "single-source claims" and separate any novelty judgment | Done (Dec 19): counts now by author, gated, in results/ |
 | 4 | Test independence at the extraction layer: packs for free tools (independent extraction of the five people-check sources; missed gems among set-aside claims) | Packs ready (kit/OTHER_AI_PACKS.md); waiting on runs |

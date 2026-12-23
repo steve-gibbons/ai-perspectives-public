@@ -20,6 +20,9 @@ Usage: python3 tools/pool_sensitivity.py <repo_root>
 Writes results/POOL_SENSITIVITY.md and results/pool_sensitivity.json.
 """
 import collections, json, os, random, statistics, sys
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import linked
 
 root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
 SEED = "ai-perspectives pool sensitivity v1 2026-12-22"
@@ -34,9 +37,7 @@ for L in "ABCDE":
         for c in s["claims"]:
             if status[c["cid"]]["gate"] == "counted":
                 claim_src[c["cid"]] = s["id"]
-auth = {}
-for sid, s in src.items():
-    auth[sid] = next((o for o in auth if src[o]["author"] == s["author"]), sid)
+auth = linked.author_ids(src, root)  # one voice per person or organization (tools/linked.py)
 cluster = {}
 for k in J("results/clusters.json"):
     for m in k["members"]:

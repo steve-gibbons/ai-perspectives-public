@@ -16,15 +16,17 @@ Writes results/single_source_claims.md, results/shared_claims.md and
 results/single_source_by_source.md.
 """
 import json, sys, collections, os
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import linked
 base = sys.argv[1] if len(sys.argv) > 1 else "."
 src, claims = {}, {}
 for L in "ABCDE":
     for s in json.load(open(f"{base}/extractions/{L}.json")):
         src[s["id"]] = s
         for c in s["claims"]: claims[c["cid"]] = (s["id"], c)
-AUTH = {}
-for sid, s in src.items():
-    AUTH[sid] = next((o for o in AUTH if src[o]["author"] == s["author"]), sid)
+# one voice: same exact author string or same person or organization (tools/linked.py RULE_TIER)
+AUTH = linked.author_ids(src, base)
 status = json.load(open(f"{base}/provenance/claim_status.json"))
 ok = {cid for cid, v in status.items() if v["gate"] == "counted"}
 rows = []

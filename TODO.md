@@ -21,7 +21,8 @@
 
 ## From the revised threat model (Dec 19)
 - [ ] When the cross-checks run, report agreement as independent voices (Siri plus ChatGPT as one; note any tool that relays another vendor's model).
-- [ ] Re-check the seven monitored sources (B1, B4, B5, B6, D2, E7, F12) before the first outside release.
+- [x] Decide whether linked voices change the counting rule: decided Dec 22, same person or organization counts as one voice, the other measures shown beside it (DECISION-LINKED-VOICES-RULE.proposed.md).
+- [ ] Re-check the <!--n:sources_monitored-->13<!--/n--> monitored sources (<!--n:sources_monitored_ids-->B1, B4, B5, B6, B7, C7, C8, D2, D7, E7, F12, F14, F15<!--/n-->) before the first outside release.
 - [ ] Decide how to handle public participants in the tally (identity, one entry per person per run) before opening the kit widely.
 - [ ] Widen the speculative stream beyond Anglophone, mostly dystopian works, including at least one work that stages a market-governed AI world going well.
 

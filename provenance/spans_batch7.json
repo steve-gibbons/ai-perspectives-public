@@ -1,0 +1,425 @@
+[
+ {
+  "cid": "B7-01",
+  "span": "we believe that the only real path forward is for humanity to globally ban advanced AI development for a long period of time.",
+  "url": "https://ifanyonebuildsit.com/13",
+  "note": "Chapter 13 resources index. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B7-02",
+  "span": "And because we don’t know where the critical thresholds are, that essentially amounts to stopping AI research and development entirely.",
+  "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+  "note": "Opening section; the page calls its measures first-draft sketches, not authoritative. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B7-03",
+  "span": "The supply chain for producing advanced AI chips is extremely concentrated.",
+  "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+  "note": "Section 'Preventing the Creation of More and Better AI Chips'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B7-04",
+  "span": "Large datacenters and their related power infrastructure are so massive that they can be identified by orbiting satellites.",
+  "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+  "note": "Section 'Preventing the Usage of More and Better AI Chips'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B7-05",
+  "span": "Legal and social interventions could likely dramatically slow algorithmic progress.",
+  "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+  "note": "Section 'Preventing Algorithmic Progress'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B7-06",
+  "span": "Given the myopic monetary incentives and the observed behavior of the labs to date, external legal restrictions seem extremely likely to be necessary,",
+  "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+  "note": "Section 'Preventing Algorithmic Progress'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B7-07",
+  "span": "Eventually, it may be impossible for the world’s governments to stop the development of superintelligent AI systems.",
+  "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+  "note": "Section 'The Longer We Wait, the Harder It Gets'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "B7-08",
+  "span": "Governments are much less likely to run secret ASI research projects if they correctly see that this amounts to loading a gun,",
+  "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+  "note": "Section 'Preventing Algorithmic Progress'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-01",
+  "span": "Our central claim is that AI x-risk forecasts are far too unreliable to be useful for policy, and in fact highly misleading.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Opening of the reposted essay. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-02",
+  "span": "For existential risk from AI, there is no reference class, as it is an event like no other.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Section on inductive estimation. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-03",
+  "span": "In other words, the 75th percentile AI expert forecast and the 25th percentile superforecaster forecast differ by at least a factor of 100.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Section on subjective probabilities. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-04",
+  "span": "But we should be clear that when it comes to AI x-risk, forecasters aren’t drawing on any special knowledge, evidence, or models that make their hunches more credible than yours or ours or anyone else’s.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Section on subjective probabilities. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-05",
+  "span": "We can quibble with the assumptions here but the point is that if a forecaster systematically overestimates tail risks, it is simply empirically undetectable.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Section on measuring forecast skill. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-06",
+  "span": "There are many reasons why forecasters might systematically overestimate AI x-risk.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Section 'There are many reasons why risk estimates may be systematically inflated'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-07",
+  "span": "Forecasting AI milestones, such as performance on certain capability benchmarks or economic impacts, is more achievable and meaningful.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Section on milestone forecasts. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-08",
+  "span": "Instead, governments should adopt policies that are compatible with a range of possible estimates of AI risk, and are on balance helpful even if the risk is negligible.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Concluding thoughts. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-09",
+  "span": "On the other hand, simply surveying a bunch of researchers and presenting aggregate numbers is misinformative and should be ignored by policymakers.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Concluding thoughts. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C7-10",
+  "span": "It would be incredibly unwise to make world-changing policy decisions based on so little evidence.",
+  "url": "https://www.normaltech.ai/p/p-doom",
+  "note": "Section on Pascal's wager. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-01",
+  "span": "They have the ability to predict what a person would say. They don’t have the ability to predict what will happen.",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Are LLMs a dead end?', 00:01:38. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-02",
+  "span": "There’s no ground truth in large language models because you don’t have a prediction about what will happen next.",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Are LLMs a dead end?', 00:03:12. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-03",
+  "span": "Yet, I expect there to be systems that can learn from experience. Which could perform much better and be much more scalable.",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Are LLMs a dead end?', 00:09:41. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-04",
+  "span": "They get their lunch eaten by the methods that are truly scalable.",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Are LLMs a dead end?', 00:11:58. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-05",
+  "span": "We know deep learning is really bad at this.",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Current architectures generalize poorly out of distribution'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-06",
+  "span": "I do think succession to digital intelligence or augmented humans is inevitable.",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Succession to AI'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-07",
+  "span": "But within that set of possibilities, there could be good outcomes as well as less good outcomes, bad outcomes.",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Succession to AI'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "C8-08",
+  "span": "I think we want to avoid the feeling of entitlement, avoid the feeling of, “Oh, we are here first, we should always have it in a good way.”",
+  "url": "https://www.dwarkesh.com/p/richard-sutton",
+  "note": "Section 'Succession to AI'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-01",
+  "span": "all of the progress we've seen over the past 10-15 years has not come from big paradigm shifts or big breakthroughs, but instead these different small- to medium-size improvements.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 1, 'Arguments for quite far'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-02",
+  "span": "There are some really big issues that have repeatedly caused problems for GPTs and that are still unsolved today.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 1, 'Arguments for not much further'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-03",
+  "span": "it does seem like the value of continuing to scale that is slowing a little bit.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 1, 'Pre-training scaling slowing'. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-04",
+  "span": "Good was talking about this like 60 years ago, but now just the last few years, we're starting to see really meaningful signs of this.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 2. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-05",
+  "span": "But if you hit other bottlenecks, if there are other things that will slow things down, then you might not get that kind of hockey stick recursive growth.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 2. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-06",
+  "span": "we really don't have that component-by-component understanding that we're used to having with technologies",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 3. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-07",
+  "span": "is AI systems that notice and remark on the fact that a testing situation that they're put in, some strange hypothetical, seems like it's a test.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 3, situational awareness. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-08",
+  "span": "But I think the default path we should expect is that there are really strong incentives to do that, and so if it's technically possible, and we don't have some kind of significant intervention, those are the kind of systems that we're going to get.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 3. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-09",
+  "span": "I think these are reasons to expect that if the technology keeps progressing, it may stop looking like a tool and look like something a little bit different, maybe more like, people will sometimes say, a ‘second species.’",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Debate 3. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "D7-10",
+  "span": "So in other words, we're not going to talk about timelines to AGI, and we're not going to talk about p(doom), because I think both of those are not as productive.",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "note": "Introduction of the talk. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F14-01",
+  "span": "Our results show that o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, and Llama 3.1 405B all demonstrate in-context scheming capabilities.",
+  "url": "https://arxiv.org/abs/2412.04984",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F14-02",
+  "span": "For example, models strategically introduce subtle mistakes into their responses, attempt to disable their oversight mechanisms, and even exfiltrate what they believe to be their model weights to external servers.",
+  "url": "https://arxiv.org/abs/2412.04984",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F14-03",
+  "span": "When o1 has engaged in scheming, it maintains its deception in over 85% of follow-up questions and often remains deceptive in multi-turn interrogations.",
+  "url": "https://arxiv.org/abs/2412.04984",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F14-04",
+  "span": "Analysis of the models' chains-of-thought reveals that models explicitly reason about these deceptive strategies, providing evidence that the scheming behavior is not accidental.",
+  "url": "https://arxiv.org/abs/2412.04984",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F14-05",
+  "span": "We observe cases where Claude 3.5 Sonnet strategically underperforms in evaluations in pursuit of being helpful, a goal that was acquired during training rather than in-context.",
+  "url": "https://arxiv.org/abs/2412.04984",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F14-06",
+  "span": "Our findings demonstrate that frontier models now possess capabilities for basic in-context scheming, making the potential of AI agents to engage in scheming behavior a concrete rather than theoretical concern.",
+  "url": "https://arxiv.org/abs/2412.04984",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F15-01",
+  "span": "it remains unclear whether their mathematical reasoning capabilities have genuinely advanced, raising questions about the reliability of the reported metrics",
+  "url": "https://arxiv.org/abs/2410.05229",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F15-02",
+  "span": "the performance of all models declines when only the numerical values in the question are altered in the GSM-Symbolic benchmark",
+  "url": "https://arxiv.org/abs/2410.05229",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F15-03",
+  "span": "their performance significantly deteriorates as the number of clauses in a question increases",
+  "url": "https://arxiv.org/abs/2410.05229",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F15-04",
+  "span": "Adding a single clause that seems relevant to the question causes significant performance drops (up to 65%) across all state-of-the-art models",
+  "url": "https://arxiv.org/abs/2410.05229",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ },
+ {
+  "cid": "F15-05",
+  "span": "We hypothesize that this decline is because current LLMs cannot perform genuine logical reasoning; they replicate reasoning steps from their training data.",
+  "url": "https://arxiv.org/abs/2410.05229",
+  "note": "Abstract. Confirmed Dec 22 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-22"
+ }
+]

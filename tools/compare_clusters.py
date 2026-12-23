@@ -20,6 +20,9 @@ Usage: python3 tools/compare_clusters.py <repo_root>
 Writes crosscheck/recluster/COMPARISON.md.
 """
 import collections, glob, json, os, re, sys
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import linked
 from math import comb
 
 root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
@@ -30,9 +33,7 @@ src = {}
 for L in "ABCDE":
     for s in J(f"extractions/{L}.json"):
         src[s["id"]] = s
-auth = {}
-for sid, s in src.items():
-    auth[sid] = next((o for o in auth if src[o]["author"] == s["author"]), sid)
+auth = linked.author_ids(src, root)  # one voice per person or organization (tools/linked.py)
 author = lambda cid: auth[cid.split("-")[0]]
 
 claude = {}
@@ -100,7 +101,7 @@ md = ["# Re-clustering by other model families (Pack F)", "",
       f"({round(100 * sum(claude_single_q.values()) / len(claude_all))}%). By question: " +
       "; ".join(f"{q} {claude_single_q[q]} of {len(v)}" for q, v in key.items()) + ".", ""]
 if not runs:
-    md.append("No re-clustering runs yet. Pack F is in crosscheck/recluster/; paste replies into the chat as \"<tool>, recluster Q<n> <fine|broad>\".")
+    md.append("No re-clustering runs yet. Pack F is in crosscheck/recluster/; see crosscheck/HANDOFF.md and the job board, crosscheck/JOBS.md.")
 else:
     md += ["| tool | grouping | question | single-source | Claude | pair precision | pair recall | F1 | adjusted Rand | problems |",
            "|---|---|---|---|---|---|---|---|---|---|"]

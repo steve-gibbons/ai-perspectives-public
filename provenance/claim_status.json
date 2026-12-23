@@ -1229,6 +1229,54 @@
   "gate": "counted",
   "evidence": "browser-verified span (provisional)"
  },
+ "B7-01": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "B7-02": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "B7-03": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "B7-04": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "B7-05": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "B7-06": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "B7-07": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "B7-08": {
+  "source": "B7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
  "C1-01": {
   "source": "C1",
   "status": "derived",
@@ -1763,6 +1811,114 @@
   "gate": "counted",
   "evidence": "browser-verified span (provisional)"
  },
+ "C7-01": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-02": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-03": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-04": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-05": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-06": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-07": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-08": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-09": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C7-10": {
+  "source": "C7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-01": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-02": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-03": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-04": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-05": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-06": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-07": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "C8-08": {
+  "source": "C8",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
  "D1-01": {
   "source": "D1",
   "status": "quarantined",
@@ -2293,6 +2449,66 @@
  },
  "D6-18": {
   "source": "D6",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-01": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-02": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-03": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-04": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-05": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-06": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-07": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-08": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-09": {
+  "source": "D7",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "D7-10": {
+  "source": "D7",
   "status": "derived",
   "gate": "counted",
   "evidence": "browser-verified span (provisional)"
@@ -3601,6 +3817,72 @@
  },
  "F13-10": {
   "source": "F13",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F14-01": {
+  "source": "F14",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F14-02": {
+  "source": "F14",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F14-03": {
+  "source": "F14",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F14-04": {
+  "source": "F14",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F14-05": {
+  "source": "F14",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F14-06": {
+  "source": "F14",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F15-01": {
+  "source": "F15",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F15-02": {
+  "source": "F15",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F15-03": {
+  "source": "F15",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F15-04": {
+  "source": "F15",
+  "status": "derived",
+  "gate": "counted",
+  "evidence": "browser-verified span (provisional)"
+ },
+ "F15-05": {
+  "source": "F15",
   "status": "derived",
   "gate": "counted",
   "evidence": "browser-verified span (provisional)"

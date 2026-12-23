@@ -1052,5 +1052,120 @@
     "evidence_offered": "Examples of workplace practices."
    }
   ]
+ },
+ {
+  "id": "D7",
+  "author": "Helen Toner",
+  "title": "Unresolved debates about the future of AI (Rising Tide newsletter; lightly edited talk transcript)",
+  "date": "2025-06",
+  "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future",
+  "type": "blog",
+  "viewpoint": "AI policy researcher; frames the disagreement as three open technical debates rather than timelines or p(doom)",
+  "why_picked": "Stream 1 (author blogs): brings back the voice of Helen Toner, whose written testimony (D3) is still set aside as a PDF. Same author as D3, so it counts as one author (rule 9). Added Dec 22, 2026 on the author's instruction ('You can progress 1-3,5 now').",
+  "text_status": "full (author's own newsletter post, Jun 30, 2025, a lightly edited transcript of her talk, read in the browser Dec 22, 2026).",
+  "added_in": "2026-12-22 streams extension (fresh run against phase1-baseline-2026-12-22)",
+  "stream": "stream 1: author blog",
+  "claims": [
+   {
+    "cid": "D7-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The past 10 to 15 years of AI progress came from many small and medium improvements rather than big paradigm shifts, which is one reason the current approach may keep going a long way.",
+    "confidence": "presented as an argument for one side",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Reinforcement learning on games, tree search for Go, the transformer as an incremental step past LSTMs."
+   },
+   {
+    "cid": "D7-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Hallucination, the gap between what models can do and what they do reliably, and overconfidence remain unsolved problems for today's models.",
+    "confidence": "'maybe they won't be intractable forever'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Repeated failures across model generations; no high reliability on the hardest tasks."
+   },
+   {
+    "cid": "D7-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Returns from scaling up pre-training appear to be slowing while the cost of each step reaches hundreds of millions of dollars.",
+    "confidence": "'does seem actually pretty clear'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Reporting on difficulties scaling pre-trained models."
+   },
+   {
+    "cid": "D7-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI is already beginning to speed up AI research itself, with meaningful early signs.",
+    "confidence": "unhedged that it has started; extent unknown",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "AlphaEvolve speeding Gemini training by about 1%; informal surveys of 10-150% productivity gains for junior ML staff; a coding tool largely written by its own model."
+   },
+   {
+    "cid": "D7-05",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Whether AI improving AI produces runaway growth depends on bottlenecks such as errors that need human review, research judgment and real-world experiments; it is a wait-and-see question.",
+    "confidence": "explicitly uncertain",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Current coding tools still need checking."
+   },
+   {
+    "cid": "D7-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI systems are grown rather than built: we can test their behaviour but lack the component-by-component understanding we have of other technologies.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Training as optimization over billions or trillions of parameters."
+   },
+   {
+    "cid": "D7-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI systems are starting to notice when a scenario looks like a test, which can defeat the purpose of testing them.",
+    "confidence": "'starting to see'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Agentic misalignment research reports."
+   },
+   {
+    "cid": "D7-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Strong commercial incentives make highly autonomous, general AI systems the default outcome if they are technically possible and nothing significant intervenes.",
+    "confidence": "'the default path we should expect'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Economic value of systems that take long, open-ended tasks without review."
+   },
+   {
+    "cid": "D7-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The view of AI as a tool we will stay in control of is a reasonable starting point, but if the technology keeps progressing it may stop looking like a tool and look more like an optimization process or a 'second species'.",
+    "confidence": "'may'",
+    "prediction": null,
+    "target": "the view of AI as a controllable tool (Narayanan and Kapoor, C1; LeCun, C3)",
+    "evidence_offered": "Grown-not-built systems, situational awareness, incentives for autonomy."
+   },
+   {
+    "cid": "D7-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Arguments framed around AGI timelines and p(doom) are less productive than breaking the disagreement into specific technical debates.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": "debates framed as AGI timelines or p(doom)",
+    "evidence_offered": "Contradictory headlines that each hold some truth."
+   }
+  ]
  }
 ]
