@@ -2,6 +2,7 @@
 
 ## Gap 1: verify the outcomes of predictions already due
 - [ ] For each prediction in `results/predictions.json` listed as passed or due in 2026 in `results/disagreements.md` (16 entries; the 8 with machine-readable years are batched in `crosscheck/batches/predictions-due.md`, so add the other 8 by hand), find a primary source for the outcome (official statistics, the lab's own announcement, a peer-reviewed or expert assessment). Record the link, the date read, and a verdict: met, partly met, missed, too early, or can't tell.
+  - **2026-12-25 agent draft:** First public-source pass on the 8-item machine-readable batch is in `results/prediction_outcomes_draft_2026-12.md` (candidate status). Still needs independent multi-family checks and author ruling before any update to disagreements.md / REPORT.md.
 - [ ] Have at least two people or tools check each verdict independently (prompt C in `kit/CROSS_CHECK_KIT.md`). Where they disagree, a person decides and writes down why.
 - [ ] Replace the pilot's quick-search notes in `results/disagreements.md` and `REPORT.md` with the verified entries.
 - [ ] Set a recurring review date (for example, each January) for predictions that fall due that year.
