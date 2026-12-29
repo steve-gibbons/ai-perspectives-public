@@ -26,6 +26,7 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 
 ## Start here
 
+- **[releases/PRELIMINARY-UPDATE-2026-12-29.md](releases/PRELIMINARY-UPDATE-2026-12-29.md)**: preliminary observations from the December 29 working copy (63 sources), labeled as preliminary; the selection rules behind it are not yet signed.
 - **[REPORT.md](REPORT.md)**: the full write-up (summary, one section per question, disagreements map, shared blind spots, research vs commentary, historical parallels, tracked predictions, candidate books, participant kit, methods and limits).
 - **[sources.md](sources.md)** / [sources.csv](sources.csv): the <!--n:sources_total-->50<!--/n--> sources, with links, dates, why each was picked and how much was read.
 - **[kit/PARTICIPANT_KIT.md](kit/PARTICIPANT_KIT.md)**: how anyone with a chat AI can add their own angle and have it checked by a shared critic prompt.
