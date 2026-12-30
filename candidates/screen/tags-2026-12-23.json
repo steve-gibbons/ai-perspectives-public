@@ -1,0 +1,270 @@
+{
+ "https://arxiv.org/html/2509.06176v2": {
+  "questions": [],
+  "title": "Weuts et al., AI Governance in Higher Education: a course design (arXiv, Sep 2025)",
+  "note": "Its claims are about how AI ethics and governance are taught, not about AI itself; the first-page reading listed Q1, Q3 and Q4 in that narrower sense, which Claude does not count.",
+  "linked": ""
+ },
+ "https://yalereview.org/folio-what-was-ai": {
+  "questions": [
+   1
+  ],
+  "title": "Meghan O'Rourke (ed.), What Was AI? A Folio on Life in the Age of LLMs (Yale Review, Jun 8, 2026)",
+  "note": "The editor's introduction answers Q1 only. The folio holds nine pieces (among them Melanie Mitchell, \"Jagged Intelligence\", an earlier alternate) that would each be screened on their own; free access not confirmed.",
+  "linked": ""
+ },
+ "https://electrictype.substack.com/p/artificial-intelligence": {
+  "questions": [],
+  "title": "The Electric Typewriter, Artificial Intelligence (a reading list, Mar 2026)",
+  "note": "A curated list, so a pointer, not a source.",
+  "linked": "",
+  "class_override": "pointer"
+ },
+ "https://escp.eu/sites/default/files/academ_attachments/contrib_410423_attachment_409205.pdf": {
+  "questions": [
+   1,
+   4
+  ],
+  "title": "Kenneth Krushel, To Tell the Truth: Five voices, five competing realities (ESCP Impact Paper, draft, 2026)",
+  "note": "Draft, not refereed; publication date not stated on the first pages (cites April 2026 events), so draft rule 3 needs checking.",
+  "linked": ""
+ },
+ "https://ojs.aaai.org/index.php/IASEAI/article/download/43062/50622/47167": {
+  "questions": [
+   1,
+   3
+  ],
+  "title": "Scher, Abecassis, Barnett, Abeyta (MIRI), An International Agreement to Prevent the Premature Creation of Artificial Superintelligence (IASEAI'26; arXiv 2511.10783)",
+  "note": "The arXiv edition is free (draft rule 5 would read it there).",
+  "linked": "MIRI: same organization as B5 and B7 (register L02, tier 1), so it would count as the same voice"
+ },
+ "https://www.arxiv.org/pdf/2511.10783": {
+  "questions": [
+   3
+  ],
+  "title": "Same paper, arXiv edition",
+  "note": "Same work as q3#1 under another address.",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://arxiv.org/pdf/2605.13634": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Negele, Juijn, Shamir et al., Europe and the Geopolitics of AGI: The Need for a Preparedness Plan (RAND Europe report Dec 2025; arXiv May 2026)",
+  "note": "European authors and focus: a possible group E source. CC BY-NC-ND on arXiv.",
+  "linked": "RAND: one of three RAND hits; draft rule 8 allows two sources per organization"
+ },
+ "https://www.rand.org/content/rand/pubs/perspectives/PEA4448-1": {
+  "questions": [
+   3
+  ],
+  "title": "Predd, Baker, Boudreaux, Geist, Chessen, Finding Common Ground in AGI Strategy Debates (RAND, Mar 9, 2026)",
+  "note": "",
+  "linked": "RAND"
+ },
+ "https://forum.effectivealtruism.org/posts/3CmJLGyZFzxWGKkAE/agi-governance-through-multi-sovereign-deterrence-": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Armand Bosquillon de Jenlis, AGI Governance Through Multi-Sovereign Deterrence and Compute Control: Europe's Strategic Role (EA Forum, Jun 30, likely 2026)",
+  "note": "The page shows no year (draft rule 3 needs checking); the full report is a linked Google Doc. European focus.",
+  "linked": ""
+ },
+ "https://arxiv.org/pdf/2311.09452v4": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Anthony Aguirre, Keep the Future Human (essay, Mar 5, 2025)",
+  "note": "Also published as a web essay by its author.",
+  "linked": "Aguirre leads the Future of Life Institute, which issued B6: a possible same-organization tie to document before any pick"
+ },
+ "https://www.rand.org/pubs/perspectives/PEA4178-1.html": {
+  "questions": [
+   2
+  ],
+  "title": "Chessen and Chowdhury, Pivots and Pathways on the Road to AGI Futures (RAND, Oct 14, 2025)",
+  "note": "Scenarios rather than a forecast of their own.",
+  "linked": "RAND"
+ },
+ "https://committees.parliament.uk/writtenevidence/169974/html/": {
+  "questions": [
+   3
+  ],
+  "title": "Miotti and Leahy (ControlAI), written evidence to the Commons AI security inquiry (Oct 13, 2026)",
+  "note": "Written evidence to a committee is hearing text, a stream the author has not approved (stream 4).",
+  "linked": ""
+ },
+ "https://www.rand.org/pubs/perspectives/PEA4347-1.html": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Frelinger and Mueller, The AGI Rideout Strategy (RAND, Apr 27, 2026)",
+  "note": "",
+  "linked": "RAND"
+ },
+ "https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/": {
+  "questions": [
+   1,
+   2,
+   3
+  ],
+  "title": "Ira Helfand, Philip Webber and others, An Open Letter to Frontier AI Lab Engineers and Researchers (The Nation, Dec 8, 2026)",
+  "note": "The letter in full; its own site is named on the page. Access may vary (the page shows mixed paywall signals).",
+  "linked": "No corpus author among the lead signers found"
+ },
+ "https://news.harvard.edu/gazette/books/the-agi-chronicles/": {
+  "questions": [],
+  "title": "Kevin Roose, The AGI Chronicles (book listing, Harvard Gazette)",
+  "note": "A listing of about 100 words written by others, with no excerpt of the book's text.",
+  "linked": "",
+  "class_override": "not_a_work"
+ },
+ "https://www.aol.com/book-excerpt-empire-ai-karen-122832945.html": {
+  "questions": [
+   1
+  ],
+  "title": "Karen Hao, Empire of AI, Prologue (excerpt)",
+  "note": "Already screened Dec 23 on the publisher's own copy: a narrative of the November 2023 board firing; fails draft rule 2.",
+  "linked": "Register L19 uses the publisher's copy as evidence"
+ },
+ "https://www.porchlightbooks.com/blogs/news/empire-of-ai-excerpt": {
+  "questions": [
+   1
+  ],
+  "title": "Karen Hao, Empire of AI, Prologue (same excerpt)",
+  "note": "Same excerpt as q5#2.",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.lesswrong.com/posts/ZBoJaebKFEzxuhNGZ/on-dwarkesh-patel-s-podcast-with-andrej-karpathy": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Zvi Mowshowitz, On Dwarkesh Patel's Podcast With Andrej Karpathy (LessWrong, Oct 21, 2025)",
+  "note": "Mostly a commentary on Karpathy's interview; his own claims are that tooling, not intelligence, is the bottleneck and that a decade is alarmingly short.",
+  "linked": ""
+ },
+ "https://www.dwarkesh.com/i/161532341/intelligence-explosion": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Section link into the Erdil and Besiroglu episode",
+  "note": "Same work as q6#7.",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.dwarkesh.com/i/226789196/01346-the-adversarial-stance-on-china-is-dangerous": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Section link into the Kokotajlo and Erdil episode",
+  "note": "Same work as q6#5.",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil?triedRedirect=true": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Daniel Kokotajlo and Ege Erdil, AI researchers debate what we should do next (Dwarkesh Podcast transcript, Nov 27, 2026)",
+  "note": "A debate between a short-timelines and a long-timelines forecaster; both make dated predictions.",
+  "linked": "Kokotajlo is an author of B1 (same person, tier 1); Erdil is an author of F10 (same person, research paper)"
+ },
+ "https://www.dwarkesh.com/p/ege-tamay?open=false": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Ege Erdil and Tamay Besiroglu, AGI is still 30 years away (Dwarkesh Podcast transcript, Apr 17, 2025)",
+  "note": "",
+  "linked": "Both are authors of F10 (same people, research paper)"
+ },
+ "https://dwarkesh.com/p/andrej-karpathy": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Andrej Karpathy, AGI is still a decade away (Dwarkesh Podcast transcript, Oct 17, 2025)",
+  "note": "An alternate on the Dec 22 batch-2 list.",
+  "linked": "Former OpenAI (with A3), the same kind of tie as L19, to document before any pick"
+ },
+ "https://80000hours.org/podcast/episodes/agi-timelines-in-2025/": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Rob Wiblin, What the hell happened with AGI timelines in 2025? (80,000 Hours, Feb 10, 2026)",
+  "note": "Superseded by the same speaker's 2026 edition (q6#14); the newer one would be the pick.",
+  "linked": ""
+ },
+ "https://80000hours.org/podcast/episodes/2026-agi-timelines/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Rob Wiblin, What the hell happened with AGI timelines in 2026? (80,000 Hours, Aug 4, 2026)",
+  "note": "Solo episode with a full transcript on the host's site (stream 3).",
+  "linked": ""
+ },
+ "https://eregis.github.io/blog/2025/04/05/scott-alexander-dwarkesh.html": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Eric Regis, Thoughts on Scott Alexander on the Dwarkesh Podcast (blog, Apr 5, 2025)",
+  "note": "A personal blog reacting to an interview with B1's authors.",
+  "linked": ""
+ },
+ "https://abc7.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/": {
+  "title": "news report",
+  "note": "Reports a Jul 28, 2026 letter by more than 1,000 frontier-lab employees asking the US to back tools to pace automated AI development. Signers reported include Anthropic co-founders (conflict of interest for extraction by Claude)."
+ },
+ "https://fortune.com/2025/10/22/ai-superintelligence-richard-branson-prince-harry-call-for-pause/": {
+  "title": "news report",
+  "note": "Reports the FLI superintelligence statement, already in the corpus as B6."
+ },
+ "https://aljazeera.com/economy/2026/7/13/hundreds-of-experts-warn-the-world-must-prepare-now-for-ais-impact": {
+  "title": "news report",
+  "note": "Reports a Jul 13, 2026 letter by 200+ economists and AI researchers, organised by Stanford's Digital Economy Lab and led by Anton Korinek; Bengio reported among signers (tie to B3 and B4 to check)."
+ },
+ "https://www.nbcnewyork.com/news/national-international/economists-ai-economic-impact-job-displacement-risks/6524972/": {
+  "title": "news report",
+  "note": "Same economists' letter as q4#8."
+ },
+ "https://siliconangle.com/?p=798246": {
+  "title": "news report",
+  "note": "A short link on the same site as q4#15, probably the same report; not opened."
+ },
+ "https://siliconangle.com/2026/07/28/ai-researchers-call-new-tools-can-slow-automated-model-development/": {
+  "title": "news report",
+  "note": "Same frontier-lab employees' letter as q4#2; the report names the letter's own site."
+ }
+}

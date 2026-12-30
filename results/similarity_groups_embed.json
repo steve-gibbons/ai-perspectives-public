@@ -1,0 +1,8966 @@
+{
+ "method": {
+  "vectors": "sentence-transformers/all-mpnet-base-v2 at revision e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "linkage": "average, cosine",
+  "a_priori_cutoff": 0.6,
+  "shown_cutoff_post_hoc": 0.6,
+  "model": "sentence-transformers/all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "theme_cutoff": 0.45,
+  "sklearn": "1.10.0",
+  "scipy": "1.18.1",
+  "numpy": "2.5.3",
+  "claims": 597,
+  "sentence_transformers": "6.3.0",
+  "torch": "2.16.0+cu132",
+  "transformers": "5.27.1"
+ },
+ "sweep": [
+  {
+   "cutoff": 0.45,
+   "groups": 157,
+   "single_source": 110,
+   "single_source_pct": 18.4,
+   "groups_3plus_voices": 32,
+   "ari_onepass": 0.033,
+   "ari_v1": 0.013,
+   "ari_onepass_by_q": {
+    "1": 0.028,
+    "2": 0.011,
+    "3": 0.025,
+    "4": 0.026
+   }
+  },
+  {
+   "cutoff": 0.5,
+   "groups": 221,
+   "single_source": 164,
+   "single_source_pct": 27.5,
+   "groups_3plus_voices": 33,
+   "ari_onepass": 0.078,
+   "ari_v1": 0.033,
+   "ari_onepass_by_q": {
+    "1": 0.069,
+    "2": 0.065,
+    "3": 0.068,
+    "4": 0.059
+   }
+  },
+  {
+   "cutoff": 0.55,
+   "groups": 294,
+   "single_source": 228,
+   "single_source_pct": 38.2,
+   "groups_3plus_voices": 29,
+   "ari_onepass": 0.114,
+   "ari_v1": 0.057,
+   "ari_onepass_by_q": {
+    "1": 0.09,
+    "2": 0.092,
+    "3": 0.087,
+    "4": 0.214
+   }
+  },
+  {
+   "cutoff": 0.6,
+   "groups": 362,
+   "single_source": 308,
+   "single_source_pct": 51.6,
+   "groups_3plus_voices": 23,
+   "ari_onepass": 0.15,
+   "ari_v1": 0.083,
+   "ari_onepass_by_q": {
+    "1": 0.114,
+    "2": 0.115,
+    "3": 0.138,
+    "4": 0.266
+   }
+  },
+  {
+   "cutoff": 0.65,
+   "groups": 446,
+   "single_source": 408,
+   "single_source_pct": 68.3,
+   "groups_3plus_voices": 18,
+   "ari_onepass": 0.149,
+   "ari_v1": 0.119,
+   "ari_onepass_by_q": {
+    "1": 0.1,
+    "2": 0.135,
+    "3": 0.129,
+    "4": 0.231
+   }
+  },
+  {
+   "cutoff": 0.7,
+   "groups": 510,
+   "single_source": 486,
+   "single_source_pct": 81.4,
+   "groups_3plus_voices": 10,
+   "ari_onepass": 0.127,
+   "ari_v1": 0.128,
+   "ari_onepass_by_q": {
+    "1": 0.091,
+    "2": 0.127,
+    "3": 0.144,
+    "4": 0.127
+   }
+  },
+  {
+   "cutoff": 0.75,
+   "groups": 554,
+   "single_source": 540,
+   "single_source_pct": 90.5,
+   "groups_3plus_voices": 4,
+   "ari_onepass": 0.092,
+   "ari_v1": 0.108,
+   "ari_onepass_by_q": {
+    "1": 0.116,
+    "2": 0.091,
+    "3": 0.119,
+    "4": 0.021
+   }
+  }
+ ],
+ "groups": [
+  {
+   "group": "Q1-86",
+   "q": 1,
+   "members": [
+    "A1-01",
+    "B1-17",
+    "B2-03",
+    "B3-02",
+    "B4-02",
+    "B5-06",
+    "C5-05",
+    "D10-01",
+    "D5-01",
+    "D6-01",
+    "E1-04",
+    "E1-05",
+    "E3-01",
+    "E5-01",
+    "E6-05"
+   ],
+   "voices": 13,
+   "top_terms": [
+    "risks",
+    "ai",
+    "new",
+    "people",
+    "underestimate"
+   ],
+   "representative": "A1-01"
+  },
+  {
+   "group": "Q1-74",
+   "q": 1,
+   "members": [
+    "A2-01",
+    "A3-02",
+    "A6-01",
+    "A7-01",
+    "B4-01",
+    "B5-01",
+    "B6-01",
+    "B8-01",
+    "C4-01",
+    "D7-01",
+    "D7-04",
+    "D8-04"
+   ],
+   "voices": 11,
+   "top_terms": [
+    "ai",
+    "systems",
+    "progress",
+    "ai progress",
+    "leading ai"
+   ],
+   "representative": "A2-01"
+  },
+  {
+   "group": "Q1-73",
+   "q": 1,
+   "members": [
+    "B9-01",
+    "C6-01",
+    "C6-05",
+    "D7-06"
+   ],
+   "voices": 3,
+   "top_terms": [
+    "intelligence",
+    "component",
+    "prediction",
+    "computing",
+    "prediction massive"
+   ],
+   "representative": "C6-01"
+  },
+  {
+   "group": "Q1-71",
+   "q": 1,
+   "members": [
+    "B9-05",
+    "C1-03",
+    "C5-01"
+   ],
+   "voices": 3,
+   "top_terms": [
+    "generative ai",
+    "generative",
+    "meta openai",
+    "narrow ai",
+    "goal companies"
+   ],
+   "representative": "B9-05"
+  },
+  {
+   "group": "Q1-68",
+   "q": 1,
+   "members": [
+    "C1-01",
+    "E1-02",
+    "E7-01"
+   ],
+   "voices": 3,
+   "top_terms": [
+    "internet",
+    "human intelligence",
+    "human",
+    "like",
+    "intelligence"
+   ],
+   "representative": "C1-01"
+  },
+  {
+   "group": "Q1-59",
+   "q": 1,
+   "members": [
+    "D9-04",
+    "E10-04",
+    "E9-11"
+   ],
+   "voices": 3,
+   "top_terms": [
+    "developing",
+    "scale",
+    "population scale",
+    "unlocked ai",
+    "hype countries"
+   ],
+   "representative": "E10-04"
+  },
+  {
+   "group": "Q1-72",
+   "q": 1,
+   "members": [
+    "A3-01",
+    "B3-01"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "far",
+    "superintelligence",
+    "superintelligence started",
+    "takeoff digital",
+    "started"
+   ],
+   "representative": "A3-01"
+  },
+  {
+   "group": "Q1-33",
+   "q": 1,
+   "members": [
+    "B1-03",
+    "B9-07"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "sycophancy",
+    "current",
+    "suffer",
+    "suffer structural",
+    "structural problems"
+   ],
+   "representative": "B1-03"
+  },
+  {
+   "group": "Q1-42",
+   "q": 1,
+   "members": [
+    "B10-02",
+    "C7-02",
+    "C7-03"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "extinction",
+    "estimates",
+    "extinction risk",
+    "researchers report",
+    "margins ai"
+   ],
+   "representative": "C7-03"
+  },
+  {
+   "group": "Q1-84",
+   "q": 1,
+   "members": [
+    "B4-09",
+    "C10-01"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "visions remain",
+    "visions",
+    "unverified hypotheses",
+    "unverified",
+    "threats"
+   ],
+   "representative": "B4-09"
+  },
+  {
+   "group": "Q1-66",
+   "q": 1,
+   "members": [
+    "B7-03",
+    "B7-04",
+    "D10-02"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "chips",
+    "supply chain",
+    "supply",
+    "layer",
+    "chain"
+   ],
+   "representative": "B7-03"
+  },
+  {
+   "group": "Q1-85",
+   "q": 1,
+   "members": [
+    "C10-07",
+    "E7-06"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "unauthorized ai",
+    "unauthorized",
+    "behaviours",
+    "agent behaviours",
+    "ai agent"
+   ],
+   "representative": "E7-06"
+  },
+  {
+   "group": "Q1-28",
+   "q": 1,
+   "members": [
+    "C2-04",
+    "C8-05"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "distribution",
+    "training",
+    "new",
+    "wipes",
+    "transfer new"
+   ],
+   "representative": "C2-04"
+  },
+  {
+   "group": "Q1-49",
+   "q": 1,
+   "members": [
+    "C3-01",
+    "C6-08",
+    "C6-12"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "llms",
+    "breadth",
+    "intelligence",
+    "level",
+    "collective"
+   ],
+   "representative": "C3-01"
+  },
+  {
+   "group": "Q1-50",
+   "q": 1,
+   "members": [
+    "C6-06",
+    "C8-02"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "learn",
+    "llms",
+    "learning",
+    "world learn",
+    "truth world"
+   ],
+   "representative": "C6-06"
+  },
+  {
+   "group": "Q1-61",
+   "q": 1,
+   "members": [
+    "D10-03",
+    "E10-09"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "ways regionally",
+    "structured approach",
+    "regulated ai",
+    "regionally",
+    "regionally structured"
+   ],
+   "representative": "D10-03"
+  },
+  {
+   "group": "Q1-58",
+   "q": 1,
+   "members": [
+    "D4-15",
+    "E8-03"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "undercuts ai",
+    "sources undercuts",
+    "power sources",
+    "reliable power",
+    "driving reliable"
+   ],
+   "representative": "D4-15"
+  },
+  {
+   "group": "Q1-34",
+   "q": 1,
+   "members": [
+    "A2-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tests shown",
+    "tested behave",
+    "shutdown scenarios",
+    "sycophancy deception",
+    "risk lab"
+   ],
+   "representative": "A2-07"
+  },
+  {
+   "group": "Q1-10",
+   "q": 1,
+   "members": [
+    "A4-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technology",
+    "technology sources",
+    "technology technology",
+    "technology durable",
+    "sources growth"
+   ],
+   "representative": "A4-02"
+  },
+  {
+   "group": "Q1-11",
+   "q": 1,
+   "members": [
+    "A4-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "sum conflict",
+    "societies grow",
+    "stagnation leads",
+    "stagnation",
+    "decline"
+   ],
+   "representative": "A4-03"
+  },
+  {
+   "group": "Q1-67",
+   "q": 1,
+   "members": [
+    "A5-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "clusters",
+    "trillion dollar",
+    "tenfold months",
+    "tenfold",
+    "dollar"
+   ],
+   "representative": "A5-01"
+  },
+  {
+   "group": "Q1-47",
+   "q": 1,
+   "members": [
+    "A5-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "understand coming",
+    "trusting trendlines",
+    "san",
+    "trendlines",
+    "san francisco"
+   ],
+   "representative": "A5-02"
+  },
+  {
+   "group": "Q1-90",
+   "q": 1,
+   "members": [
+    "A5-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "transition rests",
+    "team charge",
+    "rests small",
+    "honorable people",
+    "number ordinary"
+   ],
+   "representative": "A5-16"
+  },
+  {
+   "group": "Q1-6",
+   "q": 1,
+   "members": [
+    "A6-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "good",
+    "underlying",
+    "technology effectively",
+    "underlying technology",
+    "proprietary models"
+   ],
+   "representative": "A6-02"
+  },
+  {
+   "group": "Q1-23",
+   "q": 1,
+   "members": [
+    "A6-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "worries lack",
+    "standards cooperation",
+    "ready",
+    "society ready",
+    "cooperation agi"
+   ],
+   "representative": "A6-09"
+  },
+  {
+   "group": "Q1-46",
+   "q": 1,
+   "members": [
+    "A8-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "reintroducing",
+    "reintroducing bug",
+    "models hard",
+    "mistakes reintroducing",
+    "make basic"
+   ],
+   "representative": "A8-01"
+  },
+  {
+   "group": "Q1-44",
+   "q": 1,
+   "members": [
+    "A8-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "worse people",
+    "people calls",
+    "dramatically worse",
+    "fundamental problem",
+    "fundamental"
+   ],
+   "representative": "A8-02"
+  },
+  {
+   "group": "Q1-82",
+   "q": 1,
+   "members": [
+    "B10-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "waiting conclusive",
+    "sooner means",
+    "policy faces",
+    "proof late",
+    "incomplete"
+   ],
+   "representative": "B10-01"
+  },
+  {
+   "group": "Q1-75",
+   "q": 1,
+   "members": [
+    "B2-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "step",
+    "winning neural",
+    "step reasoning",
+    "step step",
+    "prize winning"
+   ],
+   "representative": "B2-01"
+  },
+  {
+   "group": "Q1-69",
+   "q": 1,
+   "members": [
+    "B2-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "treated real",
+    "prospect fiction",
+    "prospect",
+    "real prospect",
+    "beings treated"
+   ],
+   "representative": "B2-09"
+  },
+  {
+   "group": "Q1-14",
+   "q": 1,
+   "members": [
+    "B4-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "violations",
+    "violations combination",
+    "solves",
+    "sexual",
+    "sexual abuse"
+   ],
+   "representative": "B4-06"
+  },
+  {
+   "group": "Q1-12",
+   "q": 1,
+   "members": [
+    "B4-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "use evading",
+    "systems cause",
+    "sharply likelihood",
+    "sharply",
+    "relevant capabilities"
+   ],
+   "representative": "B4-08"
+  },
+  {
+   "group": "Q1-15",
+   "q": 1,
+   "members": [
+    "B4-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "use privacy",
+    "uncertainty reduces",
+    "risks include",
+    "rising energy",
+    "leakage"
+   ],
+   "representative": "B4-10"
+  },
+  {
+   "group": "Q1-40",
+   "q": 1,
+   "members": [
+    "B4-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "weight",
+    "weight models",
+    "universally",
+    "universally patched",
+    "transparency recalled"
+   ],
+   "representative": "B4-11"
+  },
+  {
+   "group": "Q1-13",
+   "q": 1,
+   "members": [
+    "B4-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "training bypassed",
+    "spot",
+    "spot checks",
+    "severely limited",
+    "safety training"
+   ],
+   "representative": "B4-12"
+  },
+  {
+   "group": "Q1-8",
+   "q": 1,
+   "members": [
+    "B4-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "companies governments",
+    "governments",
+    "companies",
+    "pressure lead",
+    "governments deprioritise"
+   ],
+   "representative": "B4-13"
+  },
+  {
+   "group": "Q1-79",
+   "q": 1,
+   "members": [
+    "B6-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "support",
+    "unregulated ai",
+    "support unregulated",
+    "support robust",
+    "safe controllable"
+   ],
+   "representative": "B6-05"
+  },
+  {
+   "group": "Q1-5",
+   "q": 1,
+   "members": [
+    "B6-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "leaders",
+    "susan",
+    "steve",
+    "susan rice",
+    "span"
+   ],
+   "representative": "B6-06"
+  },
+  {
+   "group": "Q1-76",
+   "q": 1,
+   "members": [
+    "B8-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "failure",
+    "worse messy",
+    "shops",
+    "shops cafe",
+    "ones ai"
+   ],
+   "representative": "B8-04"
+  },
+  {
+   "group": "Q1-21",
+   "q": 1,
+   "members": [
+    "B9-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "race",
+    "war arms",
+    "stopped carry",
+    "stopped",
+    "looks irreversible"
+   ],
+   "representative": "B9-06"
+  },
+  {
+   "group": "Q1-22",
+   "q": 1,
+   "members": [
+    "B9-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "surveys predicted",
+    "suggests recent",
+    "public surveys",
+    "predicted dates",
+    "feeding expectations"
+   ],
+   "representative": "B9-08"
+  },
+  {
+   "group": "Q1-16",
+   "q": 1,
+   "members": [
+    "B9-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "thinking algorithms",
+    "technology people",
+    "surrender critical",
+    "surrender",
+    "risk lies"
+   ],
+   "representative": "B9-12"
+  },
+  {
+   "group": "Q1-41",
+   "q": 1,
+   "members": [
+    "C1-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "sepsis",
+    "tools",
+    "tools fail",
+    "use decades",
+    "thirds"
+   ],
+   "representative": "C1-02"
+  },
+  {
+   "group": "Q1-39",
+   "q": 1,
+   "members": [
+    "C1-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "world usefulness",
+    "validity",
+    "validity problems",
+    "usefulness",
+    "uplift studies"
+   ],
+   "representative": "C1-04"
+  },
+  {
+   "group": "Q1-83",
+   "q": 1,
+   "members": [
+    "C10-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "simply",
+    "threat simply",
+    "simply extraordinary",
+    "simply fear",
+    "fits caricature"
+   ],
+   "representative": "C10-02"
+  },
+  {
+   "group": "Q1-35",
+   "q": 1,
+   "members": [
+    "C10-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "taking control",
+    "software engineering",
+    "problem software",
+    "present technical",
+    "machines taking"
+   ],
+   "representative": "C10-06"
+  },
+  {
+   "group": "Q1-17",
+   "q": 1,
+   "members": [
+    "C10-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unaudited",
+    "unaudited delegation",
+    "transformation needs",
+    "society gradual",
+    "reshape society"
+   ],
+   "representative": "C10-12"
+  },
+  {
+   "group": "Q1-38",
+   "q": 1,
+   "members": [
+    "C2-01",
+    "C2-02",
+    "C2-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "gpt",
+    "hour",
+    "grok",
+    "errors",
+    "worse grok"
+   ],
+   "representative": "C2-02"
+  },
+  {
+   "group": "Q1-54",
+   "q": 1,
+   "members": [
+    "C3-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "10",
+    "data",
+    "170",
+    "15 bytes",
+    "text data"
+   ],
+   "representative": "C3-02"
+  },
+  {
+   "group": "Q1-52",
+   "q": 1,
+   "members": [
+    "C3-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "20 hours",
+    "table like",
+    "simulated richer",
+    "simulated",
+    "shows machines"
+   ],
+   "representative": "C3-03"
+  },
+  {
+   "group": "Q1-51",
+   "q": 1,
+   "members": [
+    "C3-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "vast space",
+    "tuning",
+    "tuning cover",
+    "token fixed",
+    "tables distribution"
+   ],
+   "representative": "C3-04"
+  },
+  {
+   "group": "Q1-7",
+   "q": 1,
+   "members": [
+    "C3-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "llama",
+    "sourcing base",
+    "revenue comes",
+    "services built",
+    "millions downloads"
+   ],
+   "representative": "C3-16"
+  },
+  {
+   "group": "Q1-88",
+   "q": 1,
+   "members": [
+    "C4-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "software artificial",
+    "repeated companies",
+    "press coverage",
+    "present software",
+    "coverage breathless"
+   ],
+   "representative": "C4-02"
+  },
+  {
+   "group": "Q1-37",
+   "q": 1,
+   "members": [
+    "C4-03",
+    "C4-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "openai",
+    "proved novel",
+    "novel presented",
+    "research misconduct",
+    "plagiarism misattribution"
+   ],
+   "representative": "C4-03"
+  },
+  {
+   "group": "Q1-65",
+   "q": 1,
+   "members": [
+    "C4-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tune",
+    "tune systems",
+    "systems paying",
+    "seen pinnacle",
+    "pinnacle intelligence"
+   ],
+   "representative": "C4-05"
+  },
+  {
+   "group": "Q1-70",
+   "q": 1,
+   "members": [
+    "C5-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "influenced",
+    "fiction",
+    "1990s",
+    "1990s extropians",
+    "vernor"
+   ],
+   "representative": "C5-02"
+  },
+  {
+   "group": "Q1-55",
+   "q": 1,
+   "members": [
+    "C5-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "writers produce",
+    "produce good",
+    "help writers",
+    "hard ai",
+    "good work"
+   ],
+   "representative": "C5-07"
+  },
+  {
+   "group": "Q1-89",
+   "q": 1,
+   "members": [
+    "C5-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "writing",
+    "little",
+    "writing needs",
+    "writing longer",
+    "trends easier"
+   ],
+   "representative": "C5-08"
+  },
+  {
+   "group": "Q1-87",
+   "q": 1,
+   "members": [
+    "C6-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "computation",
+    "simulations",
+    "self replicating",
+    "simulations produced",
+    "reproduction"
+   ],
+   "representative": "C6-02"
+  },
+  {
+   "group": "Q1-43",
+   "q": 1,
+   "members": [
+    "C7-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "trust extinction",
+    "track records",
+    "tail risks",
+    "tail",
+    "systematic"
+   ],
+   "representative": "C7-05"
+  },
+  {
+   "group": "Q1-29",
+   "q": 1,
+   "members": [
+    "C8-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "world predict",
+    "say happen",
+    "person say",
+    "predict person",
+    "mimic people"
+   ],
+   "representative": "C8-01"
+  },
+  {
+   "group": "Q1-57",
+   "q": 1,
+   "members": [
+    "C9-01",
+    "C9-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "surveillance dissent",
+    "harms surveillance",
+    "future risk",
+    "africa future",
+    "dissent exist"
+   ],
+   "representative": "C9-01"
+  },
+  {
+   "group": "Q1-19",
+   "q": 1,
+   "members": [
+    "D4-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tend risk",
+    "summit ai",
+    "safety regulators",
+    "breakthrough technologies",
+    "opportunity ai"
+   ],
+   "representative": "D4-01"
+  },
+  {
+   "group": "Q1-1",
+   "q": 1,
+   "members": [
+    "D5-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "markets 26",
+    "jobs advanced",
+    "income countries",
+    "exposure",
+    "economies 40"
+   ],
+   "representative": "D5-02"
+  },
+  {
+   "group": "Q1-2",
+   "q": 1,
+   "members": [
+    "D5-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wealthier",
+    "wealthier economies",
+    "singapore",
+    "singapore denmark",
+    "scoring highest"
+   ],
+   "representative": "D5-07"
+  },
+  {
+   "group": "Q1-81",
+   "q": 1,
+   "members": [
+    "D6-02",
+    "D6-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "employers",
+    "worker data",
+    "unproven automation",
+    "unproven",
+    "stress injury"
+   ],
+   "representative": "D6-03"
+  },
+  {
+   "group": "Q1-45",
+   "q": 1,
+   "members": [
+    "D7-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unsolved problems",
+    "remain unsolved",
+    "reliably overconfidence",
+    "hallucination gap",
+    "models reliably"
+   ],
+   "representative": "D7-02"
+  },
+  {
+   "group": "Q1-48",
+   "q": 1,
+   "members": [
+    "D7-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "training appear",
+    "step reaches",
+    "scaling pre",
+    "slowing cost",
+    "pre training"
+   ],
+   "representative": "D7-03"
+  },
+  {
+   "group": "Q1-78",
+   "q": 1,
+   "members": [
+    "D7-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "test defeat",
+    "systems starting",
+    "starting notice",
+    "scenario looks",
+    "notice scenario"
+   ],
+   "representative": "D7-07"
+  },
+  {
+   "group": "Q1-63",
+   "q": 1,
+   "members": [
+    "D8-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "teams people",
+    "productive year",
+    "people times",
+    "aggressively adopted",
+    "ai teams"
+   ],
+   "representative": "D8-01"
+  },
+  {
+   "group": "Q1-9",
+   "q": 1,
+   "members": [
+    "D8-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wide productivity",
+    "teams causing",
+    "strain political",
+    "strain",
+    "small teams"
+   ],
+   "representative": "D8-02"
+  },
+  {
+   "group": "Q1-64",
+   "q": 1,
+   "members": [
+    "D8-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "10 000",
+    "000",
+    "10",
+    "technology company",
+    "player technology"
+   ],
+   "representative": "D8-03"
+  },
+  {
+   "group": "Q1-77",
+   "q": 1,
+   "members": [
+    "D8-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unstated",
+    "unstated social",
+    "task missing",
+    "stated task",
+    "solve stated"
+   ],
+   "representative": "D8-05"
+  },
+  {
+   "group": "Q1-56",
+   "q": 1,
+   "members": [
+    "D9-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "impact",
+    "world shared",
+    "pilot passed",
+    "shared definition",
+    "passed"
+   ],
+   "representative": "D9-05"
+  },
+  {
+   "group": "Q1-53",
+   "q": 1,
+   "members": [
+    "E1-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "translation classification",
+    "today ai",
+    "tasks translation",
+    "narrow statistical",
+    "pattern finding"
+   ],
+   "representative": "E1-01"
+  },
+  {
+   "group": "Q1-62",
+   "q": 1,
+   "members": [
+    "E10-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "worked",
+    "worked hard",
+    "technology hold",
+    "production worked",
+    "models automated"
+   ],
+   "representative": "E10-01"
+  },
+  {
+   "group": "Q1-24",
+   "q": 1,
+   "members": [
+    "E10-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technology adoption",
+    "speed connectivity",
+    "reliable high",
+    "remains major",
+    "high speed"
+   ],
+   "representative": "E10-03"
+  },
+  {
+   "group": "Q1-18",
+   "q": 1,
+   "members": [
+    "E4-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technology carries",
+    "technology delivered",
+    "reduction",
+    "reduction access",
+    "poverty"
+   ],
+   "representative": "E4-01"
+  },
+  {
+   "group": "Q1-20",
+   "q": 1,
+   "members": [
+    "E4-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technology matters",
+    "speed profit",
+    "select beneficial",
+    "select",
+    "reliably select"
+   ],
+   "representative": "E4-03"
+  },
+  {
+   "group": "Q1-80",
+   "q": 1,
+   "members": [
+    "E4-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "suggesting",
+    "suggesting bans",
+    "source popular",
+    "preferred",
+    "popular centralized"
+   ],
+   "representative": "E4-11"
+  },
+  {
+   "group": "Q1-36",
+   "q": 1,
+   "members": [
+    "E5-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "systems open",
+    "scams disinformation",
+    "open scams",
+    "protecting free",
+    "expression"
+   ],
+   "representative": "E5-03"
+  },
+  {
+   "group": "Q1-30",
+   "q": 1,
+   "members": [
+    "E5-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "values culture",
+    "models match",
+    "local values",
+    "match local",
+    "culture united"
+   ],
+   "representative": "E5-04"
+  },
+  {
+   "group": "Q1-3",
+   "q": 1,
+   "members": [
+    "E5-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "ads",
+    "unanimously",
+    "texting",
+    "texting 200",
+    "representative"
+   ],
+   "representative": "E5-07"
+  },
+  {
+   "group": "Q1-31",
+   "q": 1,
+   "members": [
+    "E6-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "zero evidence",
+    "models conscious",
+    "current large",
+    "evidence current",
+    "large language"
+   ],
+   "representative": "E6-01"
+  },
+  {
+   "group": "Q1-27",
+   "q": 1,
+   "members": [
+    "E6-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "use arise",
+    "tool use",
+    "prompting",
+    "scai needs",
+    "prompting memory"
+   ],
+   "representative": "E6-04"
+  },
+  {
+   "group": "Q1-32",
+   "q": 1,
+   "members": [
+    "E6-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "consciousness",
+    "unsettled",
+    "theories",
+    "unsettled 22",
+    "social effects"
+   ],
+   "representative": "E6-10"
+  },
+  {
+   "group": "Q1-4",
+   "q": 1,
+   "members": [
+    "E7-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "whistleblower rewards",
+    "wagering",
+    "wagering ngos",
+    "success came",
+    "sped error"
+   ],
+   "representative": "E7-05"
+  },
+  {
+   "group": "Q1-60",
+   "q": 1,
+   "members": [
+    "E9-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "hype india",
+    "india clear",
+    "clear national",
+    "national ai",
+    "despite hype"
+   ],
+   "representative": "E9-01"
+  },
+  {
+   "group": "Q1-25",
+   "q": 1,
+   "members": [
+    "E9-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tasks severely",
+    "severely lacking",
+    "quality datasets",
+    "relevant indian",
+    "high quality"
+   ],
+   "representative": "E9-08"
+  },
+  {
+   "group": "Q1-26",
+   "q": 1,
+   "members": [
+    "E9-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "mission",
+    "speech",
+    "speech speech",
+    "15 million",
+    "speech translation"
+   ],
+   "representative": "E9-12"
+  },
+  {
+   "group": "Q2-48",
+   "q": 2,
+   "members": [
+    "A2-11",
+    "A6-07",
+    "A8-08",
+    "B1-09",
+    "B2-04",
+    "B3-06",
+    "B7-07",
+    "C10-10",
+    "D6-05",
+    "E5-06",
+    "E6-06"
+   ],
+   "voices": 11,
+   "top_terms": [
+    "ai",
+    "harmful",
+    "goals",
+    "governments",
+    "makes work"
+   ],
+   "representative": "B3-06"
+  },
+  {
+   "group": "Q2-64",
+   "q": 2,
+   "members": [
+    "A2-04",
+    "A2-05",
+    "A2-06",
+    "A3-12",
+    "A6-15",
+    "A8-06",
+    "C1-05",
+    "C1-07",
+    "D4-04",
+    "D5-03",
+    "D5-04",
+    "D5-05",
+    "D5-06",
+    "D5-11",
+    "D9-09",
+    "D9-10",
+    "E1-07"
+   ],
+   "voices": 9,
+   "top_terms": [
+    "workers",
+    "ai",
+    "jobs",
+    "inequality",
+    "half"
+   ],
+   "representative": "D5-03"
+  },
+  {
+   "group": "Q2-56",
+   "q": 2,
+   "members": [
+    "A3-03",
+    "A3-06",
+    "A5-03",
+    "A5-05",
+    "A6-04",
+    "A7-02",
+    "B1-01",
+    "B1-04",
+    "C6-13",
+    "D7-05",
+    "E8-01"
+   ],
+   "voices": 8,
+   "top_terms": [
+    "research",
+    "agents",
+    "ai",
+    "ai research",
+    "algorithmic"
+   ],
+   "representative": "E8-01"
+  },
+  {
+   "group": "Q2-55",
+   "q": 2,
+   "members": [
+    "A4-08",
+    "A6-05",
+    "A7-03",
+    "C6-03",
+    "D4-02",
+    "E4-04"
+   ],
+   "voices": 6,
+   "top_terms": [
+    "comparable",
+    "life",
+    "lives",
+    "ai",
+    "new"
+   ],
+   "representative": "A6-05"
+  },
+  {
+   "group": "Q2-53",
+   "q": 2,
+   "members": [
+    "A2-02",
+    "A6-03",
+    "B1-10",
+    "B5-02",
+    "B8-06"
+   ],
+   "voices": 5,
+   "top_terms": [
+    "away",
+    "year",
+    "surprised",
+    "years",
+    "years away"
+   ],
+   "representative": "B8-06"
+  },
+  {
+   "group": "Q2-50",
+   "q": 2,
+   "members": [
+    "A5-09",
+    "B10-09",
+    "D7-08",
+    "E4-12",
+    "E7-12"
+   ],
+   "voices": 5,
+   "top_terms": [
+    "prevails",
+    "prevails depends",
+    "scenarios inevitable",
+    "human hands",
+    "decisions human"
+   ],
+   "representative": "D7-08"
+  },
+  {
+   "group": "Q2-47",
+   "q": 2,
+   "members": [
+    "A7-08",
+    "B1-16",
+    "B5-03",
+    "B5-05",
+    "B5-11",
+    "B6-02",
+    "B6-10",
+    "E4-05"
+   ],
+   "voices": 5,
+   "top_terms": [
+    "superintelligence",
+    "power",
+    "likely",
+    "human",
+    "decisive"
+   ],
+   "representative": "B6-02"
+  },
+  {
+   "group": "Q2-58",
+   "q": 2,
+   "members": [
+    "A1-03",
+    "A2-03",
+    "A5-10",
+    "A5-11",
+    "B1-05",
+    "B1-15",
+    "D4-03"
+   ],
+   "voices": 4,
+   "top_terms": [
+    "geniuses",
+    "geniuses datacenter",
+    "ai country",
+    "country geniuses",
+    "datacenter"
+   ],
+   "representative": "A2-03"
+  },
+  {
+   "group": "Q2-49",
+   "q": 2,
+   "members": [
+    "A6-08",
+    "B2-06",
+    "C8-06"
+   ],
+   "voices": 3,
+   "top_terms": [
+    "humans stay",
+    "intelligent",
+    "humans",
+    "stay",
+    "digital"
+   ],
+   "representative": "B2-06"
+  },
+  {
+   "group": "Q2-44",
+   "q": 2,
+   "members": [
+    "A1-10",
+    "A1-12",
+    "D6-04"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "favor",
+    "worker",
+    "structurally",
+    "strong reason",
+    "strengthen propaganda"
+   ],
+   "representative": "A1-12"
+  },
+  {
+   "group": "Q2-43",
+   "q": 2,
+   "members": [
+    "A2-13",
+    "E4-07"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "totalitarian",
+    "autonomous weapons",
+    "weapons",
+    "surveillance",
+    "autonomous"
+   ],
+   "representative": "A2-13"
+  },
+  {
+   "group": "Q2-34",
+   "q": 2,
+   "members": [
+    "A3-04",
+    "A3-05",
+    "A3-10",
+    "A5-04"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "2030",
+    "extremely abundant",
+    "good governance",
+    "energy extremely",
+    "2030s intelligence"
+   ],
+   "representative": "A5-04"
+  },
+  {
+   "group": "Q2-37",
+   "q": 2,
+   "members": [
+    "A3-08",
+    "A5-06"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "electricity",
+    "cost",
+    "intelligence converge",
+    "production automated",
+    "cost electricity"
+   ],
+   "representative": "A5-06"
+  },
+  {
+   "group": "Q2-52",
+   "q": 2,
+   "members": [
+    "A8-07",
+    "C3-10"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "learn",
+    "20 years",
+    "result superhuman",
+    "superhuman arrive",
+    "human result"
+   ],
+   "representative": "C3-10"
+  },
+  {
+   "group": "Q2-68",
+   "q": 2,
+   "members": [
+    "B2-02",
+    "C3-11"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "assistants",
+    "world mediated",
+    "search dialogue",
+    "search",
+    "mediated ai"
+   ],
+   "representative": "B2-02"
+  },
+  {
+   "group": "Q2-40",
+   "q": 2,
+   "members": [
+    "B3-05",
+    "B5-04"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "ceiling",
+    "human level",
+    "level",
+    "unlikely humans",
+    "matching researchers"
+   ],
+   "representative": "B3-05"
+  },
+  {
+   "group": "Q2-30",
+   "q": 2,
+   "members": [
+    "B4-04",
+    "B8-08"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "training compute",
+    "2030",
+    "times",
+    "compute",
+    "training"
+   ],
+   "representative": "B4-04"
+  },
+  {
+   "group": "Q2-22",
+   "q": 2,
+   "members": [
+    "B4-07",
+    "C10-08"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "loss",
+    "risks",
+    "traceable",
+    "unplanned",
+    "technically traceable"
+   ],
+   "representative": "C10-08"
+  },
+  {
+   "group": "Q2-45",
+   "q": 2,
+   "members": [
+    "B9-09",
+    "B9-10",
+    "E4-06"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "humanity",
+    "humans",
+    "likely gradual",
+    "obsolescence direct",
+    "humanity likely"
+   ],
+   "representative": "B9-09"
+  },
+  {
+   "group": "Q2-63",
+   "q": 2,
+   "members": [
+    "C1-06",
+    "D8-09"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "automation",
+    "expansion",
+    "sudden economy",
+    "wide automation",
+    "reliability gap"
+   ],
+   "representative": "C1-06"
+  },
+  {
+   "group": "Q2-42",
+   "q": 2,
+   "members": [
+    "C1-08",
+    "D10-13"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "publics institutions",
+    "project power",
+    "publics",
+    "power depends",
+    "institutions continuing"
+   ],
+   "representative": "C1-08"
+  },
+  {
+   "group": "Q2-41",
+   "q": 2,
+   "members": [
+    "A1-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "physical",
+    "intelligence",
+    "right frame",
+    "world data",
+    "magic"
+   ],
+   "representative": "A1-04"
+  },
+  {
+   "group": "Q2-54",
+   "q": 2,
+   "members": [
+    "A1-05",
+    "A1-06",
+    "A1-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "10 years",
+    "ai driven",
+    "years",
+    "driven",
+    "10"
+   ],
+   "representative": "A1-06"
+  },
+  {
+   "group": "Q2-3",
+   "q": 2,
+   "members": [
+    "A1-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "uploading",
+    "uploading possible",
+    "schizophrenia",
+    "treated ordinary",
+    "schizophrenia addiction"
+   ],
+   "representative": "A1-07"
+  },
+  {
+   "group": "Q2-65",
+   "q": 2,
+   "members": [
+    "A1-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work eventually",
+    "term comparative",
+    "make sense",
+    "relevant especially",
+    "longer make"
+   ],
+   "representative": "A1-13"
+  },
+  {
+   "group": "Q2-38",
+   "q": 2,
+   "members": [
+    "A3-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "robots",
+    "datacenters",
+    "building",
+    "value funding",
+    "robots datacenters"
+   ],
+   "representative": "A3-07"
+  },
+  {
+   "group": "Q2-66",
+   "q": 2,
+   "members": [
+    "A3-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wealth make",
+    "society change",
+    "policies feasible",
+    "rising wealth",
+    "new policies"
+   ],
+   "representative": "A3-09"
+  },
+  {
+   "group": "Q2-71",
+   "q": 2,
+   "members": [
+    "A3-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wonder routine",
+    "wonder",
+    "treat wonder",
+    "singularity feel",
+    "routine"
+   ],
+   "representative": "A3-11"
+  },
+  {
+   "group": "Q2-18",
+   "q": 2,
+   "members": [
+    "A3-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "small",
+    "users cause",
+    "small misalignments",
+    "small improvements",
+    "multiplied hundreds"
+   ],
+   "representative": "A3-16"
+  },
+  {
+   "group": "Q2-39",
+   "q": 2,
+   "members": [
+    "A4-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "zero earth",
+    "support 50",
+    "prices goods",
+    "making intelligence",
+    "goods"
+   ],
+   "representative": "A4-11"
+  },
+  {
+   "group": "Q2-11",
+   "q": 2,
+   "members": [
+    "A6-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "sum resource",
+    "solutions",
+    "status questions",
+    "status",
+    "root"
+   ],
+   "representative": "A6-06"
+  },
+  {
+   "group": "Q2-35",
+   "q": 2,
+   "members": [
+    "A7-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "devices",
+    "user does",
+    "spend",
+    "spend time",
+    "primary"
+   ],
+   "representative": "A7-06"
+  },
+  {
+   "group": "Q2-31",
+   "q": 2,
+   "members": [
+    "A8-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "age",
+    "2020 2025",
+    "transform field",
+    "transform",
+    "scaling roughly"
+   ],
+   "representative": "A8-04"
+  },
+  {
+   "group": "Q2-59",
+   "q": 2,
+   "members": [
+    "B1-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "flop",
+    "10",
+    "speeds ai",
+    "trains",
+    "prepares"
+   ],
+   "representative": "B1-02"
+  },
+  {
+   "group": "Q2-36",
+   "q": 2,
+   "members": [
+    "B1-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "000",
+    "working 30x",
+    "superhuman coder",
+    "speeds 4x",
+    "roughly 50"
+   ],
+   "representative": "B1-06"
+  },
+  {
+   "group": "Q2-20",
+   "q": 2,
+   "members": [
+    "B1-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "lab",
+    "public",
+    "worker model",
+    "weights stolen",
+    "remote worker"
+   ],
+   "representative": "B1-08"
+  },
+  {
+   "group": "Q2-23",
+   "q": 2,
+   "members": [
+    "B1-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "government",
+    "whistleblower leak",
+    "triggers public",
+    "using suspect",
+    "suspect"
+   ],
+   "representative": "B1-11"
+  },
+  {
+   "group": "Q2-26",
+   "q": 2,
+   "members": [
+    "B1-12",
+    "B1-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "race ending",
+    "ending",
+    "race",
+    "weapons mid",
+    "robot economy"
+   ],
+   "representative": "B1-12"
+  },
+  {
+   "group": "Q2-27",
+   "q": 2,
+   "members": [
+    "B1-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "model",
+    "votes slow",
+    "slow misaligned",
+    "transparent model",
+    "model built"
+   ],
+   "representative": "B1-14"
+  },
+  {
+   "group": "Q2-12",
+   "q": 2,
+   "members": [
+    "B10-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unequal politically",
+    "society deeply",
+    "politically",
+    "scenarios exclusive",
+    "politically dependent"
+   ],
+   "representative": "B10-03"
+  },
+  {
+   "group": "Q2-46",
+   "q": 2,
+   "members": [
+    "B10-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "spectacular",
+    "spectacular path",
+    "revolt",
+    "revolt likely",
+    "path gradual"
+   ],
+   "representative": "B10-04"
+  },
+  {
+   "group": "Q2-9",
+   "q": 2,
+   "members": [
+    "B10-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work votes",
+    "weaken",
+    "strengthened",
+    "votes spending",
+    "strengthened incentive"
+   ],
+   "representative": "B10-05"
+  },
+  {
+   "group": "Q2-7",
+   "q": 2,
+   "members": [
+    "B10-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "route",
+    "route assured",
+    "power firms",
+    "governments route",
+    "equity human"
+   ],
+   "representative": "B10-06"
+  },
+  {
+   "group": "Q2-32",
+   "q": 2,
+   "members": [
+    "B4-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "uncertain",
+    "uncertain experts",
+    "slowly extremely",
+    "progress deeply",
+    "future progress"
+   ],
+   "representative": "B4-03"
+  },
+  {
+   "group": "Q2-28",
+   "q": 2,
+   "members": [
+    "B4-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "scaling boost",
+    "reasoning performance",
+    "inference time",
+    "performance data",
+    "energy bottlenecks"
+   ],
+   "representative": "B4-05"
+  },
+  {
+   "group": "Q2-19",
+   "q": 2,
+   "members": [
+    "B5-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "time",
+    "time survivable",
+    "time possibly",
+    "survivable path",
+    "superintelligence long"
+   ],
+   "representative": "B5-10"
+  },
+  {
+   "group": "Q2-1",
+   "q": 2,
+   "members": [
+    "B8-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "takeoff lasting",
+    "slower",
+    "slower takeoff",
+    "significantly longer",
+    "real chance"
+   ],
+   "representative": "B8-07"
+  },
+  {
+   "group": "Q2-8",
+   "q": 2,
+   "members": [
+    "C1-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "power democratic",
+    "risks bias",
+    "likely important",
+    "misalignment class",
+    "important"
+   ],
+   "representative": "C1-09"
+  },
+  {
+   "group": "Q2-4",
+   "q": 2,
+   "members": [
+    "C10-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "stay alive",
+    "spectators",
+    "spectators losing",
+    "shape reality",
+    "losing capacity"
+   ],
+   "representative": "C10-11"
+  },
+  {
+   "group": "Q2-17",
+   "q": 2,
+   "members": [
+    "C2-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "scaling llms",
+    "reach agi",
+    "llms reach",
+    "pure scaling",
+    "pure"
+   ],
+   "representative": "C2-05"
+  },
+  {
+   "group": "Q2-2",
+   "q": 2,
+   "members": [
+    "C2-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unlikely stay",
+    "couple",
+    "gpt unlikely",
+    "couple months",
+    "competitors couple"
+   ],
+   "representative": "C2-06"
+  },
+  {
+   "group": "Q2-25",
+   "q": 2,
+   "members": [
+    "C2-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "valuation",
+    "world openai",
+    "valuation hit",
+    "valuation soon",
+    "sustain 300"
+   ],
+   "representative": "C2-07"
+  },
+  {
+   "group": "Q2-14",
+   "q": 2,
+   "members": [
+    "C3-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "planning",
+    "unsolved knows",
+    "style planning",
+    "systems capable",
+    "planning remains"
+   ],
+   "representative": "C3-09"
+  },
+  {
+   "group": "Q2-60",
+   "q": 2,
+   "members": [
+    "C3-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "vast majority",
+    "built open",
+    "majority ai",
+    "majority",
+    "source platforms"
+   ],
+   "representative": "C3-12"
+  },
+  {
+   "group": "Q2-21",
+   "q": 2,
+   "members": [
+    "C4-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "skepticism",
+    "public policymakers",
+    "policymakers meet",
+    "meet",
+    "kind"
+   ],
+   "representative": "C4-12"
+  },
+  {
+   "group": "Q2-5",
+   "q": 2,
+   "members": [
+    "C5-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "writing enable",
+    "scanners",
+    "scanography",
+    "scanners widespread",
+    "scanography scanners"
+   ],
+   "representative": "C5-09"
+  },
+  {
+   "group": "Q2-29",
+   "q": 2,
+   "members": [
+    "C6-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "truly neural",
+    "store",
+    "store function",
+    "run programs",
+    "programs learn"
+   ],
+   "representative": "C6-04"
+  },
+  {
+   "group": "Q2-16",
+   "q": 2,
+   "members": [
+    "C6-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "transitory",
+    "transitory future",
+    "training inference",
+    "split",
+    "open endedly"
+   ],
+   "representative": "C6-07"
+  },
+  {
+   "group": "Q2-15",
+   "q": 2,
+   "members": [
+    "C8-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "superseding instance",
+    "superseding",
+    "perform better",
+    "scale llms",
+    "learn experience"
+   ],
+   "representative": "C8-03"
+  },
+  {
+   "group": "Q2-10",
+   "q": 2,
+   "members": [
+    "C8-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "succession good",
+    "outcomes bad",
+    "good outcomes",
+    "succession",
+    "bad ones"
+   ],
+   "representative": "C8-07"
+  },
+  {
+   "group": "Q2-61",
+   "q": 2,
+   "members": [
+    "C9-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "mix",
+    "winning mix",
+    "settled frame",
+    "settled",
+    "mix comes"
+   ],
+   "representative": "C9-12"
+  },
+  {
+   "group": "Q2-62",
+   "q": 2,
+   "members": [
+    "D10-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "structural conditions",
+    "robots jobs",
+    "race leave",
+    "infrastructures entrench",
+    "jobs race"
+   ],
+   "representative": "D10-09"
+  },
+  {
+   "group": "Q2-24",
+   "q": 2,
+   "members": [
+    "D10-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "undermine concentration",
+    "source releases",
+    "presumed",
+    "releases deepseek",
+    "presumed undermine"
+   ],
+   "representative": "D10-14"
+  },
+  {
+   "group": "Q2-6",
+   "q": 2,
+   "members": [
+    "D8-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "written skills",
+    "value come",
+    "skills influence",
+    "systems culture",
+    "lasting value"
+   ],
+   "representative": "D8-08"
+  },
+  {
+   "group": "Q2-74",
+   "q": 2,
+   "members": [
+    "D9-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "000",
+    "000 18",
+    "15 000",
+    "18",
+    "work technology"
+   ],
+   "representative": "D9-01"
+  },
+  {
+   "group": "Q2-69",
+   "q": 2,
+   "members": [
+    "D9-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "workflows",
+    "workflows india",
+    "tech services",
+    "shifts outcome",
+    "service model"
+   ],
+   "representative": "D9-08"
+  },
+  {
+   "group": "Q2-70",
+   "q": 2,
+   "members": [
+    "E10-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "starting collapse",
+    "spreads",
+    "spreads promise",
+    "promise going",
+    "poorer ones"
+   ],
+   "representative": "E10-06"
+  },
+  {
+   "group": "Q2-72",
+   "q": 2,
+   "members": [
+    "E10-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "weapons drones",
+    "unconstrained",
+    "unconstrained law",
+    "technology allows",
+    "soon technology"
+   ],
+   "representative": "E10-07"
+  },
+  {
+   "group": "Q2-33",
+   "q": 2,
+   "members": [
+    "E4-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "century",
+    "question accelerate",
+    "pivotal century",
+    "pivotal",
+    "paired"
+   ],
+   "representative": "E4-16"
+  },
+  {
+   "group": "Q2-57",
+   "q": 2,
+   "members": [
+    "E6-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technology plus",
+    "seemingly conscious",
+    "seemingly",
+    "shows outward",
+    "outward hallmarks"
+   ],
+   "representative": "E6-02"
+  },
+  {
+   "group": "Q2-73",
+   "q": 2,
+   "members": [
+    "E6-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unwelcome",
+    "scai inevitable",
+    "arrival",
+    "inevitable unwelcome",
+    "arrival scai"
+   ],
+   "representative": "E6-03"
+  },
+  {
+   "group": "Q2-51",
+   "q": 2,
+   "members": [
+    "E7-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work regardless",
+    "sapience",
+    "sapience long",
+    "regardless consciousness",
+    "really know"
+   ],
+   "representative": "E7-13"
+  },
+  {
+   "group": "Q2-13",
+   "q": 2,
+   "members": [
+    "E8-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "stability intensifying",
+    "reshape economic",
+    "military capabilities",
+    "intensifying competitive",
+    "growth military"
+   ],
+   "representative": "E8-02"
+  },
+  {
+   "group": "Q2-67",
+   "q": 2,
+   "members": [
+    "E9-09",
+    "E9-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "india",
+    "transformation everyday",
+    "storm",
+    "steady",
+    "local transformation"
+   ],
+   "representative": "E9-10"
+  },
+  {
+   "group": "Q3-88",
+   "q": 3,
+   "members": [
+    "B4-15",
+    "C1-14",
+    "C7-08",
+    "D5-09",
+    "D6-07",
+    "D6-11",
+    "D9-06",
+    "E1-08",
+    "E1-12",
+    "E3-02",
+    "E3-06",
+    "E3-09",
+    "E3-10",
+    "E3-11",
+    "E6-11",
+    "E6-12",
+    "E9-04"
+   ],
+   "voices": 9,
+   "top_terms": [
+    "ai",
+    "governments",
+    "safe",
+    "safety",
+    "build"
+   ],
+   "representative": "E1-08"
+  },
+  {
+   "group": "Q3-64",
+   "q": 3,
+   "members": [
+    "A3-14",
+    "A8-10",
+    "B5-14",
+    "B6-03",
+    "B7-02",
+    "B7-08"
+   ],
+   "voices": 4,
+   "top_terms": [
+    "superintelligence",
+    "safely",
+    "ban",
+    "broad",
+    "development"
+   ],
+   "representative": "B5-14"
+  },
+  {
+   "group": "Q3-83",
+   "q": 3,
+   "members": [
+    "A2-15",
+    "D4-10",
+    "D6-13"
+   ],
+   "voices": 3,
+   "top_terms": [
+    "mass",
+    "using technology",
+    "traits barred",
+    "undermine democracy",
+    "rights carry"
+   ],
+   "representative": "D4-10"
+  },
+  {
+   "group": "Q3-70",
+   "q": 3,
+   "members": [
+    "A1-08",
+    "A8-09"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "sentient",
+    "goal",
+    "spreading",
+    "world spreading",
+    "spreading poorest"
+   ],
+   "representative": "A8-09"
+  },
+  {
+   "group": "Q3-80",
+   "q": 3,
+   "members": [
+    "A1-14",
+    "A6-13"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "distribution",
+    "labor",
+    "new",
+    "study labor",
+    "philosophy possibly"
+   ],
+   "representative": "A1-14"
+  },
+  {
+   "group": "Q3-86",
+   "q": 3,
+   "members": [
+    "A2-16",
+    "D10-10",
+    "D10-12"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "governance",
+    "technical",
+    "ai companies",
+    "companies",
+    "network power"
+   ],
+   "representative": "D10-10"
+  },
+  {
+   "group": "Q3-41",
+   "q": 3,
+   "members": [
+    "A3-13",
+    "B9-13"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "alignment",
+    "problem solved",
+    "performance risks",
+    "flaws",
+    "explosion flaws"
+   ],
+   "representative": "A3-13"
+  },
+  {
+   "group": "Q3-43",
+   "q": 3,
+   "members": [
+    "A6-10",
+    "E3-08"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "standards",
+    "steps agi",
+    "standards systems",
+    "researchers especially",
+    "plus cooperation"
+   ],
+   "representative": "E3-08"
+  },
+  {
+   "group": "Q3-13",
+   "q": 3,
+   "members": [
+    "A6-11",
+    "B3-09"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "risks",
+    "time fact",
+    "risks quantified",
+    "research ahead",
+    "quantified"
+   ],
+   "representative": "A6-11"
+  },
+  {
+   "group": "Q3-62",
+   "q": 3,
+   "members": [
+    "A6-14",
+    "E5-11"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "assistants",
+    "using",
+    "community",
+    "using small",
+    "siloed encrypted"
+   ],
+   "representative": "A6-14"
+  },
+  {
+   "group": "Q3-95",
+   "q": 3,
+   "members": [
+    "A6-18",
+    "E3-07"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "climate",
+    "energy",
+    "technology including",
+    "solved collective",
+    "including ai"
+   ],
+   "representative": "A6-18"
+  },
+  {
+   "group": "Q3-65",
+   "q": 3,
+   "members": [
+    "A7-04",
+    "A7-07",
+    "B6-04"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "superintelligence",
+    "benefits",
+    "stated vision",
+    "value meta",
+    "people hands"
+   ],
+   "representative": "A7-07"
+  },
+  {
+   "group": "Q3-72",
+   "q": 3,
+   "members": [
+    "B10-11",
+    "E10-02",
+    "E10-05",
+    "E10-14"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "latin",
+    "latin american",
+    "american",
+    "seat conversations",
+    "demand seat"
+   ],
+   "representative": "E10-05"
+  },
+  {
+   "group": "Q3-77",
+   "q": 3,
+   "members": [
+    "B5-15",
+    "B8-09"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "frontier",
+    "slowing ai",
+    "point outweighing",
+    "research makes",
+    "outweighing"
+   ],
+   "representative": "B5-15"
+  },
+  {
+   "group": "Q3-81",
+   "q": 3,
+   "members": [
+    "D4-08",
+    "D6-06",
+    "D6-10",
+    "D6-14"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "workers",
+    "job",
+    "ai",
+    "unions included",
+    "publicly funded"
+   ],
+   "representative": "D4-08"
+  },
+  {
+   "group": "Q3-56",
+   "q": 3,
+   "members": [
+    "D9-03",
+    "E9-05"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "thousands",
+    "india",
+    "build",
+    "data",
+    "intelligence"
+   ],
+   "representative": "D9-03"
+  },
+  {
+   "group": "Q3-82",
+   "q": 3,
+   "members": [
+    "E1-10",
+    "E1-11",
+    "E6-13"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "human",
+    "ai",
+    "useful make",
+    "openly ai",
+    "openly"
+   ],
+   "representative": "E1-11"
+  },
+  {
+   "group": "Q3-17",
+   "q": 3,
+   "members": [
+    "A1-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work fear",
+    "vision needed",
+    "stands future",
+    "stands",
+    "risk work"
+   ],
+   "representative": "A1-02"
+  },
+  {
+   "group": "Q3-75",
+   "q": 3,
+   "members": [
+    "A1-11",
+    "A2-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "democracies",
+    "chips",
+    "ukraine taiwan",
+    "tools datacenters",
+    "sell advanced"
+   ],
+   "representative": "A1-11"
+  },
+  {
+   "group": "Q3-71",
+   "q": 3,
+   "members": [
+    "A1-15"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work need",
+    "relationships connection",
+    "need meaningless",
+    "meaningless",
+    "labor world"
+   ],
+   "representative": "A1-15"
+  },
+  {
+   "group": "Q3-30",
+   "q": 3,
+   "members": [
+    "A2-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "training interpretability",
+    "risk constitution",
+    "reduce autonomy",
+    "research model",
+    "model internals"
+   ],
+   "representative": "A2-09"
+  },
+  {
+   "group": "Q3-33",
+   "q": 3,
+   "members": [
+    "A2-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "voluntary self",
+    "transparency laws",
+    "targeted rules",
+    "targeted",
+    "surgically"
+   ],
+   "representative": "A2-10"
+  },
+  {
+   "group": "Q3-55",
+   "q": 3,
+   "members": [
+    "A2-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "bio",
+    "uvc rapid",
+    "synthesis screening",
+    "vaccines possibly",
+    "screening"
+   ],
+   "representative": "A2-12"
+  },
+  {
+   "group": "Q3-26",
+   "q": 3,
+   "members": [
+    "A4-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "way organize",
+    "technological economy",
+    "organize",
+    "prices carry",
+    "information central"
+   ],
+   "representative": "A4-04"
+  },
+  {
+   "group": "Q3-23",
+   "q": 3,
+   "members": [
+    "A4-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "value create",
+    "technological innovation",
+    "philanthropic creators",
+    "philanthropic",
+    "markets inherently"
+   ],
+   "representative": "A4-05"
+  },
+  {
+   "group": "Q3-20",
+   "q": 3,
+   "members": [
+    "A4-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technological development",
+    "pro human",
+    "human project",
+    "machine pro",
+    "development techno"
+   ],
+   "representative": "A4-07"
+  },
+  {
+   "group": "Q3-22",
+   "q": 3,
+   "members": [
+    "A4-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "using nuclear",
+    "production expanded",
+    "massively",
+    "nuclear fission",
+    "massively using"
+   ],
+   "representative": "A4-10"
+  },
+  {
+   "group": "Q3-21",
+   "q": 3,
+   "members": [
+    "A4-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technology restraint",
+    "solution environmental",
+    "environmental degradation",
+    "restraint solution",
+    "degradation"
+   ],
+   "representative": "A4-12"
+  },
+  {
+   "group": "Q3-24",
+   "q": 3,
+   "members": [
+    "A4-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "utopian",
+    "utopian accepts",
+    "testing individual",
+    "techno optimism",
+    "relies empirical"
+   ],
+   "representative": "A4-16"
+  },
+  {
+   "group": "Q3-54",
+   "q": 3,
+   "members": [
+    "A4-17"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "strength",
+    "technological",
+    "values national",
+    "technological strength",
+    "taking free"
+   ],
+   "representative": "A4-17"
+  },
+  {
+   "group": "Q3-48",
+   "q": 3,
+   "members": [
+    "A5-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "weights algorithmic",
+    "locked",
+    "secrets locked",
+    "state actors",
+    "effort track"
+   ],
+   "representative": "A5-08"
+  },
+  {
+   "group": "Q3-49",
+   "q": 3,
+   "members": [
+    "A5-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "national",
+    "treat superintelligence",
+    "scaling power",
+    "superintelligence national",
+    "realism treat"
+   ],
+   "representative": "A5-12"
+  },
+  {
+   "group": "Q3-52",
+   "q": 3,
+   "members": [
+    "A6-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "world access",
+    "work like",
+    "substantially outweigh",
+    "western governments",
+    "moral duty"
+   ],
+   "representative": "A6-12"
+  },
+  {
+   "group": "Q3-67",
+   "q": 3,
+   "members": [
+    "A8-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "superintelligence release",
+    "straight",
+    "straight superintelligence",
+    "release",
+    "release gradually"
+   ],
+   "representative": "A8-11"
+  },
+  {
+   "group": "Q3-18",
+   "q": 3,
+   "members": [
+    "B1-19"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work aims",
+    "transparency op",
+    "separate policy",
+    "slowdown racing",
+    "recommendations pointing"
+   ],
+   "representative": "B1-19"
+  },
+  {
+   "group": "Q3-50",
+   "q": 3,
+   "members": [
+    "B10-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "spills",
+    "spills power",
+    "safety pace",
+    "rivalry spills",
+    "preserved delegated"
+   ],
+   "representative": "B10-10"
+  },
+  {
+   "group": "Q3-7",
+   "q": 3,
+   "members": [
+    "B10-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "weapons defend",
+    "voice heard",
+    "mexico make",
+    "heard multilateral",
+    "heard"
+   ],
+   "representative": "B10-12"
+  },
+  {
+   "group": "Q3-36",
+   "q": 3,
+   "members": [
+    "B10-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "survives",
+    "survives keeps",
+    "responsibility capacity",
+    "real question",
+    "question humanity"
+   ],
+   "representative": "B10-13"
+  },
+  {
+   "group": "Q3-16",
+   "q": 3,
+   "members": [
+    "B2-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "urgently",
+    "urgently forcefully",
+    "term risks",
+    "risks urgently",
+    "governments international"
+   ],
+   "representative": "B2-05"
+  },
+  {
+   "group": "Q3-98",
+   "q": 3,
+   "members": [
+    "B2-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wanting control",
+    "wanting",
+    "urgent",
+    "urgent research",
+    "stop beings"
+   ],
+   "representative": "B2-08"
+  },
+  {
+   "group": "Q3-53",
+   "q": 3,
+   "members": [
+    "B3-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work built",
+    "weights defence",
+    "verifiability using",
+    "verifiability",
+    "using hardware"
+   ],
+   "representative": "B3-12"
+  },
+  {
+   "group": "Q3-35",
+   "q": 3,
+   "members": [
+    "B3-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "transparency capabilities",
+    "suggests principle",
+    "regulation reduces",
+    "risk suggests",
+    "principle based"
+   ],
+   "representative": "B3-13"
+  },
+  {
+   "group": "Q3-44",
+   "q": 3,
+   "members": [
+    "B3-17"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "safety parallel",
+    "research effort",
+    "multilateral governance",
+    "parallel capabilities",
+    "investment safety"
+   ],
+   "representative": "B3-17"
+  },
+  {
+   "group": "Q3-14",
+   "q": 3,
+   "members": [
+    "B4-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "early",
+    "evidence",
+    "warning systems",
+    "waiting leave",
+    "unprepared"
+   ],
+   "representative": "B4-14"
+  },
+  {
+   "group": "Q3-78",
+   "q": 3,
+   "members": [
+    "B5-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "window plausibly",
+    "remains open",
+    "plausibly remains",
+    "limit critical",
+    "depends ai"
+   ],
+   "representative": "B5-16"
+  },
+  {
+   "group": "Q3-84",
+   "q": 3,
+   "members": [
+    "B7-01",
+    "B7-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "path forward",
+    "real path",
+    "development globally",
+    "forward humanity",
+    "humanity ban"
+   ],
+   "representative": "B7-05"
+  },
+  {
+   "group": "Q3-79",
+   "q": 3,
+   "members": [
+    "B8-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "time",
+    "want extra",
+    "time understand",
+    "understand building",
+    "released given"
+   ],
+   "representative": "B8-10"
+  },
+  {
+   "group": "Q3-68",
+   "q": 3,
+   "members": [
+    "B9-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "value lock",
+    "technological progress",
+    "symbiosis alternative",
+    "symbiosis",
+    "survive"
+   ],
+   "representative": "B9-14"
+  },
+  {
+   "group": "Q3-87",
+   "q": 3,
+   "members": [
+    "C1-10",
+    "C1-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "risk",
+    "value systems",
+    "trajectory",
+    "trajectory preferring",
+    "society defenses"
+   ],
+   "representative": "C1-10"
+  },
+  {
+   "group": "Q3-28",
+   "q": 3,
+   "members": [
+    "C1-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "use rules",
+    "rules create",
+    "regulation carefully",
+    "risk distinguish",
+    "model developers"
+   ],
+   "representative": "C1-13"
+  },
+  {
+   "group": "Q3-15",
+   "q": 3,
+   "members": [
+    "C10-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "uncertainty centre",
+    "rigorous",
+    "rigorous management",
+    "response drops",
+    "responsible response"
+   ],
+   "representative": "C10-05"
+  },
+  {
+   "group": "Q3-89",
+   "q": 3,
+   "members": [
+    "C10-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "thinking",
+    "thinking acting",
+    "thinking refusing",
+    "task face",
+    "sure people"
+   ],
+   "representative": "C10-13"
+  },
+  {
+   "group": "Q3-93",
+   "q": 3,
+   "members": [
+    "C2-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "systems reason",
+    "symbolic representations",
+    "researchers funders",
+    "neurosymbolic ai",
+    "partly symbolic"
+   ],
+   "representative": "C2-08"
+  },
+  {
+   "group": "Q3-25",
+   "q": 3,
+   "members": [
+    "C2-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "scaling",
+    "trillion dollars",
+    "spent scaling",
+    "time investment",
+    "scaling time"
+   ],
+   "representative": "C2-09"
+  },
+  {
+   "group": "Q3-94",
+   "q": 3,
+   "members": [
+    "C3-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "token predicting",
+    "pursuing human",
+    "predictive architectures",
+    "models observation",
+    "pixel token"
+   ],
+   "representative": "C3-06"
+  },
+  {
+   "group": "Q3-96",
+   "q": 3,
+   "members": [
+    "C3-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "model",
+    "world model",
+    "rl",
+    "use rl",
+    "rl correct"
+   ],
+   "representative": "C3-08"
+  },
+  {
+   "group": "Q3-91",
+   "q": 3,
+   "members": [
+    "C3-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unbiased",
+    "unbiased ai",
+    "tuned different",
+    "remedy",
+    "press control"
+   ],
+   "representative": "C3-13"
+  },
+  {
+   "group": "Q3-19",
+   "q": 3,
+   "members": [
+    "C4-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "time resist",
+    "resist",
+    "resist corporate",
+    "quick decisions",
+    "releases popular"
+   ],
+   "representative": "C4-10"
+  },
+  {
+   "group": "Q3-85",
+   "q": 3,
+   "members": [
+    "C5-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "humanities",
+    "work help",
+    "pull technology",
+    "technology away",
+    "pull"
+   ],
+   "representative": "C5-06"
+  },
+  {
+   "group": "Q3-5",
+   "q": 3,
+   "members": [
+    "C5-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "writing builds",
+    "write essays",
+    "thinking effort",
+    "using generative",
+    "outsourcing defeats"
+   ],
+   "representative": "C5-10"
+  },
+  {
+   "group": "Q3-6",
+   "q": 3,
+   "members": [
+    "C5-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "turning",
+    "turning finished",
+    "think turning",
+    "purpose education",
+    "learning think"
+   ],
+   "representative": "C5-11"
+  },
+  {
+   "group": "Q3-69",
+   "q": 3,
+   "members": [
+    "C6-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "specialized",
+    "specialized continually",
+    "social networks",
+    "rethink foundations",
+    "networks specialized"
+   ],
+   "representative": "C6-16"
+  },
+  {
+   "group": "Q3-97",
+   "q": 3,
+   "members": [
+    "C7-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "role ai",
+    "naturalistic evaluation",
+    "naturalistic",
+    "policy milestones",
+    "milestones"
+   ],
+   "representative": "C7-07"
+  },
+  {
+   "group": "Q3-37",
+   "q": 3,
+   "members": [
+    "C8-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "try make",
+    "recognize limits",
+    "people try",
+    "make future",
+    "limits avoid"
+   ],
+   "representative": "C8-08"
+  },
+  {
+   "group": "Q3-74",
+   "q": 3,
+   "members": [
+    "D4-05",
+    "D4-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "american",
+    "standard countries",
+    "partner",
+    "gold standard",
+    "gold"
+   ],
+   "representative": "D4-06"
+  },
+  {
+   "group": "Q3-34",
+   "q": 3,
+   "members": [
+    "D4-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tech",
+    "tech little",
+    "pursue pro",
+    "regulation keeps",
+    "little tech"
+   ],
+   "representative": "D4-07"
+  },
+  {
+   "group": "Q3-76",
+   "q": 3,
+   "members": [
+    "D4-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "semiconductor",
+    "semiconductor capacity",
+    "requires",
+    "requires reliable",
+    "reliable energy"
+   ],
+   "representative": "D4-09"
+  },
+  {
+   "group": "Q3-11",
+   "q": 3,
+   "members": [
+    "D5-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "social",
+    "workers make",
+    "tensions",
+    "vulnerable workers",
+    "social safety"
+   ],
+   "representative": "D5-08"
+  },
+  {
+   "group": "Q3-12",
+   "q": 3,
+   "members": [
+    "D5-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "skilled workforce",
+    "invest digital",
+    "infrastructure digitally",
+    "emerging developing",
+    "digitally"
+   ],
+   "representative": "D5-10"
+  },
+  {
+   "group": "Q3-63",
+   "q": 3,
+   "members": [
+    "D6-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "writers athletes",
+    "works explicit",
+    "trained creative",
+    "voices likenesses",
+    "need protection"
+   ],
+   "representative": "D6-08"
+  },
+  {
+   "group": "Q3-31",
+   "q": 3,
+   "members": [
+    "D6-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "programs",
+    "workforce training",
+    "registered",
+    "union centered",
+    "registered apprenticeships"
+   ],
+   "representative": "D6-09"
+  },
+  {
+   "group": "Q3-32",
+   "q": 3,
+   "members": [
+    "D6-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unsafe systems",
+    "systems unions",
+    "tools affect",
+    "unions engaged",
+    "set standard"
+   ],
+   "representative": "D6-12"
+  },
+  {
+   "group": "Q3-40",
+   "q": 3,
+   "members": [
+    "D8-06",
+    "D8-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "team",
+    "working quietly",
+    "team agreed",
+    "team ai",
+    "team role"
+   ],
+   "representative": "D8-06"
+  },
+  {
+   "group": "Q3-59",
+   "q": 3,
+   "members": [
+    "D9-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "stories",
+    "countries",
+    "stories 30",
+    "summit stories",
+    "pool"
+   ],
+   "representative": "D9-07"
+  },
+  {
+   "group": "Q3-57",
+   "q": 3,
+   "members": [
+    "D9-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "start problem",
+    "shared rails",
+    "rails simple",
+    "people care",
+    "mile copy"
+   ],
+   "representative": "D9-11"
+  },
+  {
+   "group": "Q3-51",
+   "q": 3,
+   "members": [
+    "E1-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "weapons demand",
+    "warns",
+    "warns arms",
+    "scrutiny human",
+    "note"
+   ],
+   "representative": "E1-09"
+  },
+  {
+   "group": "Q3-45",
+   "q": 3,
+   "members": [
+    "E1-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wisdom",
+    "wisdom heart",
+    "technical capability",
+    "subsidiarity",
+    "society guided"
+   ],
+   "representative": "E1-16"
+  },
+  {
+   "group": "Q3-73",
+   "q": 3,
+   "members": [
+    "E10-11",
+    "E10-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "colombia",
+    "protecting biodiversity",
+    "monitoring protecting",
+    "focus ai",
+    "colombia focus"
+   ],
+   "representative": "E10-11"
+  },
+  {
+   "group": "Q3-8",
+   "q": 3,
+   "members": [
+    "E10-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "shows way",
+    "simply copy",
+    "salvador course",
+    "salvador",
+    "region passive"
+   ],
+   "representative": "E10-12"
+  },
+  {
+   "group": "Q3-58",
+   "q": 3,
+   "members": [
+    "E3-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unified computing",
+    "standards help",
+    "south actually",
+    "power networks",
+    "infrastructure clean"
+   ],
+   "representative": "E3-03"
+  },
+  {
+   "group": "Q3-9",
+   "q": 3,
+   "members": [
+    "E3-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "open source",
+    "source",
+    "open",
+    "source communities",
+    "platforms open"
+   ],
+   "representative": "E3-04"
+  },
+  {
+   "group": "Q3-10",
+   "q": 3,
+   "members": [
+    "E3-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "data",
+    "sharing",
+    "remove bias",
+    "sharing mechanism",
+    "promote lawful"
+   ],
+   "representative": "E3-05"
+  },
+  {
+   "group": "Q3-46",
+   "q": 3,
+   "members": [
+    "E3-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "think tanks",
+    "tanks",
+    "tanks forums",
+    "support inclusive",
+    "platforms dialogue"
+   ],
+   "representative": "E3-12"
+  },
+  {
+   "group": "Q3-47",
+   "q": 3,
+   "members": [
+    "E4-13",
+    "E4-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "acc",
+    "defence",
+    "offence",
+    "technologies defensive",
+    "favouring defence"
+   ],
+   "representative": "E4-13"
+  },
+  {
+   "group": "Q3-66",
+   "q": 3,
+   "members": [
+    "E4-15"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tools later",
+    "superintelligence developed",
+    "separate superintelligence",
+    "source security",
+    "merging ai"
+   ],
+   "representative": "E4-15"
+  },
+  {
+   "group": "Q3-38",
+   "q": 3,
+   "members": [
+    "E5-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "care",
+    "tronto",
+    "structured participation",
+    "tronto care",
+    "participation affected"
+   ],
+   "representative": "E5-08"
+  },
+  {
+   "group": "Q3-29",
+   "q": 3,
+   "members": [
+    "E5-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "specifications",
+    "specifications constitutions",
+    "reasoning time",
+    "rules reasoning",
+    "publish"
+   ],
+   "representative": "E5-09"
+  },
+  {
+   "group": "Q3-27",
+   "q": 3,
+   "members": [
+    "E5-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "users data",
+    "use market",
+    "subscriptions instead",
+    "subscriptions",
+    "standards subscriptions"
+   ],
+   "representative": "E5-10"
+  },
+  {
+   "group": "Q3-99",
+   "q": 3,
+   "members": [
+    "E5-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "surface",
+    "surface content",
+    "people differing",
+    "rated helpful",
+    "like community"
+   ],
+   "representative": "E5-12"
+  },
+  {
+   "group": "Q3-42",
+   "q": 3,
+   "members": [
+    "E5-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "user portability",
+    "success fast",
+    "roll approach",
+    "roll",
+    "regulators measuring"
+   ],
+   "representative": "E5-13"
+  },
+  {
+   "group": "Q3-90",
+   "q": 3,
+   "members": [
+    "E7-03",
+    "E7-04",
+    "E7-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "ais",
+    "compete",
+    "rewarded",
+    "soul held",
+    "format"
+   ],
+   "representative": "E7-04"
+  },
+  {
+   "group": "Q3-39",
+   "q": 3,
+   "members": [
+    "E7-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "risky",
+    "risky adolescence",
+    "responsiveness",
+    "responsiveness love",
+    "raise ais"
+   ],
+   "representative": "E7-14"
+  },
+  {
+   "group": "Q3-92",
+   "q": 3,
+   "members": [
+    "E7-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tools ai",
+    "soft landing",
+    "soft",
+    "study works",
+    "landing exist"
+   ],
+   "representative": "E7-16"
+  },
+  {
+   "group": "Q3-1",
+   "q": 3,
+   "members": [
+    "E8-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "commission",
+    "strengthening",
+    "staying sovereign",
+    "strengthening international",
+    "sovereign preparing"
+   ],
+   "representative": "E8-05"
+  },
+  {
+   "group": "Q3-3",
+   "q": 3,
+   "members": [
+    "E8-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "political",
+    "technical credibility",
+    "strong technical",
+    "team senior",
+    "senior political"
+   ],
+   "representative": "E8-06"
+  },
+  {
+   "group": "Q3-4",
+   "q": 3,
+   "members": [
+    "E8-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "time short",
+    "months agi",
+    "near implementation",
+    "report delivered",
+    "delivered months"
+   ],
+   "representative": "E8-07"
+  },
+  {
+   "group": "Q3-2",
+   "q": 3,
+   "members": [
+    "E8-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "win high",
+    "start parallel",
+    "process win",
+    "report presented",
+    "level endorsements"
+   ],
+   "representative": "E8-08"
+  },
+  {
+   "group": "Q3-61",
+   "q": 3,
+   "members": [
+    "E9-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "stay indian",
+    "infrastructure stay",
+    "indian control",
+    "india compute",
+    "compute infrastructure"
+   ],
+   "representative": "E9-06"
+  },
+  {
+   "group": "Q3-60",
+   "q": 3,
+   "members": [
+    "E9-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "universities",
+    "universities pursue",
+    "smaller datasets",
+    "showed",
+    "research machine"
+   ],
+   "representative": "E9-07"
+  },
+  {
+   "group": "Q4-84",
+   "q": 4,
+   "members": [
+    "A1-17",
+    "B6-07",
+    "D10-06",
+    "D10-07",
+    "D9-13"
+   ],
+   "voices": 4,
+   "top_terms": [
+    "companies",
+    "ai companies",
+    "talk",
+    "religious",
+    "safety"
+   ],
+   "representative": "B6-07"
+  },
+  {
+   "group": "Q4-86",
+   "q": 4,
+   "members": [
+    "A2-18",
+    "B8-02",
+    "D7-09",
+    "E7-10"
+   ],
+   "voices": 4,
+   "top_terms": [
+    "point",
+    "tool",
+    "expecting",
+    "swung",
+    "pure opportunity"
+   ],
+   "representative": "E7-10"
+  },
+  {
+   "group": "Q4-78",
+   "q": 4,
+   "members": [
+    "A5-13",
+    "B3-03",
+    "D10-05",
+    "E8-04"
+   ],
+   "voices": 4,
+   "top_terms": [
+    "agi",
+    "state ai",
+    "strategies fragmented",
+    "stakes agi",
+    "match potential"
+   ],
+   "representative": "A5-13"
+  },
+  {
+   "group": "Q4-87",
+   "q": 4,
+   "members": [
+    "B7-06",
+    "C3-14",
+    "D6-16",
+    "D6-18",
+    "E4-09"
+   ],
+   "voices": 4,
+   "top_terms": [
+    "public",
+    "ai",
+    "control",
+    "protecting public",
+    "hastily protecting"
+   ],
+   "representative": "D6-16"
+  },
+  {
+   "group": "Q4-81",
+   "q": 4,
+   "members": [
+    "B9-04",
+    "C1-15",
+    "C10-03",
+    "C10-09",
+    "C4-06"
+   ],
+   "voices": 4,
+   "top_terms": [
+    "superintelligence",
+    "agi",
+    "imminent",
+    "superintelligence hypotheses",
+    "redirecting"
+   ],
+   "representative": "B9-04"
+  },
+  {
+   "group": "Q4-85",
+   "q": 4,
+   "members": [
+    "A4-09",
+    "E6-07"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "slowdown ai",
+    "prevented",
+    "prevented form",
+    "murder",
+    "lives deaths"
+   ],
+   "representative": "A4-09"
+  },
+  {
+   "group": "Q4-38",
+   "q": 4,
+   "members": [
+    "A4-15",
+    "E1-13"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "progress",
+    "technocratic",
+    "technology solve",
+    "technocratic paradigm",
+    "paradigm myth"
+   ],
+   "representative": "E1-13"
+  },
+  {
+   "group": "Q4-16",
+   "q": 4,
+   "members": [
+    "A5-07",
+    "B3-18"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "leading",
+    "security",
+    "labs",
+    "agi",
+    "security afterthought"
+   ],
+   "representative": "A5-07"
+  },
+  {
+   "group": "Q4-30",
+   "q": 4,
+   "members": [
+    "A5-14",
+    "B3-08"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "watered regulation",
+    "tech lobbies",
+    "rich",
+    "stakes deflected",
+    "rich individuals"
+   ],
+   "representative": "A5-14"
+  },
+  {
+   "group": "Q4-17",
+   "q": 4,
+   "members": [
+    "A6-16",
+    "C2-12"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "agi",
+    "marketing",
+    "various reasons",
+    "watered various",
+    "reasons including"
+   ],
+   "representative": "A6-16"
+  },
+  {
+   "group": "Q4-69",
+   "q": 4,
+   "members": [
+    "A7-05",
+    "E1-15"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "unworthy human",
+    "unworthy",
+    "responsibility decisions",
+    "shifting responsibility",
+    "machines unworthy"
+   ],
+   "representative": "E1-15"
+  },
+  {
+   "group": "Q4-19",
+   "q": 4,
+   "members": [
+    "B2-07",
+    "B3-07"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "profit",
+    "safety",
+    "safety building",
+    "term profit",
+    "profit unlikely"
+   ],
+   "representative": "B2-07"
+  },
+  {
+   "group": "Q4-23",
+   "q": 4,
+   "members": [
+    "B3-04",
+    "C1-17"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "underestimated",
+    "underestimated recent",
+    "takes years",
+    "surprise",
+    "surprise experts"
+   ],
+   "representative": "B3-04"
+  },
+  {
+   "group": "Q4-91",
+   "q": 4,
+   "members": [
+    "B3-15",
+    "C1-19",
+    "C7-01",
+    "C7-04",
+    "C7-06",
+    "C7-09",
+    "C7-10"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "extinction",
+    "risk",
+    "ai risk",
+    "ai",
+    "probabilities"
+   ],
+   "representative": "C7-01"
+  },
+  {
+   "group": "Q4-82",
+   "q": 4,
+   "members": [
+    "B5-13",
+    "E7-02"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "treating ai",
+    "superintelligence company",
+    "rivals problem",
+    "race rivals",
+    "matter builds"
+   ],
+   "representative": "B5-13"
+  },
+  {
+   "group": "Q4-80",
+   "q": 4,
+   "members": [
+    "B6-11",
+    "C4-09"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "want banned",
+    "tegmark",
+    "superintelligence lacks",
+    "mandate",
+    "max"
+   ],
+   "representative": "B6-11"
+  },
+  {
+   "group": "Q4-73",
+   "q": 4,
+   "members": [
+    "C2-14",
+    "C5-04"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "generative ai",
+    "generative",
+    "rests environmental",
+    "theft",
+    "labor exploitation"
+   ],
+   "representative": "C2-14"
+  },
+  {
+   "group": "Q4-55",
+   "q": 4,
+   "members": [
+    "C3-05",
+    "E1-03"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "intelligence",
+    "turing",
+    "turing test",
+    "test",
+    "reductive misrepresent"
+   ],
+   "representative": "C3-05"
+  },
+  {
+   "group": "Q4-56",
+   "q": 4,
+   "members": [
+    "C6-09",
+    "C8-04"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "learning wrong",
+    "llms",
+    "wrong",
+    "learning",
+    "scare quotes"
+   ],
+   "representative": "C8-04"
+  },
+  {
+   "group": "Q4-90",
+   "q": 4,
+   "members": [
+    "C9-08",
+    "D10-11"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "infrastructure",
+    "work misses",
+    "transparency fairness",
+    "used build",
+    "infrastructure elite"
+   ],
+   "representative": "D10-11"
+  },
+  {
+   "group": "Q4-89",
+   "q": 4,
+   "members": [
+    "D10-08",
+    "E10-10"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "regulation",
+    "write rules",
+    "strengthen position",
+    "strategy incumbents",
+    "read strategy"
+   ],
+   "representative": "D10-08"
+  },
+  {
+   "group": "Q4-70",
+   "q": 4,
+   "members": [
+    "D4-13",
+    "E6-08"
+   ],
+   "voices": 2,
+   "top_terms": [
+    "companies claim",
+    "encourage idea",
+    "encourage",
+    "claim encourage",
+    "idea ais"
+   ],
+   "representative": "E6-08"
+  },
+  {
+   "group": "Q4-28",
+   "q": 4,
+   "members": [
+    "A1-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "sci",
+    "sci fi",
+    "fi",
+    "wrong transformation",
+    "transformation happen"
+   ],
+   "representative": "A1-16"
+  },
+  {
+   "group": "Q4-92",
+   "q": 4,
+   "members": [
+    "A1-18"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "taken account",
+    "returns limits",
+    "progress crazy",
+    "modestly growth",
+    "limits taken"
+   ],
+   "representative": "A1-18"
+  },
+  {
+   "group": "Q4-83",
+   "q": 4,
+   "members": [
+    "A2-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "follows",
+    "view",
+    "seeking follows",
+    "wrong rests",
+    "principles wrong"
+   ],
+   "representative": "A2-08"
+  },
+  {
+   "group": "Q4-33",
+   "q": 4,
+   "members": [
+    "A2-17"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "voices 2023",
+    "used quasi",
+    "unhelpful provoked",
+    "treated doom",
+    "risk voices"
+   ],
+   "representative": "A2-17"
+  },
+  {
+   "group": "Q4-44",
+   "q": 4,
+   "members": [
+    "A2-19"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "selling",
+    "wrong comparable",
+    "weapons north",
+    "win wrong",
+    "selling chips"
+   ],
+   "representative": "A2-19"
+  },
+  {
+   "group": "Q4-12",
+   "q": 4,
+   "members": [
+    "A2-20"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work value",
+    "value human",
+    "touch comparative",
+    "slow diffusion",
+    "resting slow"
+   ],
+   "representative": "A2-20"
+  },
+  {
+   "group": "Q4-8",
+   "q": 4,
+   "members": [
+    "A3-15"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "term",
+    "term preferences",
+    "preferences",
+    "media recommendation",
+    "misaligned ai"
+   ],
+   "representative": "A3-15"
+  },
+  {
+   "group": "Q4-39",
+   "q": 4,
+   "members": [
+    "A4-01"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "told",
+    "told feel",
+    "technology blamed",
+    "ruin",
+    "public lied"
+   ],
+   "representative": "A4-01"
+  },
+  {
+   "group": "Q4-15",
+   "q": 4,
+   "members": [
+    "A4-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wrong answer",
+    "work useful",
+    "useful proud",
+    "wages rise",
+    "proud"
+   ],
+   "representative": "A4-06"
+  },
+  {
+   "group": "Q4-34",
+   "q": 4,
+   "members": [
+    "A4-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "growth",
+    "tech ethics",
+    "sustainability esg",
+    "social responsibility",
+    "risk sustainability"
+   ],
+   "representative": "A4-13"
+  },
+  {
+   "group": "Q4-98",
+   "q": 4,
+   "members": [
+    "A4-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "principle deeply",
+    "precautionary",
+    "precautionary principle",
+    "immoral",
+    "nuclear power"
+   ],
+   "representative": "A4-14"
+  },
+  {
+   "group": "Q4-93",
+   "q": 4,
+   "members": [
+    "A5-15"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "word prediction",
+    "think boom",
+    "pundits dismiss",
+    "pundits",
+    "prediction hype"
+   ],
+   "representative": "A5-15"
+  },
+  {
+   "group": "Q4-32",
+   "q": 4,
+   "members": [
+    "A6-17"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "smart people",
+    "sides",
+    "sides answer",
+    "seeking debate",
+    "right smart"
+   ],
+   "representative": "A6-17"
+  },
+  {
+   "group": "Q4-62",
+   "q": 4,
+   "members": [
+    "A8-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "world performance",
+    "weak generalization",
+    "training evaluations",
+    "want look",
+    "scores real"
+   ],
+   "representative": "A8-03"
+  },
+  {
+   "group": "Q4-60",
+   "q": 4,
+   "members": [
+    "A8-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "thing",
+    "thing ai",
+    "sucked",
+    "sucked air",
+    "scaling sucked"
+   ],
+   "representative": "A8-05"
+  },
+  {
+   "group": "Q4-41",
+   "q": 4,
+   "members": [
+    "B1-18"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "takes lead",
+    "scenario portrays",
+    "portrays",
+    "reasoning leads",
+    "portrays argument"
+   ],
+   "representative": "B1-18"
+  },
+  {
+   "group": "Q4-40",
+   "q": 4,
+   "members": [
+    "B10-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wrong vital",
+    "vital",
+    "vital preparation",
+    "view gradual",
+    "transition governments"
+   ],
+   "representative": "B10-07"
+  },
+  {
+   "group": "Q4-10",
+   "q": 4,
+   "members": [
+    "B10-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "doing",
+    "world worry",
+    "worry machine",
+    "worry",
+    "solved world"
+   ],
+   "representative": "B10-08"
+  },
+  {
+   "group": "Q4-26",
+   "q": 4,
+   "members": [
+    "B3-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wrong society",
+    "want government",
+    "society address",
+    "talk distracts",
+    "present harms"
+   ],
+   "representative": "B3-10"
+  },
+  {
+   "group": "Q4-42",
+   "q": 4,
+   "members": [
+    "B3-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "supremacy override",
+    "solved agi",
+    "share extinction",
+    "slowing impossible",
+    "risk safety"
+   ],
+   "representative": "B3-11"
+  },
+  {
+   "group": "Q4-5",
+   "q": 4,
+   "members": [
+    "B3-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "style attacks",
+    "sourcing acceptable",
+    "researcher access",
+    "prefers",
+    "patched prefers"
+   ],
+   "representative": "B3-14"
+  },
+  {
+   "group": "Q4-21",
+   "q": 4,
+   "members": [
+    "B3-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "subjective",
+    "subjective probabilities",
+    "reliable quantitative",
+    "signals given",
+    "quantitative"
+   ],
+   "representative": "B3-16"
+  },
+  {
+   "group": "Q4-58",
+   "q": 4,
+   "members": [
+    "B5-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "goals",
+    "wrong goals",
+    "rlhf",
+    "training including",
+    "proxies"
+   ],
+   "representative": "B5-07"
+  },
+  {
+   "group": "Q4-1",
+   "q": 4,
+   "members": [
+    "B5-08",
+    "B5-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "alignment",
+    "using unaligned",
+    "unaligned",
+    "unaligned ai",
+    "superintelligence deceiving"
+   ],
+   "representative": "B5-08"
+  },
+  {
+   "group": "Q4-53",
+   "q": 4,
+   "members": [
+    "B5-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "useful mistaken",
+    "outcomes equally",
+    "mistaken horses",
+    "optimism comparative",
+    "know details"
+   ],
+   "representative": "B5-12"
+  },
+  {
+   "group": "Q4-22",
+   "q": 4,
+   "members": [
+    "B5-17"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "wait policy",
+    "probably",
+    "policy approach",
+    "probably survivable",
+    "approach probably"
+   ],
+   "representative": "B5-17"
+  },
+  {
+   "group": "Q4-24",
+   "q": 4,
+   "members": [
+    "B6-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "technology proceed",
+    "stuart",
+    "stuart russell",
+    "significant chance",
+    "safety measures"
+   ],
+   "representative": "B6-08"
+  },
+  {
+   "group": "Q4-74",
+   "q": 4,
+   "members": [
+    "B6-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tech pursuing",
+    "revenue joseph",
+    "order earn",
+    "pursuing ai",
+    "imitates"
+   ],
+   "representative": "B6-09"
+  },
+  {
+   "group": "Q4-64",
+   "q": 4,
+   "members": [
+    "B8-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "uses 50",
+    "type tasks",
+    "tasks compares",
+    "time horizon",
+    "newcomers codebase"
+   ],
+   "representative": "B8-03"
+  },
+  {
+   "group": "Q4-63",
+   "q": 4,
+   "members": [
+    "B8-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "research",
+    "used cherry",
+    "staff survey",
+    "test used",
+    "staff"
+   ],
+   "representative": "B8-05"
+  },
+  {
+   "group": "Q4-29",
+   "q": 4,
+   "members": [
+    "B9-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "theses radical",
+    "theses",
+    "speculative neglect",
+    "technical constraints",
+    "neglect"
+   ],
+   "representative": "B9-02"
+  },
+  {
+   "group": "Q4-77",
+   "q": 4,
+   "members": [
+    "B9-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "opacity",
+    "treating opacity",
+    "proof conscious",
+    "threat interpretation",
+    "interpretation empirical"
+   ],
+   "representative": "B9-03"
+  },
+  {
+   "group": "Q4-54",
+   "q": 4,
+   "members": [
+    "B9-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "facing",
+    "vastly superior",
+    "superintelligence aztecs",
+    "superior intelligence",
+    "intelligence interact"
+   ],
+   "representative": "B9-11"
+  },
+  {
+   "group": "Q4-65",
+   "q": 4,
+   "members": [
+    "C1-16"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "uses ai",
+    "unlikely ai",
+    "takeoff recursive",
+    "research increase",
+    "increase gradually"
+   ],
+   "representative": "C1-16"
+  },
+  {
+   "group": "Q4-2",
+   "q": 4,
+   "members": [
+    "C1-18"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "model alignment",
+    "alignment",
+    "model",
+    "relying",
+    "misuse extremely"
+   ],
+   "representative": "C1-18"
+  },
+  {
+   "group": "Q4-96",
+   "q": 4,
+   "members": [
+    "C1-20"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "true",
+    "true product",
+    "specific engineering",
+    "product development",
+    "needs large"
+   ],
+   "representative": "C1-20"
+  },
+  {
+   "group": "Q4-25",
+   "q": 4,
+   "members": [
+    "C10-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "taking precautions",
+    "risk come",
+    "precautions",
+    "risk fails",
+    "precautions catastrophic"
+   ],
+   "representative": "C10-04"
+  },
+  {
+   "group": "Q4-18",
+   "q": 4,
+   "members": [
+    "C2-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "claim",
+    "agi",
+    "phd expert",
+    "right ceo",
+    "knowing build"
+   ],
+   "representative": "C2-10"
+  },
+  {
+   "group": "Q4-4",
+   "q": 4,
+   "members": [
+    "C2-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "weak clear",
+    "technical lead",
+    "talent competitors",
+    "talent",
+    "relationship"
+   ],
+   "representative": "C2-11"
+  },
+  {
+   "group": "Q4-57",
+   "q": 4,
+   "members": [
+    "C2-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "undercut",
+    "undercut errors",
+    "study effect",
+    "size reversing",
+    "science undercut"
+   ],
+   "representative": "C2-13"
+  },
+  {
+   "group": "Q4-99",
+   "q": 4,
+   "members": [
+    "C3-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "reconstruction",
+    "methods",
+    "language",
+    "vaes",
+    "vaes masked"
+   ],
+   "representative": "C3-07"
+  },
+  {
+   "group": "Q4-67",
+   "q": 4,
+   "members": [
+    "C3-15"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "view believe",
+    "people fundamentally",
+    "lecun believes",
+    "lecun",
+    "hold view"
+   ],
+   "representative": "C3-15"
+  },
+  {
+   "group": "Q4-95",
+   "q": 4,
+   "members": [
+    "C4-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "superintelligence gives",
+    "software lets",
+    "products",
+    "rogue models",
+    "products agents"
+   ],
+   "representative": "C4-07"
+  },
+  {
+   "group": "Q4-37",
+   "q": 4,
+   "members": [
+    "C4-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "data",
+    "water diverted",
+    "regulating superhuman",
+    "superhuman machines",
+    "real harms"
+   ],
+   "representative": "C4-08"
+  },
+  {
+   "group": "Q4-97",
+   "q": 4,
+   "members": [
+    "C5-03"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "valley",
+    "valley routinely",
+    "silicon",
+    "silicon valley",
+    "scenarios fact"
+   ],
+   "representative": "C5-03"
+  },
+  {
+   "group": "Q4-79",
+   "q": 4,
+   "members": [
+    "C6-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "work mustafa",
+    "suleyman make",
+    "suleyman",
+    "test narrow",
+    "narrow arbitrary"
+   ],
+   "representative": "C6-10"
+  },
+  {
+   "group": "Q4-66",
+   "q": 4,
+   "members": [
+    "C6-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "learning",
+    "treat open",
+    "researchers treat",
+    "threat miss",
+    "open ended"
+   ],
+   "representative": "C6-14"
+  },
+  {
+   "group": "Q4-75",
+   "q": 4,
+   "members": [
+    "C6-15"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "perception",
+    "perception language",
+    "old fashioned",
+    "narrative failed",
+    "language dashed"
+   ],
+   "representative": "C6-15"
+  },
+  {
+   "group": "Q4-51",
+   "q": 4,
+   "members": [
+    "C9-02",
+    "C9-05",
+    "C9-07"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "foreign",
+    "africa",
+    "cloud",
+    "data",
+    "undercuts comforting"
+   ],
+   "representative": "C9-05"
+  },
+  {
+   "group": "Q4-49",
+   "q": 4,
+   "members": [
+    "C9-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "vulnerability",
+    "vulnerability frame",
+    "technological futures",
+    "shapes",
+    "protected shapes"
+   ],
+   "representative": "C9-04"
+  },
+  {
+   "group": "Q4-50",
+   "q": 4,
+   "members": [
+    "C9-06"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "insight",
+    "insight flatten",
+    "hide african",
+    "hide",
+    "flatten differences"
+   ],
+   "representative": "C9-06"
+  },
+  {
+   "group": "Q4-52",
+   "q": 4,
+   "members": [
+    "C9-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "african languages",
+    "languages",
+    "african",
+    "speaks",
+    "ownership power"
+   ],
+   "representative": "C9-09"
+  },
+  {
+   "group": "Q4-7",
+   "q": 4,
+   "members": [
+    "C9-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "trade merely",
+    "technical distributes",
+    "pushes labor",
+    "harmonisation",
+    "market harmonisation"
+   ],
+   "representative": "C9-10"
+  },
+  {
+   "group": "Q4-14",
+   "q": 4,
+   "members": [
+    "C9-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "understates need",
+    "scarcity understates",
+    "romanticizes scarcity",
+    "romanticizes",
+    "lasting institutions"
+   ],
+   "representative": "C9-11"
+  },
+  {
+   "group": "Q4-76",
+   "q": 4,
+   "members": [
+    "D10-04"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "try pin",
+    "term ambiguity",
+    "seeking clarity",
+    "serves ai",
+    "pin ai"
+   ],
+   "representative": "D10-04"
+  },
+  {
+   "group": "Q4-35",
+   "q": 4,
+   "members": [
+    "D4-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unacceptable",
+    "transformative industry",
+    "tightening",
+    "tightening screws",
+    "regulation eu"
+   ],
+   "representative": "D4-11"
+  },
+  {
+   "group": "Q4-20",
+   "q": 4,
+   "members": [
+    "D4-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "incumbent",
+    "serves public",
+    "public incumbent",
+    "safety regulation",
+    "massive incumbent"
+   ],
+   "representative": "D4-12"
+  },
+  {
+   "group": "Q4-88",
+   "q": 4,
+   "members": [
+    "D4-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "trap",
+    "surveillance propaganda",
+    "subsidized",
+    "purposes cheap",
+    "purposes"
+   ],
+   "representative": "D4-14"
+  },
+  {
+   "group": "Q4-36",
+   "q": 4,
+   "members": [
+    "D6-15"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "tech",
+    "wrong tech",
+    "special interests",
+    "tech special",
+    "recommend"
+   ],
+   "representative": "D6-15"
+  },
+  {
+   "group": "Q4-13",
+   "q": 4,
+   "members": [
+    "D6-17"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "working families",
+    "term gains",
+    "repeat",
+    "repeat ai",
+    "nafta"
+   ],
+   "representative": "D6-17"
+  },
+  {
+   "group": "Q4-27",
+   "q": 4,
+   "members": [
+    "D7-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "timelines doom",
+    "technical debates",
+    "productive breaking",
+    "specific technical",
+    "disagreement"
+   ],
+   "representative": "D7-10"
+  },
+  {
+   "group": "Q4-61",
+   "q": 4,
+   "members": [
+    "D8-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "working",
+    "working people",
+    "work far",
+    "understand single",
+    "people faster"
+   ],
+   "representative": "D8-10"
+  },
+  {
+   "group": "Q4-47",
+   "q": 4,
+   "members": [
+    "D9-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "india",
+    "wrong framing",
+    "infrastructure wrong",
+    "research diffuse",
+    "framing india"
+   ],
+   "representative": "D9-02"
+  },
+  {
+   "group": "Q4-48",
+   "q": 4,
+   "members": [
+    "D9-12"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "end",
+    "western narrative",
+    "simple invisible",
+    "solution complex",
+    "invisible technology"
+   ],
+   "representative": "D9-12"
+  },
+  {
+   "group": "Q4-68",
+   "q": 4,
+   "members": [
+    "E1-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "worshipping",
+    "views rejected",
+    "transhumanist",
+    "transhumanist posthumanist",
+    "substitute god"
+   ],
+   "representative": "E1-14"
+  },
+  {
+   "group": "Q4-45",
+   "q": 4,
+   "members": [
+    "E10-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "report",
+    "understates risk",
+    "swarms",
+    "treats autonomous",
+    "swarms near"
+   ],
+   "representative": "E10-08"
+  },
+  {
+   "group": "Q4-11",
+   "q": 4,
+   "members": [
+    "E4-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "solar came",
+    "solar",
+    "recovery cheap",
+    "recovery",
+    "progress ozone"
+   ],
+   "representative": "E4-02"
+  },
+  {
+   "group": "Q4-31",
+   "q": 4,
+   "members": [
+    "E4-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "uncritical",
+    "uncritical military",
+    "selective",
+    "reliably force",
+    "power reliably"
+   ],
+   "representative": "E4-08"
+  },
+  {
+   "group": "Q4-71",
+   "q": 4,
+   "members": [
+    "E4-10"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "stop gives",
+    "safety message",
+    "message",
+    "message just",
+    "just stop"
+   ],
+   "representative": "E4-10"
+  },
+  {
+   "group": "Q4-3",
+   "q": 4,
+   "members": [
+    "E5-02"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "alignment",
+    "plural",
+    "principled",
+    "principled basis",
+    "group principled"
+   ],
+   "representative": "E5-02"
+  },
+  {
+   "group": "Q4-9",
+   "q": 4,
+   "members": [
+    "E5-05"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "sensational divisive",
+    "safety social",
+    "sensational",
+    "models reward",
+    "myanmar"
+   ],
+   "representative": "E5-05"
+  },
+  {
+   "group": "Q4-6",
+   "q": 4,
+   "members": [
+    "E5-14"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "value coherence",
+    "trust open",
+    "tools speed",
+    "transparency tools",
+    "protect overlooked"
+   ],
+   "representative": "E5-14"
+  },
+  {
+   "group": "Q4-59",
+   "q": 4,
+   "members": [
+    "E6-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "unhelpful simplistic",
+    "traits deception",
+    "simplistic anthropomorphism",
+    "simplistic",
+    "improvement emerge"
+   ],
+   "representative": "E6-09"
+  },
+  {
+   "group": "Q4-72",
+   "q": 4,
+   "members": [
+    "E7-08"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "accountability",
+    "regulation moralizing",
+    "propose enlightenment",
+    "prescribing",
+    "prescribing regulation"
+   ],
+   "representative": "E7-08"
+  },
+  {
+   "group": "Q4-43",
+   "q": 4,
+   "members": [
+    "E7-09"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "yudkowsky warning",
+    "weighing preventing",
+    "tools power",
+    "warning deserves",
+    "scenarios clichés"
+   ],
+   "representative": "E7-09"
+  },
+  {
+   "group": "Q4-94",
+   "q": 4,
+   "members": [
+    "E7-11"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "ais",
+    "sealed",
+    "leash",
+    "sealed air",
+    "later models"
+   ],
+   "representative": "E7-11"
+  },
+  {
+   "group": "Q4-46",
+   "q": 4,
+   "members": [
+    "E9-02",
+    "E9-03",
+    "E9-13"
+   ],
+   "voices": 1,
+   "top_terms": [
+    "india",
+    "problems",
+    "offer ai",
+    "vision developing",
+    "host india"
+   ],
+   "representative": "E9-02"
+  }
+ ],
+ "themes": [
+  {
+   "theme": "Q1-T1",
+   "q": 1,
+   "groups": [
+    "Q1-86",
+    "Q1-74",
+    "Q1-73",
+    "Q1-71",
+    "Q1-68",
+    "Q1-59",
+    "Q1-72",
+    "Q1-42",
+    "Q1-84",
+    "Q1-66",
+    "Q1-85",
+    "Q1-61",
+    "Q1-58",
+    "Q1-82",
+    "Q1-69",
+    "Q1-79",
+    "Q1-76",
+    "Q1-83",
+    "Q1-57",
+    "Q1-81",
+    "Q1-78",
+    "Q1-63",
+    "Q1-64",
+    "Q1-77",
+    "Q1-60"
+   ],
+   "claims": 70,
+   "voices": 33,
+   "top_terms": [
+    "ai",
+    "systems",
+    "companies",
+    "human",
+    "intelligence"
+   ],
+   "representative": "E3-01"
+  },
+  {
+   "theme": "Q1-T2",
+   "q": 1,
+   "groups": [
+    "Q1-49",
+    "Q1-50",
+    "Q1-51"
+   ],
+   "claims": 6,
+   "voices": 3,
+   "top_terms": [
+    "llms",
+    "breadth",
+    "learn",
+    "learning",
+    "intelligence"
+   ],
+   "representative": "C3-01"
+  },
+  {
+   "theme": "Q1-T3",
+   "q": 1,
+   "groups": [
+    "Q1-33",
+    "Q1-34",
+    "Q1-35",
+    "Q1-36"
+   ],
+   "claims": 5,
+   "voices": 5,
+   "top_terms": [
+    "sycophancy",
+    "misalignment",
+    "models",
+    "deception",
+    "alignment"
+   ],
+   "representative": "A2-07"
+  },
+  {
+   "theme": "Q1-T4",
+   "q": 1,
+   "groups": [
+    "Q1-39",
+    "Q1-38"
+   ],
+   "claims": 4,
+   "voices": 2,
+   "top_terms": [
+    "gpt",
+    "hour",
+    "grok",
+    "errors",
+    "worse grok"
+   ],
+   "representative": "C2-02"
+  },
+  {
+   "theme": "Q1-T5",
+   "q": 1,
+   "groups": [
+    "Q1-28",
+    "Q1-75"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "neural",
+    "step",
+    "distribution",
+    "reasoning",
+    "training"
+   ],
+   "representative": "C2-04"
+  },
+  {
+   "theme": "Q1-T6",
+   "q": 1,
+   "groups": [
+    "Q1-47",
+    "Q1-37"
+   ],
+   "claims": 3,
+   "voices": 2,
+   "top_terms": [
+    "openai",
+    "understand coming",
+    "trendlines",
+    "trusting trendlines",
+    "san francisco"
+   ],
+   "representative": "C4-03"
+  },
+  {
+   "theme": "Q1-T7",
+   "q": 1,
+   "groups": [
+    "Q1-46",
+    "Q1-44",
+    "Q1-45"
+   ],
+   "claims": 3,
+   "voices": 2,
+   "top_terms": [
+    "models",
+    "today models",
+    "dramatically",
+    "today",
+    "models generalize"
+   ],
+   "representative": "D7-02"
+  },
+  {
+   "theme": "Q1-T8",
+   "q": 1,
+   "groups": [
+    "Q1-16",
+    "Q1-17",
+    "Q1-18"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "gradual",
+    "technology",
+    "real",
+    "technology people",
+    "surrender"
+   ],
+   "representative": "B9-12"
+  },
+  {
+   "theme": "Q1-T9",
+   "q": 1,
+   "groups": [
+    "Q1-54",
+    "Q1-52",
+    "Q1-53"
+   ],
+   "claims": 3,
+   "voices": 2,
+   "top_terms": [
+    "language",
+    "today ai",
+    "statistical pattern",
+    "translation classification",
+    "pattern"
+   ],
+   "representative": "C3-03"
+  },
+  {
+   "theme": "Q1-T10",
+   "q": 1,
+   "groups": [
+    "Q1-10",
+    "Q1-11"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "technology",
+    "sum conflict",
+    "stagnation leads",
+    "stagnation",
+    "societies grow"
+   ],
+   "representative": "A4-02"
+  },
+  {
+   "theme": "Q1-T11",
+   "q": 1,
+   "groups": [
+    "Q1-6",
+    "Q1-7"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "llama",
+    "models",
+    "open",
+    "good",
+    "quite"
+   ],
+   "representative": "A6-02"
+  },
+  {
+   "theme": "Q1-T12",
+   "q": 1,
+   "groups": [
+    "Q1-14",
+    "Q1-15"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "privacy",
+    "uncertainty reduces",
+    "risks include",
+    "use privacy",
+    "rising energy"
+   ],
+   "representative": "B4-06"
+  },
+  {
+   "theme": "Q1-T13",
+   "q": 1,
+   "groups": [
+    "Q1-12",
+    "Q1-13"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "use evading",
+    "systems cause",
+    "sharply likelihood",
+    "sharply",
+    "oversight improved"
+   ],
+   "representative": "B4-08"
+  },
+  {
+   "theme": "Q1-T14",
+   "q": 1,
+   "groups": [
+    "Q1-40",
+    "Q1-41"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "sepsis",
+    "weight",
+    "universally patched",
+    "weight models",
+    "transparency recalled"
+   ],
+   "representative": "B4-11"
+  },
+  {
+   "theme": "Q1-T15",
+   "q": 1,
+   "groups": [
+    "Q1-21",
+    "Q1-22"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "agi",
+    "race",
+    "stopped",
+    "war arms",
+    "race agi"
+   ],
+   "representative": "B9-06"
+  },
+  {
+   "theme": "Q1-T16",
+   "q": 1,
+   "groups": [
+    "Q1-29",
+    "Q1-30"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "large language",
+    "language models",
+    "large",
+    "language",
+    "models"
+   ],
+   "representative": "E5-04"
+  },
+  {
+   "theme": "Q1-T17",
+   "q": 1,
+   "groups": [
+    "Q1-19",
+    "Q1-20"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "tend risk",
+    "summit ai",
+    "risk averse",
+    "safety regulators",
+    "breakthrough"
+   ],
+   "representative": "D4-01"
+  },
+  {
+   "theme": "Q1-T18",
+   "q": 1,
+   "groups": [
+    "Q1-31",
+    "Q1-32"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "zero evidence",
+    "models conscious",
+    "evidence current",
+    "current large",
+    "consciousness"
+   ],
+   "representative": "E6-01"
+  },
+  {
+   "theme": "Q1-T19",
+   "q": 1,
+   "groups": [
+    "Q1-67"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "clusters",
+    "trillion dollar",
+    "tenfold months",
+    "tenfold",
+    "dollar"
+   ],
+   "representative": "A5-01"
+  },
+  {
+   "theme": "Q1-T20",
+   "q": 1,
+   "groups": [
+    "Q1-90"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "transition rests",
+    "team charge",
+    "rests small",
+    "honorable people",
+    "number ordinary"
+   ],
+   "representative": "A5-16"
+  },
+  {
+   "theme": "Q1-T21",
+   "q": 1,
+   "groups": [
+    "Q1-23"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "worries lack",
+    "standards cooperation",
+    "ready",
+    "society ready",
+    "cooperation agi"
+   ],
+   "representative": "A6-09"
+  },
+  {
+   "theme": "Q1-T22",
+   "q": 1,
+   "groups": [
+    "Q1-8"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "companies governments",
+    "governments",
+    "companies",
+    "pressure lead",
+    "governments deprioritise"
+   ],
+   "representative": "B4-13"
+  },
+  {
+   "theme": "Q1-T23",
+   "q": 1,
+   "groups": [
+    "Q1-5"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "leaders",
+    "susan",
+    "steve",
+    "susan rice",
+    "span"
+   ],
+   "representative": "B6-06"
+  },
+  {
+   "theme": "Q1-T24",
+   "q": 1,
+   "groups": [
+    "Q1-88"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "software artificial",
+    "repeated companies",
+    "press coverage",
+    "present software",
+    "coverage breathless"
+   ],
+   "representative": "C4-02"
+  },
+  {
+   "theme": "Q1-T25",
+   "q": 1,
+   "groups": [
+    "Q1-65"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "tune",
+    "tune systems",
+    "systems paying",
+    "seen pinnacle",
+    "pinnacle intelligence"
+   ],
+   "representative": "C4-05"
+  },
+  {
+   "theme": "Q1-T26",
+   "q": 1,
+   "groups": [
+    "Q1-70"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "influenced",
+    "fiction",
+    "1990s",
+    "1990s extropians",
+    "vernor"
+   ],
+   "representative": "C5-02"
+  },
+  {
+   "theme": "Q1-T27",
+   "q": 1,
+   "groups": [
+    "Q1-55"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "writers produce",
+    "produce good",
+    "help writers",
+    "hard ai",
+    "good work"
+   ],
+   "representative": "C5-07"
+  },
+  {
+   "theme": "Q1-T28",
+   "q": 1,
+   "groups": [
+    "Q1-89"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "writing",
+    "little",
+    "writing needs",
+    "writing longer",
+    "trends easier"
+   ],
+   "representative": "C5-08"
+  },
+  {
+   "theme": "Q1-T29",
+   "q": 1,
+   "groups": [
+    "Q1-87"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "computation",
+    "simulations",
+    "self replicating",
+    "simulations produced",
+    "reproduction"
+   ],
+   "representative": "C6-02"
+  },
+  {
+   "theme": "Q1-T30",
+   "q": 1,
+   "groups": [
+    "Q1-43"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "trust extinction",
+    "track records",
+    "tail risks",
+    "tail",
+    "systematic"
+   ],
+   "representative": "C7-05"
+  },
+  {
+   "theme": "Q1-T31",
+   "q": 1,
+   "groups": [
+    "Q1-1"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "markets 26",
+    "jobs advanced",
+    "income countries",
+    "exposure",
+    "economies 40"
+   ],
+   "representative": "D5-02"
+  },
+  {
+   "theme": "Q1-T32",
+   "q": 1,
+   "groups": [
+    "Q1-2"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "wealthier",
+    "wealthier economies",
+    "singapore",
+    "singapore denmark",
+    "scoring highest"
+   ],
+   "representative": "D5-07"
+  },
+  {
+   "theme": "Q1-T33",
+   "q": 1,
+   "groups": [
+    "Q1-48"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "training appear",
+    "step reaches",
+    "scaling pre",
+    "slowing cost",
+    "pre training"
+   ],
+   "representative": "D7-03"
+  },
+  {
+   "theme": "Q1-T34",
+   "q": 1,
+   "groups": [
+    "Q1-9"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "wide productivity",
+    "teams causing",
+    "strain political",
+    "strain",
+    "small teams"
+   ],
+   "representative": "D8-02"
+  },
+  {
+   "theme": "Q1-T35",
+   "q": 1,
+   "groups": [
+    "Q1-56"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "impact",
+    "world shared",
+    "pilot passed",
+    "shared definition",
+    "passed"
+   ],
+   "representative": "D9-05"
+  },
+  {
+   "theme": "Q1-T36",
+   "q": 1,
+   "groups": [
+    "Q1-62"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "worked",
+    "worked hard",
+    "technology hold",
+    "production worked",
+    "models automated"
+   ],
+   "representative": "E10-01"
+  },
+  {
+   "theme": "Q1-T37",
+   "q": 1,
+   "groups": [
+    "Q1-24"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "technology adoption",
+    "speed connectivity",
+    "reliable high",
+    "remains major",
+    "high speed"
+   ],
+   "representative": "E10-03"
+  },
+  {
+   "theme": "Q1-T38",
+   "q": 1,
+   "groups": [
+    "Q1-80"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "suggesting",
+    "suggesting bans",
+    "source popular",
+    "preferred",
+    "popular centralized"
+   ],
+   "representative": "E4-11"
+  },
+  {
+   "theme": "Q1-T39",
+   "q": 1,
+   "groups": [
+    "Q1-3"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "ads",
+    "unanimously",
+    "texting",
+    "texting 200",
+    "representative"
+   ],
+   "representative": "E5-07"
+  },
+  {
+   "theme": "Q1-T40",
+   "q": 1,
+   "groups": [
+    "Q1-27"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "use arise",
+    "tool use",
+    "prompting",
+    "scai needs",
+    "prompting memory"
+   ],
+   "representative": "E6-04"
+  },
+  {
+   "theme": "Q1-T41",
+   "q": 1,
+   "groups": [
+    "Q1-4"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "whistleblower rewards",
+    "wagering",
+    "wagering ngos",
+    "success came",
+    "sped error"
+   ],
+   "representative": "E7-05"
+  },
+  {
+   "theme": "Q1-T42",
+   "q": 1,
+   "groups": [
+    "Q1-25"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "tasks severely",
+    "severely lacking",
+    "quality datasets",
+    "relevant indian",
+    "high quality"
+   ],
+   "representative": "E9-08"
+  },
+  {
+   "theme": "Q1-T43",
+   "q": 1,
+   "groups": [
+    "Q1-26"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "mission",
+    "speech",
+    "speech speech",
+    "15 million",
+    "speech translation"
+   ],
+   "representative": "E9-12"
+  },
+  {
+   "theme": "Q2-T1",
+   "q": 2,
+   "groups": [
+    "Q2-48",
+    "Q2-64",
+    "Q2-56",
+    "Q2-55",
+    "Q2-53",
+    "Q2-50",
+    "Q2-47",
+    "Q2-58",
+    "Q2-49",
+    "Q2-44",
+    "Q2-43",
+    "Q2-34",
+    "Q2-68",
+    "Q2-40",
+    "Q2-45",
+    "Q2-63",
+    "Q2-42",
+    "Q2-54",
+    "Q2-65",
+    "Q2-60",
+    "Q2-61",
+    "Q2-62",
+    "Q2-69",
+    "Q2-57",
+    "Q2-51",
+    "Q2-67"
+   ],
+   "claims": 105,
+   "voices": 35,
+   "top_terms": [
+    "ai",
+    "humans",
+    "superintelligence",
+    "human",
+    "years"
+   ],
+   "representative": "E8-01"
+  },
+  {
+   "theme": "Q2-T2",
+   "q": 2,
+   "groups": [
+    "Q2-52",
+    "Q2-30",
+    "Q2-59",
+    "Q2-36",
+    "Q2-28",
+    "Q2-29"
+   ],
+   "claims": 8,
+   "voices": 6,
+   "top_terms": [
+    "learn",
+    "superhuman",
+    "training compute",
+    "000",
+    "10"
+   ],
+   "representative": "B8-08"
+  },
+  {
+   "theme": "Q2-T3",
+   "q": 2,
+   "groups": [
+    "Q2-37",
+    "Q2-38",
+    "Q2-39"
+   ],
+   "claims": 4,
+   "voices": 3,
+   "top_terms": [
+    "datacenters",
+    "electricity",
+    "cost",
+    "robots",
+    "intelligence"
+   ],
+   "representative": "A3-08"
+  },
+  {
+   "theme": "Q2-T4",
+   "q": 2,
+   "groups": [
+    "Q2-22",
+    "Q2-20",
+    "Q2-23"
+   ],
+   "claims": 4,
+   "voices": 3,
+   "top_terms": [
+    "loss",
+    "public",
+    "oversight",
+    "2027",
+    "risks"
+   ],
+   "representative": "B4-07"
+  },
+  {
+   "theme": "Q2-T5",
+   "q": 2,
+   "groups": [
+    "Q2-31",
+    "Q2-32",
+    "Q2-33"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "century",
+    "age",
+    "pivotal",
+    "pivotal century",
+    "question accelerate"
+   ],
+   "representative": "B4-03"
+  },
+  {
+   "theme": "Q2-T6",
+   "q": 2,
+   "groups": [
+    "Q2-26",
+    "Q2-27"
+   ],
+   "claims": 3,
+   "voices": 1,
+   "top_terms": [
+    "ending",
+    "race ending",
+    "ending committee",
+    "committee votes",
+    "votes"
+   ],
+   "representative": "B1-12"
+  },
+  {
+   "theme": "Q2-T7",
+   "q": 2,
+   "groups": [
+    "Q2-9",
+    "Q2-7",
+    "Q2-8"
+   ],
+   "claims": 3,
+   "voices": 2,
+   "top_terms": [
+    "power",
+    "work votes",
+    "strengthened",
+    "weaken",
+    "serve"
+   ],
+   "representative": "B10-06"
+  },
+  {
+   "theme": "Q2-T8",
+   "q": 2,
+   "groups": [
+    "Q2-66",
+    "Q2-46"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "spectacular path",
+    "spectacular",
+    "revolt likely",
+    "revolt",
+    "path gradual"
+   ],
+   "representative": "A3-09"
+  },
+  {
+   "theme": "Q2-T9",
+   "q": 2,
+   "groups": [
+    "Q2-11",
+    "Q2-12"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "unequal politically",
+    "society deeply",
+    "scenarios exclusive",
+    "politically",
+    "politically dependent"
+   ],
+   "representative": "A6-06"
+  },
+  {
+   "theme": "Q2-T10",
+   "q": 2,
+   "groups": [
+    "Q2-14",
+    "Q2-15"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "llms",
+    "planning",
+    "scale llms",
+    "superseding",
+    "learn experience"
+   ],
+   "representative": "C3-09"
+  },
+  {
+   "theme": "Q2-T11",
+   "q": 2,
+   "groups": [
+    "Q2-5",
+    "Q2-6"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "writing enable",
+    "scanography",
+    "scanography scanners",
+    "scanners",
+    "scanners widespread"
+   ],
+   "representative": "C5-09"
+  },
+  {
+   "theme": "Q2-T12",
+   "q": 2,
+   "groups": [
+    "Q2-41"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "physical",
+    "intelligence",
+    "right frame",
+    "world data",
+    "magic"
+   ],
+   "representative": "A1-04"
+  },
+  {
+   "theme": "Q2-T13",
+   "q": 2,
+   "groups": [
+    "Q2-3"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "uploading",
+    "uploading possible",
+    "schizophrenia",
+    "treated ordinary",
+    "schizophrenia addiction"
+   ],
+   "representative": "A1-07"
+  },
+  {
+   "theme": "Q2-T14",
+   "q": 2,
+   "groups": [
+    "Q2-71"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "wonder routine",
+    "wonder",
+    "treat wonder",
+    "singularity feel",
+    "routine"
+   ],
+   "representative": "A3-11"
+  },
+  {
+   "theme": "Q2-T15",
+   "q": 2,
+   "groups": [
+    "Q2-18"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "small",
+    "users cause",
+    "small misalignments",
+    "small improvements",
+    "multiplied hundreds"
+   ],
+   "representative": "A3-16"
+  },
+  {
+   "theme": "Q2-T16",
+   "q": 2,
+   "groups": [
+    "Q2-35"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "devices",
+    "user does",
+    "spend",
+    "spend time",
+    "primary"
+   ],
+   "representative": "A7-06"
+  },
+  {
+   "theme": "Q2-T17",
+   "q": 2,
+   "groups": [
+    "Q2-19"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "time",
+    "time survivable",
+    "time possibly",
+    "survivable path",
+    "superintelligence long"
+   ],
+   "representative": "B5-10"
+  },
+  {
+   "theme": "Q2-T18",
+   "q": 2,
+   "groups": [
+    "Q2-1"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "takeoff lasting",
+    "slower",
+    "slower takeoff",
+    "significantly longer",
+    "real chance"
+   ],
+   "representative": "B8-07"
+  },
+  {
+   "theme": "Q2-T19",
+   "q": 2,
+   "groups": [
+    "Q2-4"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "stay alive",
+    "spectators",
+    "spectators losing",
+    "shape reality",
+    "losing capacity"
+   ],
+   "representative": "C10-11"
+  },
+  {
+   "theme": "Q2-T20",
+   "q": 2,
+   "groups": [
+    "Q2-17"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "scaling llms",
+    "reach agi",
+    "llms reach",
+    "pure scaling",
+    "pure"
+   ],
+   "representative": "C2-05"
+  },
+  {
+   "theme": "Q2-T21",
+   "q": 2,
+   "groups": [
+    "Q2-2"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "unlikely stay",
+    "couple",
+    "gpt unlikely",
+    "couple months",
+    "competitors couple"
+   ],
+   "representative": "C2-06"
+  },
+  {
+   "theme": "Q2-T22",
+   "q": 2,
+   "groups": [
+    "Q2-25"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "valuation",
+    "world openai",
+    "valuation hit",
+    "valuation soon",
+    "sustain 300"
+   ],
+   "representative": "C2-07"
+  },
+  {
+   "theme": "Q2-T23",
+   "q": 2,
+   "groups": [
+    "Q2-21"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "skepticism",
+    "public policymakers",
+    "policymakers meet",
+    "meet",
+    "kind"
+   ],
+   "representative": "C4-12"
+  },
+  {
+   "theme": "Q2-T24",
+   "q": 2,
+   "groups": [
+    "Q2-16"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "transitory",
+    "transitory future",
+    "training inference",
+    "split",
+    "open endedly"
+   ],
+   "representative": "C6-07"
+  },
+  {
+   "theme": "Q2-T25",
+   "q": 2,
+   "groups": [
+    "Q2-10"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "succession good",
+    "outcomes bad",
+    "good outcomes",
+    "succession",
+    "bad ones"
+   ],
+   "representative": "C8-07"
+  },
+  {
+   "theme": "Q2-T26",
+   "q": 2,
+   "groups": [
+    "Q2-24"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "undermine concentration",
+    "source releases",
+    "presumed",
+    "releases deepseek",
+    "presumed undermine"
+   ],
+   "representative": "D10-14"
+  },
+  {
+   "theme": "Q2-T27",
+   "q": 2,
+   "groups": [
+    "Q2-74"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "000",
+    "000 18",
+    "15 000",
+    "18",
+    "work technology"
+   ],
+   "representative": "D9-01"
+  },
+  {
+   "theme": "Q2-T28",
+   "q": 2,
+   "groups": [
+    "Q2-70"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "starting collapse",
+    "spreads",
+    "spreads promise",
+    "promise going",
+    "poorer ones"
+   ],
+   "representative": "E10-06"
+  },
+  {
+   "theme": "Q2-T29",
+   "q": 2,
+   "groups": [
+    "Q2-72"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "weapons drones",
+    "unconstrained",
+    "unconstrained law",
+    "technology allows",
+    "soon technology"
+   ],
+   "representative": "E10-07"
+  },
+  {
+   "theme": "Q2-T30",
+   "q": 2,
+   "groups": [
+    "Q2-73"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "unwelcome",
+    "scai inevitable",
+    "arrival",
+    "inevitable unwelcome",
+    "arrival scai"
+   ],
+   "representative": "E6-03"
+  },
+  {
+   "theme": "Q2-T31",
+   "q": 2,
+   "groups": [
+    "Q2-13"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "stability intensifying",
+    "reshape economic",
+    "military capabilities",
+    "intensifying competitive",
+    "growth military"
+   ],
+   "representative": "E8-02"
+  },
+  {
+   "theme": "Q3-T1",
+   "q": 3,
+   "groups": [
+    "Q3-88",
+    "Q3-64",
+    "Q3-83",
+    "Q3-70",
+    "Q3-80",
+    "Q3-86",
+    "Q3-65",
+    "Q3-72",
+    "Q3-77",
+    "Q3-81",
+    "Q3-56",
+    "Q3-82",
+    "Q3-75",
+    "Q3-78",
+    "Q3-84",
+    "Q3-68",
+    "Q3-87",
+    "Q3-89",
+    "Q3-91",
+    "Q3-85",
+    "Q3-69",
+    "Q3-97",
+    "Q3-74",
+    "Q3-59",
+    "Q3-57",
+    "Q3-73",
+    "Q3-58",
+    "Q3-66",
+    "Q3-90",
+    "Q3-92"
+   ],
+   "claims": 76,
+   "voices": 28,
+   "top_terms": [
+    "ai",
+    "build",
+    "development",
+    "superintelligence",
+    "american"
+   ],
+   "representative": "D5-09"
+  },
+  {
+   "theme": "Q3-T2",
+   "q": 3,
+   "groups": [
+    "Q3-48",
+    "Q3-49",
+    "Q3-52",
+    "Q3-50",
+    "Q3-53",
+    "Q3-51",
+    "Q3-47"
+   ],
+   "claims": 8,
+   "voices": 6,
+   "top_terms": [
+    "defence",
+    "acc",
+    "weights",
+    "apply",
+    "agi"
+   ],
+   "representative": "B10-10"
+  },
+  {
+   "theme": "Q3-T3",
+   "q": 3,
+   "groups": [
+    "Q3-13",
+    "Q3-17",
+    "Q3-16",
+    "Q3-14",
+    "Q3-15"
+   ],
+   "claims": 6,
+   "voices": 5,
+   "top_terms": [
+    "risks",
+    "risks quantified",
+    "research ahead",
+    "time fact",
+    "quantified"
+   ],
+   "representative": "A6-11"
+  },
+  {
+   "theme": "Q3-T4",
+   "q": 3,
+   "groups": [
+    "Q3-43",
+    "Q3-32",
+    "Q3-45"
+   ],
+   "claims": 4,
+   "voices": 4,
+   "top_terms": [
+    "standards",
+    "wisdom",
+    "subsidiarity levels",
+    "wisdom heart",
+    "subsidiarity"
+   ],
+   "representative": "A6-10"
+  },
+  {
+   "theme": "Q3-T5",
+   "q": 3,
+   "groups": [
+    "Q3-41",
+    "Q3-42"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "alignment",
+    "problem solved",
+    "critical problem",
+    "flaws",
+    "flaws performance"
+   ],
+   "representative": "A3-13"
+  },
+  {
+   "theme": "Q3-T6",
+   "q": 3,
+   "groups": [
+    "Q3-62",
+    "Q3-63"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "assistants",
+    "using",
+    "community",
+    "using small",
+    "preserving"
+   ],
+   "representative": "A6-14"
+  },
+  {
+   "theme": "Q3-T7",
+   "q": 3,
+   "groups": [
+    "Q3-95",
+    "Q3-76"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "energy",
+    "climate",
+    "semiconductor",
+    "requires",
+    "semiconductor capacity"
+   ],
+   "representative": "A6-18"
+  },
+  {
+   "theme": "Q3-T8",
+   "q": 3,
+   "groups": [
+    "Q3-30",
+    "Q3-28",
+    "Q3-29"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "model",
+    "labs",
+    "rules",
+    "specifications",
+    "publish"
+   ],
+   "representative": "E5-09"
+  },
+  {
+   "theme": "Q3-T9",
+   "q": 3,
+   "groups": [
+    "Q3-55",
+    "Q3-35",
+    "Q3-44"
+   ],
+   "claims": 3,
+   "voices": 2,
+   "top_terms": [
+    "capabilities",
+    "labs",
+    "bio",
+    "safety parallel",
+    "massive collective"
+   ],
+   "representative": "B3-17"
+  },
+  {
+   "theme": "Q3-T10",
+   "q": 3,
+   "groups": [
+    "Q3-20",
+    "Q3-22",
+    "Q3-21"
+   ],
+   "claims": 3,
+   "voices": 1,
+   "top_terms": [
+    "technology restraint",
+    "solution environmental",
+    "restraint solution",
+    "environmental degradation",
+    "degradation"
+   ],
+   "representative": "A4-07"
+  },
+  {
+   "theme": "Q3-T11",
+   "q": 3,
+   "groups": [
+    "Q3-1",
+    "Q3-3",
+    "Q3-2"
+   ],
+   "claims": 3,
+   "voices": 1,
+   "top_terms": [
+    "report",
+    "european",
+    "preparedness report",
+    "preparedness",
+    "commission"
+   ],
+   "representative": "E8-05"
+  },
+  {
+   "theme": "Q3-T12",
+   "q": 3,
+   "groups": [
+    "Q3-33",
+    "Q3-34"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "government",
+    "tech",
+    "regulation",
+    "pro growth",
+    "regulation keeps"
+   ],
+   "representative": "A2-10"
+  },
+  {
+   "theme": "Q3-T13",
+   "q": 3,
+   "groups": [
+    "Q3-67",
+    "Q3-79"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "time",
+    "superintelligence release",
+    "straight superintelligence",
+    "straight",
+    "release gradually"
+   ],
+   "representative": "A8-11"
+  },
+  {
+   "theme": "Q3-T14",
+   "q": 3,
+   "groups": [
+    "Q3-18",
+    "Q3-19"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "time resist",
+    "resist corporate",
+    "resist",
+    "releases popular",
+    "press releases"
+   ],
+   "representative": "C4-10"
+  },
+  {
+   "theme": "Q3-T15",
+   "q": 3,
+   "groups": [
+    "Q3-36",
+    "Q3-37"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "survives keeps",
+    "survives",
+    "responsibility capacity",
+    "real question",
+    "question humanity"
+   ],
+   "representative": "C8-08"
+  },
+  {
+   "theme": "Q3-T16",
+   "q": 3,
+   "groups": [
+    "Q3-93",
+    "Q3-94"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "world models",
+    "models",
+    "world",
+    "symbolic representations",
+    "representations"
+   ],
+   "representative": "C3-06"
+  },
+  {
+   "theme": "Q3-T17",
+   "q": 3,
+   "groups": [
+    "Q3-5",
+    "Q3-6"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "turning",
+    "turning finished",
+    "purpose education",
+    "think turning",
+    "education learning"
+   ],
+   "representative": "C5-10"
+  },
+  {
+   "theme": "Q3-T18",
+   "q": 3,
+   "groups": [
+    "Q3-11",
+    "Q3-31"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "programs",
+    "social",
+    "training union",
+    "workforce training",
+    "quality band"
+   ],
+   "representative": "D6-09"
+  },
+  {
+   "theme": "Q3-T19",
+   "q": 3,
+   "groups": [
+    "Q3-40"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "team",
+    "working quietly",
+    "team agreed",
+    "team ai",
+    "team role"
+   ],
+   "representative": "D8-06"
+  },
+  {
+   "theme": "Q3-T20",
+   "q": 3,
+   "groups": [
+    "Q3-9",
+    "Q3-10"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "border",
+    "cross border",
+    "cross",
+    "open source",
+    "source"
+   ],
+   "representative": "E3-04"
+  },
+  {
+   "theme": "Q3-T21",
+   "q": 3,
+   "groups": [
+    "Q3-38",
+    "Q3-39"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "care",
+    "risky",
+    "responsiveness love",
+    "risky adolescence",
+    "raise ais"
+   ],
+   "representative": "E5-08"
+  },
+  {
+   "theme": "Q3-T22",
+   "q": 3,
+   "groups": [
+    "Q3-71"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "work need",
+    "relationships connection",
+    "need meaningless",
+    "meaningless",
+    "labor world"
+   ],
+   "representative": "A1-15"
+  },
+  {
+   "theme": "Q3-T23",
+   "q": 3,
+   "groups": [
+    "Q3-26"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "way organize",
+    "technological economy",
+    "organize",
+    "prices carry",
+    "information central"
+   ],
+   "representative": "A4-04"
+  },
+  {
+   "theme": "Q3-T24",
+   "q": 3,
+   "groups": [
+    "Q3-23"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "value create",
+    "technological innovation",
+    "philanthropic creators",
+    "philanthropic",
+    "markets inherently"
+   ],
+   "representative": "A4-05"
+  },
+  {
+   "theme": "Q3-T25",
+   "q": 3,
+   "groups": [
+    "Q3-24"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "utopian",
+    "utopian accepts",
+    "testing individual",
+    "techno optimism",
+    "relies empirical"
+   ],
+   "representative": "A4-16"
+  },
+  {
+   "theme": "Q3-T26",
+   "q": 3,
+   "groups": [
+    "Q3-54"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "strength",
+    "technological",
+    "values national",
+    "technological strength",
+    "taking free"
+   ],
+   "representative": "A4-17"
+  },
+  {
+   "theme": "Q3-T27",
+   "q": 3,
+   "groups": [
+    "Q3-7"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "weapons defend",
+    "voice heard",
+    "mexico make",
+    "heard multilateral",
+    "heard"
+   ],
+   "representative": "B10-12"
+  },
+  {
+   "theme": "Q3-T28",
+   "q": 3,
+   "groups": [
+    "Q3-98"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "wanting control",
+    "wanting",
+    "urgent",
+    "urgent research",
+    "stop beings"
+   ],
+   "representative": "B2-08"
+  },
+  {
+   "theme": "Q3-T29",
+   "q": 3,
+   "groups": [
+    "Q3-25"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "scaling",
+    "trillion dollars",
+    "spent scaling",
+    "time investment",
+    "scaling time"
+   ],
+   "representative": "C2-09"
+  },
+  {
+   "theme": "Q3-T30",
+   "q": 3,
+   "groups": [
+    "Q3-96"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "model",
+    "world model",
+    "rl",
+    "use rl",
+    "rl correct"
+   ],
+   "representative": "C3-08"
+  },
+  {
+   "theme": "Q3-T31",
+   "q": 3,
+   "groups": [
+    "Q3-12"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "skilled workforce",
+    "invest digital",
+    "infrastructure digitally",
+    "emerging developing",
+    "digitally"
+   ],
+   "representative": "D5-10"
+  },
+  {
+   "theme": "Q3-T32",
+   "q": 3,
+   "groups": [
+    "Q3-8"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "shows way",
+    "simply copy",
+    "salvador course",
+    "salvador",
+    "region passive"
+   ],
+   "representative": "E10-12"
+  },
+  {
+   "theme": "Q3-T33",
+   "q": 3,
+   "groups": [
+    "Q3-46"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "think tanks",
+    "tanks",
+    "tanks forums",
+    "support inclusive",
+    "platforms dialogue"
+   ],
+   "representative": "E3-12"
+  },
+  {
+   "theme": "Q3-T34",
+   "q": 3,
+   "groups": [
+    "Q3-27"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "users data",
+    "use market",
+    "subscriptions instead",
+    "subscriptions",
+    "standards subscriptions"
+   ],
+   "representative": "E5-10"
+  },
+  {
+   "theme": "Q3-T35",
+   "q": 3,
+   "groups": [
+    "Q3-99"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "surface",
+    "surface content",
+    "people differing",
+    "rated helpful",
+    "like community"
+   ],
+   "representative": "E5-12"
+  },
+  {
+   "theme": "Q3-T36",
+   "q": 3,
+   "groups": [
+    "Q3-4"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "time short",
+    "months agi",
+    "near implementation",
+    "report delivered",
+    "delivered months"
+   ],
+   "representative": "E8-07"
+  },
+  {
+   "theme": "Q3-T37",
+   "q": 3,
+   "groups": [
+    "Q3-61"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "stay indian",
+    "infrastructure stay",
+    "indian control",
+    "india compute",
+    "compute infrastructure"
+   ],
+   "representative": "E9-06"
+  },
+  {
+   "theme": "Q3-T38",
+   "q": 3,
+   "groups": [
+    "Q3-60"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "universities",
+    "universities pursue",
+    "smaller datasets",
+    "showed",
+    "research machine"
+   ],
+   "representative": "E9-07"
+  },
+  {
+   "theme": "Q4-T1",
+   "q": 4,
+   "groups": [
+    "Q4-84",
+    "Q4-86",
+    "Q4-78",
+    "Q4-87",
+    "Q4-81",
+    "Q4-85",
+    "Q4-69",
+    "Q4-91",
+    "Q4-82",
+    "Q4-80",
+    "Q4-73",
+    "Q4-90",
+    "Q4-89",
+    "Q4-70",
+    "Q4-92",
+    "Q4-83",
+    "Q4-93",
+    "Q4-60",
+    "Q4-74",
+    "Q4-67",
+    "Q4-95",
+    "Q4-75",
+    "Q4-51",
+    "Q4-76",
+    "Q4-88",
+    "Q4-43",
+    "Q4-94"
+   ],
+   "claims": 61,
+   "voices": 29,
+   "top_terms": [
+    "ai",
+    "companies",
+    "superintelligence",
+    "risk",
+    "agi"
+   ],
+   "representative": "D10-05"
+  },
+  {
+   "theme": "Q4-T2",
+   "q": 4,
+   "groups": [
+    "Q4-55",
+    "Q4-56",
+    "Q4-57"
+   ],
+   "claims": 5,
+   "voices": 5,
+   "top_terms": [
+    "intelligence",
+    "turing",
+    "turing test",
+    "llms",
+    "learning wrong"
+   ],
+   "representative": "C6-09"
+  },
+  {
+   "theme": "Q4-T3",
+   "q": 4,
+   "groups": [
+    "Q4-62",
+    "Q4-64",
+    "Q4-63",
+    "Q4-65",
+    "Q4-61"
+   ],
+   "claims": 5,
+   "voices": 4,
+   "top_terms": [
+    "uses",
+    "working",
+    "research",
+    "ai",
+    "understand single"
+   ],
+   "representative": "B8-05"
+  },
+  {
+   "theme": "Q4-T4",
+   "q": 4,
+   "groups": [
+    "Q4-47",
+    "Q4-48",
+    "Q4-46"
+   ],
+   "claims": 5,
+   "voices": 2,
+   "top_terms": [
+    "india",
+    "western",
+    "end",
+    "problems",
+    "ai"
+   ],
+   "representative": "E9-13"
+  },
+  {
+   "theme": "Q4-T5",
+   "q": 4,
+   "groups": [
+    "Q4-38",
+    "Q4-39",
+    "Q4-40"
+   ],
+   "claims": 4,
+   "voices": 3,
+   "top_terms": [
+    "technology",
+    "lost",
+    "progress",
+    "technocratic",
+    "solve humanity"
+   ],
+   "representative": "E1-13"
+  },
+  {
+   "theme": "Q4-T6",
+   "q": 4,
+   "groups": [
+    "Q4-19",
+    "Q4-24",
+    "Q4-71"
+   ],
+   "claims": 4,
+   "voices": 4,
+   "top_terms": [
+    "safety",
+    "profit",
+    "safety message",
+    "stop gives",
+    "just stop"
+   ],
+   "representative": "B2-07"
+  },
+  {
+   "theme": "Q4-T7",
+   "q": 4,
+   "groups": [
+    "Q4-23",
+    "Q4-21",
+    "Q4-22"
+   ],
+   "claims": 4,
+   "voices": 3,
+   "top_terms": [
+    "wait policy",
+    "policy approach",
+    "probably",
+    "probably survivable",
+    "approach probably"
+   ],
+   "representative": "C1-17"
+  },
+  {
+   "theme": "Q4-T8",
+   "q": 4,
+   "groups": [
+    "Q4-1",
+    "Q4-2",
+    "Q4-3"
+   ],
+   "claims": 4,
+   "voices": 3,
+   "top_terms": [
+    "alignment",
+    "model alignment",
+    "unaligned",
+    "using unaligned",
+    "superintelligence deceiving"
+   ],
+   "representative": "B5-08"
+  },
+  {
+   "theme": "Q4-T9",
+   "q": 4,
+   "groups": [
+    "Q4-30",
+    "Q4-31"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "uncritical military",
+    "uncritical",
+    "selective",
+    "reliably force",
+    "power reliably"
+   ],
+   "representative": "A5-14"
+  },
+  {
+   "theme": "Q4-T10",
+   "q": 4,
+   "groups": [
+    "Q4-17",
+    "Q4-79"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "agi",
+    "definitions agi",
+    "definitions",
+    "marketing",
+    "reasons including"
+   ],
+   "representative": "A6-16"
+  },
+  {
+   "theme": "Q4-T11",
+   "q": 4,
+   "groups": [
+    "Q4-12",
+    "Q4-14",
+    "Q4-13"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "policy",
+    "understates need",
+    "romanticizes",
+    "scarcity understates",
+    "romanticizes scarcity"
+   ],
+   "representative": "A2-20"
+  },
+  {
+   "theme": "Q4-T12",
+   "q": 4,
+   "groups": [
+    "Q4-37",
+    "Q4-35",
+    "Q4-36"
+   ],
+   "claims": 3,
+   "voices": 3,
+   "top_terms": [
+    "tech",
+    "industry",
+    "tech special",
+    "wrong tech",
+    "recommend"
+   ],
+   "representative": "D6-15"
+  },
+  {
+   "theme": "Q4-T13",
+   "q": 4,
+   "groups": [
+    "Q4-16"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "leading",
+    "security",
+    "labs",
+    "agi",
+    "security afterthought"
+   ],
+   "representative": "A5-07"
+  },
+  {
+   "theme": "Q4-T14",
+   "q": 4,
+   "groups": [
+    "Q4-28",
+    "Q4-29"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "sci fi",
+    "sci",
+    "fi",
+    "theses radical",
+    "speculative neglect"
+   ],
+   "representative": "A1-16"
+  },
+  {
+   "theme": "Q4-T15",
+   "q": 4,
+   "groups": [
+    "Q4-33",
+    "Q4-34"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "risk",
+    "growth",
+    "sustainability esg",
+    "tech ethics",
+    "responsibility trust"
+   ],
+   "representative": "A2-17"
+  },
+  {
+   "theme": "Q4-T16",
+   "q": 4,
+   "groups": [
+    "Q4-8",
+    "Q4-9"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "social media",
+    "media",
+    "social",
+    "term",
+    "recommendation algorithms"
+   ],
+   "representative": "E5-05"
+  },
+  {
+   "theme": "Q4-T17",
+   "q": 4,
+   "groups": [
+    "Q4-41",
+    "Q4-42"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "china",
+    "takes lead",
+    "pause china",
+    "scenario portrays",
+    "portrays"
+   ],
+   "representative": "B1-18"
+  },
+  {
+   "theme": "Q4-T18",
+   "q": 4,
+   "groups": [
+    "Q4-10",
+    "Q4-11"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "machine",
+    "doing",
+    "world worry",
+    "worry",
+    "remove value"
+   ],
+   "representative": "B10-08"
+  },
+  {
+   "theme": "Q4-T19",
+   "q": 4,
+   "groups": [
+    "Q4-26",
+    "Q4-25"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "catastrophic risk",
+    "catastrophic",
+    "risk",
+    "taking precautions",
+    "fails confirmation"
+   ],
+   "representative": "B3-10"
+  },
+  {
+   "theme": "Q4-T20",
+   "q": 4,
+   "groups": [
+    "Q4-5",
+    "Q4-6"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "open",
+    "models",
+    "tools speed",
+    "value coherence",
+    "speed trust"
+   ],
+   "representative": "B3-14"
+  },
+  {
+   "theme": "Q4-T21",
+   "q": 4,
+   "groups": [
+    "Q4-53",
+    "Q4-54"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "facing",
+    "humans",
+    "outcomes equally",
+    "useful mistaken",
+    "make good"
+   ],
+   "representative": "B9-11"
+  },
+  {
+   "theme": "Q4-T22",
+   "q": 4,
+   "groups": [
+    "Q4-77",
+    "Q4-66"
+   ],
+   "claims": 2,
+   "voices": 2,
+   "top_terms": [
+    "threat",
+    "opacity",
+    "learning",
+    "threat interpretation",
+    "networks existential"
+   ],
+   "representative": "B9-03"
+  },
+  {
+   "theme": "Q4-T23",
+   "q": 4,
+   "groups": [
+    "Q4-49",
+    "Q4-50"
+   ],
+   "claims": 2,
+   "voices": 1,
+   "top_terms": [
+    "africa",
+    "vulnerability",
+    "technological futures",
+    "vulnerability frame",
+    "protected shapes"
+   ],
+   "representative": "C9-04"
+  },
+  {
+   "theme": "Q4-T24",
+   "q": 4,
+   "groups": [
+    "Q4-44"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "selling",
+    "wrong comparable",
+    "weapons north",
+    "win wrong",
+    "selling chips"
+   ],
+   "representative": "A2-19"
+  },
+  {
+   "theme": "Q4-T25",
+   "q": 4,
+   "groups": [
+    "Q4-15"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "wrong answer",
+    "work useful",
+    "useful proud",
+    "wages rise",
+    "proud"
+   ],
+   "representative": "A4-06"
+  },
+  {
+   "theme": "Q4-T26",
+   "q": 4,
+   "groups": [
+    "Q4-98"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "principle deeply",
+    "precautionary",
+    "precautionary principle",
+    "immoral",
+    "nuclear power"
+   ],
+   "representative": "A4-14"
+  },
+  {
+   "theme": "Q4-T27",
+   "q": 4,
+   "groups": [
+    "Q4-32"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "smart people",
+    "sides",
+    "sides answer",
+    "seeking debate",
+    "right smart"
+   ],
+   "representative": "A6-17"
+  },
+  {
+   "theme": "Q4-T28",
+   "q": 4,
+   "groups": [
+    "Q4-58"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "goals",
+    "wrong goals",
+    "rlhf",
+    "training including",
+    "proxies"
+   ],
+   "representative": "B5-07"
+  },
+  {
+   "theme": "Q4-T29",
+   "q": 4,
+   "groups": [
+    "Q4-96"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "true",
+    "true product",
+    "specific engineering",
+    "product development",
+    "needs large"
+   ],
+   "representative": "C1-20"
+  },
+  {
+   "theme": "Q4-T30",
+   "q": 4,
+   "groups": [
+    "Q4-18"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "claim",
+    "agi",
+    "phd expert",
+    "right ceo",
+    "knowing build"
+   ],
+   "representative": "C2-10"
+  },
+  {
+   "theme": "Q4-T31",
+   "q": 4,
+   "groups": [
+    "Q4-4"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "weak clear",
+    "technical lead",
+    "talent competitors",
+    "talent",
+    "relationship"
+   ],
+   "representative": "C2-11"
+  },
+  {
+   "theme": "Q4-T32",
+   "q": 4,
+   "groups": [
+    "Q4-99"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "reconstruction",
+    "methods",
+    "language",
+    "vaes",
+    "vaes masked"
+   ],
+   "representative": "C3-07"
+  },
+  {
+   "theme": "Q4-T33",
+   "q": 4,
+   "groups": [
+    "Q4-97"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "valley",
+    "valley routinely",
+    "silicon",
+    "silicon valley",
+    "scenarios fact"
+   ],
+   "representative": "C5-03"
+  },
+  {
+   "theme": "Q4-T34",
+   "q": 4,
+   "groups": [
+    "Q4-52"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "african languages",
+    "languages",
+    "african",
+    "speaks",
+    "ownership power"
+   ],
+   "representative": "C9-09"
+  },
+  {
+   "theme": "Q4-T35",
+   "q": 4,
+   "groups": [
+    "Q4-7"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "trade merely",
+    "technical distributes",
+    "pushes labor",
+    "harmonisation",
+    "market harmonisation"
+   ],
+   "representative": "C9-10"
+  },
+  {
+   "theme": "Q4-T36",
+   "q": 4,
+   "groups": [
+    "Q4-20"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "incumbent",
+    "serves public",
+    "public incumbent",
+    "safety regulation",
+    "massive incumbent"
+   ],
+   "representative": "D4-12"
+  },
+  {
+   "theme": "Q4-T37",
+   "q": 4,
+   "groups": [
+    "Q4-27"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "timelines doom",
+    "technical debates",
+    "productive breaking",
+    "specific technical",
+    "disagreement"
+   ],
+   "representative": "D7-10"
+  },
+  {
+   "theme": "Q4-T38",
+   "q": 4,
+   "groups": [
+    "Q4-68"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "worshipping",
+    "views rejected",
+    "transhumanist",
+    "transhumanist posthumanist",
+    "substitute god"
+   ],
+   "representative": "E1-14"
+  },
+  {
+   "theme": "Q4-T39",
+   "q": 4,
+   "groups": [
+    "Q4-45"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "report",
+    "understates risk",
+    "swarms",
+    "treats autonomous",
+    "swarms near"
+   ],
+   "representative": "E10-08"
+  },
+  {
+   "theme": "Q4-T40",
+   "q": 4,
+   "groups": [
+    "Q4-59"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "unhelpful simplistic",
+    "traits deception",
+    "simplistic anthropomorphism",
+    "simplistic",
+    "improvement emerge"
+   ],
+   "representative": "E6-09"
+  },
+  {
+   "theme": "Q4-T41",
+   "q": 4,
+   "groups": [
+    "Q4-72"
+   ],
+   "claims": 1,
+   "voices": 1,
+   "top_terms": [
+    "accountability",
+    "regulation moralizing",
+    "propose enlightenment",
+    "prescribing",
+    "prescribing regulation"
+   ],
+   "representative": "E7-08"
+  }
+ ]
+}

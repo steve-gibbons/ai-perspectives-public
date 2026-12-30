@@ -1,6 +1,6 @@
 # Second batch from the approved streams: candidates (Dec 22, 2026)
 
-Status: proposed. Nothing here is collected or extracted. On the author's instruction ("5a identify potential specific sources now"), Claude listed specific candidates from the four approved streams (1 author blogs and sites, 2 labeled preprints, 3 host-published transcripts, 5 free book excerpts), picked to balance the viewpoint groups, and checked each against the linked-voices register (provenance/linked_voices.csv). Each page below was opened or found by search on Dec 22, 2026.
+Status: proposed. Dec 23, 2026: A7, A8 and D8 collected under the draft rules; Harari and Hao failed draft rule 2 (see BATCH2-COLLECTED-2026-12-23.md). When this list was written (Dec 22), nothing here was collected or extracted. On the author's instruction ("5a identify potential specific sources now"), Claude listed specific candidates from the four approved streams (1 author blogs and sites, 2 labeled preprints, 3 host-published transcripts, 5 free book excerpts), picked to balance the viewpoint groups, and checked each against the linked-voices register (provenance/linked_voices.csv). Each page below was opened or found by search on Dec 22, 2026.
 
 ## Where the groups stand
 

@@ -1,0 +1,164 @@
+[
+ {
+  "cid": "B8-01",
+  "span": "But on even the most pessimistic reading, during late 2025 AI was advancing as fast as it ever had before.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-02",
+  "span": "But it’s tough to convince people to spend tens of billions of dollars on something they personally find useless. So I kind of see that as effectively a dead argument now.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-03",
+  "span": "This is really impressive progress, for sure, but here’s four reasons it’s not quite as impressive as it first sounds",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-04",
+  "span": "Zooming out and considering all four or five experiments here, we can see that AIs are much worse at messy tasks than clean ones.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-05",
+  "span": "It’s naturally a lot easier to beat human performance when you limit yourself to their self-declared errors.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23. The source assesses claims by Anthropic, the maker of Claude, the extractor: a possible conflict of interest.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-06",
+  "span": "And fully automated AI research and development becoming possible in 2028 feels plausible if today’s trends just merely keep marching on for another two years.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23. A dated forecast, not yet logged with a resolution rule.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-07",
+  "span": "there’s a very real chance that we’re in for a significantly longer and slower takeoff that takes until the mid-2030s, and I still believe that as well.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-08",
+  "span": "it will be quite reasonable to expect that capabilities advances will slow down after that point",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-09",
+  "span": "But I think we’re approaching the crossover point now at which the benefits of slowing are going to start outweighing the costs in a way they simply didn’t before.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B8-10",
+  "span": "many are desperate to be given extra time, extra months, extra years to understand the machines they’re building before they’re unleashed on the world. In my opinion, we should give them that time.",
+  "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+  "note": "Host's transcript, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-01",
+  "span": "empirical trends and expert judgement suggest that it is plausible that AGI could emerge between 2030 and 2040 or even earlier, though uncertainty remains substantial.",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-02",
+  "span": "The emergence of such systems could reshape economic growth, military capabilities and international stability, while intensifying competitive and coercive dynamics among nations.",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-03",
+  "span": "Yet Europe currently lacks sufficient strategic awareness of frontier AI progress, lags on key measures of competitive positioning and holds only limited leverage in the AI value chain.",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-04",
+  "span": "Existing EU and Member State strategies remain fragmented and do not match the potential stakes.",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-05",
+  "span": "The President of the European Commission should commission an 'AGI Preparedness Report' addressing three questions:",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-06",
+  "span": "The Report should be spearheaded by a lead author with both strong technical credibility and the highest political standing.",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-07",
+  "span": "The Report should be delivered quickly, ideally within six months, to reflect that AGI may be near and to maximise the available time for implementation.",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E8-08",
+  "span": "The Report should be presented to the European Council at a dedicated event, to enable a parallel diplomatic process and high-level endorsements.",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "note": "Issuer's own HTML page (summary and recommendations), read in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ }
+]

@@ -1,0 +1,596 @@
+[
+ {
+  "cid": "B9-01",
+  "span": "Presently, no architecture allows for the observation of an autonomous self-improvement capacity.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-02",
+  "span": "Although radical, the theses of Yudkowsky and Soares belong to a speculative logic that neglects current technical constraints.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-03",
+  "span": "Assimilating this obscurity to an existential threat is more an interpretation than an empirical demonstration.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-04",
+  "span": "These distinctions are all the more important as projections like those in AI 2027 rely on sometimes vague definitions.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-05",
+  "span": "In the current evolutionary stage, generative AI remains a form of narrow AI (Schäfer et al., 2024).",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-06",
+  "span": "The dynamic seems irreversible. If Microsoft or Alphabet stopped, OpenAI or Meta would continue.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-07",
+  "span": "Indeed, several major problems plague current models, of which we list four: confabulation, algorithmic biases, sycophancy, and alignment.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-08",
+  "span": "While the predicted dates vary, the trend is toward a closer deadline, indicating that recent advances fuel the idea of imminent AGI.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-09",
+  "span": "If extinction occurs, it will result neither from vengeance nor from war, but from unconscious optimization, where humanity will be treated as a negligible, even counterproductive, variable in the accomplishment of goals that surpass us.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-10",
+  "span": "If humanity were to be fundamentally displaced by AI, it would likely be through gradual obsolescence rather than direct destruction",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-11",
+  "span": "The comparison with the Aztecs facing the conquistadors by Yudkowsky and Soares (2025), though striking, remains inadequate.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-12",
+  "span": "The real risk no longer lies in the technology itself but in our progressive surrender of critical thinking.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-13",
+  "span": "alignment represents an ontological incompatibility that must be addressed before any intelligence explosion",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "B9-14",
+  "span": "Future work should explore mechanisms for Value Lock-in (Bostrom, 2014; Soares and Fallenstein, 2017; Christian, 2020; Harari, 2024) capable of resisting an intelligence explosion, as well as the possibilities of human-machine cognitive symbiosis as an alternative to algorithmic supremacy.",
+  "url": "https://arxiv.org/html/2510.22814v3",
+  "note": "arXiv HTML v3, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-01",
+  "span": "Artificial Intelligence (AI) has become one of the central arenas where African states negotiate their position in an unequal global order.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-02",
+  "span": "What recedes from view are the historical and political-economic conditions that make acceleration so attractive in the first place: debt, infrastructural dependence, uneven ownership, and the possibility that AI may deepen rather than overcome inherited asymmetries.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-03",
+  "span": "the issue is not only future risk but already existing forms of technologically mediated harm",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-04",
+  "span": "Its limit, however, is that it can cast Africa chiefly as a site to be protected rather than one from which technological futures are actively contested and shaped.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-05",
+  "span": "an approach that makes it harder to sustain the comforting idea that Africa's main problem is simply one of readiness or delayed entry",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-06",
+  "span": "In foregrounding dispossession, it can flatten internal differentiation, externalise agency too completely, and become so totalising that the uneven realities of negotiation and strategic inhabitation recede from view.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-07",
+  "span": "Declaring authority is not the same as possessing material control, especially where states remain dependent on foreign cloud infrastructures, imported models, consultants, and opaque procurement chains.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-08",
+  "span": "At its weakest, it risks remaining symbolically reparative and romantic rather than politically disruptive",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-09",
+  "span": "An AI that speaks African languages can still be embedded in extractive or externally governed systems.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-10",
+  "span": "What recedes from view is the fact that harmonisation is never merely technical.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-11",
+  "span": "It can overstate what ingenuity can compensate for and understate the need for public investment, industrial policy, and durable institutional support.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "C9-12",
+  "span": "The future, then, will not be settled by one script defeating the others, but by which come to dominate the mixture—and whose interests that mixture ends up serving—as it hardens into the continent's legal, institutional, and material infrastructure.",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "note": "EthicsLab (UCT) republication, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-01",
+  "span": "That is going to happen through a transformation of how we work and how we earn livelihoods.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-02",
+  "span": "First of all, I do not agree with that framing at all. At all. For me, it is not an either-or question.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-03",
+  "span": "We have to build our own machinery and infrastructure that will convert our data into intelligence that is built from the ground up",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-04",
+  "span": "There is a lot of narrative and a lot of hype about what AI can do, but very few have been able to unlock its impact at population scale.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-05",
+  "span": "The world does not have a common terminology for impact.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-06",
+  "span": "I believe that the best AI is the AI that is invisible. It should not be seen. People should not have to worry about it, as long as it is safe—and it has to be safe.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-07",
+  "span": "What if we could create a commons that brought all these experiences together, with a focus on impact, broadened the know-how, and connected people to each other?",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-08",
+  "span": "If you think about the future of enterprise AI, it is going to get more and more autonomous as agents get integrated into enterprise workflows.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-09",
+  "span": "I think what it does is move us from labor arbitrage to almost intelligence arbitrage, and then judgment arbitrage.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-10",
+  "span": "If we follow this model, then the AI story is going to move from replacement to redesign.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-11",
+  "span": "You have to start, like Aadhaar and others did, from the grassroots up.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-12",
+  "span": "Unfortunately, I think the Western narrative is that your solution is good if it is really complex, majorly complex, and end to end.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D9-13",
+  "span": "We are obsessing too much about the technology. We need to obsess about the problems and the people using it.",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "note": "Host's transcript, marked by the page as AI-generated and possibly in error; read in full in the browser; passage copied from the page text Dec 23. Audio not checked.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-01",
+  "span": "those who are constructing AI—including wealthy financiers and highly capitalized corporations —are actively reinforcing particular networks of power and wealth while unseating others.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-02",
+  "span": "Tech titans are currently consolidating control over every aspect of the AI supply chain—including energy inputs, chips, foundation models, compute, and software development tools—to ensure that their firms remain central players as AI grows",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-03",
+  "span": "today’s market-making brokers engaged in the Project of AI enjoy little regulatory oversight",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-04",
+  "span": "While seeking ontological clarity about AI in the face of strategic deployments of ambiguity might seem like a check to power, it actually reinforces the centrality of this slippery definition of AI.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-05",
+  "span": "This lays the groundwork for network capture, even monopoly",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-06",
+  "span": "Invocations of existential risk are often used to promote tools that massively increase inequality, cause environmental damage, and harm already vulnerable populations under the guise that AI companies are the actors best positioned to mitigate existential risk",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-07",
+  "span": "Meanwhile, AI companies race forward, building and deploying models and tools that lack effective guardrails while seeking alignment with dubious values and norms.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-08",
+  "span": "Thus a regulatory decoy emerges when powerful actors like AI brokers seek regulation to strengthen their structural positions.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-09",
+  "span": "Whether or not AGI appears or robots take our jobs, we will have to contend with long-lasting structural conditions and the vestigial infrastructures from a race among elite corporations and governments to reconstruct the machineries of power in their favor.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-10",
+  "span": "This moment therefore calls us to reframe the story of AI governance away from one of technical particulars, and toward the stunning lack of oversight over the growth of the materializing network of power behind AI companies and their products.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-11",
+  "span": "Transparency into algorithmic tools is not where accountability lies when the purpose of the game is to build up an incontrovertible governing infrastructure to sustain power among an elite.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-12",
+  "span": "More scholarship must be attuned to these mechanisms of market making, market capture, and network configuration across the AI sector.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-13",
+  "span": "The future is not inevitable. While the Project of AI is extraordinarily powerful, its power is dependent on the continued enrollment of publics and institutions into that project.",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D10-14",
+  "span": "we cannot presume that such efforts will undermine the Project of AI",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "note": "arXiv HTML v1, read in the browser (sections listed in text_status); passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-01",
+  "span": "Despite all the hype around AI today, India still lacks a clear AI vision.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-02",
+  "span": "The only visible direction seemed to focus on attracting foreign investment in compute infrastructure and building data centres controlled by multinational technology companies.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-03",
+  "span": "Instead, we appeared content to follow the path set by Big Tech. Nations that merely follow rarely become leaders.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-04",
+  "span": "In my view, the government’s most important role is to define a national AI vision and develop a broad strategy to achieve it.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-05",
+  "span": "We need a radical strategy that seeds AI work across thousands of local problems.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-06",
+  "span": "India has begun investing in compute infrastructure, but such infrastructure must remain under Indian control.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-07",
+  "span": "We need research focused on machine learning with smaller datasets and lower compute requirements",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-08",
+  "span": "Today, such datasets are severely lacking.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-09",
+  "span": "Their impact may not arrive as one giant technological storm, but rather as a steady transformation improving everyday life across regions and communities.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-10",
+  "span": "If we can achieve this, India has the potential to emerge as a world leader in AI.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-11",
+  "span": "China has come up to compete with USA because it has connected technology development with its society in a much bigger way.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-12",
+  "span": "Today, it handles nearly 15 million inferences per day.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "E9-13",
+  "span": "It cannot be based on working on problems of the West through outsourced manpower.",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "note": "IIIT Hyderabad blog post, read in full in the browser; passage copied from the page text Dec 23.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ }
+]

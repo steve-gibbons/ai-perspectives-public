@@ -20,6 +20,11 @@ python3 tools/compare_clusters.py . >/dev/null
 python3 tools/pool_sensitivity.py . >/dev/null
 python3 tools/prediction_log.py . >/dev/null
 python3 tools/make_contested_audit.py . >/dev/null
+python3 tools/demographic_spread.py . >/dev/null
+python3 tools/order_sensitivity.py . >/dev/null
+python3 tools/recluster_onepass.py . >/dev/null
+for f in candidates/screen/hits-*.json; do [ -f "$f" ] && python3 tools/prescreen.py . "$(basename "$f" .json | sed 's/^hits-//')" >/dev/null; done
+for f in candidates/screen/oped-*.json; do [ -f "$f" ] && python3 tools/oped_screen.py . "$(basename "$f" .json | sed 's/^oped-//')" >/dev/null; done
 python3 tools/lore_records.py . >/dev/null
 if ! git diff --quiet || [ -n "$(git status --porcelain --untracked-files=normal -- . ':!.lore-build')" ]; then
   echo "Generated files differ from what is committed:"; git status --short -- . ':!.lore-build'; git diff --stat

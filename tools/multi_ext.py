@@ -19,4 +19,6 @@ JOINS = {
     "B7-06": "Q4-008",  # labs cannot be left to restrain themselves; outside legal limits needed
     "C7-01": "Q4-042",  # x-risk probabilities too unreliable to inform policy (same authors as C1-19)
     "C7-10": "Q4-042",  # expected-utility reasoning about extinction is unsound (same authors as C1-19)
+    # Batch 2 (Dec 23, 2026; draft selection rules, unsigned)
+    "A8-02": "Q1-014",  # models generalize far worse than people (Sutskever), as in out-of-distribution breakdown
 }

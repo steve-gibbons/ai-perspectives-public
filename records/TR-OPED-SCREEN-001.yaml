@@ -1,0 +1,14 @@
+id: TR-OPED-SCREEN-001
+type: transformation-record
+status: candidate
+title: "Op-ed and essay screen of the pages outside the streams"
+transformation: "Screened by Claude on Dec 23, 2026 on the author's instruction ('1 and screen the op Ed's and essays'): 88 untagged pages outside the approved streams opened with a page fetch tool and sorted by kind and by Brin's questions; nothing collected, since op-eds are not an approved stream. Status candidate until a person checks it."
+inputs:
+  - "candidates/screen/hits-2026-12-23b.json sha256:025a7b7254be0dfaa07f08a63e6acda70e4e9812f298cd4093c68812d8676b61"
+  - "candidates/screen/oped-2026-12-23b.json sha256:2cb1dd346cf05883fb39608a69a71220da82f0172a0a144e8197808da84dc090"
+  - "tools/oped_screen.py sha256:a2bd70328e2468e774c3f59f0d4ebfc54a9410cc1538a2fe04caf03eeb7b06ef"
+outputs:
+  - "candidates/screen/OPED-SCREEN-2026-12-23b.md sha256:4032a9469d58c9574127afa3d30519cd7c3e47b40652b22ab3b41da6244fde86"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

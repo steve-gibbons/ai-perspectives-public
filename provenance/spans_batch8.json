@@ -1,0 +1,263 @@
+[
+ {
+  "cid": "A7-01",
+  "span": "Over the last few months we have begun to see glimpses of our AI systems improving themselves. The improvement is slow for now, but undeniable. Developing superintelligence is now in sight.",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A7-02",
+  "span": "It seems clear that in the coming years, AI will improve all our existing systems and enable the creation and discovery of new things that aren't imaginable today.",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A7-03",
+  "span": "As profound as the abundance produced by AI may one day be, an even more meaningful impact on our lives will likely come from everyone having a personal superintelligence",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A7-04",
+  "span": "Meta's vision is to bring personal superintelligence to everyone. We believe in putting this power in people's hands to direct it towards what they value in their own lives.",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A7-05",
+  "span": "This is distinct from others in the industry who believe superintelligence should be directed centrally towards automating all valuable work, and then humanity will live on a dole of its output.",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A7-06",
+  "span": "Personal devices like glasses that understand our context because they can see what we see, hear what we hear, and interact with us throughout the day will become our primary computing devices.",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A7-07",
+  "span": "superintelligence will raise novel safety concerns. We'll need to be rigorous about mitigating these risks and careful about what we choose to open source.",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A7-08",
+  "span": "The rest of this decade seems likely to be the decisive period for determining the path this technology will take",
+  "url": "https://www.meta.com/superintelligence/",
+  "note": "Meta's page for the letter, read in full in the browser Dec 23, 2026 and compared with the saved page text.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-01",
+  "span": "They are doing so well. But the economic impact seems to be dramatically behind.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-02",
+  "span": "these models somehow just generalize dramatically worse than people. It’s super obvious.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-03",
+  "span": "people take inspiration from the evals",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-04",
+  "span": "But is the belief that if you just 100x the scale, everything would be transformed? I don’t think that’s true.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-05",
+  "span": "We got to the point where we are in a world where there are more companies than ideas by quite a bit.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-06",
+  "span": "AI is going to be diffused through the economy. There’ll be very strong economic forces for this, and I think the impact is going to be felt very strongly.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-07",
+  "span": "I think like 5 to 20.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself. The question just before asks for his forecast for 'this system you’re describing, which can learn as well as a human and subsequently, as a result, become superhuman'. Not yet logged with a resolution rule.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-08",
+  "span": "companies that are fierce competitors starting to collaborate on AI safety",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-09",
+  "span": "It’s the AI that’s robustly aligned to care about sentient life specifically.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-10",
+  "span": "it would be really materially helpful if the power of the most powerful superintelligence was somehow capped",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "A8-11",
+  "span": "Gradualism would be an inherent component of any plan.",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "note": "Host's transcript on the episode page; Sutskever's own turn, checked by the speaker label above the passage. Confirmed Dec 23 with the browser text filter on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-01",
+  "span": "Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-02",
+  "span": "But rather than sparking a company-wide productivity boom, these tiny teams are causing tremendous organizational strain",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-03",
+  "span": "Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-04",
+  "span": "a mathematician working with Anthropic’s newest model proved the Riemann Hypothesis",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-05",
+  "span": "They can be very good at solving the stated task while missing the unstated social rules around it.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-06",
+  "span": "an AI that belongs to the team, with a role the team has actually agreed on.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-07",
+  "span": "We could also add a facilitator, whose job is to decide when to bring in a person.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-08",
+  "span": "as models get better, skills start to have less influence over the AI.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-09",
+  "span": "I don’t think that is stable, because the two choices are not equally easy. Automation is a single-player problem.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ },
+ {
+  "cid": "D8-10",
+  "span": "The agents are getting better at working without us faster than they are getting better at working with us, and the AI labs understand single-player work far better than multiplayer.",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "note": "Author's post. Confirmed Dec 23 in the browser on the page itself.",
+  "match": "matched",
+  "status": "evidence-only",
+  "checked_on": "2026-12-23"
+ }
+]

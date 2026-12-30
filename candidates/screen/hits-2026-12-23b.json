@@ -1,0 +1,972 @@
+{
+ "run": "2026-12-23, second screen (the author's \"Count and screen\": non-Western, Global South and women's voices; queries in Chinese, Hindi, Arabic, Spanish, Portuguese and Swahili; four queries seeded with names from Claude's knowledge, marked seeded)",
+ "engine": "Claude's web search tool, standard mode, first page of results",
+ "queries": [
+  {
+   "id": "g1",
+   "query": "Africa artificial intelligence future essay 2026 policy risks",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://www.brookings.edu/articles/why-africa-should-sequence-not-rush-into-ai"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.undp.org/africa/blog/africas-ai-crossroads-readiness-public-value"
+    },
+    {
+     "rank": 3,
+     "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.undp.org/index%2Ephp/node/606276"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.undp.org/node/606276"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.undp.org/africa/blog/africas-ai-crossroads-building-capabilities-ai-economy"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.undp.org/index%2Ephp/node/607466"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.undp.org/index%2Ephp/africa/blog/africas-ai-crossroads-building-capabilities-ai-economy"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.undp.org/node/607466"
+    },
+    {
+     "rank": 10,
+     "url": "https://eprints.whiterose.ac.uk/id/eprint/236807/9/scag011.pdf"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "query": "India AI future essay 2026 where AI is heading policy",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://theprint.in/opinion/between-political-lines/ai-will-replace-jobs-yes-but-indias-bigger-failure-will-be-to-miss-the-empowerment-wave/3049575/"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.academia.edu/175452612/India_AI_Report"
+    },
+    {
+     "rank": 3,
+     "url": "https://jgu.edu.in/jsgp/jindal-policy-research-lab/union-budget-2026-27-making-sense-of-indias-ai-trajectory/"
+    },
+    {
+     "rank": 4,
+     "url": "https://visionias.in/current-affairs/economic-survey/2026/chapter-14/chapter-14-evolution-of-the-ai-ecosystem-in-india-the-way-forward"
+    },
+    {
+     "rank": 5,
+     "url": "https://dce.visionias.in/economic-survey/2026/chapter-14/chapter-14-evolution-of-the-ai-ecosystem-in-india-the-way-forward"
+    },
+    {
+     "rank": 6,
+     "url": "https://jgu.edu.in/jsgp/jindal-policy-research-lab/?p=17345"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/ai/documents/is-india-ready-for-agentic-ai-the-aidea-of-india-outlook-2026.pdf"
+    },
+    {
+     "rank": 8,
+     "url": "https://theprint.in/opinion/india-ai-public-good/2886340"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.business-standard.com/economy/analysis/india-must-put-policy-first-politics-later-to-realise-its-ai-ambition-125091000435_1.html"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.theindiaforum.in/society/artificial-intelligence-and-indias-industrial-strategy"
+    },
+    {
+     "rank": 11,
+     "url": "https://yourstory.com/2025/04/artificial-intelligence-ai-road-ahead-india-agi"
+    },
+    {
+     "rank": 12,
+     "url": "https://blogs.iiit.ac.in/?p=30923"
+    },
+    {
+     "rank": 13,
+     "url": "https://ncaer.org/?p=30272"
+    },
+    {
+     "rank": 14,
+     "url": "https://www.preprints.org/manuscript/202606.1774"
+    },
+    {
+     "rank": 15,
+     "url": "https://www.philstar.com/opinion/2026/02/26/2510458/shaping-human-centric-future-ai/amp/"
+    },
+    {
+     "rank": 16,
+     "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Mar/2nd/English/files/basic-html/page29.html"
+    },
+    {
+     "rank": 17,
+     "url": "https://www.theindiaforum.in/amp/society/artificial-intelligence-and-indias-industrial-strategy"
+    },
+    {
+     "rank": 18,
+     "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special"
+    },
+    {
+     "rank": 19,
+     "url": "https://www.outlookindia.com/national/ai-india-impact-summit-2026-the-promise-power-and-pitfalls"
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "query": "Latin America artificial intelligence future essay 2026 Global South",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://thebulletin.org/2026/12/latin-america-must-claim-its-place-in-the-ai-race/"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.upi.com/Voices/2026/02/18/In-the-age-of-AI-Latin-America-must-choose-Sovereignty-or-dependence/4291771351181/"
+    },
+    {
+     "rank": 3,
+     "url": "https://thebulletin.org/?p=135055"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.unwe.bg/doi/bjiep/2026.1/BJIEP.2026.1.02.pdf"
+    },
+    {
+     "rank": 5,
+     "url": "https://sites.utexas.edu/llilas-benson-magazine/2026/08/14/ai-and-latin-america-between-colonialism-and-aspiration/"
+    },
+    {
+     "rank": 6,
+     "url": "https://sites.utexas.edu/llilas-benson-magazine/?p=3711"
+    },
+    {
+     "rank": 7,
+     "url": "https://revista.drclas.harvard.edu/?p=111329"
+    },
+    {
+     "rank": 8,
+     "url": "https://link.springer.com/article/10.1007/s11569-025-00480-1"
+    },
+    {
+     "rank": 9,
+     "url": "https://revista.drclas.harvard.edu/?p=111458"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.weforum.org/stories/emerging-technologies/latin-america-ai-standards-fueling-governing/"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "query": "人工智能 发展 趋势 风险 治理 文章 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://pdf.dfcfw.com/pdf/H3_AP202610281831120122_1.pdf"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-07/zh_preliminary_report.pdf"
+    },
+    {
+     "rank": 3,
+     "url": "https://cgaig.fudan.edu.cn/_upload/article/files/20/2a/4c8df16343e492cc4fff38f993b9/86854661-b477-453e-b3aa-31b2a255c07d.pdf"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.tsinghua.edu.cn/info/1182/124190.htm"
+    },
+    {
+     "rank": 5,
+     "url": "https://openai.com/zh-Hans-CN/index/ai-progress-and-recommendations/"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.caict.ac.cn/kxyj/qwfb/bps/202601/P020260109784447548497.pdf"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2026rgzndh/202607/t20260716_251389.html"
+    },
+    {
+     "rank": 8,
+     "url": "https://paper.people.com.cn/rmlt/pc/content/202602/06/content_30145679.html"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.news.cn/20260128/3b2f11906fd74ca397fef9996c805a60/c.html"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.news.cn/globe/20260804/359a956786b242b88523cb51a2d2f2b4/c.html"
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "query": "कृत्रिम बुद्धिमत्ता भविष्य खतरे लेख 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://www.prabhatkhabar.com/technology/ai-extinction-risk-expert-warnings-2036-timeline-analysis"
+    },
+    {
+     "rank": 2,
+     "url": "https://positivepsychology.com/hi/?p=191737"
+    },
+    {
+     "rank": 3,
+     "url": "https://www.unite.ai/hi/has-ai-taken-over-the-world-it-already-has/"
+    },
+    {
+     "rank": 4,
+     "url": "https://arxiv.org/html/2510.22814v1"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.patrika.com/patrikaplus/ai-ki-seemayen-risk-aur-chunautiyan-20790507"
+    },
+    {
+     "rank": 6,
+     "url": "https://arxiv.org/html/2510.22814v2"
+    },
+    {
+     "rank": 7,
+     "url": "https://arxiv.org/html/2510.22814v3"
+    },
+    {
+     "rank": 8,
+     "url": "https://arxiv.org/pdf/2510.22814v1"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.dawn.com/news/2029105"
+    },
+    {
+     "rank": 10,
+     "url": "https://arxiv.org/pdf/2510.22814v2"
+    },
+    {
+     "rank": 11,
+     "url": "https://www.geo.tv/latest/681638-doomsday-tech-could-ai-really-kill-us-all"
+    },
+    {
+     "rank": 12,
+     "url": "https://futureoflife.org/topic/artificial-intelligence/"
+    },
+    {
+     "rank": 13,
+     "url": "https://futureoflife.org/cause/artificial-intelligence/"
+    },
+    {
+     "rank": 14,
+     "url": "https://www.prabhatkhabar.com/national/ai-godfather-geoffrey-hinton-warns-of-existential-threat"
+    },
+    {
+     "rank": 15,
+     "url": "https://aljazeera.com/news/2026/2/15/why-are-experts-sounding-the-alarm-on-ai-risks"
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "query": "الذكاء الاصطناعي مستقبل مخاطر مقال 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://www.skynewsarabia.com/business/1842624-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026%D8%9F"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.okaz.com.sa/articles/authors/2270209"
+    },
+    {
+     "rank": 3,
+     "url": "https://www.aljazeera.net/tech/2026/1/12/%d8%a7%d8%b3%d8%aa%d8%b4%d8%b1%d8%a7%d9%81-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%85%d9%84%d8%a7%d9%85%d8%ad-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1"
+    },
+    {
+     "rank": 4,
+     "url": "https://sa.investing.com/analysis/article-200500055"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.majalla.com/node/333556/%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/%D8%B9%D8%B4%D8%B1-%D8%AD%D9%82%D8%A7%D8%A6%D9%82-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D9%88%D9%85%D8%AE%D8%A7%D8%B7%D8%B1%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.majalla.com/node/333556"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.ajnet.me/tech/2026/1/12/استشراف-المستقبل-ملامح-الذكاء"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.annahar.com/makalat/opinions/241617/الذكا-الاصطناعي-ثورة-تكنولوجية-تعيد-رسم-ملامح-المستقبل-البشري"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.uomustansiriyah.edu.iq/media/lectures/6/6_2025_11_26!03_17_17_AM.docx"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.annahar.com/technology/artificial-intelligence/247355/هل-الصراع-بين-البشر-والذكا-الاصطناعي-حتمي"
+    },
+    {
+     "rank": 11,
+     "url": "https://sabq.org/article/1afc2fd"
+    },
+    {
+     "rank": 12,
+     "url": "https://gate.ahram.org.eg/News/5481308.aspx"
+    },
+    {
+     "rank": 13,
+     "url": "https://gate.ahram.org.eg/News/5460987.aspx"
+    },
+    {
+     "rank": 14,
+     "url": "https://iasj.rdd.edu.iq/journals/uploads/2026/03/07/5aa54f2b3ea07db1462b5f628a98ea74.pdf"
+    },
+    {
+     "rank": 15,
+     "url": "https://www.aljazeera.net/blogs/2026/8/4/الذكاء-الاصطناعي-يعيد-تشكيل-الإنسان"
+    },
+    {
+     "rank": 16,
+     "url": "https://www.alarabiya.net/aswaq/special-stories/2025/11/26/%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%87%D9%84-%D9%86%D8%AF%D8%AE%D9%84-%D9%81%D8%B9%D9%84%D8%A7-%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-"
+    }
+   ]
+  },
+  {
+   "id": "g7",
+   "query": "inteligencia artificial futuro riesgos ensayo 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://www.excelsior.com.mx/nacional/ser-no-ser-es-cuestion"
+    },
+    {
+     "rank": 2,
+     "url": "https://assets.publishing.service.gov.uk/media/666aca63a729445dc9372dba/international_scientific_report_on_the_safety_of_advanced_ai_executive_summary_spanish.pdf"
+    },
+    {
+     "rank": 3,
+     "url": "https://es.scribd.com/document/1076704047/5"
+    },
+    {
+     "rank": 4,
+     "url": "https://legrandcontinent.eu/es/?p=89396"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.geeknetic.es/Guia/3651/Puede-la-IA-provocar-una-catastrofe-mundial-o-exageramos-el-peligro-Explicamos-su-funcionamiento-y-cuales-son-sus-riesgos-reales.html"
+    },
+    {
+     "rank": 6,
+     "url": "https://cambiocolombia.com/tecnologia/articulo/2026/9/puede-la-inteligencia-artificial-destruir-a-la-humanidad-en-menos-de-diez-anos"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.vanguardia.com/opinion/columnistas/2026/05/06/ventajas-y-riesgos-de-la-inteligencia-artificial/"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.excelsior.com.mx/nacional/riesgos-vienen"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.cronica.com.mx/opinion/2026/09/15/la-segunda-especie-inteligente/"
+    },
+    {
+     "rank": 10,
+     "url": "https://blog.donweb.com/futuro-inteligencia-artificial-2026-como-termina/"
+    },
+    {
+     "rank": 11,
+     "url": "https://www.infobae.com/tecno/2025/09/24/la-inteligencia-artificial-y-su-efecto-en-la-humanidad-entre-el-temor-y-la-innovacion/"
+    },
+    {
+     "rank": 12,
+     "url": "https://www.eldiariodehoy.com/?p=93868"
+    },
+    {
+     "rank": 13,
+     "url": "https://www.elpais.com.co/opinion/columnistas/el-juicio-final-1840.html"
+    },
+    {
+     "rank": 14,
+     "url": "https://revistaelfaro.uflo.edu.ar/index.php/elfaro/article/download/87/40/191"
+    },
+    {
+     "rank": 15,
+     "url": "https://fpablovi.org/images/2025/Los_riesgos_de_la_inteligencia_artificial_Jose_Luis_Calvo.pdf"
+    },
+    {
+     "rank": 16,
+     "url": "https://eldia.com.do/el-apocalipsis-de-la-ia-2/"
+    },
+    {
+     "rank": 17,
+     "url": "https://es.scribd.com/document/1068806129/Text"
+    },
+    {
+     "rank": 18,
+     "url": "https://mercado.com.ar/tecnologia/los-verdaderos-riesgos-de-la-ia"
+    },
+    {
+     "rank": 19,
+     "url": "https://www.laprensani.com/2026/09/12/opinion/3785443-riesgos-inteligencia-artificial-control"
+    }
+   ]
+  },
+  {
+   "id": "g8",
+   "query": "inteligência artificial futuro riscos ensaio 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://tecmundo.com.br/internet/415722-a-revolucao-da-ia-e-diferente-das-anteriores-e-nao-para-melhor.htm"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.computerweekly.com/br/reportagen/Relatorio-internacional-alerta-sobre-os-riscos-presentes-e-futuros-da-IA"
+    },
+    {
+     "rank": 3,
+     "url": "https://itforum.com.br/?p=9614479"
+    },
+    {
+     "rank": 4,
+     "url": "https://braziljournal.com/opiniao-ai-os-riscos-do-que-sabemos-que-nao-sabemos/"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.cartacapital.com.br/?p=602833"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.datacamp.com/pt/blog/future-of-ai"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.opovo.com.br/trends/por-que-especialistas-falam-em-risco-existencial-da-ia-mesmo-sem-consenso-sobre-uma-extincao-humana/"
+    },
+    {
+     "rank": 8,
+     "url": "https://abmes.org.br/blog/detalhe/19059"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.diariodepernambuco.com.br/tecnologia/2026/10/11725524-alem-do-panico-os-riscos-mais-proximos-e-invisiveis-das-inteligencias-artificiai.html"
+    },
+    {
+     "rank": 10,
+     "url": "https://forbes.com.br/forbes-tech/2026/09/o-que-esperar-do-futuro-da-ia/"
+    },
+    {
+     "rank": 11,
+     "url": "https://repositorio.ufscar.br/bitstreams/b077d2f3-149c-465c-b1c4-ff266197d720/download"
+    },
+    {
+     "rank": 12,
+     "url": "https://repositorio.ucp.pt/bitstreams/975b3f70-c5e2-4b26-b535-ab9d104c4bf6/download"
+    },
+    {
+     "rank": 13,
+     "url": "https://blog.grupogen.com.br/juridico/areas-de-interesse/direito-digital/ironia-inteligencia-artificial-riscos-vantagens/"
+    },
+    {
+     "rank": 14,
+     "url": "https://dinheirovivo.dn.pt/opiniao/priorizar-os-riscos-existenciais-para-a-humanidade-iii-ai"
+    },
+    {
+     "rank": 15,
+     "url": "https://diariodopara.com.br/cotidiano/ia-poderia-acabar-com-a-humanidade-especialistas-explicam-cenario-de-apocalipse/"
+    },
+    {
+     "rank": 16,
+     "url": "https://www.jb.com.br/brasil/opiniao/artigos/2026/09/amp/1060958-com-qual-mood-voce-esta-em-relacao-a-ia.html"
+    },
+    {
+     "rank": 17,
+     "url": "https://exame.com/inteligencia-artificial/o-custo-oculto-da-automacao/"
+    },
+    {
+     "rank": 18,
+     "url": "https://revistas.ufrj.br/index.php/lc/article/view/73597"
+    },
+    {
+     "rank": 19,
+     "url": "https://hackernoon.com/lang/pt/the-true-danger-of-ai"
+    },
+    {
+     "rank": 20,
+     "url": "https://diplomatique.org.br/inteligencia-artificial-poder-epistemico-e-o-dividendo-civilizacional/"
+    }
+   ]
+  },
+  {
+   "id": "g9",
+   "query": "akili bandia mustakabali Afrika 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://techcabal.com/ar/2026/05/29/%D8%A8%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%85%D9%88%D8%AC%D9%88%D8%AF%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D9%81%D8%B9%D9%84-%D9%87%D9%86%D8%A7/"
+    },
+    {
+     "rank": 2,
+     "url": "https://techcabal.com/ar/?p=167770"
+    },
+    {
+     "rank": 3,
+     "url": "https://techcabal.com/ar/?p=171947"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.ntu.edu.sg/cas/news-events/news/detail/the-state-of-artificial-intelligence-%28ai%29-in-africa"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.ntu.edu.sg/cas/news-events/news/detail/the-state-of-artificial-intelligence-(ai)-in-africa"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.newsday.co.zw/southerneye/opinion-analysis/article/200058577/artificial-intelligence-must-be-africas-development-partner-not-its-dependency"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.semafor.com/article/10/09/2026/ais-uncertain-opportunity-for-africa"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.afd.fr/en/news/artificial-intelligence-driving-force-change-africa"
+    },
+    {
+     "rank": 9,
+     "url": "https://allafrica.com/stories/202607250233.html"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.newsday.co.zw/amp/opinion-analysis/article/200058577/artificial-intelligence-must-be-africas-development-partner-not-its-dependency"
+    },
+    {
+     "rank": 11,
+     "url": "https://techcabal.com/ar/?p=115181"
+    },
+    {
+     "rank": 12,
+     "url": "https://techcabal.com/ar/?p=180367"
+    },
+    {
+     "rank": 13,
+     "url": "https://iafrica.com/all-posts/page/22/"
+    },
+    {
+     "rank": 14,
+     "url": "https://iafrica.com/all-posts/page/23/"
+    },
+    {
+     "rank": 15,
+     "url": "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/africas-ai-opportunity-a-journey-of-agency-and-innovation/"
+    },
+    {
+     "rank": 16,
+     "url": "https://iafrica.com/all-posts/page/85/"
+    },
+    {
+     "rank": 17,
+     "url": "https://iafrica.com/all-posts/page/34/"
+    },
+    {
+     "rank": 18,
+     "url": "https://iafrica.com/all-posts/page/27/"
+    },
+    {
+     "rank": 19,
+     "url": "https://iafrica.com/all-posts/page/19/"
+    }
+   ],
+   "note": "Swahili query; no hit was in Swahili (English and Arabic pages came back)"
+  },
+  {
+   "id": "w1",
+   "query": "women AI researchers essay future of AI 2026 risks proposals",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://fastcompany.com/91647666/w_32"
+    },
+    {
+     "rank": 2,
+     "url": "https://bostonglobe.com/2026/10/29/magazine/feminist-ai"
+    },
+    {
+     "rank": 3,
+     "url": "https://fri.ucdavis.edu/node/2936"
+    },
+    {
+     "rank": 4,
+     "url": "https://news.mit.edu/index%2ephp/2026/right-path-for-ai-karen-hao-paola-ricaurte-0320"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.gsma.com/about-us/regions/asia-pacific/general/changetheface/women-trust-and-the-new-ai-reality-who-gets-to-shape-the-future/"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.aol.com/why-more-women-ai-revolution-173736740.html"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.imd.org/ibyimd/insights/women-must-play-leading-role-in-era-of-fair-ai-for-all/"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.thenationalnews.com/opinion/comment/2025/11/14/ai-technology-women-science"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.imd.org/ibyimd/technology/women-must-play-leading-role-in-era-of-fair-ai-for-all/"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.imd.org/ibyimd/audio-articles/women-must-play-leading-role-in-era-of-fair-ai-for-all/"
+    },
+    {
+     "rank": 11,
+     "url": "https://www.weforum.org/stories/artificial-intelligence/women-and-ai-4-questions-opportunity-power-ai-economy/"
+    },
+    {
+     "rank": 12,
+     "url": "https://www.rollingstone.com/culture/culture-features/women-warnings-ai-danger-risk-before-chatgpt-1234804367/'"
+    },
+    {
+     "rank": 13,
+     "url": "https://www.weforum.org/stories/2026/06/women-and-ai-4-questions-opportunity-power-ai-economy/"
+    },
+    {
+     "rank": 14,
+     "url": "https://techcrunch.com/2024/05/25/women-in-ai-sarah-myers-west-says-we-should-ask-why-build-ai-at-all"
+    },
+    {
+     "rank": 15,
+     "url": "https://dream.org/?p=3404"
+    },
+    {
+     "rank": 16,
+     "url": "https://www.gsma.com/about-us/regions/asia-pacific/general/changetheface/women-trust-and-the-new-ai-reality-by-tahnee-de-souza/"
+    }
+   ],
+   "note": "generic query; its hits are mostly about women in AI, not by women on AI"
+  },
+  {
+   "id": "w2",
+   "query": "Melanie Mitchell 2026 essay AI intelligence future",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://thebulletin.org/2026/06/agis-eta-delayed-again-due-to-technical-difficulties/"
+    },
+    {
+     "rank": 2,
+     "url": "https://singularityhub.com/2026/11/06/what-does-the-i-in-ai-really-mean/"
+    },
+    {
+     "rank": 3,
+     "url": "https://yalereview.org/article/melanie-mitchell-jagged-intelligence"
+    },
+    {
+     "rank": 4,
+     "url": "https://quantamagazine.org/are-we-thinking-correctly-about-ai-intelligence-20260820"
+    },
+    {
+     "rank": 5,
+     "url": "https://yalereview.org/author/melanie-mitchell"
+    },
+    {
+     "rank": 6,
+     "url": "https://santafe.edu/news-center/news/looking-at-agi-through-the-lens-of-natural-intelligence"
+    },
+    {
+     "rank": 7,
+     "url": "https://spectrum.ieee.org/melanie-mitchell"
+    },
+    {
+     "rank": 8,
+     "url": "https://blog.citp.princeton.edu/?p=18620"
+    },
+    {
+     "rank": 9,
+     "url": "https://cse.buffalo.edu/~rapaport/Papers/llmtt2.pdf"
+    },
+    {
+     "rank": 10,
+     "url": "https://melaniemitchell.me/"
+    },
+    {
+     "rank": 11,
+     "url": "https://aiweekly.co/node/4068"
+    },
+    {
+     "rank": 12,
+     "url": "https://www.aol.com/articles/testing-ai-intelligence-wrong-way-233002033.html"
+    },
+    {
+     "rank": 13,
+     "url": "https://aiweekly.co/whos-who/person/melanie-mitchell"
+    },
+    {
+     "rank": 14,
+     "url": "https://videohighlight.com/v/cSZo8GZIUYI"
+    },
+    {
+     "rank": 15,
+     "url": "https://aiguide.substack.com/archive"
+    },
+    {
+     "rank": 16,
+     "url": "https://faculty.ucr.edu/~eschwitz/SchwitzPapers/StrangeIntelligence-260204.htm"
+    },
+    {
+     "rank": 17,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41629664/"
+    },
+    {
+     "rank": 18,
+     "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/"
+    },
+    {
+     "rank": 19,
+     "url": "https://openaccess.city.ac.uk/id/eprint/38500/1/jintelligence-14-00249.pdf"
+    }
+   ],
+   "seeded": "Names from Claude's knowledge of women who write on AI's direction; a seeded query finds candidates a generic query misses but is not a sample"
+  },
+  {
+   "id": "w3",
+   "query": "Meredith Whittaker 2026 AI agents essay speech",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://techcrunch.com/?p=2977265"
+    },
+    {
+     "rank": 2,
+     "url": "https://techcrunch.com/2025/03/07/signal-president-meredith-whittaker-calls-out-agentic-ai-as-having-profound-security-and-privacy-issues"
+    },
+    {
+     "rank": 3,
+     "url": "https://www.bloomberg.com/news/videos/2026-01-20/digi-meredith-whittaker-on-ai-agents-problem-at-signal-davos-2026"
+    },
+    {
+     "rank": 4,
+     "url": "https://fortune.com/2025/11/27/ai-agents-are-an-existential-threat-to-secure-messaging-signals-president-whittaker-says"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.bloomberg.com/news/articles/2026-01-20/ai-agents-perilous-for-secure-apps-such-as-signal-whittaker"
+    },
+    {
+     "rank": 6,
+     "url": "https://dig.watch/event/world-economic-forum-2026-at-davos/town-hall-dilemmas-around-ethics-in-ai"
+    },
+    {
+     "rank": 7,
+     "url": "https://dig.watch/event/ai-for-good-global-summit-2025/delegated-decisions-amplified-risks-charting-a-secure-future-for-agentic-ai/"
+    },
+    {
+     "rank": 8,
+     "url": "https://dig.watch/?p=240449"
+    },
+    {
+     "rank": 9,
+     "url": "https://dig.watch/?p=219154"
+    },
+    {
+     "rank": 10,
+     "url": "https://forklog.com/en/who-is-meredith-whittaker/"
+    },
+    {
+     "rank": 11,
+     "url": "https://internetsafetylabs.org/?p=4457"
+    },
+    {
+     "rank": 12,
+     "url": "https://bigthink.com/?p=597788"
+    },
+    {
+     "rank": 13,
+     "url": "https://scribe.disroot.org/post/scribe.disroot.org/6508018"
+    },
+    {
+     "rank": 14,
+     "url": "https://startupfortune.com/signals-meredith-whittaker-says-ai-agents-are-surveillance-infrastructure-and-shes-right"
+    },
+    {
+     "rank": 15,
+     "url": "https://aiweekly.co/alerts/signals-whittaker-warns-ai-agents-have-a-fatal-flaw"
+    },
+    {
+     "rank": 16,
+     "url": "https://startupfortune.com/?p=14238"
+    },
+    {
+     "rank": 17,
+     "url": "https://hapticpaper.github.io/learning_gallery/news/2026-01-13--signal-leaders-warn-agentic-ai-is-an-insecure-unreliable-surveillance-"
+    },
+    {
+     "rank": 18,
+     "url": "https://apo.org.au/sites/default/files/resource-files/2026-06/apo-nid334841.pdf"
+    }
+   ],
+   "seeded": "Names from Claude's knowledge of women who write on AI's direction; a seeded query finds candidates a generic query misses but is not a sample"
+  },
+  {
+   "id": "w4",
+   "query": "Fei-Fei Li 2026 essay AI future policy",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://hai.stanford.edu/news/we-need-national-vision-ai?sf111147156=1"
+    },
+    {
+     "rank": 2,
+     "url": "https://hai.stanford.edu/news/we-need-national-vision-ai"
+    },
+    {
+     "rank": 3,
+     "url": "https://hai.stanford.edu/people/fei-fei-li?page=1"
+    },
+    {
+     "rank": 4,
+     "url": "https://hai.stanford.edu/people/fei-fei-li"
+    },
+    {
+     "rank": 5,
+     "url": "https://techcrunch.com/2025/02/08/ai-pioneer-fei-fei-li-says-ai-policy-must-be-based-on-science-not-science-fiction"
+    },
+    {
+     "rank": 6,
+     "url": "https://techcrunch.com/2025/02/10/ai-pioneer-fei-fei-li-says-governments-should-embrace-a-pragmatic-attitude-instead-of-an-ideological-one-on-ai"
+    },
+    {
+     "rank": 7,
+     "url": "https://setr.stanford.edu/technology/artificial-intelligence/2026?page=1"
+    },
+    {
+     "rank": 8,
+     "url": "https://techcrunch.com/?p=2962737"
+    },
+    {
+     "rank": 9,
+     "url": "https://setr.stanford.edu/technology/artificial-intelligence/2026?page=5"
+    },
+    {
+     "rank": 10,
+     "url": "https://techcrunch.com/?p=2962855"
+    },
+    {
+     "rank": 11,
+     "url": "https://siepr.stanford.edu/news/cutting-through-ai-noise"
+    },
+    {
+     "rank": 12,
+     "url": "https://hai.stanford.edu/news/fei-fei-li-says-understanding-how-world-works-next-step-ai"
+    },
+    {
+     "rank": 13,
+     "url": "https://engineering.stanford.edu/news/future-innovation-economy"
+    },
+    {
+     "rank": 14,
+     "url": "https://hai.stanford.edu/news?page=2"
+    },
+    {
+     "rank": 15,
+     "url": "https://wikidocs.net/blog/@jaehong/28308/"
+    },
+    {
+     "rank": 16,
+     "url": "https://setr.stanford.edu/technology/artificial-intelligence/2023"
+    },
+    {
+     "rank": 17,
+     "url": "https://live-issues-asu.ws.asu.edu/wp-content/uploads/2024/04/26-29-Interview-Spring-2024.pdf"
+    },
+    {
+     "rank": 18,
+     "url": "https://issues.org/interview-godmother-ai-fei-fei"
+    }
+   ],
+   "seeded": "Names from Claude's knowledge of women who write on AI's direction; a seeded query finds candidates a generic query misses but is not a sample"
+  },
+  {
+   "id": "w5",
+   "query": "Rumman Chowdhury OR Kate Crawford 2026 essay AI power future",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://janataweekly.org/articles/the-fetishism-of-ai"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.harvarddesignmagazine.org/?p=9444"
+    },
+    {
+     "rank": 3,
+     "url": "https://janataweekly.org/the-fetishism-of-ai/"
+    },
+    {
+     "rank": 4,
+     "url": "https://harmoniousdiscourse.substack.com/p/the-compute-rebellion"
+    },
+    {
+     "rank": 5,
+     "url": "https://technology-networks-sciences.hastac.hcommons.org/?p=733"
+    },
+    {
+     "rank": 6,
+     "url": "https://arxiv.org/html/2604.16106v1"
+    },
+    {
+     "rank": 7,
+     "url": "https://ainowinstitute.org/publications/research/executive-summary-artificial-power"
+    },
+    {
+     "rank": 8,
+     "url": "https://groups.google.com/g/blackleftunity/c/PagmKCDMTtk"
+    },
+    {
+     "rank": 9,
+     "url": "https://zenodo.org/records/19457404"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.nybooks.com/online/2025/09/27/the-costs-of-the-cloud/"
+    }
+   ],
+   "seeded": "Names from Claude's knowledge of women who write on AI's direction; a seeded query finds candidates a generic query misses but is not a sample"
+  }
+ ]
+}

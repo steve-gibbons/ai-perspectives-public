@@ -1212,5 +1212,400 @@
     "evidence_offered": "none"
    }
   ]
+ },
+ {
+  "id": "E8",
+  "author": "Maximilian Negele, Daan Juijn, Afek Shamir, David Janků, Bengüsu Özcan, Lisa Soder, Lucia Velasco, Max Reddel, Michiel Bakker, Lorenzo Pacchiardi, Maksym Andriushchenko (RAND Europe, RAND Center on AI, Security, and Technology, and Centre for Future Generations)",
+  "title": "Europe and the geopolitics of AGI: The need for a preparedness plan (RAND research report RR-A4636-1)",
+  "date": "2025-12-16",
+  "url": "https://www.rand.org/pubs/research_reports/RRA4636-1.html",
+  "type": "report",
+  "viewpoint": "European policy researchers; AGI plausible by 2030-2040 or earlier, Europe unprepared and fragmented, calls for an EU-level AGI preparedness report",
+  "why_picked": "From the Dec 23 search screen (candidates/screen/SHORTLIST-2026-12-23.md), the pick for group E's last place: a European institutional view, the corpus's first RAND source (RAND Europe counted as RAND for draft rule 8), no tie to any corpus voice. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md), which the author has not yet signed; to be rechecked once signed. Added Dec 23, 2026 on the author's instruction ('Collect both').",
+  "text_status": "partial (the issuer's own page: summary, key takeaways and recommendations, read in the browser Dec 23, 2026. The full 83-page report is a PDF, also on arXiv as 2605.13634 with permission, which the checks here can't read, so claims come only from the issuer's page).",
+  "added_in": "2026-12-23 search screen (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed)",
+  "stream": "stream 2/issuer's page: institutional report",
+  "claims": [
+   {
+    "cid": "E8-01",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Empirical trends and expert judgement suggest AGI, meaning AI matching or exceeding humans at most economically useful cognitive work, could plausibly emerge between 2030 and 2040 or even earlier.",
+    "confidence": "'plausible', 'uncertainty remains substantial'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Trends in AI capabilities and expert forecasting surveys."
+   },
+   {
+    "cid": "E8-02",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AGI could reshape economic growth, military capabilities and international stability, intensifying competitive and coercive dynamics among nations.",
+    "confidence": "'could'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Geopolitical analysis."
+   },
+   {
+    "cid": "E8-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Europe lacks strategic awareness of frontier AI progress, lags on competitive positioning and has little leverage in the AI value chain.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Assessment of Europe's position."
+   },
+   {
+    "cid": "E8-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Existing EU and Member State AI strategies are fragmented and do not match the potential stakes of AGI.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "EU and Member State AI strategies",
+    "evidence_offered": "Review of policy responses."
+   },
+   {
+    "cid": "E8-05",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The President of the European Commission should commission an AGI Preparedness Report on capturing AGI's benefits while staying sovereign, preparing institutions for rapid change, and strengthening international stability.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E8-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The preparedness report should be led by an author with strong technical credibility and the highest political standing, given intellectual freedom, a small expert team and senior political support.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E8-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The report should be delivered within about six months, because AGI may be near and implementation time is short.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "E8-08",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The report should be presented to the European Council at a dedicated event, to start a parallel diplomatic process and win high-level endorsements.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "E9",
+  "author": "Rajeev Sangal",
+  "title": "Prof Rajeev Sangal on Why India Needs an AI Vision and Strategy (IIIT Hyderabad blog)",
+  "date": "2026-05-22",
+  "url": "https://blogs.iiit.ac.in/india-ai-vision-strategy/",
+  "type": "essay (institutional blog)",
+  "viewpoint": "Indian NLP pioneer, former IIIT Hyderabad and IIT (BHU) director and architect of Mission Bhashini; argues India lacks an AI vision, followed Big Tech at its own summit, and should build an India-led 'eco-sphere' that solves local problems with Indian data and compute",
+  "why_picked": "From the second Dec 23 screen (candidates/screen/SHORTLIST-2026-12-23b.md), candidate 3: answers Q1, Q2, Q3 and Q4 in his own voice, published on the institute he led (stream 1, institutional site), a base in India, and no tie to any corpus voice. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md, not yet signed), with group caps raised to 10 on the author's instruction ('1 and screen the op Ed's and essays', Dec 23, 2026); to be rechecked once the rules are signed. He led Mission Bhashini, which the essay holds up as a model.",
+  "text_status": "full (the IIIT Hyderabad blog post, May 22, 2026, read in full in the browser Dec 23, 2026; the bold standfirst above the body is treated as the blog's, and claims come from the body).",
+  "added_in": "2026-12-23 second screen (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed, cap raised to 10)",
+  "stream": "stream 1: author's institutional site",
+  "claims": [
+   {
+    "cid": "E9-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Despite the hype, India still has no clear national AI vision.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "The February 2026 AI Impact Summit in Delhi."
+   },
+   {
+    "cid": "E9-02",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "At its own AI Impact Summit, India's only visible direction was attracting foreign compute investment and multinational-controlled data centres, which outsources data rather than building sovereignty.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the Indian government's approach at the AI Impact Summit",
+    "evidence_offered": "Summit discussions."
+   },
+   {
+    "cid": "E9-03",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "As host, India missed the chance to offer an AI vision for developing countries and seemed content to follow Big Tech.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the Indian government at the AI Impact Summit",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "E9-04",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The government's main role should be to define a national AI vision and strategy together with academics, R&D institutions, startups, industry, users and social groups, not a few bureaucrats.",
+    "confidence": "'In my view'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "E9-05",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "India should seed AI work across thousands of local problems, investing in data collection, which would build AI manpower and could lead to hundreds or thousands of startups.",
+    "confidence": "firm on the strategy; 'perhaps even thousands' of startups",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Mission Bhashini as a tested model."
+   },
+   {
+    "cid": "E9-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "India's compute infrastructure must stay under Indian control.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Sovereignty argument."
+   },
+   {
+    "cid": "E9-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "India's universities should pursue path-breaking research on machine learning with smaller datasets and less compute, combining domain knowledge with data, as DeepSeek showed is possible.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "DeepSeek's results."
+   },
+   {
+    "cid": "E9-08",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "High-quality datasets relevant to Indian contexts and tasks are severely lacking.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the assertion."
+   },
+   {
+    "cid": "E9-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI's impact in India may come as a steady, local transformation of everyday life rather than one giant technological storm.",
+    "confidence": "'may'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Examples: groundwater prediction, crop-disease warnings, urban transport."
+   },
+   {
+    "cid": "E9-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "If India mobilizes schools, colleges, community groups and citizens into an AI 'eco-sphere', it could become a world leader in AI.",
+    "confidence": "conditional ('If we can achieve this')",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Mission Bhashini's results."
+   },
+   {
+    "cid": "E9-11",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "China has come to compete with the United States in AI because it connected technology development with its society on a much larger scale.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the assertion."
+   },
+   {
+    "cid": "E9-12",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Mission Bhashini, India's first AI mission, built homegrown speech-to-speech translation for 36 Indian languages and English, now handling nearly 15 million inferences a day.",
+    "confidence": "unhedged; he led the mission",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Mission figures."
+   },
+   {
+    "cid": "E9-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "India's IT-outsourcing model, which served Western problems from afar, cannot be the model for AI; AI must be rooted in solving Indian problems.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "India's IT outsourcing model",
+    "evidence_offered": "India's history of strong services and weak products."
+   }
+  ]
+ },
+ {
+  "id": "E10",
+  "author": "Alejandro Toro",
+  "title": "Latin America must claim its place in the AI race (Bulletin of the Atomic Scientists, Opinion)",
+  "date": "2026-12-17",
+  "url": "https://thebulletin.org/2026/12/latin-america-must-claim-its-place-in-the-ai-race/",
+  "type": "op-ed (magazine opinion column)",
+  "viewpoint": "Colombian legislator who coordinates the House's Special Commission on AI; argues Latin America is an active AI participant that must keep its own regulatory path, demand a seat in global talks, and not be squeezed between the US and China",
+  "why_picked": "From the op-ed screen and stream-7 shortlist (candidates/screen/SHORTLIST-2026-12-23c.md, pick 1): answers Q1 to Q4 in his own voice, signed and labeled Opinion, free in full, base in Colombia, no tie to any corpus voice. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md, not yet signed), stream 7 drafted on the author's instruction ('Add the stream') and collected on 'Yes but I think our incremental inclusion has biased some categories based on when they got added' (Dec 23, 2026); to be rechecked once the rules are signed. He defends Colombia's draft AI bill 025/26, which the column promotes. The column disputes Anthropic's risk report; Anthropic makes Claude, the extractor, so that criticism (E10-08) should be checked by a person.",
+  "text_status": "full (the Bulletin page, Dec 17, 2026, read in full in the browser Dec 23, 2026; image caption and related-post links not used).",
+  "added_in": "2026-12-23 stream-7 batch (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed, cap 10)",
+  "stream": "stream 7 (draft): signed op-ed on a magazine site",
+  "claims": [
+   {
+    "cid": "E10-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Latin America is not at the frontier of models or automated production, but it has worked hard to close the gaps in the conditions that let technology take hold.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "World Bank and national connectivity figures."
+   },
+   {
+    "cid": "E10-02",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Latin American nations must keep the autonomy to pursue their own paths of AI development and adoption, suited to each country's challenges.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "E10-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Reliable high-speed connectivity such as 5G remains a major barrier to technology adoption in the region.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "5G coverage figures for Colombia, the region, the US and China."
+   },
+   {
+    "cid": "E10-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Latin America is not a marginal player or a mere consumer of AI but an active participant in adopting and developing it.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Regional AI usage share, investment figures, LatamGPT."
+   },
+   {
+    "cid": "E10-05",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Latin America should demand a seat in the conversations about AI.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "The size of the population AI will affect."
+   },
+   {
+    "cid": "E10-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "As AI spreads, the promise that going into debt for higher education will pay off is starting to collapse for Colombian families, especially poorer ones.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Asocapitales figures on exposed jobs and degrees."
+   },
+   {
+    "cid": "E10-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Illegal armed groups in Colombia, unconstrained by law, will automate weapons such as drones as soon as the technology allows.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "358 drone strikes by armed groups in 2026; intelligence reports."
+   },
+   {
+    "cid": "E10-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Anthropic's risk report treats autonomous drone swarms as a near-term milestone, but its consulted experts are bound by legal obligations that illegal armed groups do not face, so the report understates the risk in places like Colombia.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "Anthropic's August 2026 Risk Report",
+    "evidence_offered": "Colombia's armed-group drone use."
+   },
+   {
+    "cid": "E10-09",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Latin American governments have regulated AI in different ways, with no regionally structured approach.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Peru's and El Salvador's laws; others without laws."
+   },
+   {
+    "cid": "E10-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Colombian trade associations' case against AI regulation is self-contradictory: the companies driving AI use treat it as a game changer while calling Colombia a passive player.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "Colombian trade associations opposing bill 025/26",
+    "evidence_offered": "The associations' stated arguments."
+   },
+   {
+    "cid": "E10-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Colombia should pass a law that regulates AI while promoting growth, with regulated sandboxes and public investment in education and infrastructure.",
+    "confidence": "firm; he defends the bill",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Draft bill 025/26."
+   },
+   {
+    "cid": "E10-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The region should not take a passive role or simply copy Europe's regulatory framework; El Salvador's own course shows another way.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "El Salvador's law and reported results."
+   },
+   {
+    "cid": "E10-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Colombia could focus AI on monitoring and protecting its biodiversity and natural resources.",
+    "confidence": "'could, for example'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Existing projects."
+   },
+   {
+    "cid": "E10-14",
+    "q": 3,
+    "kind": "value",
+    "claim": "Latin American societies should not be forced into a world where only China and the United States shape AI.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   }
+  ]
  }
 ]

@@ -1167,5 +1167,420 @@
     "evidence_offered": "Contradictory headlines that each hold some truth."
    }
   ]
+ },
+ {
+  "id": "D8",
+  "author": "Ethan Mollick",
+  "title": "The Organizational AI Gap (One Useful Thing)",
+  "date": "2026-11-30",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "type": "blog",
+  "viewpoint": "Wharton management professor; AI is still a single-player technology, and organizations cannot yet turn individual gains into organizational ones",
+  "why_picked": "Stream 1 (author blogs): the organizational view of AI at work, between the labor studies and the commentators. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md), which the author has not yet signed; to be rechecked against them once signed. Several of its examples come from Anthropic products and an Anthropic study, which Claude, the extractor, notes as a possible conflict of interest. Added Dec 23, 2026 on the author's instruction ('Collect now, marked').",
+  "text_status": "full (author's own newsletter post, Nov 30, 2026, read in the browser Dec 23, 2026).",
+  "added_in": "2026-12-23 batch 2 (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed)",
+  "stream": "stream 1: author blog",
+  "claims": [
+   {
+    "cid": "D8-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Inside almost every company that has aggressively adopted AI, a few teams of two or three people have become ten to a hundred times more productive than a year ago.",
+    "confidence": "'I keep hearing the same story'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Conversations with executives at several companies (anecdotal)."
+   },
+   {
+    "cid": "D8-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "These small teams are causing organizational strain and political infighting rather than a company-wide productivity boom.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Same conversations."
+   },
+   {
+    "cid": "D8-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI is still a single-player technology: a company where 10,000 people each have a powerful AI has 10,000 private accounts and no organizational advantage.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "How the labs' products are built (one person with one AI)."
+   },
+   {
+    "cid": "D8-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI capability keeps steepening: a mathematician working with Anthropic's newest model proved the Riemann Hypothesis weeks after betting markets put it around 2035.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Reported event; betting-market and expert estimates. The model is Anthropic's, and the extractor is Claude."
+   },
+   {
+    "cid": "D8-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AIs remain jagged in groups: they solve the stated task while missing unstated social rules, hierarchy and who decides.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "His team's use of an AI teammate; a Google field study of an AI on real teams."
+   },
+   {
+    "cid": "D8-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "A team AI should belong to the team, with a role the team has agreed on, working mostly quietly and becoming the team's shared memory of who knows what.",
+    "confidence": "'I do think there is a better version'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Lilach Mollick's suggestion; their experiments with AI in meetings."
+   },
+   {
+    "cid": "D8-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Agent teams should be given organizational roles, including a facilitator that decides when to bring in a person and an auditor watching the whole system for bad behavior.",
+    "confidence": "'One solution might be'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Existing delegator agents in agentic workflows."
+   },
+   {
+    "cid": "D8-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "As models get better, written skills have less influence over them; their lasting value will come from guidance on an organization's systems and culture.",
+    "confidence": "'I suspect'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Lab guidance moving from detailed to shorter skills during 2026; one company's results."
+   },
+   {
+    "cid": "D8-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Today's balance in favor of expansion over cost-cutting is not stable, because automation is a single-player problem and easier than the multiplayer work expansion needs; AI-skilled workers may displace the rest.",
+    "confidence": "'I don’t think that is stable'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Anthropic interviews at 58 companies showing over half of uses paid off as more output."
+   },
+   {
+    "cid": "D8-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The AI labs understand single-player work far better than multiplayer, and their agents are improving at working without people faster than at working with them.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the AI labs",
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "D9",
+  "author": "Debjani Ghosh (interviewed by Nidhi Singh, Carnegie India)",
+  "title": "India's AI Ambitions and the Road to Viksit Bharat | AI Summit Special (Interpreting India podcast, transcript)",
+  "date": "2026-07-02",
+  "url": "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special",
+  "type": "podcast transcript",
+  "viewpoint": "Distinguished Fellow at NITI Aayog and former NASSCOM president; optimistic, development-first: India must both build its own frontier capability and diffuse AI at population scale, keeping people and problems at the center",
+  "why_picked": "From the second Dec 23 screen (candidates/screen/SHORTLIST-2026-12-23b.md), candidate 2: answers all four questions in her own turns, a host-published transcript on Carnegie India's site (stream 3), a base in India, and no tie to any corpus voice. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md, not yet signed), with group caps raised to 10 on the author's instruction ('1 and screen the op Ed's and essays', Dec 23, 2026); to be rechecked once the rules are signed.",
+  "text_status": "full (the host's transcript on the episode page, Jul 2, 2026, read in full in the browser Dec 23, 2026; claims taken only from Ghosh's turns). The page marks the transcript as AI-generated and possibly in error, so a quote that matches the page may still differ from what was said; each needs the audio checked before it is relied on.",
+  "added_in": "2026-12-23 second screen (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed, cap raised to 10)",
+  "stream": "stream 3: host-published transcript",
+  "claims": [
+   {
+    "cid": "D9-01",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "India's goal of becoming a developed nation by 2047 needs per-capita income of about $15,000 to $18,000, which will come only from transforming how people work, where technology has its biggest role.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Per-capita GDP arithmetic."
+   },
+   {
+    "cid": "D9-02",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The debate over whether India should do frontier research or diffuse AI on its digital public infrastructure is the wrong framing; India has to do both.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "those who frame India's AI advantage as diffusion rather than frontier research",
+    "evidence_offered": "Argument from dependence on imported intelligence."
+   },
+   {
+    "cid": "D9-03",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "India must build its own machinery to turn its data into intelligence rooted in its culture, because imported intelligence woven into every sector could be cut off in a crisis.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Supply-risk argument."
+   },
+   {
+    "cid": "D9-04",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Despite the hype, very few countries, developed or developing, have unlocked AI's impact at population scale.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Her working group's experience at the India AI Impact Summit."
+   },
+   {
+    "cid": "D9-05",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The world has no shared definition of AI's impact, so a pilot can be passed off as impact.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Working-group discussions."
+   },
+   {
+    "cid": "D9-06",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI should be designed from the human and the problem outward, so that it is invisible to users, and it must be safe, which makes building for trust central.",
+    "confidence": "'I believe'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Working-group design principles."
+   },
+   {
+    "cid": "D9-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Countries should pool real-world AI impact stories in a shared commons so others can replicate them; it launched at the summit with stories from more than 30 countries.",
+    "confidence": "hopeful: it will grow only if countries see value",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "The Global AI Impact Commons."
+   },
+   {
+    "cid": "D9-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Enterprise AI will grow more autonomous as agents enter workflows; India's tech services industry is well placed to manage that integration if it moves fast and shifts to an outcome-as-a-service model.",
+    "confidence": "'I honestly believe'; conditional on moving fast",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "The industry's domain depth, customer base and talent."
+   },
+   {
+    "cid": "D9-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Work will become a 'human sandwich', with people framing tasks and verifying AI's output, moving value from labor arbitrage to intelligence and judgment arbitrage.",
+    "confidence": "'I do buy into that vision'; 'to a large extent'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Her own use of AI for research; Dan Shipper's metaphor."
+   },
+   {
+    "cid": "D9-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "If skilling follows the human-sandwich model, AI's story will shift from replacing workers to redesigning work, which calls for reskilling at scale.",
+    "confidence": "conditional ('If we follow this model')",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "D9-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI for the last mile should copy India's digital public infrastructure: start from a problem people care about, build from the grassroots up on minimal shared rails, and keep it simple.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Aadhaar, UPI and CoWIN."
+   },
+   {
+    "cid": "D9-12",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The Western narrative wrongly equates a good solution with a complex end-to-end one; India reached every citizen with simple, invisible technology.",
+    "confidence": "'I think'",
+    "prediction": null,
+    "target": "the Western narrative of AI solutions",
+    "evidence_offered": "India's digital public infrastructure."
+   },
+   {
+    "cid": "D9-13",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "AI builders obsess about the technology instead of the problems and the people using it, an engineer's mindset.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "AI builders and engineers",
+    "evidence_offered": "None beyond the argument."
+   }
+  ]
+ },
+ {
+  "id": "D10",
+  "author": "Janet Vertesi, danah boyd, Alex Taylor and Benjamin Shestakofsky",
+  "title": "Reckoning with the Political Economy of AI: Avoiding Decoys in Pursuit of Accountability (arXiv position paper)",
+  "date": "2026-04-17",
+  "url": "https://arxiv.org/html/2604.16106v1",
+  "type": "position paper (preprint)",
+  "viewpoint": "sociologists and communication scholars (Princeton, Cornell, Edinburgh); argue that AI is a project of network power and market-making, and that debates over what AI is, its inevitability, disruption, safety and regulation act as decoys that leave concentrated power unaccountable",
+  "why_picked": "From the second Dec 23 screen (candidates/screen/SHORTLIST-2026-12-23b.md), candidate 5: answers all four questions in the authors' own voice, a labeled preprint on arXiv in HTML (stream 2), no tie to any corpus voice, and it partly fills the anti-monopoly gap named in results/POLITICAL_SPREAD.md. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md, not yet signed), with group caps raised to 10 on the author's instruction ('1 and screen the op Ed's and essays', Dec 23, 2026); to be rechecked once the rules are signed. The paper criticizes Anthropic, the maker of Claude, the extractor, among other AI companies.",
+  "text_status": "partial (arXiv HTML v1, Apr 17, 2026, read in the browser Dec 23, 2026: abstract, introduction, section 2, sections 3.1, 3.4 and the opening of 3.5, and section 4 through the second anchoring frame; sections 3.2, 3.3, most of 3.5, the last two anchoring frames and the conclusion were not read in full).",
+  "added_in": "2026-12-23 second screen (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed, cap raised to 10)",
+  "stream": "stream 2: labeled preprint",
+  "claims": [
+   {
+    "cid": "D10-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Those building AI, including wealthy financiers and highly capitalized corporations, are using it to reinforce particular networks of power and wealth while unseating others.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Theories of network power (Castells, actor-network theory, economic sociology)."
+   },
+   {
+    "cid": "D10-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The largest tech firms are consolidating control over every layer of the AI supply chain, from energy and chips to models, compute and developer tools, by investing in and acquiring companies at each layer.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Cites van der Vlist et al. (2024) and Tan and Thelen (2025)."
+   },
+   {
+    "cid": "D10-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI's market-makers face little regulatory oversight, as tech oligarchs use their infrastructural and political power to reshape the state.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Cites Cohen (2025); US data-center and export policy."
+   },
+   {
+    "cid": "D10-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Critics who try to pin down what AI really is fall into a decoy: the term's ambiguity serves AI's backers, and seeking clarity reinforces it.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "scholars, critics and policymakers who debate the definition of AI",
+    "evidence_offered": "The 2023 shift in funding toward anything labeled AI."
+   },
+   {
+    "cid": "D10-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The rhetoric that AI is inevitable, including shifting forecasts of when AGI arrives, mobilizes resources for its backers and lays the groundwork for network capture and even monopoly.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the tech industry's inevitability narrative and those who repeat it",
+    "evidence_offered": "Literature on technology hype and market-making."
+   },
+   {
+    "cid": "D10-06",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Appeals to existential risk are often used to promote tools that increase inequality, damage the environment and harm vulnerable people, on the premise that AI companies are best placed to handle the risk.",
+    "confidence": "'often'",
+    "prediction": null,
+    "target": "AI companies' existential-risk and safety framing (OpenAI quoted)",
+    "evidence_offered": "OpenAI's 2023 statement on operating as if risks are existential."
+   },
+   {
+    "cid": "D10-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "While calling safety their top priority, AI companies race to build and deploy models without effective guardrails; safety talk is part of how they assemble networks of knowledge and capital.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "AI companies' safety programs (OpenAI and Anthropic named)",
+    "evidence_offered": "Company statements on safety and military use."
+   },
+   {
+    "cid": "D10-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Calls for regulation by AI leaders such as Sam Altman should be read as strategy: incumbents help write rules that strengthen their position against newcomers.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "Sam Altman and other AI leaders who seek regulation",
+    "evidence_offered": "Historical analogy to railroad tycoons."
+   },
+   {
+    "cid": "D10-09",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Whether or not AGI arrives or robots take jobs, the race will leave lasting structural conditions and infrastructures that entrench the elite networks behind it.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "D10-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "AI governance should shift from technical particulars to the lack of oversight over the growing network of power behind AI companies.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "D10-11",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Algorithmic transparency and fairness work misses where accountability lies when AI is being used to build a governing infrastructure for an elite.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "fairness, accountability and transparency research on algorithms",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "D10-12",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Researchers should study AI's financing, market-making and market capture, including how venture capital and boards steer technical choices, because regulation aimed at the technology leaves these arrangements untouched.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Economic sociology and STS literature."
+   },
+   {
+    "cid": "D10-13",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI's future is not inevitable, because the project's power depends on publics and institutions continuing to enroll in it.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "D10-14",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Open-source releases such as DeepSeek may disrupt the networks being built, but incumbents can co-opt them, so they cannot be presumed to undermine the concentration of power.",
+    "confidence": "'may'; 'cannot presume'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "New entrants still depend on Amazon, Microsoft and Google."
+   }
+  ]
  }
 ]

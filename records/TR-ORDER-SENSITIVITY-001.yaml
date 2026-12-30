@@ -1,0 +1,20 @@
+id: TR-ORDER-SENSITIVITY-001
+type: transformation-record
+status: derived
+title: "Order sensitivity: entry waves, first come against order-blind draws, clustering by wave"
+transformation: "Written by Claude on Dec 23, 2026 on the author's concern that 'our incremental inclusion has biased some categories based on when they got added': sensitivity check only, nothing counted changed; fixes proposed, not applied. Status candidate until a person checks it."
+inputs:
+  - "extractions/A.json sha256:5db1a13f8fedd278f3df0e281b21cc368077474410b510ce47ef3cb6f4bc0a7d"
+  - "extractions/B.json sha256:7c8eccd147d437fdab88a01d7cc96f2f3230718b2b95bfe63dc5e8a8687c3820"
+  - "extractions/C.json sha256:0474515e265237db5ece9061ab56dd2b6a44f875094175093518217b0522d481"
+  - "extractions/D.json sha256:9df3453332ec1b73716ebebd84c51f4fc2b5a891c042a3e3d7d4ff2ba3fe146b"
+  - "extractions/E.json sha256:ce7d0a3f6744c4cde294e3af6f469d0ec632e9482a7b7c84e8cb08c66c2811d2"
+  - "provenance/author_attributes.csv sha256:cb5b54fae6c061d435ec6792a20a0a8cc5c1ccf04ab9a149b79050d521c9b06b"
+  - "results/clusters.json sha256:fdb86b7145afff16363ac0446e5f76910cfa3d9ff6e66ac32bf5ca0d3a20e4e4"
+  - "tools/order_sensitivity.py sha256:3678c0a155d9ee2ba57b6ae6c0c1be196507557a3b2643b7445afec9546770fa"
+outputs:
+  - "results/ORDER_SENSITIVITY.md sha256:e4375d58f120b5d44db22665ee58b546d28a0910abe819dc312664e2288772a3"
+  - "results/order_sensitivity.json sha256:b2e59ef584c9987688f2a53e753725e4d6335884fb46bca02be30bd82712fe5b"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

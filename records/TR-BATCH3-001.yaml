@@ -1,0 +1,18 @@
+id: TR-BATCH3-001
+type: transformation-record
+status: candidate
+title: "Third batch: five sources from the second Dec 23 screen"
+transformation: "Collected by Claude on Dec 23, 2026 on the author's instruction ('1 and screen the op Ed's and essays'): group cap raised to 10 in the proposed rules; B9, C9, D9, D10 and E9 added, 66 claims, passages copied from page text in the browser; Mitchell's newsletter post failed draft rule 2. Picked under unsigned draft rules; status candidate until a person checks it."
+inputs:
+  - "candidates/screen/SHORTLIST-2026-12-23b.md sha256:a8c232c6838aa7484175d37efdfd2c92f59fc71ad3a86613f049b1ab2d4db297"
+  - "provenance/spans_batch10.json sha256:9032b585e8fac15ff081eb2dc365cf871dff1e98a737f6ab890b811b973881e8"
+  - "SOURCE-SELECTION.proposed.md sha256:1b5814208e7f36e5caf24ce5d961840cf9671fafb4445e52f170fc80ef18457a"
+outputs:
+  - "extractions/B.json sha256:7c8eccd147d437fdab88a01d7cc96f2f3230718b2b95bfe63dc5e8a8687c3820"
+  - "extractions/C.json sha256:0474515e265237db5ece9061ab56dd2b6a44f875094175093518217b0522d481"
+  - "extractions/D.json sha256:9df3453332ec1b73716ebebd84c51f4fc2b5a891c042a3e3d7d4ff2ba3fe146b"
+  - "extractions/E.json sha256:ce7d0a3f6744c4cde294e3af6f469d0ec632e9482a7b7c84e8cb08c66c2811d2"
+  - "candidates/BATCH3-COLLECTED-2026-12-23.md sha256:9da1d4cfdb882696e9dae96896fdfa7dd51e2dd1a3ebaa12f6ba838f78ea77b6"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

@@ -5,8 +5,8 @@ This repository is a curated public export of a private working repository, made
 | Field | Value |
 |---|---|
 | Transformation | TR-PUBLIC-EXPORT-001 |
-| Source commit (private) | `ec378f167d50adf7e94fce231d45980d40c8f4bd` |
-| Exported | 2026-12-23 |
+| Source commit (private) | `464c2a828f2f11024094a363b5826e1953750cc1` |
+| Exported | 2026-12-30 |
 | Custody | the private working repository (not publicly resolvable) |
 
 ## Withheld
@@ -26,6 +26,16 @@ The raw outside AI reviews of the plan, because vendors' terms on publishing out
 | `e29228f8d254675e87ad1544b73c4adc391b693b960a99ddb1287f86546fa3a8` | outside-reviews/perplexity-20261219-run1.md |
 | `1f2f6df7f6d960927bece47b99c1e50d716695b42f88e70850d65a5e9b826375` | outside-reviews/round2/round2-paste-20261220.md |
 | `d0c673094f71a369d7b0b8ae114d81db916522a16ed25fc1c6c2889bc5f5e8cf` | outside-reviews/siri-20261219-no-response.md |
+
+## Kept from the public repository
+
+Two outside reviews that the author published here himself on Dec 26, 2026 (INTAKE/raw/outside-reviews/2026-12-26-grok-plan-review.md and 2026-12-26-grok-evaluations.md) are kept as published, with their lines in INTAKE/RAW-MANIFEST.sha256, and are not withheld. The published preliminary update (releases/PRELIMINARY-UPDATE-2026-12-29.md) is kept in its published form, with its note on the numbers brought up to date for this refresh.
+
+## Also left out of this release
+
+- STEVE-TODO.md: the author's own working list of open items.
+- releases/v0.1-NOTES.md: draft release notes for a v0.1 tag that has not been made; their counts describe an earlier corpus.
+- The gender entries for named authors (the `gender` and `gender_evidence` columns of provenance/author_attributes.csv), on the author's choice (Dec 30, 2026). In this copy, tools/demographic_spread.py and tools/order_sensitivity.py skip gender when those columns are absent, so results/DEMOGRAPHIC_SPREAD.md and results/ORDER_SENSITIVITY.md show base and language only; the per-person gender notes in candidates/screen/SHORTLIST-2026-12-23b.md and the gender count in candidates/BATCH3-COLLECTED-2026-12-23.md were removed too. The private working repository keeps them.
 
 ## Genericized
 

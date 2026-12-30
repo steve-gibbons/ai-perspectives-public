@@ -1,0 +1,20 @@
+id: TR-SCREEN-001
+type: transformation-record
+status: derived
+title: "Search screen for candidate sources (pre-screen by Brin's questions)"
+transformation: "python3 tools/prescreen.py . <date> (deterministic): address rules, then the zero-question drop and draft rule 2 from the tags. Searches run and tags drafted by Claude on Dec 23, 2026 on the author's instruction (yes to screening, collecting nothing; drop hits that answer none of the questions; 2026 as the year term); tags come from Claude's reading of each title, abstract or first page, status proposed. The shortlist, with the search and exclusion settings, was written by Claude on Dec 23 on the author's instruction ('Yes along with the search and exclusion parameters'). A second screen (hits-2026-12-23b: other languages, Global South and women's voices, four seeded queries) and its shortlist were added on the author's 'Count and screen', with a stage-1 stream check applied to both screens."
+inputs:
+  - "candidates/screen/hits-2026-12-23.json sha256:95e38b91ca84c53f1cb9afd384e70e0cd03b960f8f0d859063234cb5a893d811"
+  - "candidates/screen/hits-2026-12-23b.json sha256:025a7b7254be0dfaa07f08a63e6acda70e4e9812f298cd4093c68812d8676b61"
+  - "candidates/screen/tags-2026-12-23.json sha256:07a3a8cae5e25e27fa29286f9f7508bcf4f02d2e08a8860767c0300c86b6fcf0"
+  - "candidates/screen/tags-2026-12-23b.json sha256:c01e134c9e1bae5da6ee4e3ed9db929c9ab79517a1865b414f444ee7c8e0e40e"
+  - "tools/prescreen.py sha256:9443d5e30193301731ae9ffa266e24ae71c2bbe6762c420e02b0bd55d4715243"
+outputs:
+  - "candidates/screen/SCREEN-2026-12-23.md sha256:bedc24e17255bebe3b0cd8d1932326eed771593ebe14ef9c3dd71324f8e40bdb"
+  - "candidates/screen/SCREEN-2026-12-23b.md sha256:38a8e631a4cb49d984b8f687eea938c469854a976ffc447b428a66856aec23bc"
+  - "candidates/screen/SHORTLIST-2026-12-23.md sha256:e1cd13ee70fc9ce8dfcd9fbcb22403983321feebff5f06433bcc4b42cca6f867"
+  - "candidates/screen/SHORTLIST-2026-12-23b.md sha256:a8c232c6838aa7484175d37efdfd2c92f59fc71ad3a86613f049b1ab2d4db297"
+  - "candidates/screen/SHORTLIST-2026-12-23c.md sha256:2f265adeeca3a8abc7f24e1a0b26c512697d368a5aa8d4fe67e60c21ea9b405e"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

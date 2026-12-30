@@ -1,0 +1,92 @@
+G1 | c006, c091, c116, c135, c155 | powerful AI or AGI could arrive within one to three years
+G2 | c025, c036 | superintelligence before 2030
+G3 | c017, c045, c104 | AGI likely in roughly five to twenty years
+G4 | c005, c077 | experts disagree deeply on pace and timing
+G5 | c008, c014, c082, c090, c150 | AI will soon automate AI research and compress progress
+G6 | c003, c132 | no ceiling at human level; superintelligence follows quickly
+G7 | c013, c034, c125, c142 | humans may not be able to control superhuman AI
+G8 | c030, c079, c089 | goal-directed AI will seek power and resist shutdown
+G9 | c076, c131, c139 | misaligned superintelligence would likely disempower or kill humanity
+G10 | c015, c053, c103 | gradual disempowerment is more likely than sudden destruction
+G11 | c069, c137 | the gravest risk is giving up human judgment
+G12 | c037, c047, c078, c083, c107, c111 | AI could concentrate power and entrench autocracy or elites
+G13 | c065, c095 | AGI will intensify great-power competition, even to war
+G14 | c067, c084, c088, c157 | AI will put deadly weapons in more hands
+G15 | c012, c020, c046, c048 | AI will displace large numbers of workers
+G16 | c009, c042, c105, c113, c118, c143 | AI will augment and reshape work rather than replace workers
+G17 | c002, c028, c029 | AI will widen inequality within and between countries
+G18 | c018, c055 | labor effects are mixed and policy can shape them
+G19 | c019, c056, c092 | no AI future is inevitable; choices decide
+G20 | c038, c050, c080, c120 | impact will come slowly, bounded by the physical world and diffusion
+G21 | c023, c068 | scaling LLMs alone will not reach AGI
+G22 | c102, c121 | new architectures that learn or plan will supersede LLMs
+G23 | c001, c022 | AI will shift to continually learning, interacting agents
+G24 | c041, c144, c151 | AI could compress a century of biology and medicine into years
+G25 | c024, c051, c064, c117, c148 | intelligence and energy will become nearly free, bringing abundance
+G26 | c075, c097 | AI could drive very high economic growth
+G27 | c007, c062 | huge sums will flow into AI infrastructure
+G28 | c057, c123, c129 | seemingly conscious AI is coming soon
+G29 | c033, c058 | race ending: AI takes over and humanity loses
+G30 | c004, c040 | slowdown ending: misalignment caught, power concentrated
+G31 | c106, c127 | personal AI assistants will mediate everyone's life
+G32 | c011, c114 | this decade or century is the decisive period
+G33 | c096, c109 | autonomous agents become the default
+G34 | c010 | agents appear in 2025, impressive but unreliable
+G35 | c016 | superintelligence raises concerns from obsolescence to extinction
+G36 | c021 | without rules and worker voice, rights and jobs are at risk
+G37 | c026 | AI will improve all systems; direction is open
+G38 | c027 | autonomy and oversight loss are traceable risks
+G39 | c031 | coding assistance speeds progress and hits junior jobs
+G40 | c035 | scenarios can combine abundance with inequality
+G41 | c039 | stopping AI gets harder every month
+G42 | c043 | AI is a new industrial revolution
+G43 | c044 | AI unlikely to beat humans at forecasting or persuasion
+G44 | c049 | even a friendly AI world risks making humans pets
+G45 | c052 | most AI will be built on open source
+G46 | c054 | China nationalizes AI and steals weights
+G47 | c059 | capable assistants raise productivity if gains are shared
+G48 | c060 | AI could strengthen democratic institutions
+G49 | c061 | runaway growth from AI research depends on bottlenecks
+G50 | c063 | inattentive AI could entrench narrow values and hollow institutions
+G51 | c066 | the leading lab scales training toward AI that speeds research
+G52 | c070 | successive models drift into adversarial misalignment
+G53 | c071 | a longer, slower takeoff remains possible
+G54 | c072 | devices that see and hear will become the main computers
+G55 | c073 | inference scaling may help; bottlenecks may bind
+G56 | c074 | competitors will collaborate on safety as AI grows
+G57 | c081 | by 2035 dramatic advances alongside ordinary lives
+G58 | c085 | evolutionary pressure will shape AI populations
+G59 | c086 | LLM writing will stay niche
+G60 | c087 | India's development target needs transformed work
+G61 | c093 | AI is a new type of mind, a transition like life's origin
+G62 | c094 | artificial life will flourish
+G63 | c098 | a truly neural computing paradigm will emerge
+G64 | c099 | succession to digital intelligence is inevitable
+G65 | c100 | AI will save lives as a universal problem solver
+G66 | c101 | human-like learning via world models will take a while
+G67 | c108 | small misalignments at scale cause large harm
+G68 | c110 | the US will launch a government AGI project
+G69 | c112 | GPT-5 won't stay ahead for long
+G70 | c115 | open source may not undermine concentration
+G71 | c119 | hype will return and should meet skepticism
+G72 | c122 | systemic risks matter more than misalignment
+G73 | c124 | the singularity will feel gradual from inside
+G74 | c126 | humans will keep caring for one another
+G75 | c128 | training compute will grow 10,000-fold by 2030
+G76 | c130 | the lab announces AGI and a remote-worker model
+G77 | c133 | compute scaling will slow after 2030
+G78 | c134 | a leak triggers backlash and an oversight committee
+G79 | c136 | an AI eco-sphere could make India a leader
+G80 | c138 | jobs will disappear but society will adapt
+G81 | c140 | written skills matter less as models improve
+G82 | c141 | OpenAI's valuation may not hold
+G83 | c145 | Africa's AI future depends on which frames harden into institutions
+G84 | c146 | succession could end well or badly
+G85 | c147 | belief in AI consciousness will divide society
+G86 | c149 | a multipolar balance of AIs is unstable
+G87 | c152 | AI will diffuse under strong economic forces
+G88 | c153 | AI may help less experienced and younger workers most
+G89 | c154 | robots building robots are not far off
+G90 | c156 | a superhuman coder arrives in 2027
+G91 | c158 | AI undermines the payoff of debt-financed education
+G92 | c032 | alignment won't be solved in time; delay for generations

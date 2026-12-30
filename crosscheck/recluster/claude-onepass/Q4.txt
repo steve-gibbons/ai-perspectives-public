@@ -1,0 +1,93 @@
+G1 | c001, c026, c062, c089, c105, c112 | extinction-probability estimates are unreliable and misleading
+G2 | c005, c059 | dismissing expert probabilities is a mistake
+G3 | c037, c094, c099, c135 | waiting for proof or assuming a gradual transition is dangerous
+G4 | c053, c075, c096, c113 | AGI claims serve marketing and fundraising
+G5 | c013, c023, c137 | hypotheses and fiction are presented as settled fact
+G6 | c031, c044 | generative AI keeps failing its own promises
+G7 | c014, c095, c097, c132 | doomer arguments are speculative or ideological
+G8 | c102, c114 | accelerationists are self-interested
+G9 | c004, c035 | progress comes from choices, not an inexorable machine
+G10 | c030, c055, c060, c070, c109, c138 | companies cannot be trusted to regulate themselves
+G11 | c101, c121 | labs' safety work is thin cover for racing
+G12 | c021, c046 | the race lacks a democratic mandate
+G13 | c057, c098 | incumbents' calls for regulation are self-serving
+G14 | c058, c092 | x-risk urgency is manufactured to serve industry
+G15 | c025, c039, c065, c085, c140 | regulation and precaution are the enemy of progress
+G16 | c033, c086 | labs' security is far too weak
+G17 | c081, c129 | locking AI up concentrates control and raises risk
+G18 | c009, c036, c042, c104 | dismissing AI as next-word prediction or hype is wrong
+G19 | c127, c130 | output-based tests mislead about intelligence
+G20 | c034, c107 | AGI definitions are vague or arbitrary
+G21 | c054, c143 | superintelligence and singularity framings are incoherent
+G22 | c041, c078 | evidence of rapid progress is overstated
+G23 | c091, c116 | current alignment methods won't hold for superintelligence
+G24 | c032, c103 | no small group should decide alignment or hold that power
+G25 | c074, c111 | both sides of the power-seeking debate overreach
+G26 | c003, c068 | inclusion frames add vocabulary without shifting power
+G27 | c088, c119 | readiness and leapfrogging frames hide dependence
+G28 | c002, c029 | India followed Big Tech at its own summit
+G29 | c067, c133 | comparative-advantage optimism about jobs is misplaced
+G30 | c008, c045 | treating AIs as conscious or morally considerable is premature
+G31 | c015, c056 | both camps ignore reciprocal accountability
+G32 | c006 | IT outsourcing can't be India's AI model
+G33 | c007 | past trade policy favoured investors over workers
+G34 | c010 | AI as a substitute for God is idolatry
+G35 | c011 | trade associations' case against regulation contradicts itself
+G36 | c012 | military accelerationism assumes the US will be good
+G37 | c016 | the bitter lesson fails for products
+G38 | c017 | scaling crowded out new ideas
+G39 | c018 | selling chips to China is wrong
+G40 | c019 | objections to bridging tools are answerable
+G41 | c020 | LLMs are the wrong base for experiential learning
+G42 | c022 | AI may stop looking like a tool
+G43 | c024 | doomers distrust human goodness
+G44 | c027 | labs understand single-player work better
+G45 | c028 | timelines and p(doom) framings are unproductive
+G46 | c038 | central direction of superintelligence toward automation is wrong
+G47 | c040 | expecting consciousness to emerge is anthropomorphism
+G48 | c043 | frugal innovation romanticizes scarcity
+G49 | c047 | leashing AIs backfires
+G50 | c048 | the vulnerability frame denies African agency
+G51 | c049 | labs train toward evaluations
+G52 | c050 | fears of worker replacement are misplaced
+G53 | c051 | modest-growth views are implausible
+G54 | c052 | authoritarian AI tech is a trap
+G55 | c061 | GOFAI and anti-computational views failed
+G56 | c063 | Anthropic's risk report understates armed-group risk
+G57 | c064 | market harmonisation is never merely technical
+G58 | c066 | the anti-colonial critique flattens African agency
+G59 | c069 | the industry rests on exploitation and theft
+G60 | c071 | mesa-optimization worries miss how prediction works
+G61 | c072 | India's frontier-versus-diffusion debate is a false choice
+G62 | c073 | OpenAI's position is weak
+G63 | c076 | preventing AI would require total surveillance
+G64 | c077 | denying AI risk is absurd
+G65 | c079 | agent framing lets companies dodge accountability
+G66 | c080 | recommender systems are misaligned AI
+G67 | c082 | 'just stop' gives builders nothing to do
+G68 | c083 | centralized trust and safety failed
+G69 | c084 | employers and agencies misuse AI
+G70 | c087 | alignment alone is a brittle defence against misuse
+G71 | c090 | catastrophic-risk talk does not distract from present harms
+G72 | c093 | the three usual AI formats all lead to disaster
+G73 | c100 | the public is lied to about technology
+G74 | c106 | builders focus on technology over people
+G75 | c108 | seeking a definition of AI is a decoy
+G76 | c110 | fast takeoff is unlikely
+G77 | c115 | complex end-to-end solutions are wrongly favoured
+G78 | c117 | UBI is the wrong answer
+G79 | c118 | generative visual learning has failed
+G80 | c120 | opacity is not proof of a threat
+G81 | c122 | real data-centre harms are dismissed
+G82 | c123 | machines doing better does not remove human value
+G83 | c124 | rivalry does not make slowing impossible
+G84 | c125 | who builds superintelligence doesn't matter
+G85 | c126 | shifting decisions to machines offends dignity
+G86 | c128 | big tech builds human-imitating AI for ads
+G87 | c131 | open-sourcing future models would be dangerous
+G88 | c134 | sovereignty claims overstate control
+G89 | c139 | 'if we pause China wins' leads to catastrophe
+G90 | c141 | fairness work misses elite governing infrastructure
+G91 | c142 | leaders should avoid grandiose talk
+G92 | c144 | the conquistador analogy is inadequate
+G93 | c136 | EU AI strategies are fragmented

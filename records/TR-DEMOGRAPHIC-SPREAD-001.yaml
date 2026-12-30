@@ -1,0 +1,15 @@
+id: TR-DEMOGRAPHIC-SPREAD-001
+type: transformation-record
+status: candidate
+title: "Base, language and gender of the commentator sources"
+transformation: "python3 tools/demographic_spread.py . (deterministic). Attributes compiled by Claude on Dec 23, 2026 on the author's 'Count and screen': base from the source or public record; gender only from the person's own page, publisher's page or employer's official profile, cited per entry, otherwise unknown, never inferred from a name. Status candidate until a person checks it."
+inputs:
+  - "provenance/author_attributes.csv sha256:cb5b54fae6c061d435ec6792a20a0a8cc5c1ccf04ab9a149b79050d521c9b06b"
+  - "provenance/claim_status.json sha256:c3db04da9f96d88612544406d4fc40597025f43b811d53495c00bc92e46e319f"
+  - "sources.csv sha256:551f01a0d1eb334fac8f218c18598c856675e4965be85672126aa3a0250badc2"
+  - "tools/demographic_spread.py sha256:724a01f8c41f511483900388e2fd19852db6e0d10ff04f7292c9eb81203fd8d5"
+outputs:
+  - "results/DEMOGRAPHIC_SPREAD.md sha256:ca0a52ab24c8b72f43ca0f1fca6b0c17d76ee4cdba8a11caf41f869d5b7c9058"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

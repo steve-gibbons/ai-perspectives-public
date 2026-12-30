@@ -1,0 +1,62 @@
+{
+ "rows": [
+  [
+   "All counted commentator claims",
+   597,
+   434,
+   327
+  ],
+  [
+   "Phase 1 claims (in the full pool)",
+   408,
+   253,
+   213
+  ],
+  [
+   "Claims added since Phase 1 (in the full pool)",
+   189,
+   181,
+   114
+  ],
+  [
+   "Phase 1 claims alone (Phase 1 pool only)",
+   408,
+   255,
+   246
+  ]
+ ],
+ "pair_recall": 77.1,
+ "pair_precision": 31.0,
+ "per_question": [
+  [
+   "1",
+   143,
+   0.35,
+   79.7,
+   58.7
+  ],
+  [
+   "2",
+   158,
+   0.46,
+   70.9,
+   48.1
+  ],
+  [
+   "3",
+   152,
+   0.49,
+   69.7,
+   52.0
+  ],
+  [
+   "4",
+   144,
+   0.42,
+   70.8,
+   61.1
+  ]
+ ],
+ "new_cross_wave_groups": 45,
+ "missing": []
+}

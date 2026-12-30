@@ -55,7 +55,7 @@ for f in sorted(glob.glob(os.path.join(root, "extractions", "*.json"))):
 for k in json.load(open(os.path.join(root, "results", "clusters.json"))):
     put("relationships", f"REL-{k['cluster_id']}", {"id": f"REL-{k['cluster_id']}", "type": "relationship", "status": "derived",
         "subject": [f"ASSERT-{m}" for m in k["members"]], "predicate": "asserts-the-same-as", "object": k["label"],
-        "inputs": ["results/clusters.json#" + k["cluster_id"]], "transformation": "records/TR-CLUSTERING-001.yaml"})
+        "inputs": ["results/clusters.json#" + k["cluster_id"]], "transformation": "records/TR-RECLUSTER-ONEPASS-001.yaml" if k.get("method") == "one-pass" else "records/TR-CLUSTERING-001.yaml"})
 def frontmatter(path):
     t = open(path, encoding="utf-8").read()
     m = re.match(r"---\n(.*?)\n---\n", t, re.S)

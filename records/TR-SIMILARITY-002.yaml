@@ -1,0 +1,21 @@
+id: TR-SIMILARITY-002
+type: transformation-record
+status: derived
+title: "Sentence-embedding similarity grouping of counted commentator claims, against both Claude groupings"
+transformation: "Run by Claude on Dec 23, 2026 after the author allowed huggingface.co ('I've allowed it'): tools/similarity_groups.py --embed with sentence-transformers/all-mpnet-base-v2 at revision e8c3b32edf5434bc2275fc9bab85f82640a19130 on CPU; cutoffs 0.60 (groups) and 0.45 (themes) fixed before the run was seen. Two runs gave identical output. Groups by subject rather than assertion, so it is not used for any count. Needs sentence-transformers and the model download, so it is not in ci_check. Status candidate until a person checks it."
+inputs:
+  - "extractions/A.json sha256:5db1a13f8fedd278f3df0e281b21cc368077474410b510ce47ef3cb6f4bc0a7d"
+  - "extractions/B.json sha256:7c8eccd147d437fdab88a01d7cc96f2f3230718b2b95bfe63dc5e8a8687c3820"
+  - "extractions/C.json sha256:0474515e265237db5ece9061ab56dd2b6a44f875094175093518217b0522d481"
+  - "extractions/D.json sha256:9df3453332ec1b73716ebebd84c51f4fc2b5a891c042a3e3d7d4ff2ba3fe146b"
+  - "extractions/E.json sha256:ce7d0a3f6744c4cde294e3af6f469d0ec632e9482a7b7c84e8cb08c66c2811d2"
+  - "provenance/claim_status.json sha256:c3db04da9f96d88612544406d4fc40597025f43b811d53495c00bc92e46e319f"
+  - "results/clusters.json sha256:fdb86b7145afff16363ac0446e5f76910cfa3d9ff6e66ac32bf5ca0d3a20e4e4"
+  - "results/clusters_v1.json sha256:eb169f42e25e6cb3481fa22700d3d2801e743174a0bd4c1ffb4ceef9d1ecc594"
+  - "tools/similarity_groups.py sha256:4f914619ceea4d268baea15c4c01b9d724d0f20d21f70a9d15b556efe004588f"
+outputs:
+  - "results/SIMILARITY_GROUPS_EMBED.md sha256:ac7960641e22a741fbabda6de32940e34a66e1cd948215e3501c177cfd28f003"
+  - "results/similarity_groups_embed.json sha256:59d2c017208a39f83389c7e2beaddffa0630f5502caae38f441dc164cb60db27"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

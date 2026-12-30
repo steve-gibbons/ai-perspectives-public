@@ -1,0 +1,15 @@
+id: TR-STREAM7-001
+type: transformation-record
+status: candidate
+title: "Stream 7 (signed op-eds) drafted and three columns shortlisted"
+transformation: "Drafted by Claude on Dec 23, 2026 on the author's instruction ('Add the stream'): draft rule 16 admits signed op-eds and essays under conditions; five columns read in full, three shortlisted (Toro, López-Portillo, Rodriguez), none collected. Status candidate until a person checks it."
+inputs:
+  - "candidates/screen/OPED-SCREEN-2026-12-23b.md sha256:4032a9469d58c9574127afa3d30519cd7c3e47b40652b22ab3b41da6244fde86"
+  - "candidates/screen/oped-2026-12-23b.json sha256:2cb1dd346cf05883fb39608a69a71220da82f0172a0a144e8197808da84dc090"
+outputs:
+  - "SOURCE-SELECTION.proposed.md sha256:1b5814208e7f36e5caf24ce5d961840cf9671fafb4445e52f170fc80ef18457a"
+  - "candidates/screen/SHORTLIST-2026-12-23c.md sha256:2f265adeeca3a8abc7f24e1a0b26c512697d368a5aa8d4fe67e60c21ea9b405e"
+  - "candidates/SELECTION-LOG.csv sha256:b721381a661f9782f917e75d94b4dd8ce19257418403e56bdfe962720e76f1e1"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

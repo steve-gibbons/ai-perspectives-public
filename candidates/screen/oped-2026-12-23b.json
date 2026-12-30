@@ -1,0 +1,1242 @@
+{
+ "screened_on": "2026-12-23",
+ "read_with": "page fetch tool, one short prompt per page; the tool's question tags are generous (see SHORTLIST-2026-12-23.md)",
+ "instruction": "author, Dec 23, 2026: \"Good. 1 and screen the op Ed's and essays\" (screen only; op-eds are not an approved stream, so nothing is collected)",
+ "pages": [
+  {
+   "ref": "g2#8",
+   "url": "https://theprint.in/opinion/india-ai-public-good/2886340",
+   "kind": "oped",
+   "byline": "Debajyoti Chakravarty (ORF Centre for Digital Societies)",
+   "date": "2026-03-23",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "How India uses AI to empower the next billion users (ThePrint)"
+  },
+  {
+   "ref": "g2#9",
+   "url": "https://www.business-standard.com/economy/analysis/india-must-put-policy-first-politics-later-to-realise-its-ai-ambition-125091000435_1.html",
+   "kind": "oped",
+   "byline": "Vivek Agarwal (Tony Blair Institute, India)",
+   "date": "2025-09-10",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "India must put policy first, politics later to realise its AI ambition (Business Standard)"
+  },
+  {
+   "ref": "g2#11",
+   "url": "https://yourstory.com/2025/04/artificial-intelligence-ai-road-ahead-india-agi",
+   "kind": "oped",
+   "byline": "Ajay Data (Data Group of Industries)",
+   "date": "2025-04-19",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Artificial intelligence: The road ahead for India (YourStory)"
+  },
+  {
+   "ref": "g2#15",
+   "url": "https://www.philstar.com/opinion/2026/02/26/2510458/shaping-human-centric-future-ai/amp/",
+   "kind": "oped",
+   "byline": "Narendra Modi (Prime Minister of India)",
+   "date": "2026-02-26",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Shaping a human-centric future for AI (Philstar)"
+  },
+  {
+   "ref": "g2#16",
+   "url": "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2026/Mar/2nd/English/files/basic-html/page29.html",
+   "kind": "unsigned",
+   "byline": "none (government magazine cover story)",
+   "date": "2026-03",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "New India Samachar cover story on the India AI Mission (PIB)"
+  },
+  {
+   "ref": "g2#17",
+   "url": "https://www.theindiaforum.in/amp/society/artificial-intelligence-and-indias-industrial-strategy",
+   "kind": "duplicate",
+   "byline": "AMP copy of g2#10 (The India Forum), already tagged",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "g2#19",
+   "url": "https://www.outlookindia.com/national/ai-india-impact-summit-2026-the-promise-power-and-pitfalls",
+   "kind": "oped",
+   "byline": "Ashutosh Kumar Thakur (writer)",
+   "date": "2026-02-17",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "the India AI Impact Summit's framing and Modi's inaugural speech",
+   "title": "AI Impact Summit 2026: The Promise, Power and Pitfalls (Outlook India)"
+  },
+  {
+   "ref": "g3#2",
+   "url": "https://www.upi.com/Voices/2026/02/18/In-the-age-of-AI-Latin-America-must-choose-Sovereignty-or-dependence/4291771351181/",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "In the age of AI, Latin America must choose sovereignty or dependence (UPI Voices)",
+   "title": ""
+  },
+  {
+   "ref": "g3#3",
+   "url": "https://thebulletin.org/?p=135055",
+   "kind": "duplicate",
+   "byline": "same article as g3#1 (Bulletin, Toro), already tagged",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "g4#9",
+   "url": "https://www.news.cn/20260128/3b2f11906fd74ca397fef9996c805a60/c.html",
+   "kind": "news",
+   "byline": "Xinhua Daily Telegraph reporters (seven named)",
+   "date": "2026-01-28",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Outlook on China's AI development trends in 2026 (Xinhua)"
+  },
+  {
+   "ref": "g5#1",
+   "url": "https://www.prabhatkhabar.com/technology/ai-extinction-risk-expert-warnings-2036-timeline-analysis",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "Prabhat Khabar, AI extinction risk explainer",
+   "title": ""
+  },
+  {
+   "ref": "g5#5",
+   "url": "https://www.patrika.com/patrikaplus/ai-ki-seemayen-risk-aur-chunautiyan-20790507",
+   "kind": "unsigned",
+   "byline": "none (explainer)",
+   "date": "2026",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "the large AI companies",
+   "title": "The limits of AI: risks and challenges (Patrika)"
+  },
+  {
+   "ref": "g5#9",
+   "url": "https://www.dawn.com/news/2029105",
+   "kind": "news",
+   "byline": "AFP wire",
+   "date": "2026-09-11",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "quoted sources criticize Anthropic, OpenAI and a risk estimate",
+   "title": "Doomsday tech: Could AI really kill us all? (AFP on Dawn)"
+  },
+  {
+   "ref": "g5#11",
+   "url": "https://www.geo.tv/latest/681638-doomsday-tech-could-ai-really-kill-us-all",
+   "kind": "duplicate",
+   "byline": "same AFP wire story as 13 (Geo News)",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "g5#14",
+   "url": "https://www.prabhatkhabar.com/national/ai-godfather-geoffrey-hinton-warns-of-existential-threat",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "Prabhat Khabar, Hinton warning report",
+   "title": ""
+  },
+  {
+   "ref": "g6#1",
+   "url": "https://www.skynewsarabia.com/business/1842624-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026%D8%9F",
+   "kind": "news",
+   "byline": "none (Sky News Arabia feature quoting analysts)",
+   "date": "2025-12-26",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "How is the world preparing for AI challenges in 2026? (Sky News Arabia)"
+  },
+  {
+   "ref": "g6#3",
+   "url": "https://www.aljazeera.net/tech/2026/1/12/%d8%a7%d8%b3%d8%aa%d8%b4%d8%b1%d8%a7%d9%81-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%85%d9%84%d8%a7%d9%85%d8%ad-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
+   "kind": "unsigned",
+   "byline": "none (Al Jazeera Net technology feature)",
+   "date": "2026-01-12",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Looking ahead: features of AI in 2026 (Al Jazeera Net)"
+  },
+  {
+   "ref": "g6#4",
+   "url": "https://sa.investing.com/analysis/article-200500055",
+   "kind": "oped",
+   "byline": "Mazen Abu Ismail (contributor)",
+   "date": "2026-02-25",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "The fear is no longer AI failing but AI succeeding (Investing.com Arabic; a markets column, mainly about AI stocks)"
+  },
+  {
+   "ref": "g6#5",
+   "url": "https://www.majalla.com/node/333556/%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/%D8%B9%D8%B4%D8%B1-%D8%AD%D9%82%D8%A7%D8%A6%D9%82-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D9%88%D9%85%D8%AE%D8%A7%D8%B7%D8%B1%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1",
+   "kind": "oped",
+   "byline": "Marco Massaad",
+   "date": "2026-10-13",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Ten facts that reveal the future of technology and its risks to humans (Al Majalla)"
+  },
+  {
+   "ref": "g6#6",
+   "url": "https://www.majalla.com/node/333556",
+   "kind": "duplicate",
+   "byline": "same Al Majalla article as 19 (short address)",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "g6#7",
+   "url": "https://www.ajnet.me/tech/2026/1/12/استشراف-المستقبل-ملامح-الذكاء",
+   "kind": "duplicate",
+   "byline": "same Al Jazeera Net article as 17 (ajnet.me address)",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "g6#8",
+   "url": "https://www.annahar.com/makalat/opinions/241617/الذكا-الاصطناعي-ثورة-تكنولوجية-تعيد-رسم-ملامح-المستقبل-البشري",
+   "kind": "oped",
+   "byline": "Elham Al-Shuhaimi",
+   "date": "2024-09-22",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "AI: a technological revolution reshaping the human future (An-Nahar; before the 2025-2026 window)"
+  },
+  {
+   "ref": "g6#10",
+   "url": "https://www.annahar.com/technology/artificial-intelligence/247355/هل-الصراع-بين-البشر-والذكا-الاصطناعي-حتمي",
+   "kind": "news",
+   "byline": "none (An-Nahar summary of a study)",
+   "date": "2025-10-01",
+   "questions": [
+    1,
+    2
+   ],
+   "criticizes": "",
+   "title": "Is conflict between humans and AI inevitable? (An-Nahar)"
+  },
+  {
+   "ref": "g6#11",
+   "url": "https://sabq.org/article/1afc2fd",
+   "kind": "oped",
+   "byline": "Abdulmohsen Al-Qattan (opinion writer)",
+   "date": "2026-07-25",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "The year of AI: the future begins today (Sabq)"
+  },
+  {
+   "ref": "g6#12",
+   "url": "https://gate.ahram.org.eg/News/5481308.aspx",
+   "kind": "oped",
+   "byline": "Ahmed Hussein Kandil",
+   "date": "2026-01-31",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Elon Musk's abundance vision",
+   "title": "Discussion of the future of AI at Davos (Al-Ahram Gate)"
+  },
+  {
+   "ref": "g6#13",
+   "url": "https://gate.ahram.org.eg/News/5460987.aspx",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "Al-Ahram Gate, second article",
+   "title": ""
+  },
+  {
+   "ref": "g6#16",
+   "url": "https://www.alarabiya.net/aswaq/special-stories/2025/11/26/%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%87%D9%84-%D9%86%D8%AF%D8%AE%D9%84-%D9%81%D8%B9%D9%84%D8%A7-%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-",
+   "kind": "news",
+   "byline": "Mahmoud Al-Qassas (Al Arabiya feature)",
+   "date": "2025-11-26",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "reported concerns about OpenAI's restructuring",
+   "title": "Is AI getting out of control? (Al Arabiya)"
+  },
+  {
+   "ref": "g7#1",
+   "url": "https://www.excelsior.com.mx/nacional/ser-no-ser-es-cuestion",
+   "kind": "oped",
+   "byline": "José Ramón López-Portillo (adviser to the International AI Safety Report 2026)",
+   "date": "2026-11-13",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Narayanan and Kapoor's normal-technology view",
+   "title": "Ser o no ser, ésa es la cuestión (Excélsior)"
+  },
+  {
+   "ref": "g7#4",
+   "url": "https://legrandcontinent.eu/es/?p=89396",
+   "kind": "republished",
+   "byline": "Dario Amodei essay with an introduction by Victor Storchan",
+   "date": "2026-01-30",
+   "questions": [],
+   "criticizes": "",
+   "title": "Spanish republication of an Anthropic CEO essay (Le Grand Continent); a copy of a work by Anthropic's head, set aside for the conflict of interest"
+  },
+  {
+   "ref": "g7#5",
+   "url": "https://www.geeknetic.es/Guia/3651/Puede-la-IA-provocar-una-catastrofe-mundial-o-exageramos-el-peligro-Explicamos-su-funcionamiento-y-cuales-son-sus-riesgos-reales.html",
+   "kind": "oped",
+   "byline": "Edgar Otero (staff writer, tech site)",
+   "date": "2026-09-25",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Amodei and Anthropic; the Trump administration; Jensen Huang",
+   "title": "Can AI cause a global catastrophe, or do we exaggerate? (Geeknetic)"
+  },
+  {
+   "ref": "g7#6",
+   "url": "https://cambiocolombia.com/tecnologia/articulo/2026/9/puede-la-inteligencia-artificial-destruir-a-la-humanidad-en-menos-de-diez-anos",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "Cambio Colombia, can AI destroy humanity in under ten years",
+   "title": ""
+  },
+  {
+   "ref": "g7#7",
+   "url": "https://www.vanguardia.com/opinion/columnistas/2026/05/06/ventajas-y-riesgos-de-la-inteligencia-artificial/",
+   "kind": "oped",
+   "byline": "Jairo Puente Bruges (columnist)",
+   "date": "2026-05-06",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Ventajas y riesgos de la inteligencia artificial (Vanguardia)"
+  },
+  {
+   "ref": "g7#8",
+   "url": "https://www.excelsior.com.mx/nacional/riesgos-vienen",
+   "kind": "oped",
+   "byline": "José Ramón López-Portillo (same author as 28)",
+   "date": "2026-10-28",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Harari's useless-class framing; milder on Pope Leo XIV and Acemoglu",
+   "title": "Los riesgos vienen de nosotros (Excélsior)"
+  },
+  {
+   "ref": "g7#11",
+   "url": "https://www.infobae.com/tecno/2025/09/24/la-inteligencia-artificial-y-su-efecto-en-la-humanidad-entre-el-temor-y-la-innovacion/",
+   "kind": "news",
+   "byline": "Opy Morales (feature drawing on a Vox report)",
+   "date": "2025-09-24",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "reported doomer and normalist views",
+   "title": "La inteligencia artificial y su efecto en la humanidad (Infobae)"
+  },
+  {
+   "ref": "g7#12",
+   "url": "https://www.eldiariodehoy.com/?p=93868",
+   "kind": "oped",
+   "byline": "Mireya Rodriguez (CEO, VORTEX AI Solutions)",
+   "date": "2026-09-21",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "OpenAI's AGI-era claim; Jensen Huang",
+   "title": "¿Peligro existencial o marketing del miedo? (El Diario de Hoy)"
+  },
+  {
+   "ref": "g7#13",
+   "url": "https://www.elpais.com.co/opinion/columnistas/el-juicio-final-1840.html",
+   "kind": "oped",
+   "byline": "Ricardo Villaveces (columnist, former head of Asocaña)",
+   "date": "2026-09-19",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "the US president's dismissal of regulation (not named in the text)",
+   "title": "¿El juicio final? (El País Colombia)"
+  },
+  {
+   "ref": "g7#16",
+   "url": "https://eldia.com.do/el-apocalipsis-de-la-ia-2/",
+   "kind": "oped",
+   "byline": "José Armando Tavarez (columnist)",
+   "date": "2026-09-18",
+   "questions": [
+    1,
+    3,
+    4
+   ],
+   "criticizes": "Evan Hubinger's catastrophe estimate",
+   "title": "El apocalipsis de la IA (El Día)"
+  },
+  {
+   "ref": "g7#18",
+   "url": "https://mercado.com.ar/tecnologia/los-verdaderos-riesgos-de-la-ia",
+   "kind": "oped",
+   "byline": "Valentín Muro (columnist, UBA philosophy)",
+   "date": "2018-09-14",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Los verdaderos riesgos de la IA (Mercado; 2018, outside the window)"
+  },
+  {
+   "ref": "g7#19",
+   "url": "https://www.laprensani.com/2026/09/12/opinion/3785443-riesgos-inteligencia-artificial-control",
+   "kind": "oped",
+   "byline": "José Mario García (Nicaraguan political exile)",
+   "date": "2026-09-12",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "OpenAI and Sam Altman's incentives",
+   "title": "¿Quién tiene el control? (La Prensa Nicaragua)"
+  },
+  {
+   "ref": "g8#1",
+   "url": "https://tecmundo.com.br/internet/415722-a-revolucao-da-ia-e-diferente-das-anteriores-e-nao-para-melhor.htm",
+   "kind": "not_read",
+   "byline": "site's robots rules could not be read",
+   "date": "",
+   "questions": [],
+   "criticizes": "A revolução da IA é diferente das anteriores (Tecmundo)",
+   "title": ""
+  },
+  {
+   "ref": "g8#2",
+   "url": "https://www.computerweekly.com/br/reportagen/Relatorio-internacional-alerta-sobre-os-riscos-presentes-e-futuros-da-IA",
+   "kind": "news",
+   "byline": "none",
+   "date": "2026-02",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Report on the International AI Safety Report 2026 (Computer Weekly Brasil)"
+  },
+  {
+   "ref": "g8#3",
+   "url": "https://itforum.com.br/?p=9614479",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "IT Forum article",
+   "title": ""
+  },
+  {
+   "ref": "g8#4",
+   "url": "https://braziljournal.com/opiniao-ai-os-riscos-do-que-sabemos-que-nao-sabemos/",
+   "kind": "oped",
+   "byline": "Daniel L. Gleizer (former director, Banco Central do Brasil)",
+   "date": "2026-05-17",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Yann LeCun; Ray Kurzweil",
+   "title": "AI: os riscos do que não sabemos que não sabemos (Brazil Journal)"
+  },
+  {
+   "ref": "g8#5",
+   "url": "https://www.cartacapital.com.br/?p=602833",
+   "kind": "oped",
+   "byline": "Paulo Artaxo (USP scientist)",
+   "date": "2026-04-30",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "the few billionaires who control AI (unnamed)",
+   "title": "IA: riscos e potenciais (CartaCapital)"
+  },
+  {
+   "ref": "g8#6",
+   "url": "https://www.datacamp.com/pt/blog/future-of-ai",
+   "kind": "explainer",
+   "byline": "Josep Ferrer (company blog explainer)",
+   "date": "2026-02-04",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "lab heads' AGI timelines",
+   "title": "O futuro da IA: tendências (DataCamp blog; a training company's explainer, not a news page)"
+  },
+  {
+   "ref": "g8#7",
+   "url": "https://www.opovo.com.br/trends/por-que-especialistas-falam-em-risco-existencial-da-ia-mesmo-sem-consenso-sobre-uma-extincao-humana/",
+   "kind": "news",
+   "byline": "Henrique Cesaretti (journalist)",
+   "date": "2026-09-16",
+   "questions": [
+    1,
+    2,
+    4
+   ],
+   "criticizes": "reported criticism of a risk estimate",
+   "title": "Why experts talk about existential risk (O Povo)"
+  },
+  {
+   "ref": "g8#9",
+   "url": "https://www.diariodepernambuco.com.br/tecnologia/2026/10/11725524-alem-do-panico-os-riscos-mais-proximos-e-invisiveis-das-inteligencias-artificiai.html",
+   "kind": "news",
+   "byline": "Antônio Gois (feature with interviews)",
+   "date": "2026-10-01",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "interviewees call risk projections hyperbolic",
+   "title": "Além do pânico (Diario de Pernambuco)"
+  },
+  {
+   "ref": "g8#10",
+   "url": "https://forbes.com.br/forbes-tech/2026/09/o-que-esperar-do-futuro-da-ia/",
+   "kind": "news",
+   "byline": "Pablo Marques and Camila Pati (feature)",
+   "date": "2026-09-18",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "O que esperar do futuro da IA? (Forbes Brasil)"
+  },
+  {
+   "ref": "g8#14",
+   "url": "https://dinheirovivo.dn.pt/opiniao/priorizar-os-riscos-existenciais-para-a-humanidade-iii-ai",
+   "kind": "oped",
+   "byline": "Jorge Costa Oliveira (financial consultant)",
+   "date": "2025-12-02",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "policymakers and elites who dismiss existential risk",
+   "title": "Priorizar os riscos existenciais para a humanidade (III): AI (Dinheiro Vivo, Portugal)"
+  },
+  {
+   "ref": "g8#15",
+   "url": "https://diariodopara.com.br/cotidiano/ia-poderia-acabar-com-a-humanidade-especialistas-explicam-cenario-de-apocalipse/",
+   "kind": "news",
+   "byline": "Luiz Octávio Lucas and Even Oliveira",
+   "date": "2026-09-10",
+   "questions": [
+    1,
+    2
+   ],
+   "criticizes": "",
+   "title": "IA poderia acabar com a humanidade? (Diário do Pará)"
+  },
+  {
+   "ref": "g8#16",
+   "url": "https://www.jb.com.br/brasil/opiniao/artigos/2026/09/amp/1060958-com-qual-mood-voce-esta-em-relacao-a-ia.html",
+   "kind": "oped",
+   "byline": "Fabrizio Gammino",
+   "date": "2026-09-19",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Zuckerberg and Meta, mildly",
+   "title": "Com qual mood você está em relação à IA? (Jornal do Brasil)"
+  },
+  {
+   "ref": "g8#17",
+   "url": "https://exame.com/inteligencia-artificial/o-custo-oculto-da-automacao/",
+   "kind": "oped",
+   "byline": "Miguel Fernandes (Chief AI Officer, Exame)",
+   "date": "2026-01-16",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "O custo oculto da automação (Exame; mainly business fraud risk)"
+  },
+  {
+   "ref": "g8#19",
+   "url": "https://hackernoon.com/lang/pt/the-true-danger-of-ai",
+   "kind": "oped",
+   "byline": "Han Be (university professor, per byline)",
+   "date": "2026-04-29",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Musk, Altman and other leaders' extinction framing",
+   "title": "The true danger of AI (HackerNoon, Portuguese edition; an open-publishing site)"
+  },
+  {
+   "ref": "g9#1",
+   "url": "https://techcabal.com/ar/2026/05/29/%D8%A8%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%85%D9%88%D8%AC%D9%88%D8%AF%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D9%81%D8%B9%D9%84-%D9%87%D9%86%D8%A7/",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "TechCabal Arabic, building AI in Africa",
+   "title": ""
+  },
+  {
+   "ref": "g9#2",
+   "url": "https://techcabal.com/ar/?p=167770",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "TechCabal Arabic, second article",
+   "title": ""
+  },
+  {
+   "ref": "g9#9",
+   "url": "https://allafrica.com/stories/202607250233.html",
+   "kind": "oped",
+   "byline": "Daniel T. Makokera (guest columnist; CEO, Pamuzinda Productions)",
+   "date": "2026-07-25",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Africa's AI moment (AllAfrica)"
+  },
+  {
+   "ref": "g9#10",
+   "url": "https://www.newsday.co.zw/amp/opinion-analysis/article/200058577/artificial-intelligence-must-be-africas-development-partner-not-its-dependency",
+   "kind": "duplicate",
+   "byline": "AMP copy of g9#6 (NewsDay Zimbabwe), already tagged",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "w1#1",
+   "url": "https://fastcompany.com/91647666/w_32",
+   "kind": "oped",
+   "byline": "Laura Manley and Allison Wan (Harvard Shorenstein Center)",
+   "date": "2026-11-24",
+   "questions": [
+    1,
+    3,
+    4
+   ],
+   "criticizes": "Sam Altman and the AI industry",
+   "title": "Who gets to decide what bad things we should accept about AI? (Fast Company)"
+  },
+  {
+   "ref": "w1#2",
+   "url": "https://bostonglobe.com/2026/10/29/magazine/feminist-ai",
+   "kind": "oped",
+   "byline": "Catherine D'Ignazio and Lauren Klein (named in the closing note)",
+   "date": "2026-10-30",
+   "questions": [
+    1,
+    3,
+    4
+   ],
+   "criticizes": "OpenAI, Meta and Musk's xAI; Big Tech",
+   "title": "Forget ChatGPT and Grok. It's time for feminist AI (Boston Globe Magazine)"
+  },
+  {
+   "ref": "w1#4",
+   "url": "https://news.mit.edu/index%2ephp/2026/right-path-for-ai-karen-hao-paola-ricaurte-0320",
+   "kind": "news",
+   "byline": "Peter Dizikes (MIT News, conference report)",
+   "date": "2026-03-20",
+   "questions": [
+    1,
+    3,
+    4
+   ],
+   "criticizes": "reported: Hao on the biggest firms' scale-up",
+   "title": "What's the right path for AI? (MIT News; reports Karen Hao and Paola Ricaurte)"
+  },
+  {
+   "ref": "w1#6",
+   "url": "https://www.aol.com/why-more-women-ai-revolution-173736740.html",
+   "kind": "unsigned",
+   "byline": "none printed (syndicated column)",
+   "date": "",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Why we need more women in the AI revolution (AOL)"
+  },
+  {
+   "ref": "w1#8",
+   "url": "https://www.thenationalnews.com/opinion/comment/2025/11/14/ai-technology-women-science",
+   "kind": "oped",
+   "byline": "Heather Jeffrey (University of Birmingham Dubai)",
+   "date": "2025-11-14",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "If we don't do something about it now, AI might widen the gender gap (The National)"
+  },
+  {
+   "ref": "w1#12",
+   "url": "https://www.rollingstone.com/culture/culture-features/women-warnings-ai-danger-risk-before-chatgpt-1234804367/'",
+   "kind": "not_read",
+   "byline": "site refused the fetch (address ends with a stray quote mark)",
+   "date": "",
+   "questions": [],
+   "criticizes": "Rolling Stone, women's warnings about AI before ChatGPT",
+   "title": ""
+  },
+  {
+   "ref": "w1#14",
+   "url": "https://techcrunch.com/2024/05/25/women-in-ai-sarah-myers-west-says-we-should-ask-why-build-ai-at-all",
+   "kind": "interview",
+   "byline": "Kyle Wiggers interviewing Sarah Myers West (AI Now)",
+   "date": "2024-05-25",
+   "questions": [
+    1,
+    3,
+    4
+   ],
+   "criticizes": "Big Tech",
+   "title": "Women in AI: Sarah Myers West (TechCrunch; 2024, before the window)"
+  },
+  {
+   "ref": "w2#2",
+   "url": "https://singularityhub.com/2026/11/06/what-does-the-i-in-ai-really-mean/",
+   "kind": "interview",
+   "byline": "Sara Talpos (five experts, from Undark)",
+   "date": "2026-11-06",
+   "questions": [
+    1,
+    2,
+    4
+   ],
+   "criticizes": "Mitchell on OpenAI and DeepMind's AGI definitions",
+   "title": "What does the I in AI really mean? (Singularity Hub)"
+  },
+  {
+   "ref": "w2#4",
+   "url": "https://quantamagazine.org/are-we-thinking-correctly-about-ai-intelligence-20260820",
+   "kind": "interview",
+   "byline": "Steven Strogatz and Janna Levin with Melanie Mitchell (podcast transcript)",
+   "date": "2026-08-20",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Hinton's 2016 radiology prediction",
+   "title": "Are we thinking correctly about AI intelligence? (Quanta)"
+  },
+  {
+   "ref": "w2#7",
+   "url": "https://spectrum.ieee.org/melanie-mitchell",
+   "kind": "interview",
+   "byline": "Eliza Strickland with Melanie Mitchell",
+   "date": "2025-12-04",
+   "questions": [
+    1,
+    3,
+    4
+   ],
+   "criticizes": "the AI research community and NeurIPS reviewers",
+   "title": "Are we testing AI's intelligence the wrong way? (IEEE Spectrum)"
+  },
+  {
+   "ref": "w2#11",
+   "url": "https://aiweekly.co/node/4068",
+   "kind": "news",
+   "byline": "AI Weekly summary of Mitchell's Yale Review essay",
+   "date": "2026-06-28",
+   "questions": [],
+   "criticizes": "",
+   "title": "Summary page (AI Weekly); the essay itself is q2#12/w2#3, already tagged"
+  },
+  {
+   "ref": "w2#12",
+   "url": "https://www.aol.com/articles/testing-ai-intelligence-wrong-way-233002033.html",
+   "kind": "duplicate",
+   "byline": "syndicated copy of 67 (IEEE Spectrum interview on AOL)",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "w2#18",
+   "url": "https://www.noemamag.com/ai-is-evolving-and-changing-our-understanding-of-intelligence/",
+   "kind": "oped",
+   "byline": "Blaise Agüera y Arcas and James Manyika (Google)",
+   "date": "2025-04-08",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "OpenAI's economic AGI definition; Suleyman's test; LLM skeptics",
+   "title": "AI is evolving, and changing our understanding of intelligence (Noema)"
+  },
+  {
+   "ref": "w3#1",
+   "url": "https://techcrunch.com/?p=2977265",
+   "kind": "duplicate",
+   "byline": "same TechCrunch article as 72 (short address)",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "w3#2",
+   "url": "https://techcrunch.com/2025/03/07/signal-president-meredith-whittaker-calls-out-agentic-ai-as-having-profound-security-and-privacy-issues",
+   "kind": "news",
+   "byline": "Sarah Perez (TechCrunch) on Meredith Whittaker's SXSW talk",
+   "date": "2025-03-07",
+   "questions": [
+    1,
+    2,
+    4
+   ],
+   "criticizes": "reported: the industry's bigger-is-better paradigm",
+   "title": "Signal President Meredith Whittaker calls out agentic AI (TechCrunch)"
+  },
+  {
+   "ref": "w3#3",
+   "url": "https://www.bloomberg.com/news/videos/2026-01-20/digi-meredith-whittaker-on-ai-agents-problem-at-signal-davos-2026",
+   "kind": "news",
+   "byline": "Bloomberg video page, no byline",
+   "date": "2026-01-20",
+   "questions": [
+    1
+   ],
+   "criticizes": "",
+   "title": "AI agents perilous to secure apps, Whittaker says (Bloomberg video)"
+  },
+  {
+   "ref": "w3#5",
+   "url": "https://www.bloomberg.com/news/articles/2026-01-20/ai-agents-perilous-for-secure-apps-such-as-signal-whittaker",
+   "kind": "duplicate",
+   "byline": "same Bloomberg story as 73 (article page)",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "w3#6",
+   "url": "https://dig.watch/event/world-economic-forum-2026-at-davos/town-hall-dilemmas-around-ethics-in-ai",
+   "kind": "not_read",
+   "byline": "site refused the fetch",
+   "date": "",
+   "questions": [],
+   "criticizes": "Dig Watch, WEF 2026 town hall on AI ethics",
+   "title": ""
+  },
+  {
+   "ref": "w3#7",
+   "url": "https://dig.watch/event/ai-for-good-global-summit-2025/delegated-decisions-amplified-risks-charting-a-secure-future-for-agentic-ai/",
+   "kind": "event",
+   "byline": "Dig Watch session transcript (Whittaker at AI for Good 2025)",
+   "date": "2025-07-08",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "the industry's push for agents",
+   "title": "Delegated decisions, amplified risks (Dig Watch; a session record, not an authored work)"
+  },
+  {
+   "ref": "w3#8",
+   "url": "https://dig.watch/?p=240449",
+   "kind": "event",
+   "byline": "Dig Watch session record (WEF town hall, moderator Mat Honan)",
+   "date": "2026-01-22",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "AI companies; Musk via Tegmark",
+   "title": "Town hall: dilemmas around ethics in AI (Dig Watch)"
+  },
+  {
+   "ref": "w3#10",
+   "url": "https://forklog.com/en/who-is-meredith-whittaker/",
+   "kind": "news",
+   "byline": "none (profile)",
+   "date": "2026-11-10",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "reported: Whittaker on Suleyman and OpenAI",
+   "title": "Who is Meredith Whittaker? (ForkLog)"
+  },
+  {
+   "ref": "w3#12",
+   "url": "https://bigthink.com/?p=597788",
+   "kind": "interview",
+   "byline": "Namir Khaliq with Meredith Whittaker",
+   "date": "2026-10-21",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "the US government's AI stance",
+   "title": "The future of privacy in the AI age (Big Think)"
+  },
+  {
+   "ref": "w3#15",
+   "url": "https://aiweekly.co/alerts/signals-whittaker-warns-ai-agents-have-a-fatal-flaw",
+   "kind": "news",
+   "byline": "AI Weekly write-up of a debate",
+   "date": "2026-11-08",
+   "questions": [
+    1
+   ],
+   "criticizes": "",
+   "title": "Signal's Whittaker warns AI agents have a fatal flaw (AI Weekly)"
+  },
+  {
+   "ref": "w4#5",
+   "url": "https://techcrunch.com/2025/02/08/ai-pioneer-fei-fei-li-says-ai-policy-must-be-based-on-science-not-science-fiction",
+   "kind": "news",
+   "byline": "Anthony Ha (TechCrunch brief) on Fei-Fei Li",
+   "date": "2025-02-08",
+   "questions": [
+    1,
+    3
+   ],
+   "criticizes": "",
+   "title": "Fei-Fei Li says AI policy must be based on science (TechCrunch)"
+  },
+  {
+   "ref": "w4#6",
+   "url": "https://techcrunch.com/2025/02/10/ai-pioneer-fei-fei-li-says-governments-should-embrace-a-pragmatic-attitude-instead-of-an-ideological-one-on-ai",
+   "kind": "news",
+   "byline": "Romain Dillet (TechCrunch) on Fei-Fei Li",
+   "date": "2025-02-10",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "criticizes": "",
+   "title": "Fei-Fei Li warns policymakers against sci-fi sensationalism (TechCrunch)"
+  },
+  {
+   "ref": "w4#17",
+   "url": "https://live-issues-asu.ws.asu.edu/wp-content/uploads/2024/04/26-29-Interview-Spring-2024.pdf",
+   "kind": "duplicate",
+   "byline": "print PDF of 84",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "w4#18",
+   "url": "https://issues.org/interview-godmother-ai-fei-fei",
+   "kind": "interview",
+   "byline": "Sara Frueh with Fei-Fei Li",
+   "date": "2024-04-09",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "productivity-first Silicon Valley voices",
+   "title": "AI is a tool, and its values are human values (Issues in Science and Technology; 2024, before the window)"
+  },
+  {
+   "ref": "w5#1",
+   "url": "https://janataweekly.org/articles/the-fetishism-of-ai",
+   "kind": "oped",
+   "byline": "John Bellamy Foster (editor, Monthly Review)",
+   "date": "2026-05-16",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "Thiel, Ellison, Google, the Trump administration",
+   "title": "The fetishism of AI (Janata Weekly, republished from Monthly Review)"
+  },
+  {
+   "ref": "w5#2",
+   "url": "https://www.harvarddesignmagazine.org/?p=9444",
+   "kind": "interview",
+   "byline": "Kate Crawford and Marina Otero Verzier (conversation)",
+   "date": "2026-05-20",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "the industry's water-use campaign; Musk's space data centers",
+   "title": "Minimal viable project architecture (Harvard Design Magazine)"
+  },
+  {
+   "ref": "w5#3",
+   "url": "https://janataweekly.org/the-fetishism-of-ai/",
+   "kind": "duplicate",
+   "byline": "same Janata Weekly article as 85",
+   "date": "",
+   "questions": [],
+   "criticizes": "",
+   "title": ""
+  },
+  {
+   "ref": "w5#10",
+   "url": "https://www.nybooks.com/online/2025/09/27/the-costs-of-the-cloud/",
+   "kind": "oped",
+   "byline": "Ashley Dawson (CUNY)",
+   "date": "2025-09-27",
+   "questions": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "criticizes": "the Trump administration; Google, Microsoft, Amazon; some ethical-AI and antitrust proposals",
+   "title": "The costs of the cloud (NYR Online)"
+  }
+ ],
+ "earlier_tagged": [
+  {
+   "screen": "2026-12-23",
+   "ref": "q2#12",
+   "url": "https://yalereview.org/folio-what-was-ai"
+  },
+  {
+   "screen": "2026-12-23",
+   "ref": "q4#1",
+   "url": "https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/"
+  },
+  {
+   "screen": "2026-12-23",
+   "ref": "q5#2",
+   "url": "https://www.aol.com/book-excerpt-empire-ai-karen-122832945.html"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g2#1",
+   "url": "https://theprint.in/opinion/between-political-lines/ai-will-replace-jobs-yes-but-indias-bigger-failure-will-be-to-miss-the-empowerment-wave/3049575/"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g2#10",
+   "url": "https://www.theindiaforum.in/society/artificial-intelligence-and-indias-industrial-strategy"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g3#1",
+   "url": "https://thebulletin.org/2026/12/latin-america-must-claim-its-place-in-the-ai-race/"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g3#7",
+   "url": "https://revista.drclas.harvard.edu/?p=111329"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g4#8",
+   "url": "https://paper.people.com.cn/rmlt/pc/content/202602/06/content_30145679.html"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g4#10",
+   "url": "https://www.news.cn/globe/20260804/359a956786b242b88523cb51a2d2f2b4/c.html"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g6#15",
+   "url": "https://www.aljazeera.net/blogs/2026/8/4/الذكاء-الاصطناعي-يعيد-تشكيل-الإنسان"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g7#9",
+   "url": "https://www.cronica.com.mx/opinion/2026/09/15/la-segunda-especie-inteligente/"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g8#20",
+   "url": "https://diplomatique.org.br/inteligencia-artificial-poder-epistemico-e-o-dividendo-civilizacional/"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g9#6",
+   "url": "https://www.newsday.co.zw/southerneye/opinion-analysis/article/200058577/artificial-intelligence-must-be-africas-development-partner-not-its-dependency"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "g9#7",
+   "url": "https://www.semafor.com/article/10/09/2026/ais-uncertain-opportunity-for-africa"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "w2#1",
+   "url": "https://thebulletin.org/2026/06/agis-eta-delayed-again-due-to-technical-difficulties/"
+  },
+  {
+   "screen": "2026-12-23b",
+   "ref": "w2#3",
+   "url": "https://yalereview.org/article/melanie-mitchell-jagged-intelligence"
+  }
+ ]
+}

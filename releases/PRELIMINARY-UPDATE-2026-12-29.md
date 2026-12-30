@@ -13,7 +13,7 @@ published: 2026-12-29, on the author's word
 
 December 29, 2026. Prepared with Claude (Anthropic) for Steve Gibbons.
 
-**About the numbers.** This update is built from the project's working copy as of December 29 (63 sources). The REPORT.md in this repository is the December 23 release (50 sources, 64 percent single-source under the same counting rule), so its figures differ; it will be refreshed in a later release.
+**About the numbers.** This update is built from the project's working copy as of December 29 (63 sources). Until December 30 the REPORT.md in this repository was the December 23 release (50 sources); since the December 30 refresh it is built from the same 63 sources as this update.
 
 ## What this is
 
@@ -70,4 +70,4 @@ One lens the pilot has not yet applied systematically: give weight to the people
 - **Nominations** of sources the pool lacks, judged against the published selection rules.
 - **The author's signature** on the selection rules and decision records, after which sources picked under the drafts are rechecked.
 
-The December 23 report, every claim with its checked passage, and the worker instructions are in this repository; the sources added since then follow in a later release.
+The full report, every claim with its checked passage, and the worker instructions are in this repository.

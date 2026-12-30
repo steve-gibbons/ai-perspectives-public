@@ -66,6 +66,13 @@ def compute():
             shared3 += 1
             shared3_g3 += len({m[0] for m in mem}) >= 3
     comm_ok = len(comm & ok)
+    # the same count under the Phase 1 method clusters, shown beside the one-pass headline
+    single_v1 = 0
+    if os.path.exists(os.path.join(root, "results", "clusters_v1.json")):
+        for k in J("results/clusters_v1.json"):
+            mem = [m for m in k["members"] if m in ok and m in comm]
+            if mem and len({auth[m.split("-")[0]] for m in mem}) == 1:
+                single_v1 += len(mem)
     # the same single-source count on the Phase 1 sources alone (extension claims left out)
     single_p1 = 0
     for k in J("results/clusters.json"):
@@ -104,6 +111,10 @@ def compute():
         "commentator_total": len(comm),
         "commentator_counted": comm_ok,
         "single_source": single,
+        "single_source_v1": single_v1,
+        "single_source_pct_v1": round(100 * single_v1 / comm_ok) if comm_ok else 0,
+        "single_source_pct_v1_1dp": round(100 * single_v1 / comm_ok, 1) if comm_ok else 0,
+        "single_source_pct_1dp": round(100 * single / comm_ok, 1) if comm_ok else 0,
         "clusters_1_author": by_authors.get(1, 0),
         "clusters_2_authors": by_authors.get(2, 0),
         "clusters_3_authors": by_authors.get(3, 0),

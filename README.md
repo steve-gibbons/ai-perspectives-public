@@ -13,7 +13,7 @@ The five questions:
 
 **Status: pilot, December 2026. Candidate, not accepted.** Read the findings with these limits:
 
-- **Quote check:** a claim counts only when a supporting passage was confirmed on the source page. <!--n:claims_counted-->553<!--/n--> of <!--n:claims_total-->648<!--/n--> claims pass; the rest, mostly from <!--n:sources_no_checked-->5<!--/n--> PDF sources, are set aside until saved copies can be checked. The write-ups and the report are built from checked claims only.
+- **Quote check:** a claim counts only when a supporting passage was confirmed on the source page. <!--n:claims_counted-->706<!--/n--> of <!--n:claims_total-->801<!--/n--> claims pass; the rest, mostly from <!--n:sources_no_checked-->5<!--/n--> PDF sources, are set aside until saved copies can be checked. The write-ups and the report are built from checked claims only.
 - **Human check not done:** the quote check shows a passage is on the page, not that it supports the claim or represents the author fairly in context. People have checked support for <!--n:support_checked-->0<!--/n--> claims so far. The coding guide (human_check/CODING_GUIDE.md, version 2) measures support, fidelity in context and recall, and keeps the three states separate for every claim (provenance/verification_states.json).
 - **Independence untested:** every extraction and analysis role ran on one model family (Claude). Packs for other families are ready (kit/OTHER_AI_PACKS.md) but haven't been run.
 - **Decisions pending signature:** the decision records (DECISION-*.proposed.md) record the author's choices but await his signature.
@@ -22,20 +22,26 @@ The five questions:
 
 ## Governance (LORE)
 
-This repo is a LORE deployment: LORE's core (schemas, status registry, validator) is carried unmodified by the `lore/` submodule, pinned to a commit of steve-gibbons/lore-draft. Clone with `git clone --recurse-submodules`, or run `git submodule update --init` after cloning. Agent rules are in AGENTS.md. In short: agents use only LORE's agent-writable statuses, work on branches, and draft decisions as `DECISION-*.proposed.md`; only the author accepts, signs and merges. Outside material lands in `INTAKE/raw/` unedited and frozen by hash. `records/` holds one transformation record per pipeline stage, with SHA-256 of inputs and outputs. To check everything: `python3 tools/lore_export.py . && python3 lore/TOOLS/lore_validate.py --dir . --path .lore-build`.
+**What LORE is, if you haven't met it.** LORE is an experimental framework by Steve Gibbons for recording not just what a project decided, but why, who had the authority to decide it, and what is still uncertain, in a form that people and AI agents can both read and neither can quietly rewrite. It is public at [github.com/steve-gibbons/lore-draft](https://github.com/steve-gibbons/lore-draft) (this repo pins draft version v0.6.2, commit `fc3e82d`); its README and MAP.md are the place to start. LORE is marked experimental and provisional, and its own license is evaluation-only for now.
+
+Here it does three jobs. First, it keeps the AI doing the work from settling anything on the author's behalf: Claude can propose, but only the author can accept. Second, it freezes outside material (sources, outside AI reviews) by hash the moment it arrives, so later steps can't silently change what was read. Third, it records each step of the pipeline with the hashes of what went in and what came out, so a reader can trace any number in the report back to its inputs.
+
+**What "proposed" and "signed" mean.** A decision record or rule set drafted by Claude has `status: proposed`, even when the author has agreed to it in a message; the message is quoted in the record. It becomes `accepted` only when the author signs it: the author changes the status and attaches a detached OpenPGP signature (`<file>.asc`) made with a key listed in LORE's trusted-signers registry. Anyone can check a signature with `gpg --verify <file>.asc <file>` against the author's public key in `lore/KEYS/`. The validator rejects an accepted record with no signature, which is how LORE makes a copied or forged "accepted" detectable.
+
+**How it is wired in.** This repo is a LORE deployment: LORE's core (schemas, status registry, validator) is carried unmodified by the `lore/` submodule, pinned to a commit of steve-gibbons/lore-draft. Clone with `git clone --recurse-submodules`, or run `git submodule update --init` after cloning. Agent rules are in AGENTS.md. In short: agents use only LORE's agent-writable statuses, work on branches, and draft decisions as `DECISION-*.proposed.md`; only the author accepts, signs and merges. Outside material lands in `INTAKE/raw/` unedited and frozen by hash. `records/` holds one transformation record per pipeline stage, with SHA-256 of inputs and outputs. To check everything: `python3 tools/lore_export.py . && python3 lore/TOOLS/lore_validate.py --dir . --path .lore-build`.
 
 ## Start here
 
-- **[releases/PRELIMINARY-UPDATE-2026-12-29.md](releases/PRELIMINARY-UPDATE-2026-12-29.md)**: preliminary observations from the December 29 working copy (63 sources), labeled as preliminary; the selection rules behind it are not yet signed.
 - **[REPORT.md](REPORT.md)**: the full write-up (summary, one section per question, disagreements map, shared blind spots, research vs commentary, historical parallels, tracked predictions, candidate books, participant kit, methods and limits).
-- **[sources.md](sources.md)** / [sources.csv](sources.csv): the <!--n:sources_total-->50<!--/n--> sources, with links, dates, why each was picked and how much was read.
+- **[releases/PRELIMINARY-UPDATE-2026-12-29.md](releases/PRELIMINARY-UPDATE-2026-12-29.md)**: preliminary observations from the December 29 working copy (63 sources), labeled as preliminary; the selection rules behind it are not yet signed.
+- **[sources.md](sources.md)** / [sources.csv](sources.csv): the <!--n:sources_total-->63<!--/n--> sources, with links, dates, why each was picked and how much was read.
 - **[kit/PARTICIPANT_KIT.md](kit/PARTICIPANT_KIT.md)**: how anyone with a chat AI can add their own angle and have it checked by a shared critic prompt.
 
 ## What's in the repository
 
 | Path | Contents |
 |---|---|
-| `extractions/A.json` to `F.json` | Every extracted claim (<!--n:claims_total-->648<!--/n--> nonfiction claims), with question, kind, paraphrase, short quote, the author's hedging, any dated prediction, and the evidence offered |
+| `extractions/A.json` to `F.json` | Every extracted claim (<!--n:claims_total-->801<!--/n--> nonfiction claims), with question, kind, paraphrase, short quote, the author's hedging, any dated prediction, and the evidence offered |
 | `prompts/` | The instructions each AI worker received |
 | `extractions/S1.json`, `S2.json` | The speculative stream: scenarios, mechanisms, imagined institutions and assumptions from 14 works of fiction and speculative essay |
 | `results/speculative_comparison.md` | The dreamers set against the commentators: ideas that resemble earlier fiction, proposals fiction stress-tested, failure modes nobody addresses |
@@ -44,7 +50,8 @@ This repo is a LORE deployment: LORE's core (schemas, status registry, validator
 | `results/history.md` | Analogies the authors use, and relevant ones they don't |
 | `results/research_vs_commentary.md` | What the first 10 research papers say about the commentators' empirical claims (written before F11 to F13 were added) |
 | `results/predictions.json` | 118 predictions with horizons and concrete checks |
-| `results/clusters.json` | Claims grouped by meaning (the basis of the single-source count) |
+| `results/clusters.json` | Claims grouped by meaning in one pass, Dec 23, 2026 (the basis of the single-source count) |
+| `results/clusters_v1.json` | The earlier grouping (Phase 1 clusters plus hand joins), kept for comparison |
 | `results/single_source_claims.md` | Claims made by only one author (rare in this corpus; not a judgment of novelty) |
 | `results/shared_claims.md` | Claims made by three or more sources |
 | `results/single_source_by_source.md` | Share of each source's claims that no other source makes |
@@ -86,7 +93,7 @@ python3 tools/single_source.py .
 python3 tools/sources.py .
 python3 tools/status_counts.py . --write
 ```
-The source-class columns in `sources.csv` (`astra_source_class`, `class_note`) are kept by hand. `sources.py` reads them back by source id and writes them out again, so a rerun keeps them; a new source shows as "not yet classed" until someone fills them in. `status_counts.py` computes every headline count (claims checked and set aside, single-source claims, predictions) into `results/STATUS.json` and refreshes each count that README, REPORT, METHODS, THREAT-MODEL, ROADMAP, TODO and the decision records carry in a status marker (`<!--n:claims_counted-->553<!--/n-->`, which shows as plain 453). With `--check`, it fails on a stale count or on an unmarked "N of 571" count in those documents. `single_source.py` reads `extractions/`, `results/clusters.json` and the gate results in `provenance/claim_status.json`, and rewrites the three single-source files in `results/`. The cluster-building scripts (`tools/build.py`, `multi.py`, `validate.py`) run from the repository root.
+The source-class columns in `sources.csv` (`astra_source_class`, `class_note`) are kept by hand. `sources.py` reads them back by source id and writes them out again, so a rerun keeps them; a new source shows as "not yet classed" until someone fills them in. `status_counts.py` computes every headline count (claims checked and set aside, single-source claims, predictions) into `results/STATUS.json` and refreshes each count that README, REPORT, METHODS, THREAT-MODEL, ROADMAP, TODO and the decision records carry in a status marker (`<!--n:claims_counted-->706<!--/n-->`, which shows as plain 453). With `--check`, it fails on a stale count or on an unmarked "N of 571" count in those documents. `single_source.py` reads `extractions/`, `results/clusters.json` and the gate results in `provenance/claim_status.json`, and rewrites the three single-source files in `results/`. The cluster-building scripts (`tools/build.py`, `multi.py`, `validate.py`) run from the repository root.
 
 ## Copyright and use
 
@@ -102,6 +109,13 @@ Spotted a misquote or a misattribution? Open an issue with the "Misquote or misa
 - **LORE**, in the `lore/` submodule, is under its own draft license (lore/LICENSE.DRAFT.md).
 
 **Permission to run LORE here.** "As LORE's author, I permit anyone to run LORE's validator and tools, including in automated checks such as CI, on this repository, for the purpose of checking it." Steve Gibbons. Confirmed December 19, 2026: "Rebuild the write ups and I confirm the validator line".
+
+## How to cite
+
+Cite this repository by its tagged version where one exists (see CITATION.cff, which GitHub shows as "Cite this repository"). Cite LORE separately when you mean the governance framework rather than this comparison:
+
+- Gibbons, S. *AI perspectives: a pilot comparison of public writing about AI on David Brin's five questions.* GitHub, 2026. https://github.com/steve-gibbons/ai-perspectives-public
+- Gibbons, S. *LORE: a governed-memory experiment* (public draft, v0.6.2). GitHub, 2026. https://github.com/steve-gibbons/lore-draft
 
 ## Credits
 

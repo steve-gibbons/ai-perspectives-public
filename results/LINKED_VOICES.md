@@ -10,10 +10,10 @@ Each measure includes the ones above it. This is a sensitivity test of the headl
 
 | measure | single-source claims | share of counted commentator claims |
 |---|---|---|
-| ● Exact author only | 282 of 444 | 64% |
-| ◕ Also the same person or organization (the rule the report uses) | 282 of 444 | 64% |
-| ◑ Also advisers, co-chairs, signatories and shared panel members | 285 of 444 | 64% |
-| ◔ Also a shared employer | 287 of 444 | 65% |
+| ● Exact author only | 327 of 597 | 55% |
+| ◕ Also the same person or organization (the rule the report uses) | 327 of 597 | 55% |
+| ◑ Also advisers, co-chairs, signatories and shared panel members | 331 of 597 | 55% |
+| ◔ Also a shared employer | 333 of 597 | 56% |
 
 ## Each linked pair under the four measures
 
@@ -29,22 +29,35 @@ One row per pair of commentator sources that any measure links. ● means the me
 | B2 and B4 | ◑ | ○ | ○ | ● | ○ | L04 | 0 |
 | B2 and B6 | ◑ | ○ | ○ | ● | ○ | L07 | 0 |
 | B3 and B6 | ◑ | ○ | ○ | ● | ○ | L07 | 0 |
+| B4 and B10 | ◑ | ○ | ○ | ● | ○ | L20 | 0 |
 | B4 and B6 | ◑ | ○ | ○ | ● | ○ | L07 | 0 |
 | B4 and C1 | ◑ | ○ | ○ | ● | ○ | L03 | 0 |
 | B4 and C7 | ◑ | ○ | ○ | ● | ○ | L03 | 0 |
 | B4 and D1 | ◑ | ○ | ○ | ● | ○ | L05 | 0 |
 | B4 and E2 | ◑ | ○ | ○ | ● | ○ | L08 | 0 |
+| B4 and E8 | ◑ | ○ | ○ | ● | ○ | L21 | 0 |
 | B6 and B7 | ◑ | ○ | ○ | ● | ○ | L07 | 0 |
+| B6 and E2 | ◑ | ○ | ○ | ● | ○ | L22 | 0 |
 | C6 and E2 | ◑ | ○ | ○ | ● | ○ | L06 | 0 |
-| A6 and C6 | ◔ | ○ | ○ | ○ | ● | L09 | 2 |
+| A3 and A5 | ◔ | ○ | ○ | ○ | ● | L23 | 0 |
+| A3 and A8 | ◔ | ○ | ○ | ○ | ● | L19 | 0 |
+| A3 and B1 | ◔ | ○ | ○ | ○ | ● | L23 | 0 |
+| A3 and E2 | ◔ | ○ | ○ | ○ | ● | L23 | 0 |
+| A6 and C6 | ◔ | ○ | ○ | ○ | ● | L09 | 0 |
+| A6 and E6 | ◔ | ○ | ○ | ○ | ● | L25 | 0 |
+| A7 and C3 | ◔ | ○ | ○ | ○ | ● | L18 | 2 |
+| A8 and B2 | ◔ | ○ | ○ | ○ | ● | L26 | 0 |
+| A8 and D3 | ◔ | ○ | ○ | ○ | ● | L19 | 0 |
+| A8 and D7 | ◔ | ○ | ○ | ○ | ● | L19 | 0 |
 | B4 and D5 | ◔ | ○ | ○ | ○ | ● | L10 | 0 |
+| E2 and E6 | ◔ | ○ | ○ | ○ | ● | L24 | 0 |
 
 ## Clusters that become single-voice when links are merged
 
 | from tier | cluster | claims | sources | label |
 |---|---|---|---|---|
-| 2 | Q3-001 | 3 | B5, B6, B7 | Development of superintelligence should be prohibited or halted worldwide until it can be  |
-| 3 | Q4-003 | 2 | A6, C6 | The AGI definitions used by labs are diluted or arbitrary. |
+| 2 | Q3-001 | 4 | B5, B6, B7 | ban or halt superintelligence worldwide |
+| 3 | Q2-031 | 2 | A7, C3 | personal AI assistants will mediate everyone's life |
 
 ## Register
 
@@ -67,6 +80,15 @@ One row per pair of commentator sources that any measure links. ● means the me
 | L15 | B4, F3, F10 | 2 | contributor (research papers) | Besiroglu and Ho (F10) and Manning (F3) were in B4's writing group. F papers are not counted. | https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025 (Contributors: Writing group) |
 | L16 | B5, B7, F6, F10 | 3 | later employer (research papers) | Stewart (F6) and Rahman (F10) are now on MIRI's staff list. F papers are not counted. | https://intelligence.org/team/ (Staff) |
 | L17 | A1, A2, F7 | 3 | same employer (research paper) | Amodei (A1, A2) is CEO of Anthropic, which co-wrote F7. Group F is not counted. | F7's author list; https://superintelligence-statement.org/ (Amodei listed as CEO, Anthropic) |
+| L18 | A7, C3 | 3 | same employer | Zuckerberg (A7) is Meta's chief executive and A7 states Meta's vision; LeCun (C3) was Meta's chief AI scientist when C3 was recorded. | A7's own page (meta.com, 'Meta's vision'); C3's title names Meta AI and sources.csv gives his role at the time |
+| L19 | A8, A3, D3, D7 | 3 | same organization (former) | In November 2023 Sutskever (A8) was OpenAI's chief scientist and a board member, Altman (A3) its CEO, and Toner (D3, D7) an independent director; the board, Sutskever included, fired Altman. Sutskever has since left to co-found SSI. | https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/ (publisher's excerpt, Prologue) |
+| L20 | B10, B4 | 2 | contributor (later edition) | López-Portillo (B10) says he sits on the advisory panel of the International AI Safety Report 2026; B4 is the 2025 edition, so the tie is to the report series, not to the edition in the corpus. | B10's own page (Excélsior, Nov 13, 2026: 'en cuyo panel asesor participo') |
+| L21 | B4, E8 | 2 | contributor | Lucia Velasco, a co-author of E8, is listed in B4's writing group (Maastricht University). E8's page gives no affiliation for her, so the match rests on the name; a person should confirm it is the same Lucia Velasco. | https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025 (Contributors: Writing group); https://www.rand.org/pubs/research_reports/RRA4636-1.html (author list) |
+| L22 | B6, E2 | 2 | shared members | Tallinn co-founded the Future of Life Institute, which issued B6, and sits on its board; he was also a member of the UN advisory body that wrote E2. | https://futureoflife.org/person/jaan-tallinn/ (Member of Board of Directors; co-founder); https://www.un.org/en/node/212880 (Members) |
+| L23 | A3, A5, B1, E2 | 3 | same organization (former) | Altman (A3) is OpenAI's chief executive. Aschenbrenner (A5) says he used to work at OpenAI; Kokotajlo (B1) is a former OpenAI researcher; Mira Murati sat on the UN advisory body (E2) as OpenAI's chief technology officer. A8's OpenAI tie is in L19. | https://situational-awareness.ai/ (footnote: 'I used to work at OpenAI'); https://ai-2027.com/ (team: 'a former OpenAI researcher'); https://www.un.org/en/node/212880 (Members) |
+| L24 | E6, E2 | 3 | same employer | Suleyman (E6) writes as head of Microsoft AI; Natasha Crampton, Microsoft's Chief Responsible AI Officer, sat on the UN advisory body (E2). | https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming ('Today at Microsoft AI'); https://www.un.org/en/node/212880 (Members) |
+| L25 | A6, E6 | 3 | same organization (former) | Suleyman (E6) co-founded DeepMind and left it; Hassabis (A6) runs Google DeepMind. | https://www.cnbc.com/amp/2024/03/19/microsoft-names-deepmind-co-founder-mustafa-suleyman-as-ceo-of-ai-unit.html ('a co-founder of DeepMind'); A6's own title names Google DeepMind |
+| L26 | B2, A8 | 3 | same organization (former) | Hinton (B2) and Sutskever (A8) incorporated a company together in 2012 (with Alex Krizhevsky), which Google acquired. | https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company |
 
 ## Flags
 

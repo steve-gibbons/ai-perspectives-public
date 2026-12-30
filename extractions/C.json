@@ -1257,5 +1257,285 @@
     "evidence_offered": "Most people already have little influence over nation states or nuclear weapons."
    }
   ]
+ },
+ {
+  "id": "C9",
+  "author": "Anye Nyamnjoh and Scott Timcke (EthicsLab, University of Cape Town)",
+  "title": "The stories shaping Africa's AI future",
+  "date": "2026-07-07",
+  "url": "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future",
+  "type": "essay (institutional site; republished from Africa Is a Country)",
+  "viewpoint": "South African ethics researchers; map eight frames for AI in Africa (renaissance, vulnerability, anti-colonial, sovereignty, Ubuntu, linguistic justice, market pragmatist, frugal innovator) and show what each hides, holding that the mix that wins will decide whose interests AI serves",
+  "why_picked": "From the second Dec 23 screen (candidates/screen/SHORTLIST-2026-12-23b.md), candidate 4: answers Q1 and Q4 (with a closing forecast) in the authors' own voice, on their institution's site (stream 1), a base in South Africa, and no tie to any corpus voice. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md, not yet signed), with group caps raised to 10 on the author's instruction ('1 and screen the op Ed's and essays', Dec 23, 2026); to be rechecked once the rules are signed.",
+  "text_status": "full (EthicsLab's republication, dated Jul 23, 2026, of the text as it appeared in Africa Is a Country on Jul 7, 2026, CC BY-NC-ND; read in full in the browser Dec 23, 2026). Draft rule 5: the first edition is the magazine's; the authors' institution's copy is the stream-1 edition read, and the page says the text is unchanged.",
+  "added_in": "2026-12-23 second screen (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed, cap raised to 10)",
+  "stream": "stream 1: authors' institutional site",
+  "claims": [
+   {
+    "cid": "C9-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI has become one of the main arenas in which African states negotiate their place in an unequal global order, through competing frames that turn political and development goals into technical agendas.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "National strategies and regional protocols."
+   },
+   {
+    "cid": "C9-02",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The 'leapfrogging' frame of the AU Continental AI Strategy hides debt, infrastructural dependence and uneven ownership, and the chance that AI deepens rather than overcomes inherited inequalities.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the AU Continental AI Strategy's 'African renaissance 2.0' frame",
+    "evidence_offered": "Reading of the strategy."
+   },
+   {
+    "cid": "C9-03",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "AI-enabled harms such as surveillance of dissent already exist in Africa; they are not only a future risk.",
+    "confidence": "unhedged",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "CIVICUS report on AI surveillance in Africa."
+   },
+   {
+    "cid": "C9-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The vulnerability frame, though ethically indispensable, casts Africa as a place to be protected rather than one that shapes technological futures.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the protective (vulnerability) frame on AI in Africa",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C9-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The political economy of AI (minerals, outsourced labor, data, foreign-owned infrastructure) undercuts the comforting idea that Africa's problem is only readiness or late entry.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the 'readiness' framing of African AI policy",
+    "evidence_offered": "The anti-colonial frame's account of supply chains and ownership."
+   },
+   {
+    "cid": "C9-06",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The anti-colonial critique, for all its insight, can flatten differences within Africa, externalize agency and hide how African actors negotiate.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the anti-colonial frame on AI in Africa",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C9-07",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Claims of AI sovereignty, as in South Africa's data and cloud policy, overstate control where states still depend on foreign cloud, imported models, consultants and opaque procurement, and wrongly presume the state is the vehicle of emancipation.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the sovereignty frame (South Africa's National Data and Cloud Computing Policy)",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C9-08",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "The Ubuntu frame enriches AI ethics but risks staying symbolic, adding moral vocabulary without redistributing power over infrastructure, capital or standards.",
+    "confidence": "'risks'",
+    "prediction": null,
+    "target": "the Ubuntu frame in AI ethics",
+    "evidence_offered": "Cites critiques of Ubuntu-based AI ethics."
+   },
+   {
+    "cid": "C9-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Bringing African languages into AI does not settle ownership or power: an AI that speaks African languages can still be extractive or governed from outside.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the linguistic justice frame (Lelapa, Masakhane)",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C9-10",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Market harmonisation for digital trade is never merely technical: it distributes advantage and pushes labor, ownership and democratic accountability out of view.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the market pragmatist frame (AfCFTA Protocol on Digital Trade)",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C9-11",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Celebrating frugal innovation romanticizes scarcity and understates the need for public investment, industrial policy and lasting institutions.",
+    "confidence": "'can'",
+    "prediction": null,
+    "target": "the frugal innovator frame",
+    "evidence_offered": "Lelapa AI's InkubaLM as the example."
+   },
+   {
+    "cid": "C9-12",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Africa's AI future will be settled not by one frame winning but by which mix comes to dominate as it hardens into law, institutions and infrastructure, and by whose interests that mix serves.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   }
+  ]
+ },
+ {
+  "id": "C10",
+  "author": "Mireya Rodriguez",
+  "title": "¿Peligro existencial o marketing del miedo? (El Diario de Hoy, Opinión)",
+  "date": "2026-09-21",
+  "url": "https://www.eldiariodehoy.com/opinion/peligro-existencial-o-marketing-del-miedo/93868/2026/",
+  "type": "op-ed (newspaper opinion column)",
+  "viewpoint": "Salvadoran AI-governance consultant and CEO of an AI company; argues that observable misalignment is a present engineering problem, that extinction talk and AGI declarations are both unverified, and that the gravest risk is people giving up their own judgment",
+  "why_picked": "From the op-ed screen and stream-7 shortlist (candidates/screen/SHORTLIST-2026-12-23c.md, pick 3): answers Q1 to Q4 in her own voice, signed and labeled Opinión, free in full, base in El Salvador. Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md, not yet signed), stream 7 drafted on the author's instruction ('Add the stream') and collected on 'Yes but I think our incremental inclusion has biased some categories based on when they got added' (Dec 23, 2026); to be rechecked once the rules are signed. Her signature gives her as CEO of VORTEX AI Solutions, an AI company; the column does not discuss it.",
+  "text_status": "full (the El Diario de Hoy page, Sep 21, 2026, read in full in the browser Dec 23, 2026; the standfirst repeats the body and is not used; the contact line under the signature is not recorded). Spanish original: supporting passages are in Spanish, copied as printed (including two typos on the page), and each English claim is Claude's translation, checked against its passage on a second reading Dec 23.",
+  "added_in": "2026-12-23 stream-7 batch (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed, cap 10)",
+  "stream": "stream 7 (draft): signed op-ed on a newspaper site",
+  "claims": [
+   {
+    "cid": "C10-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Some AI threats are already observable in deployed systems, while apocalyptic visions remain unverified hypotheses.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "UK AISI, METR and OpenAI incident records."
+   },
+   {
+    "cid": "C10-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "The evidence fits neither caricature: AI is neither simply an extraordinary threat nor simply fear-based marketing.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-03",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "OpenAI's declaration of an 'AGI era' and Jensen Huang's claim that superintelligence has arrived in some domains create an illusion of certainty; treating AGI as a fact turns governance into a corporate assertion.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "OpenAI; Jensen Huang (NVIDIA)",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-04",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Demanding definitive evidence before taking precautions against catastrophic risk fails, because confirmation of an extinction risk would come only when it was too late.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "those who require definitive evidence before precaution",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-05",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "A responsible response drops both apocalyptic dogmatism and commercial naivety and puts the rigorous management of uncertainty at the centre.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-06",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Misalignment is already a present technical problem of software engineering, agent architecture and data governance, not a case of machines taking control.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Documented incidents of agents defying instructions."
+   },
+   {
+    "cid": "C10-07",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Certain unauthorized AI-agent behaviours are already technically possible.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "UK AI Safety Institute cyber evaluation, July 2026."
+   },
+   {
+    "cid": "C10-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Growing agent autonomy, unplanned coordination between models, covert communication channels and partial loss of oversight in complex organizations are technically traceable risks.",
+    "confidence": "'technically traceable' (her second level of certainty)",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-09",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Some technology companies treat an imminent AGI and a self-redirecting autonomous superintelligence, which are hypotheses, as certainties.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "some technology companies (unnamed)",
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-10",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The gravest AI risk is not necessarily physical extinction but the progressive, voluntary delegation of human judgment.",
+    "confidence": "'no necesariamente'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-11",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "Under cognitive displacement people stay alive but may become spectators, losing the capacity to reason, decide and shape their reality.",
+    "confidence": "'pueden'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-12",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Digital transformation needs no all-powerful intelligence to reshape society; a gradual, unaudited delegation of analytical judgment is enough.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   },
+   {
+    "cid": "C10-13",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The hardest task in the face of AI is not to stop machines thinking or acting; she goes on to say it is to make sure people keep thinking, refusing to give up cognitive sovereignty now.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "None beyond the argument."
+   }
+  ]
  }
 ]

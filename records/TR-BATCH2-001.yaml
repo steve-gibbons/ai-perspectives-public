@@ -1,0 +1,16 @@
+id: TR-BATCH2-001
+type: transformation-record
+status: candidate
+title: "Second batch from the approved streams, marked as picked under the unsigned selection rules"
+transformation: "Written by Claude on Dec 23, 2026 on the author's instruction ('Collect now, marked'): three sources from streams 1 and 3, every passage confirmed on the page; two book excerpts rejected under draft rule 2; then B8 Wiblin and E8 RAND Europe from the search shortlist ('Collect both'). Picks are under rules the author has not yet signed and are to be rechecked once signed; status candidate until then."
+inputs:
+  - "SOURCE-SELECTION.proposed.md sha256:1b5814208e7f36e5caf24ce5d961840cf9671fafb4445e52f170fc80ef18457a"
+  - "provenance/spans_batch8.json sha256:4bd6fb7f2390fac65c6818cbc6dead7308d45f18fd4e66ab09045dd22b3711f3"
+  - "provenance/spans_batch9.json sha256:5a711cf28bdb1d6292d217c438da73d74d92cc70fda01d780083ad1566d2ecba"
+  - "provenance/linked_voices.csv sha256:fa56bcf62edd3a7fd591c984fd8fd30c6c51ce693c1f6d807c722e32b581dbfc"
+outputs:
+  - "candidates/BATCH2-COLLECTED-2026-12-23.md sha256:dda2848a565ef0f9b8e6aafab7cea27d6a23bf7c102dc7fb05f6554801d7b6e2"
+  - "candidates/SELECTION-LOG.csv sha256:b721381a661f9782f917e75d94b4dd8ce19257418403e56bdfe962720e76f1e1"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

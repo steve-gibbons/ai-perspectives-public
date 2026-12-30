@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or discuss this comparison, please cite it as below. Cite a tagged version where one exists."
+title: "AI perspectives: a pilot comparison of public writing about AI on David Brin's five questions"
+authors:
+  - family-names: Gibbons
+    given-names: Steve
+repository-code: "https://github.com/steve-gibbons/ai-perspectives-public"
+abstract: "A pilot of David Brin's proposal that AI tools compare public writing about the AI boom on five questions (what is happening, where it is heading, how to reach least-bad outcomes, what the authors say about each other, and how original each is), keeping disagreements and tracking predictions. Extraction and analysis were done with Claude (Anthropic); results are provisional until other model families and people check them."
+keywords:
+  - artificial intelligence
+  - AI governance
+  - literature comparison
+  - provenance
+references:
+  - type: software
+    title: "LORE: a governed-memory experiment (public draft)"
+    authors:
+      - family-names: Gibbons
+        given-names: Steve
+    repository-code: "https://github.com/steve-gibbons/lore-draft"
+    version: "v0.6.2"
+    commit: "fc3e82de5449c3f056de0b0bd5b2b6bb184e1031"
+    notes: "Governance framework used by this repository, pinned as the lore/ submodule. Experimental and provisional; evaluation-only license."

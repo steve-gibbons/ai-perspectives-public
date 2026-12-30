@@ -1,0 +1,196 @@
+[
+ {
+  "status": "candidate",
+  "created_by": "agent (Claude)",
+  "as_of": "2026-12-29",
+  "independent": false,
+  "cid": "B1-04",
+  "part": "whole rule (index part scored; jobs partial path; R&D multiplier not scored)",
+  "stated_wording": [
+   {
+    "text": "The stock market has gone up 30% in 2026",
+    "where": "ai-2027.com, Late 2026",
+    "match": "unverifiable_here",
+    "note": "read through a summarising fetch tool; the repo's existing span note (provenance/spans_batch1.json) carries the same words"
+   },
+   {
+    "text": "The job market for junior software engineers is in turmoil",
+    "where": "ai-2027.com, Late 2026",
+    "match": "unverifiable_here"
+   },
+   {
+    "text": "Overall, they are making algorithmic progress 50% faster than they would without AI assistants",
+    "where": "ai-2027.com, Early 2026: Coding Automation",
+    "match": "matched",
+    "note": "already a matched span in provenance/spans_batch1.json; not scored by the rule"
+   }
+  ],
+  "rule_numbers": {
+   "base_2025_close": 6845.5,
+   "met_at_or_above": 8556.88,
+   "partial_at_or_above": 7872.33
+  },
+  "candidate_verdict": "index part: leaning not met (below even the partial band); jobs partial path: can't tell yet; overall not yet resolvable",
+  "confidence": "high that the index misses the partial band; none yet on the jobs path",
+  "reading": "The S&P 500 closed 2025 at 6,845.50 (S&P DJI gives the 2025 price gain as 16.39%, consistent with that level). The latest close found is 7,418.97 on Dec 28, 2026, up 8.4% for the year. Reaching the partial band (7,872.33, +15%) would need a further rise of about 6.1% in the last three sessions; the met line (8,556.88, +25%) about 15.3%. The rule's other partial path is a fall during 2026 in employment of software developers aged 22 to 25 in the BLS Current Population Survey. BLS's published table (cpsaat11b) has 20-24 and 25-34 columns, not 22-25 (2025: 140 thousand software developers aged 20-24), so the measure as written needs CPS microdata or an author ruling on a stand-in. Stanford's ADP-based index for ages 22-25 (not the rule's source) stood at 81.4 in September 2026 and 85.3 in November 2026 per a secondary write-up, with no December 2025 value given, so it settles nothing either way.",
+  "evidence": [
+   {
+    "what": "S&P Dow Jones Indices, U.S. Equities Market Attributes, December 2025: S&P 500 2025 price gain 16.39%",
+    "url": "https://www.spglobal.com/spdji/en/commentary/article/us-equities-market-attributes/",
+    "kind": "primary (the rule's named publisher); gives the % not the level",
+    "read_on": "2026-12-29",
+    "opened": true
+   },
+   {
+    "what": "Kiplinger: S&P 500 closed 2025 at 6,845.50 (price-only rise 16.4%)",
+    "url": "https://www.kiplinger.com/investing/stocks/how-the-stock-market-performed-in-the-first-year-of-trumps-second-term",
+    "kind": "secondary; stored copy dated 2026-10-20",
+    "read_on": "2026-12-29",
+    "opened": true
+   },
+   {
+    "what": "historyofmarket.com S&P 500 2026 page: 7,418.97 on Dec 28, 2026, up 8.4% vs 6,845.50",
+    "url": "https://historyofmarket.com/sp500/years/2026/",
+    "kind": "secondary aggregator; stored copy 2026-12-29 18:13 UTC",
+    "read_on": "2026-12-29",
+    "opened": true
+   },
+   {
+    "what": "BLS CPS table 11b, 2025 annual averages: software developers 2,254 thousand, 20-24: 140 thousand; no 22-25 column",
+    "url": "https://www.bls.gov/cps/cpsaat11b.htm",
+    "kind": "primary (the rule's named survey)",
+    "read_on": "2026-12-29",
+    "opened": true
+   },
+   {
+    "what": "datahub.io write-up of Stanford/ADP index, ages 22-25: 81.4 (Sep 2026), 85.3 (Nov 2026)",
+    "url": "https://datahub.io/blog/junior-dev-hiring",
+    "kind": "secondary; not the rule's source; context only",
+    "read_on": "2026-12-29",
+    "opened": true
+   }
+  ],
+  "differs_from_public_draft": "The public draft (agent/prediction-outcomes-gap1-draft, d7b0fac) grades 'partial / data incomplete' using junior-coding signals and lab-reported R&D multipliers. Our rule does not score the multiplier and counts jobs only as a partial path through the CPS; on the index, both agree the full year is not final.",
+  "check_on_jan_1": "S&P DJI's official close for Dec 31, 2026 (spglobal.com/spdji S&P 500 page or daily dashboard): met if >= 8,556.88, partial if >= 7,872.33. Then, only if the index misses: BLS 2026 annual averages for table 11b when BLS posts them (usually in January), after the author rules how to read 'aged 22-25'.",
+  "open_questions": "The S&P DJI index page and daily dashboard did not load here, so the 2026 level comes from a secondary site. The jobs path cannot be scored as written from published BLS tables."
+ },
+ {
+  "status": "candidate",
+  "created_by": "agent (Claude)",
+  "as_of": "2026-12-29",
+  "independent": false,
+  "cid": "A3-03",
+  "part": "Part 1 (novel-insight systems, due 2026-12-31)",
+  "stated_wording": [
+   {
+    "text": "2026 will likely see the arrival of systems that can figure out novel insights.",
+    "where": "blog.samaltman.com/the-gentle-singularity",
+    "match": "matched",
+    "note": "already a matched span in provenance/spans_batch1.json"
+   }
+  ],
+  "candidate_verdict": "met",
+  "confidence": "medium-high",
+  "reading": "On May 20, 2026 OpenAI said an internal general-purpose reasoning model had disproved Erdos's unit distance conjecture (that n points in the plane span at most n^(1+o(1)) unit distances), a recognized open problem since 1946. The same day nine outside mathematicians (Alon, Bloom, Gowers, Litt, Sawin, Shankar, Tsimerman, Wang, Wood) posted 'Remarks on the Disproof of the Unit Distance Conjecture' on arXiv, attributing the result to the model and calling the AI's original proof valid; Sawin separately posted an explicit exponent. That meets the rule's second branch (accepted by the relevant expert community as solving a recognized open problem, authors crediting an AI system). No peer-reviewed journal version was found; journal acceptance is not needed under the rule.",
+  "evidence": [
+   {
+    "what": "OpenAI, 'An OpenAI model has disproved a central conjecture in discrete geometry' (May 20, 2026)",
+    "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+    "kind": "primary but self-interested (OpenAI is the predictor's company)",
+    "read_on": "2026-12-29",
+    "opened": true,
+    "quotes": [
+     {
+      "text": "The proof has been checked by a group of external mathematicians.",
+      "match": "unverifiable_here"
+     }
+    ]
+   },
+   {
+    "what": "Alon, Bloom, Gowers, Litt, Sawin, Shankar, Tsimerman, Wang, Wood, 'Remarks on the Disproof of the Unit Distance Conjecture', arXiv:2605.20695 (May 20, 2026)",
+    "url": "https://arxiv.org/pdf/2605.20695",
+    "kind": "primary, independent of OpenAI; preprint, not peer reviewed",
+    "read_on": "2026-12-29",
+    "opened": true,
+    "quotes": [
+     {
+      "text": "The following result is due to an internal model at OpenAI.",
+      "match": "unverifiable_here"
+     },
+     {
+      "text": "while the original proof produced by AI was completely valid,",
+      "match": "unverifiable_here"
+     }
+    ]
+   },
+   {
+    "what": "Will Sawin, 'An explicit lower bound for the unit distance problem', arXiv:2605.20579 (May 20, 2026): credits 'a team at OpenAI'",
+    "url": "https://arxiv.org/abs/2605.20579",
+    "kind": "primary, independent",
+    "read_on": "2026-12-29",
+    "opened": true
+   },
+   {
+    "what": "Washington Post via Yahoo, 'The year that AI broke mathematics' (Dec 29, 2026): outside mathematicians said the unit-distance proof deserved a top journal; later Millennium-problem claims (Navier-Stokes, Riemann) contested",
+    "url": "https://yahoo.com/news/science/articles/ai-broke-mathematics-100000676.html",
+    "kind": "secondary news",
+    "read_on": "2026-12-29",
+    "opened": true
+   }
+  ],
+  "differs_from_public_draft": "The public draft says 'too early / not yet met' (medium), judging 'primarily AI-originated insights at scale' rare or contested. Our rule needs only one accepted result, and the unit-distance disproof is one.",
+  "check_on_jan_1": "Nothing date-dependent: the result is dated May 2026. Optional: whether a journal has accepted the remarks paper, and whether any of the nine authors has since withdrawn or qualified the attribution.",
+  "open_questions": "The remarks credit the model with the result and the proof, not in the words 'key insight'; the author may want to rule whether 'the result is due to' satisfies 'credit an AI system with the key insight'. Later 2026 claims involving Anthropic (Alpoge) were not used: Claude is not an independent judge of Anthropic matters, and they are contested. Quotes were read through a summarising fetch tool (arxiv.org is blocked from this shell), so they are marked unverifiable_here, not matched."
+ },
+ {
+  "status": "candidate",
+  "created_by": "agent (Claude)",
+  "as_of": "2026-12-29",
+  "independent": false,
+  "cid": "B4-04",
+  "part": "Part 1 (100x 2023 compute, due 2026-12-31)",
+  "stated_wording": [
+   {
+    "text": "If recent trends continue, by the end of 2026 some general-purpose AI models will be trained using roughly 100x more training compute than 2023's most compute-intensive models",
+    "where": "International AI Safety Report 2025, Executive Summary, Section 1",
+    "match": "matched",
+    "note": "already a matched span in provenance/spans_batch4.json; the report names no 2023 model or FLOP figure"
+   }
+  ],
+  "rule_numbers": {
+   "baseline_model": "Gemini 1.0 Ultra (2023-12-06)",
+   "baseline_flop": 5e+25,
+   "met_at_or_above": 5e+27,
+   "partial_at_or_above": 1.65e+27
+  },
+  "candidate_verdict": "not met (on the rule's baseline)",
+  "confidence": "medium",
+  "reading": "Epoch's largest estimate is still GPT-6 Astra (OpenAI, published Sep 3, 2026) at 9.4e26 FLOP, rated Likely, with an interval of roughly 5e26 to 2e27. Against the rule's baseline, Gemini 1.0 Ultra at 5e25, that is about 19x, below the partial band (33x, 1.65e27). Even the top of Astra's interval (2e27, 40x) would only be partial. On the public draft's smaller baseline, GPT-4 at 2.1e25, Astra is about 45x: partial, not met. The rule's interpretation table says to record both readings if they differ, so both are recorded here.",
+  "evidence": [
+   {
+    "what": "Epoch AI, frontier AI models data file (frontier_ai_models.csv)",
+    "url": "https://epoch.ai/data/frontier_ai_models.csv",
+    "kind": "primary (the rule's named source); read through a summarising fetch tool, file version not shown",
+    "read_on": "2026-12-29",
+    "opened": true
+   },
+   {
+    "what": "Epoch AI, notable AI models data file (notable_ai_models.csv): only GPT-6 Astra at or above 5e26 in the part read",
+    "url": "https://epoch.ai/data/notable_ai_models.csv",
+    "kind": "primary; first 100,000 of 120,000 characters read",
+    "read_on": "2026-12-29",
+    "opened": true
+   },
+   {
+    "what": "AI 2027 Tracker training-compute page (updated Nov 22, 2026): largest nonempty estimate is GPT-6 Astra at 9.4e26",
+    "url": "https://ai2027-tracker.com/predictions/training-compute/",
+    "kind": "secondary, agrees",
+    "read_on": "2026-12-29",
+    "opened": true
+   }
+  ],
+  "differs_from_public_draft": "The public draft says 'on track / partly met' (medium) on a '~2e25' 2023 baseline, so 100x = 2e27. Our rule uses Epoch's largest 2023 model (Gemini 1.0 Ultra, 5e25), so 100x = 5e27. On the draft's own baseline Astra is about 45x, which our partial rule would call partial; the draft's 'on track' is not a verdict the rule allows.",
+  "check_on_jan_1": "Re-read Epoch's frontier and notable files and record their version or download date: any model published on or before 2026-12-31 with an estimate >= 1.65e27 makes it partial, >= 5e27 met. Also check whether Gemini 1.0 Ultra is still the largest 2023 entry.",
+  "open_questions": "Most late-2026 frontier models have no public estimate, so a larger run cannot be ruled out. CONFLICT FOUND: this read shows Grok 4 at 3.00001e26, GPT-4.5 at 2.5e26 and Grok 3 at 2.3e26, where the Dec 23 draft verdict for B1-02 recorded 5.0e26, 3.8e26 and 3.5e26. Either Epoch revised its estimates or one of the two summarised reads is wrong; epoch.ai is blocked from this shell, so the raw file could not be compared. B1-02's band (partial from 3e26) would hold on either set, but only just on the new figure. B1-02's verdict is not changed here."
+ }
+]

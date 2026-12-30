@@ -1,0 +1,19 @@
+id: TR-RECLUSTER-ONEPASS-001
+type: transformation-record
+status: derived
+title: "Claude's one-pass recluster of every counted commentator claim, against the Phase 1 method clusters"
+transformation: "Run by Claude on Dec 23, 2026 on the author's instruction 'Recluster': one pass per question from the blind Pack F statements; on the author's choice 'One-pass, old beside it' (Dec 23, 2026), tools/build.py writes these groups as results/clusters.json, which drives the headline, and keeps the Phase 1 method clusters as results/clusters_v1.json, shown beside it. Same model family, so it tests order, not independence. Status candidate until a person checks it."
+inputs:
+  - "crosscheck/recluster/claude-onepass/Q1.txt sha256:028cc7a74cae1fb916503d4519f939253b6a61f251e5fe3a9a294e2dd8ba1b67"
+  - "crosscheck/recluster/claude-onepass/Q2.txt sha256:d70033133500f15a33408e16281dd8067e9355d3e597a0d2607e817155b5f908"
+  - "crosscheck/recluster/claude-onepass/Q3.txt sha256:8b9fb5232ac5dd1c1ebf06b6d48cdc9b876d59cc04fea72df2318a9ce9c19d70"
+  - "crosscheck/recluster/claude-onepass/Q4.txt sha256:170932debb030f4ad6a69319dcb542ac725b2ccebf67930f8000205f2131bca7"
+  - "crosscheck/recluster/claude-onepass/key.json sha256:e406d24160a682926bae156581509923f1802dc2f88b2d24b47343de8a5f95f6"
+  - "results/clusters_v1.json sha256:eb169f42e25e6cb3481fa22700d3d2801e743174a0bd4c1ffb4ceef9d1ecc594"
+  - "tools/recluster_onepass.py sha256:44d49c941d5db3d6e8c756f610f7a6dfcede6636fe9af0565549dd05e0974c5d"
+outputs:
+  - "results/RECLUSTER_ONEPASS.md sha256:8bff852f0db83d68a5ef0fdceb5e43a0a3efc6e85d251517c7978dfe4761f036"
+  - "results/recluster_onepass.json sha256:363b1b8bca14369ef3fd8432b60b3f24eeb256563f6e99761155996b0552cb00"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

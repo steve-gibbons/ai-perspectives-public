@@ -1,0 +1,84 @@
+G1 | c026, c110, c129, c147 | ban or halt superintelligence worldwide
+G2 | c033, c092 | verifiable international controls on AI hardware and frontier sites
+G3 | c052, c100, c101 | slow down and take the cautious path
+G4 | c037, c040, c127 | international standards and global cooperation
+G5 | c058, c079 | multilateral and UN-centred governance platforms
+G6 | c024, c045, c113, c116 | build capacity and spread benefits to developing countries
+G7 | c007, c030, c049, c073, c122 | evidence-driven, transparency-first regulation
+G8 | c020, c072 | light, carefully designed regulation
+G9 | c036, c064 | labs should publish specs and monitor and disclose model behaviour
+G10 | c018, c032, c054, c148 | defensive acceleration and resilience
+G11 | c010, c012, c124 | put superintelligence in everyone's hands
+G12 | c002, c061 | diverse open models and open ecosystems
+G13 | c120, c121, c139 | scrutinize the power and money behind AI companies
+G14 | c053, c056 | AI should assist workers, not replace them
+G15 | c065, c078 | workplace guardrails: notice, review, override, liability
+G16 | c060, c089, c108, c134, c137 | give workers and unions a voice in AI policy and adoption
+G17 | c009, c107, c132, c141 | safety nets and fair distribution of AI gains
+G18 | c067, c104 | technology, not restraint, solves environmental problems
+G19 | c031, c142 | free markets organize technology best
+G20 | c099, c126 | deliberately accelerate technology as a humane project
+G21 | c025, c068, c075, c114, c136 | the US and democracies must lead and deny adversaries
+G22 | c047, c143 | expand energy and chip capacity
+G23 | c043, c057, c077 | Latin America should chart its own AI path
+G24 | c071, c130 | India needs sovereign compute and data
+G25 | c041, c087, c117 | AI should never present itself as a person
+G26 | c044, c112, c128 | give AIs individuality and reward them for exposing each other
+G27 | c145, c151 | draw on how we raise children and hold citizens accountable
+G28 | c003, c125, c131 | solve alignment first
+G29 | c029, c035, c111, c144 | keep people thinking for themselves
+G30 | c096, c097, c106, c135 | bridging and deliberative tools for alignment
+G31 | c070, c086 | human dignity and responsibility as the criteria
+G32 | c017, c063, c076, c084 | commission a European AGI preparedness report
+G33 | c059, c095 | build from local problems on shared public rails
+G34 | c013, c027 | build objective-driven, world-model architectures
+G35 | c046, c050 | move investment from pure scaling toward new approaches
+G36 | c005, c021 | democracies should use AI for defence within red lines
+G37 | c051, c140 | give team AIs agreed roles
+G38 | c001 | the scenario aims at prediction, not recommendation
+G39 | c004 | bar algorithmic discrimination
+G40 | c006 | the humanities can redirect AI
+G41 | c008 | personal assistants should be private by design
+G42 | c011 | Mexico should take measures useful in any scenario
+G43 | c014 | manage uncertainty rigorously
+G44 | c015 | design AI from the human outward, for trust
+G45 | c016 | social networks of learning agents and knight moves
+G46 | c019 | prefer merging with AI
+G47 | c022 | align AI to care about sentient life
+G48 | c023 | preventing superintelligence means stopping all R&D
+G49 | c028 | machines must never decide to kill
+G50 | c034 | no training on creative works without consent
+G51 | c038 | innovate while building strong regulation
+G52 | c039 | ambition and free inquiry are core values
+G53 | c042 | government should define a national AI vision
+G54 | c048 | lock down AGI weights against state actors
+G55 | c055 | build state AI safety governance
+G56 | c062 | make AI sustainable
+G57 | c066 | meaning comes from relationships, not labor
+G58 | c069 | forecasting fits milestones, not x-risk
+G59 | c074 | research value lock-in and symbiosis
+G60 | c080 | cap the power of the strongest superintelligence
+G61 | c081 | pursue benefits through controllable tools
+G62 | c082 | bans and taboos could slow progress
+G63 | c083 | use AI to protect biodiversity
+G64 | c085 | take time and consult independent experts
+G65 | c088 | safety in step with capability, distributed power
+G66 | c090 | keep freedom and meaning, not just survival
+G67 | c091 | recognize limits; don't feel entitled to stay in charge
+G68 | c093 | address short-term risks urgently
+G69 | c094 | outcomes are not inevitable; societies decide
+G70 | c098 | spread AI across industries with government leading
+G71 | c102 | market design to shift power to users
+G72 | c103 | multilateral governance of labs and collective alignment research
+G73 | c105 | keep AI free of ideological bias and censorship
+G74 | c109 | research learning with less data and compute
+G75 | c115 | quantify risks ahead of time
+G76 | c118 | Mexico should speak in multilateral forums
+G77 | c119 | pool AI impact stories in a commons
+G78 | c123 | agree consensus definitions of what AIs are
+G79 | c133 | a positive vision is needed alongside risk work
+G80 | c138 | free cross-border data flows
+G81 | c146 | release superintelligence gradually
+G82 | c149 | limit critical infrastructure's dependence on AI
+G83 | c150 | Colombia should pass a growth-friendly AI law
+G84 | c152 | Latin America should demand a seat

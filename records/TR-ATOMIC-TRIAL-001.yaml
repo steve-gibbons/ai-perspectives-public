@@ -1,0 +1,24 @@
+id: TR-ATOMIC-TRIAL-001
+type: transformation-record
+status: derived
+title: "Atomic-claims trial: group D split into single assertions and scored with the pinned inference model"
+transformation: "Run by Claude on Dec 23, 2026 on the author's instruction 'Run the trial'. Rule and test committed before splitting (3d048cc), pieces committed before scoring (b17a40c). Splitting and the in-passage marks are Claude's judgment; the pair reading in RESULT.md is Claude's judgment after the run. Nothing counted changes. Status candidate until a person checks it."
+inputs:
+  - "trials/atomic/RULE.md sha256:42a4b2794786a2a64b4950d95958d910f5a533102ba9ce3ecfb053c85d54f067"
+  - "trials/atomic/pieces_src.py sha256:318e618c624d718928b81f379b9710c6cb739990d4485546113e388d498d30f6"
+  - "trials/atomic/scores.json sha256:2f6a91bffe9cdc2b0d3caa72f4312f5314bab46dd81d30b77861ae6b08d66bbf"
+  - "extractions/A.json sha256:5db1a13f8fedd278f3df0e281b21cc368077474410b510ce47ef3cb6f4bc0a7d"
+  - "extractions/B.json sha256:7c8eccd147d437fdab88a01d7cc96f2f3230718b2b95bfe63dc5e8a8687c3820"
+  - "extractions/C.json sha256:0474515e265237db5ece9061ab56dd2b6a44f875094175093518217b0522d481"
+  - "extractions/D.json sha256:9df3453332ec1b73716ebebd84c51f4fc2b5a891c042a3e3d7d4ff2ba3fe146b"
+  - "extractions/E.json sha256:ce7d0a3f6744c4cde294e3af6f469d0ec632e9482a7b7c84e8cb08c66c2811d2"
+  - "provenance/claim_status.json sha256:c3db04da9f96d88612544406d4fc40597025f43b811d53495c00bc92e46e319f"
+  - "results/clusters.json sha256:fdb86b7145afff16363ac0446e5f76910cfa3d9ff6e66ac32bf5ca0d3a20e4e4"
+  - "results/claim_entailment_scores.json sha256:e542b16702cd0318a8a27e0bf2918dcc33482eac6b645b1a595d72a23685bce8"
+  - "tools/atomic_trial.py sha256:cb04ba4be31a27d090b9db484a7e9e30ccc154a24b610817b88355109c7e291f"
+outputs:
+  - "trials/atomic/RESULT.md sha256:cd42f9d812218c46339ea4e564ee844d2049b4d13fac46ab9e6c33431cfaefb1"
+  - "trials/atomic/result.json sha256:00c684e9ac3c5117f2f64c204f820881607ff2b82416835616ca8a4fe868cb0a"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py

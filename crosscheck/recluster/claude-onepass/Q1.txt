@@ -1,0 +1,90 @@
+G1 | c001, c044, c049, c068, c142 | capabilities keep advancing fast, no wall
+G2 | c069, c078 | current AI already exceeds any one person in breadth
+G3 | c021, c050 | leading companies explicitly aim to build AGI or superintelligence soon
+G4 | c004, c085, c101 | AI is starting to speed up or improve itself
+G5 | c104, c105, c112, c114, c115 | control of AI is concentrating in a few companies and oligarchs
+G6 | c036, c056, c086, c088 | misaligned or unauthorized behaviour is already observed
+G7 | c017, c058 | AI is grown, not designed, and poorly understood inside
+G8 | c020, c079, c121, c131 | evaluation and alignment science is immature and cannot verify models
+G9 | c037, c125 | competitive racing pushes safety down
+G10 | c074, c113 | governance is fragmented, without shared standards or approach
+G11 | c053, c095, c110, c122 | AI is already causing concrete harms
+G12 | c016, c033, c038 | current models generalize poorly out of distribution
+G13 | c002, c028, c032, c063, c107, c140 | LLMs lack a world model, grounding, planning or goals
+G14 | c026, c106 | today's AI is narrow pattern-finding, not thinking
+G15 | c024, c061, c081, c103 | models remain unreliable: errors, hallucination, sycophancy
+G16 | c065, c136 | GPT-5 was a disappointing, incremental release
+G17 | c009, c027 | benchmarks overstate real-world ability
+G18 | c019, c059, c071, c108 | hyped claims deflate under scrutiny
+G19 | c023, c054, c100 | real adoption and impact are slower and shallower than the hype
+G20 | c089, c127 | a large share of jobs is exposed to AI
+G21 | c076, c119 | employers use AI to surveil and control workers
+G22 | c010, c035 | there is no evidence for machine consciousness; the debate is a distraction
+G23 | c030, c067, c117 | extinction-risk estimates are unreliable
+G24 | c006, c083 | the compute and chip supply chain is concentrated enough to monitor
+G25 | c099, c130 | Latin America is an active participant closing its gaps
+G26 | c080, c143 | the real risk is the gradual surrender of human judgment
+G27 | c012, c022 | delaying or over-regulating technology has real costs
+G28 | c047, c137 | technology-led growth is what keeps civilization from decline
+G29 | c075, c141 | AI is unlikely to change creative writing much
+G30 | c003 | small teams have become far more productive
+G31 | c005 | some threats are observable now, apocalyptic ones unverified
+G32 | c007 | industry focuses on math and coding because answers are checkable
+G33 | c008 | no other industry would accept such extinction-risk margins
+G34 | c011 | LLMs can be studied; learning within sessions only
+G35 | c013 | LLMs fit cultures far from the US less well
+G36 | c014 | AI is a normal general-purpose technology
+G37 | c015 | AI is rolled out widely with little regulation
+G38 | c018 | AI is forcing a rethink of intelligence
+G39 | c025 | the public strongly supports regulation
+G40 | c029 | people prefer delay to monopolization
+G41 | c031 | speculative fiction shaped AI through Vinge
+G42 | c034 | there is no shared definition of AI impact
+G43 | c039 | only a few hundred people understand what is coming
+G44 | c040 | open-weight models cannot be recalled; judge marginal risk
+G45 | c041 | Mission Bhashini built Indian-language translation
+G46 | c042 | AI is an arena for Africa's place in an unequal order
+G47 | c043 | seemingly conscious AI is easy to engineer and copy
+G48 | c045 | AI lacks scientific hypothesis generation
+G49 | c046 | predicted AGI dates are moving closer
+G50 | c048 | the evidence dilemma in AI policy
+G51 | c051 | companies are investing in autonomous agents
+G52 | c052 | AI is a product of human intelligence, not an intelligence
+G53 | c055 | prediction at scale solved intelligence
+G54 | c057 | AI is another sudden expansion of human capability
+G55 | c060 | small productive teams cause organizational strain
+G56 | c062 | China competes by connecting AI to society
+G57 | c064 | the evidence fits neither threat nor marketing caricature
+G58 | c066 | AI psychosis risk is growing
+G59 | c070 | people underestimate both upside and risk
+G60 | c073 | pre-training returns are slowing as costs rise
+G61 | c072 | the statement's signers span the political spectrum
+G62 | c077 | Europe lacks strategic awareness and leverage
+G63 | c082 | AI should be treated as an international public good
+G64 | c084 | Indian-context datasets are lacking
+G65 | c087 | the AGI race looks irreversible
+G66 | c090 | allies' deindustrialization undercuts AI
+G67 | c091 | progress came from many small improvements
+G68 | c092 | no architecture shows autonomous self-improvement
+G69 | c093 | wealthier economies are better prepared
+G70 | c094 | experts disagree on near-term loss of control
+G71 | c096 | AI is still a single-player technology
+G72 | c097 | alignment depends on context
+G73 | c098 | Taiwan beat deepfake scam ads through deliberation
+G74 | c102 | life itself is computation
+G75 | c109 | prize-winning AI imitates intuition, not reasoning
+G76 | c111 | smarter-than-human digital beings are a real prospect
+G77 | c116 | reciprocal accountability drove Enlightenment success
+G78 | c118 | capitalism uses AI to reduce people to output
+G79 | c120 | AI bio-risk uplift is appearing
+G80 | c123 | open models have commoditized the technology
+G81 | c124 | connectivity remains a barrier in Latin America
+G82 | c126 | systemic risks include concentration and resource use
+G83 | c128 | India has no clear AI vision
+G84 | c129 | AIs miss unstated social rules in groups
+G85 | c132 | human intelligence is collective; LLMs superhuman in breadth yet score low
+G86 | c133 | the transition rests on a few ordinary people
+G87 | c134 | direction of technology matters as much as speed
+G88 | c135 | generative AI capabilities surprised its makers
+G89 | c138 | open-sourcing Llama does not hurt Meta
+G90 | c139 | compute ambitions are escalating

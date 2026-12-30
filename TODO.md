@@ -1,5 +1,7 @@
 # To do
 
+Steve's own open items are kept in the private working repository.
+
 ## Gap 1: verify the outcomes of predictions already due
 - [ ] For each prediction in `results/predictions.json` listed as passed or due in 2026 in `results/disagreements.md` (16 entries; the 8 with machine-readable years are batched in `crosscheck/batches/predictions-due.md`, so add the other 8 by hand), find a primary source for the outcome (official statistics, the lab's own announcement, a peer-reviewed or expert assessment). Record the link, the date read, and a verdict: met, partly met, missed, too early, or can't tell.
 - [ ] Have at least two people or tools check each verdict independently (prompt C in `kit/CROSS_CHECK_KIT.md`). Where they disagree, a person decides and writes down why.
@@ -22,7 +24,7 @@
 ## From the revised threat model (Dec 19)
 - [ ] When the cross-checks run, report agreement as independent voices (Siri plus ChatGPT as one; note any tool that relays another vendor's model).
 - [x] Decide whether linked voices change the counting rule: decided Dec 22, same person or organization counts as one voice, the other measures shown beside it (DECISION-LINKED-VOICES-RULE.proposed.md).
-- [ ] Re-check the <!--n:sources_monitored-->13<!--/n--> monitored sources (<!--n:sources_monitored_ids-->B1, B4, B5, B6, B7, C7, C8, D2, D7, E7, F12, F14, F15<!--/n-->) before the first outside release.
+- [ ] Re-check the <!--n:sources_monitored-->21<!--/n--> monitored sources (<!--n:sources_monitored_ids-->A7, A8, B1, B4, B5, B6, B7, B8, B10, C7, C8, C10, D2, D7, D8, E7, E9, E10, F12, F14, F15<!--/n-->) before the first outside release.
 - [ ] Decide how to handle public participants in the tally (identity, one entry per person per run) before opening the kit widely.
 - [ ] Widen the speculative stream beyond Anglophone, mostly dystopian works, including at least one work that stages a market-governed AI world going well.
 

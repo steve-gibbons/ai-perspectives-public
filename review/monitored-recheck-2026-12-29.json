@@ -1,0 +1,249 @@
+[
+ {
+  "source": "A7",
+  "spans_checked": [
+   "A7-01",
+   "A7-08"
+  ],
+  "result": "found",
+  "method": "browser text filter (cloud browser), 2026-12-29",
+  "copy_retrieved_at": null,
+  "page_version": "signed July 30, 2025",
+  "match": "matched"
+ },
+ {
+  "source": "A8",
+  "spans_checked": [
+   "A8-01",
+   "A8-11"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T17:45Z",
+  "page_version": "Nov 25, 2025; metadata modified 2026-10-01",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "B1",
+  "spans_checked": [
+   "B1-01",
+   "B1-18"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T15:43Z",
+  "page_version": "Apr 3, 2025; timeline notes dated Jul 2025, Nov 22 2025, Dec 2025",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "B4",
+  "spans_checked": [
+   "B4-01",
+   "B4-15"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T17:02Z",
+  "page_version": "2025 edition with Chair's note; 2026 edition exists",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "B5",
+  "spans_checked": [
+   "B5-01",
+   "B5-17"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T21:11Z",
+  "page_version": "published 2024-12-18; modified 2025-12-09",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "B6",
+  "spans_checked": [
+   "B6-01"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T10:52Z",
+  "page_version": "81,553 signatures incl. 5,000 via Ekō; no date",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "B7",
+  "spans_checked": [
+   "B7-01"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": null,
+  "page_version": "no date or version",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "B8",
+  "spans_checked": [
+   "B8-01",
+   "B8-10"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T05:48Z",
+  "page_version": "Aug 4, 2026; modified Aug 6, 2026",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "B10",
+  "spans_checked": [
+   "B10-01",
+   "B10-13"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": null,
+  "page_version": "Nov 13, 2026; free",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "C7",
+  "spans_checked": [
+   "C7-01",
+   "C7-02"
+  ],
+  "result": "found",
+  "method": "browser text filter (cloud browser), 2026-12-29",
+  "copy_retrieved_at": null,
+  "page_version": "Sep 28, 2026",
+  "match": "matched"
+ },
+ {
+  "source": "C8",
+  "spans_checked": [
+   "C8-01",
+   "C8-08"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-28T23:07Z",
+  "page_version": "Sep 26, 2025; metadata modified 2026-10-01",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "C10",
+  "spans_checked": [
+   "C10-01",
+   "C10-13"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": null,
+  "page_version": "Sep 21, 2026; free",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "D2",
+  "spans_checked": [],
+  "result": "not_checked",
+  "method": null,
+  "copy_retrieved_at": null,
+  "page_version": "PDF; no counted claims",
+  "match": null
+ },
+ {
+  "source": "D7",
+  "spans_checked": [
+   "D7-01",
+   "D7-10"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-11-23T04:16Z",
+  "page_version": "Jun 30, 2025; modified Sep 3, 2025",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "D8",
+  "spans_checked": [
+   "D8-01",
+   "D8-10"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T07:48Z",
+  "page_version": "Nov 30, 2026",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "E7",
+  "spans_checked": [
+   "E7-02",
+   "E7-12"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": null,
+  "page_version": "May 17, 2025; May 12, 2026",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "E9",
+  "spans_checked": [
+   "E9-01",
+   "E9-13"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": null,
+  "page_version": "published 2026-05-22; modified 2026-06-08",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "E10",
+  "spans_checked": [
+   "E10-01",
+   "E10-14"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": null,
+  "page_version": "Dec 17, 2026",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "F12",
+  "spans_checked": [
+   "F12-01",
+   "F12-10"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-12-29T02:11Z",
+  "page_version": "Oct 1, 2025; plans regular updates",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "F14",
+  "spans_checked": [
+   "F14-01",
+   "F14-06"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-11-08T21:01Z",
+  "page_version": "v2, 2025-01-14",
+  "match": "unverifiable_here"
+ },
+ {
+  "source": "F15",
+  "spans_checked": [
+   "F15-01",
+   "F15-05"
+  ],
+  "result": "found",
+  "method": "summarising fetch tool (WebFetch); not a mechanical match",
+  "copy_retrieved_at": "2026-10-27T04:39Z",
+  "page_version": "v2, 2025-08-27",
+  "match": "unverifiable_here"
+ }
+]

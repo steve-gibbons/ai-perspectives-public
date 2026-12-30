@@ -1,0 +1,394 @@
+{
+ "run": "2026-12-23 (year term 2026, on the author's word that 2026 is almost over; an earlier run with 2025 terms was superseded)",
+ "engine": "Claude's web search tool, standard mode, first page of results",
+ "queries": [
+  {
+   "id": "q1",
+   "query": "\"AI governance\" syllabus OR \"reading list\" 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://robreich.people.stanford.edu/files/ai-gov-syllabus.pdf"
+    },
+    {
+     "rank": 2,
+     "url": "https://mitsloan.mit.edu/sites/default/files/inline-files/2026JA_15.S59_Syllabus.pdf"
+    },
+    {
+     "rank": 3,
+     "url": "https://carleton.ca/bpapm/wp-content/uploads/sites/182/2026/09/DilaraBaysal_PAPM-4000E_Revised_3.pdf"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.law.gmu.edu/assets/files/academics/schedule/2026/spring/ferrarojaffer_758-s.pdf"
+    },
+    {
+     "rank": 5,
+     "url": "https://carleton.ca/bpapm/wp-content/uploads/sites/182/2026/08/DilaraBaysal_PAPM-4000E_Revised2.pdf"
+    },
+    {
+     "rank": 6,
+     "url": "https://arxiv.org/html/2509.06176v2"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.coursera.org/learn/fundamentals-of-ai-governance"
+    },
+    {
+     "rank": 8,
+     "url": "https://law.ufl.edu/wp-content/uploads/2025/11/Artificial-Intelligence-Foundations-Legal-Practice-Nguyen.pdf"
+    },
+    {
+     "rank": 9,
+     "url": "https://web.stanford.edu/class/sts14/index.html"
+    },
+    {
+     "rank": 10,
+     "url": "https://arxiv.org/abs/2509.06176v2"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "query": "\"best essays\" OR \"must-read\" artificial intelligence 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://www.blinkist.com/content/collections/ai-must-reads-in-2026"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.blinkist.com/en/content/collections/ai-must-reads-in-2026"
+    },
+    {
+     "rank": 3,
+     "url": "https://aiweekly.co/alerts/eryk-salvaggios-2026-ai-reading-list-drops-doom-framing"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.mckinsey.com/featured-insights/themes/10-books-one-big-question-what-does-ai-mean-for-us"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.blinkist.com/de/content/collections/ai-must-reads-in-2026"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.thealgorithmicbridge.com/p/the-three-best-pieces-of-writing"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.positioniseverything.net/20-great-articles-about-ai/"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.sfu.ca/~smith/ai-archive.html"
+    },
+    {
+     "rank": 9,
+     "url": "https://thereader.mitpress.mit.edu/tag/ai"
+    },
+    {
+     "rank": 10,
+     "url": "https://getcoai.com/articles?page=2"
+    },
+    {
+     "rank": 11,
+     "url": "https://www.slideshare.net/slideshow/curated-ai-library-with-downloadable-papers/288162962"
+    },
+    {
+     "rank": 12,
+     "url": "https://yalereview.org/folio-what-was-ai"
+    },
+    {
+     "rank": 13,
+     "url": "https://blog.stephenturner.us/p/essays?open=false"
+    },
+    {
+     "rank": 14,
+     "url": "https://startupceo.com/2026/04/curated-reading-on-ai"
+    },
+    {
+     "rank": 15,
+     "url": "https://electrictype.substack.com/p/artificial-intelligence"
+    },
+    {
+     "rank": 16,
+     "url": "https://www.gwern.net/docs/ai/gpt/index"
+    },
+    {
+     "rank": 17,
+     "url": "https://escp.eu/sites/default/files/academ_attachments/contrib_410423_attachment_409205.pdf"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "query": "\"position paper\" AGI OR superintelligence policy arxiv 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://ojs.aaai.org/index.php/IASEAI/article/download/43062/50622/47167"
+    },
+    {
+     "rank": 2,
+     "url": "https://arxiv.org/pdf/2605.13634"
+    },
+    {
+     "rank": 3,
+     "url": "https://www.arxiv.org/pdf/2511.10783"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.rand.org/content/rand/pubs/perspectives/PEA4448-1"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.rand.org/pubs/perspectives/PEA4448-1.html"
+    },
+    {
+     "rank": 6,
+     "url": "https://forum.effectivealtruism.org/posts/3CmJLGyZFzxWGKkAE/agi-governance-through-multi-sovereign-deterrence-"
+    },
+    {
+     "rank": 7,
+     "url": "https://arxiv.org/pdf/2311.09452v4"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.rand.org/pubs/perspectives/PEA4178-1.html"
+    },
+    {
+     "rank": 9,
+     "url": "https://committees.parliament.uk/writtenevidence/169974/html/"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.rand.org/pubs/perspectives/PEA4347-1.html"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "query": "\"open letter\" artificial intelligence 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://www.thenation.com/article/society/nobel-peace-prize-antinuclear-organizations-ai-risk/"
+    },
+    {
+     "rank": 2,
+     "url": "https://abc7.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
+    },
+    {
+     "rank": 3,
+     "url": "https://fortune.com/2025/10/22/ai-superintelligence-richard-branson-prince-harry-call-for-pause/"
+    },
+    {
+     "rank": 4,
+     "url": "https://abc7ny.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
+    },
+    {
+     "rank": 5,
+     "url": "https://abc7chicago.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
+    },
+    {
+     "rank": 6,
+     "url": "https://abc7news.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
+    },
+    {
+     "rank": 7,
+     "url": "https://abc13.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
+    },
+    {
+     "rank": 8,
+     "url": "https://aljazeera.com/economy/2026/7/13/hundreds-of-experts-warn-the-world-must-prepare-now-for-ais-impact"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.aljazeera.com/news/2026/7/13/hundreds-of-experts-warn-the-world-must-prepare-now-for-ais-impact"
+    },
+    {
+     "rank": 10,
+     "url": "https://6abc.com/story/employees-worlds-biggest-ai-companies-are-calling-slowdown-development/19596454/"
+    },
+    {
+     "rank": 11,
+     "url": "https://www.nbcnewyork.com/news/national-international/economists-ai-economic-impact-job-displacement-risks/6524972/"
+    },
+    {
+     "rank": 12,
+     "url": "https://www.nbcchicago.com/news/national-international/economists-ai-economic-impact-job-displacement-risks/3960808/"
+    },
+    {
+     "rank": 13,
+     "url": "https://www.nbclosangeles.com/news/national-international/economists-ai-economic-impact-job-displacement-risks/3916639/"
+    },
+    {
+     "rank": 14,
+     "url": "https://siliconangle.com/?p=798246"
+    },
+    {
+     "rank": 15,
+     "url": "https://siliconangle.com/2026/07/28/ai-researchers-call-new-tools-can-slow-automated-model-development/"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "query": "\"read an excerpt\" AI book 2026",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://news.harvard.edu/gazette/books/the-agi-chronicles/"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.aol.com/book-excerpt-empire-ai-karen-122832945.html"
+    },
+    {
+     "rank": 3,
+     "url": "https://www.supersummary.com/the-agi-chronicles/summary/"
+    },
+    {
+     "rank": 4,
+     "url": "https://livebook.manning.com/book/machines-that-think"
+    },
+    {
+     "rank": 5,
+     "url": "https://lfpl.overdrive.com/media/12449352"
+    },
+    {
+     "rank": 6,
+     "url": "https://www.porchlightbooks.com/blogs/news/empire-of-ai-excerpt"
+    },
+    {
+     "rank": 7,
+     "url": "https://civilianreader.com/2026/page/5"
+    },
+    {
+     "rank": 8,
+     "url": "https://lu.linkedin.com/in/yuliyan-dochev-26981a96"
+    },
+    {
+     "rank": 9,
+     "url": "https://livebook.manning.com/book/understanding-ai"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.oreilly.com/library/view/untangling-ai/9781394394388/f05.xhtml"
+    },
+    {
+     "rank": 11,
+     "url": "https://lfpl.overdrive.com/media/12562240"
+    },
+    {
+     "rank": 12,
+     "url": "https://www.netgalley.com/catalog/book/861254"
+    },
+    {
+     "rank": 13,
+     "url": "https://www.audible.co.uk/pd/The-AGI-Chronicles-Audiobook/B0GJRJWHHL"
+    },
+    {
+     "rank": 14,
+     "url": "https://www.simonandschuster.co.uk/books/The-AGI-Chronicles/Kevin-Roose/9781398555310"
+    },
+    {
+     "rank": 15,
+     "url": "https://www.oreilly.com/library/view/the-developers-guide/0642572230333/xhtml/part1.xhtml"
+    },
+    {
+     "rank": 16,
+     "url": "https://www.oreilly.com/library/view/the-next-renaissance/9781394381081/p01.xhtml"
+    },
+    {
+     "rank": 17,
+     "url": "https://www.simonandschuster.co.uk/books/The-AGI-Chronicles/Kevin-Roose/9781398555334"
+    },
+    {
+     "rank": 18,
+     "url": "https://www.netgalley.co.uk/catalog/book/840992"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "query": "transcript interview AGI timelines 2026 site:dwarkesh.com",
+   "hits": [
+    {
+     "rank": 1,
+     "url": "https://dealroom.co/news/talk-b-jsSfh0a9M-dwarkesh-patel-agi-within-years-and-why-he-fears-losing-control/"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.lesswrong.com/posts/ZBoJaebKFEzxuhNGZ/on-dwarkesh-patel-s-podcast-with-andrej-karpathy"
+    },
+    {
+     "rank": 3,
+     "url": "https://www.dwarkesh.com/i/161532341/intelligence-explosion"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.dwarkesh.com/i/226789196/01346-the-adversarial-stance-on-china-is-dangerous"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil?triedRedirect=true"
+    },
+    {
+     "rank": 6,
+     "url": "https://dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.dwarkesh.com/p/ege-tamay?open=false"
+    },
+    {
+     "rank": 8,
+     "url": "https://dwarkesh.com/p/andrej-karpathy"
+    },
+    {
+     "rank": 9,
+     "url": "https://80000hours.org/podcast/episodes/agi-timelines-in-2025/"
+    },
+    {
+     "rank": 10,
+     "url": "https://hopper.webdirections.org/share/aaf663673dc6f357/substack%3Apost%3A182443852"
+    },
+    {
+     "rank": 11,
+     "url": "https://www.dwarkesh.com/p/ege-tamay"
+    },
+    {
+     "rank": 12,
+     "url": "https://80000hours.org/?p=94288"
+    },
+    {
+     "rank": 13,
+     "url": "https://hopper.webdirections.org/share/aaf663673dc6f357/substack%3Apost%3A167473378"
+    },
+    {
+     "rank": 14,
+     "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/"
+    },
+    {
+     "rank": 15,
+     "url": "https://hopper.webdirections.org/share/aaf663673dc6f357/substack%3Apost%3A176425744"
+    },
+    {
+     "rank": 16,
+     "url": "https://pocketcasts.com/podcast/dwarkesh-podcast/6d554750-84ac-0138-ee2b-0acc26574db2/andrej-karpathy-agi-is-still-a-decade-away/936c2eda-3003-4113-9a59-fa9ccf842543"
+    },
+    {
+     "rank": 17,
+     "url": "https://eregis.github.io/blog/2025/04/05/scott-alexander-dwarkesh.html"
+    },
+    {
+     "rank": 18,
+     "url": "https://pocketcasts.com/podcasts/6d554750-84ac-0138-ee2b-0acc26574db2/f1de85c9-f333-481f-a314-6c45e87a3145"
+    }
+   ]
+  }
+ ]
+}

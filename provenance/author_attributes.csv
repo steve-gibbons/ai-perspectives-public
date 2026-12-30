@@ -1,0 +1,62 @@
+voice,sources,name,kind,base,base_basis,language,checked_on
+Dario Amodei,A1;A2,Dario Amodei,person,United States,"Anthropic, San Francisco (public record)",English,2026-12-23
+Sam Altman,A3,Sam Altman,person,United States,"OpenAI, San Francisco (public record)",English,2026-12-23
+Marc Andreessen,A4,Marc Andreessen,person,United States,"Andreessen Horowitz, Menlo Park (public record)",English,2026-12-23
+Leopold Aschenbrenner,A5,Leopold Aschenbrenner,person,United States,"Situational Awareness LP, San Francisco (public record)",English,2026-12-23
+Demis Hassabis,A6,Demis Hassabis,person,United Kingdom,"Google DeepMind, London (public record)",English,2026-12-23
+Mark Zuckerberg,A7,Mark Zuckerberg,person,United States,"Meta, Menlo Park (public record)",English,2026-12-23
+Ilya Sutskever,A8,Ilya Sutskever,person,United States and Israel,"Safe Superintelligence, Palo Alto and Tel Aviv (public record)",English,2026-12-23
+AI 2027 authors,B1,Daniel Kokotajlo,person,United States,"AI Futures Project, Berkeley (public record)",English,2026-12-23
+AI 2027 authors,B1,Scott Alexander,person,United States,AI Futures Project contributor (public record),English,2026-12-23
+AI 2027 authors,B1,Thomas Larsen,person,United States,AI Futures Project (public record),English,2026-12-23
+AI 2027 authors,B1,Eli Lifland,person,United States,AI Futures Project (public record),English,2026-12-23
+AI 2027 authors,B1,Romeo Dean,person,United States,AI Futures Project (public record),English,2026-12-23
+Geoffrey Hinton,B2,Geoffrey Hinton,person,Canada,University of Toronto (public record),English,2026-12-23
+Yoshua Bengio,B3;B4,Yoshua Bengio,person,Canada,Mila and Université de Montréal (public record); B4 is an international panel he chaired,English,2026-12-23
+MIRI and its leaders,B5;B7,Machine Intelligence Research Institute,body,United States,Berkeley (public record),English,2026-12-23
+MIRI and its leaders,B5;B7,Eliezer Yudkowsky,person,United States,MIRI (public record),English,2026-12-23
+MIRI and its leaders,B5;B7,Nate Soares,person,United States,MIRI (public record),English,2026-12-23
+Future of Life Institute,B6,Future of Life Institute,body,United States,"Campbell, California (public record)",English,2026-12-23
+Rob Wiblin,B8,Rob Wiblin,person,United Kingdom,"80,000 Hours, registered in England (the page footer read Dec 23)",English,2026-12-23
+Narayanan and Kapoor,C1;C7,Arvind Narayanan,person,United States,Princeton University (public record),English,2026-12-23
+Narayanan and Kapoor,C1;C7,Sayash Kapoor,person,United States,Princeton University (public record),English,2026-12-23
+Gary Marcus,C2,Gary Marcus,person,United States,"New York University, emeritus (public record)",English,2026-12-23
+Yann LeCun,C3,Yann LeCun,person,United States,Meta and New York University at the time of the source (public record),English,2026-12-23
+Gebru and Bender,C4,Timnit Gebru,person,United States,DAIR Institute (public record),English,2026-12-23
+Gebru and Bender,C4,Emily M. Bender,person,United States,University of Washington (public record),English,2026-12-23
+Ted Chiang,C5,Ted Chiang,person,United States,"lives near Seattle, per the publisher's bio",English,2026-12-23
+Agüera y Arcas and Manyika,C6,Blaise Agüera y Arcas,person,United States,Google (public record),English,2026-12-23
+Agüera y Arcas and Manyika,C6,James Manyika,person,United States,Google (public record),English,2026-12-23
+Richard Sutton,C8,Richard Sutton,person,Canada,University of Alberta and Amii (public record),English,2026-12-23
+Daron Acemoglu,D1,Daron Acemoglu,person,United States,MIT (public record),English,2026-12-23
+Brynjolfsson and coauthors,D2,Erik Brynjolfsson,person,United States,Stanford Digital Economy Lab (public record),English,2026-12-23
+Brynjolfsson and coauthors,D2,Bharat Chandar,person,United States,Stanford Digital Economy Lab (named on the paper),English,2026-12-23
+Brynjolfsson and coauthors,D2,Ruyu Chen,person,United States,Stanford Digital Economy Lab (named on the paper),English,2026-12-23
+Helen Toner,D3;D7,Helen Toner,person,United States,Georgetown CSET (public record),English,2026-12-23
+JD Vance,D4,JD Vance,person,United States,Vice President of the United States (named in D4),English,2026-12-23
+Kristalina Georgieva,D5,Kristalina Georgieva,person,International body,"IMF, Washington (named in D5)",English,2026-12-23
+AFL-CIO,D6,AFL-CIO,body,United States,Washington (public record),English,2026-12-23
+Ethan Mollick,D8,Ethan Mollick,person,United States,"Wharton, University of Pennsylvania (public record)",English,2026-12-23
+Catholic Church,E1,Holy See (two dicasteries),body,Holy See,Vatican City (named in E1),Issued in several languages (read in the issuer's English edition),2026-12-23
+UN advisory body,E2,UN Secretary-General's High-level Advisory Body on AI,body,International body,United Nations (named in E2),English,2026-12-23
+Government of China,E3,Government of the People's Republic of China,body,China,Ministry of Foreign Affairs (named in E3),Chinese (read in the ministry's English edition),2026-12-23
+Vitalik Buterin,E4,Vitalik Buterin,person,No fixed base,Ethereum Foundation is in Switzerland; no base stated in E4,English,2026-12-23
+Audrey Tang,E5,Audrey Tang,person,Taiwan,Taiwan's former Minister of Digital Affairs (public record),English,2026-12-23
+Mustafa Suleyman,E6,Mustafa Suleyman,person,United Kingdom and United States,Microsoft AI (public record),English,2026-12-23
+David Brin,E7,David Brin,person,United States,California (public record),English,2026-12-23
+RAND Europe,E8,RAND Europe and partners,body,Europe,"RAND Europe, Cambridge (UK), with the Centre for Future Generations, Brussels (named in E8)",English,2026-12-23
+RAND Europe,E8,Maximilian Negele,person,Europe,Oxford Martin AI Governance Initiative (profile),English,2026-12-23
+RAND Europe,E8,ten co-authors,people,Europe,named in E8,English,2026-12-23
+El Louadi and Ben Romdhane,B9,Mohamed El Louadi,person,Tunisia,University of Tunis (named in B9),English,2026-12-23
+El Louadi and Ben Romdhane,B9,Emna Ben Romdhane,person,Tunisia,University of Manouba (named in B9),English,2026-12-23
+Nyamnjoh and Timcke,C9,Anye Nyamnjoh,person,South Africa,"EthicsLab, University of Cape Town (named on the page)",English,2026-12-23
+Nyamnjoh and Timcke,C9,Scott Timcke,person,South Africa,"Visiting Research Fellow, EthicsLab, University of Cape Town (named on the page)",English,2026-12-23
+Debjani Ghosh,D9,Debjani Ghosh,person,India,"NITI Aayog, New Delhi (named in D9)",English,2026-12-23
+Vertesi and coauthors,D10,Janet Vertesi,person,United States,Princeton University (named in D10),English,2026-12-23
+Vertesi and coauthors,D10,danah boyd,person,United States,Cornell University (named in D10),English,2026-12-23
+Vertesi and coauthors,D10,Alex Taylor,person,United Kingdom,University of Edinburgh (named in D10),English,2026-12-23
+Vertesi and coauthors,D10,Benjamin Shestakofsky,person,United States,Cornell University (named in D10),English,2026-12-23
+Rajeev Sangal,E9,Rajeev Sangal,person,India,former director of IIIT Hyderabad and IIT (BHU) (named in E9),English,2026-12-23
+Alejandro Toro,E10,Alejandro Toro,person,Colombia,member of Colombia's House of Representatives (the Bulletin's author bio),English,2026-12-23
+José Ramón López-Portillo,B10,José Ramón López-Portillo,person,Mexico,Mexican author in Excélsior; adviser to the International AI Safety Report 2026 (named in B10),Spanish,2026-12-23
+Mireya Rodriguez,C10,Mireya Rodriguez,person,El Salvador,CEO of VORTEX AI Solutions (her signature on C10),Spanish,2026-12-23

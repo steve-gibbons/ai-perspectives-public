@@ -1,0 +1,799 @@
+{
+ "https://www.brookings.edu/articles/why-africa-should-sequence-not-rush-into-ai": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Mark-Alexandre Doumba (Gabon's Minister of Digital Economy), Why Africa should sequence, not rush, into AI (Brookings, Feb 10, 2026)",
+  "note": "A guest piece by a government minister on a US think tank's site; Q1 partly (background).",
+  "linked": ""
+ },
+ "https://www.undp.org/africa/blog/africas-ai-crossroads-readiness-public-value": {
+  "questions": [
+   1,
+   2,
+   3
+  ],
+  "title": "Naab and Nyoni (UNDP), Africa's AI Crossroads: From Readiness to Public Value (UNDP blog, Sep 24, 2026)",
+  "note": "Q2 in conditional form; no named criticism.",
+  "linked": "UN system: same organization as E2 (UN advisory body), to record in the register"
+ },
+ "https://health.uct.ac.za/ethics-lab/articles/2026-07-23-stories-shaping-africas-ai-future": {
+  "questions": [
+   1,
+   4
+  ],
+  "title": "Nyamnjoh and Timcke (EthicsLab, University of Cape Town), The stories shaping Africa's AI future (Jul 23, 2026; first in Africa Is a Country, Jul 7)",
+  "note": "Maps and critiques the frames for Africa's AI future; no forecast or proposals of its own.",
+  "linked": ""
+ },
+ "https://www.undp.org/index%2Ephp/node/606276": {
+  "questions": [],
+  "title": "UNDP node address",
+  "note": "Same page as g1#2 (the search listed this node with the same title).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.undp.org/node/606276": {
+  "questions": [],
+  "title": "UNDP node address",
+  "note": "Same page as g1#2 (the search listed this node with the same title).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.undp.org/africa/blog/africas-ai-crossroads-building-capabilities-ai-economy": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Naab and Nyoni (UNDP), Africa's AI Crossroads: Building the Capabilities for an AI Economy (UNDP blog, Oct 1, 2026)",
+  "note": "The second post in the same UNDP series as g1#2.",
+  "linked": "UN system: as g1#2"
+ },
+ "https://www.undp.org/index%2Ephp/node/607466": {
+  "questions": [],
+  "title": "UNDP alternate address",
+  "note": "Same page as g1#6 (same title in the search results).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.undp.org/index%2Ephp/africa/blog/africas-ai-crossroads-building-capabilities-ai-economy": {
+  "questions": [],
+  "title": "UNDP alternate address",
+  "note": "Same page as g1#6 (same title in the search results).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.undp.org/node/607466": {
+  "questions": [],
+  "title": "UNDP alternate address",
+  "note": "Same page as g1#6 (same title in the search results).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://eprints.whiterose.ac.uk/id/eprint/236807/9/scag011.pdf": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Kinfe Yilma (Leeds) and Kebene Wodajo (ETH Zurich), Strategy as governance: the governance of AI in Africa (Science and Public Policy editorial, Apr 16, 2026)",
+  "note": "PDF in a university repository (accepted version); rule 5 needs an HTML edition before collection.",
+  "linked": ""
+ },
+ "https://jgu.edu.in/jsgp/jindal-policy-research-lab/union-budget-2026-27-making-sense-of-indias-ai-trajectory/": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Vinay (Jindal Policy Research Lab), Union Budget 2026-27: Making sense of India's AI trajectory (May 22, 2026)",
+  "note": "Byline gives a first name only (rule 3 to check).",
+  "linked": ""
+ },
+ "https://jgu.edu.in/jsgp/jindal-policy-research-lab/?p=17345": {
+  "questions": [],
+  "title": "JGU post-id address",
+  "note": "Same page as g2#3 (same title in the search results).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/ai/documents/is-india-ready-for-agentic-ai-the-aidea-of-india-outlook-2026.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "EY India with CII, The AIdea of India: Outlook 2026 (industry report, PDF)",
+  "note": "A consultancy's survey report, not a named author's argument; PDF (rule 5).",
+  "linked": ""
+ },
+ "https://blogs.iiit.ac.in/?p=30923": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Rajeev Sangal, Why India Needs an AI Vision and Strategy (IIIT Hyderabad blog, May 22, 2026)",
+  "note": "His proposals aim at growth rather than limiting harm, so Q3 is not counted.",
+  "linked": ""
+ },
+ "https://ncaer.org/?p=30272": {
+  "questions": [
+   1,
+   2
+  ],
+  "title": "Unnamed NCAER Senior Fellow, AI and the Road to Vikshit Bharat (NCAER, Feb 18, 2026)",
+  "note": "The page names no author (rule 3 fails as shown); its policy anchors aim at good outcomes, so Q3 is not counted.",
+  "linked": ""
+ },
+ "https://www.preprints.org/manuscript/202606.1774": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Kumar Sujeet Singh Kanhaiya, India's AI Policy Landscape: A Policy Critique (Preprints.org, Jun 24, 2026)",
+  "note": "A labeled, non-peer-reviewed preprint (stream 2); affiliation not stated.",
+  "linked": ""
+ },
+ "https://carnegieendowment.org/india/podcasts/interpreting-india/indias-ai-ambitions-and-the-road-to-viksit-bharat-or-ai-summit-special": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Nidhi Singh with Debjani Ghosh (NITI Aayog), India's AI Ambitions and the Road to Viksit Bharat (Carnegie India podcast, Jul 2, 2026)",
+  "note": "Host-published transcript (stream 3), marked as AI-generated and possibly in error: quotes would need the audio or a corrected text.",
+  "linked": ""
+ },
+ "https://www.unwe.bg/doi/bjiep/2026.1/BJIEP.2026.1.02.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Rafael Gustavo Miranda Delgado, Latin America in the Age of AI: Toward a Policy and Cooperation Agenda (journal article, Jun 29, 2026)",
+  "note": "Journal PDF (rule 5).",
+  "linked": ""
+ },
+ "https://sites.utexas.edu/llilas-benson-magazine/2026/08/14/ai-and-latin-america-between-colonialism-and-aspiration/": {
+  "questions": [
+   1,
+   4
+  ],
+  "title": "Iván Chaar López and Edgar Gómez-Cruz (UT Austin), AI and Latin America: Between Colonialism and Aspiration (LLILAS Benson, Aug 14, 2026)",
+  "note": "US-based authors; critique without forecasts or proposals.",
+  "linked": ""
+ },
+ "https://sites.utexas.edu/llilas-benson-magazine/?p=3711": {
+  "questions": [],
+  "title": "LLILAS post-id address",
+  "note": "Same page as g3#5 (opened: same title, authors and date).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://revista.drclas.harvard.edu/?p=111329": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Armando Guío Español, Against the Odds: Latin America's Quiet Leadership in the Age of AI (ReVista, Oct 20, 2025)",
+  "note": "Magazine.",
+  "linked": ""
+ },
+ "https://link.springer.com/article/10.1007/s11569-025-00480-1": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Pizarro Contreras, Zhao and Zhang, LatamGPT as a Form of Dissent and Technological Reappropriation (NanoEthics, 2025, open access)",
+  "note": "A philosophy journal article; affiliations not shown.",
+  "linked": ""
+ },
+ "https://revista.drclas.harvard.edu/?p=111458": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Víctor Muñoz, AI, Gender and Power: Rewriting Latin America's Digital Future (ReVista, Sep 16, 2025; English and Spanish)",
+  "note": "Magazine; read in its English version.",
+  "linked": ""
+ },
+ "https://www.weforum.org/stories/emerging-technologies/latin-america-ai-standards-fueling-governing/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Ronaldo Lemos (ITS-Rio), How Latin America can set the standards in powering and governing AI (WEF, Jan 21, 2025)",
+  "note": "A guest piece on the World Economic Forum's site.",
+  "linked": ""
+ },
+ "https://pdf.dfcfw.com/pdf/H3_AP202610281831120122_1.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "CIIS and CAICT, China's AI Governance: Concepts, Practice and Significance (Oct 2026, Chinese)",
+  "note": "A copy on a brokerage's document server, not the issuers' site; the issuers' own edition would be screened instead.",
+  "linked": "CIIS is a Ministry of Foreign Affairs think tank and E3 was published by that ministry: a same-government tie to document",
+  "class_override": "mirror"
+ },
+ "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-07/zh_preliminary_report.pdf": {
+  "questions": [],
+  "title": "UN Independent International Scientific Panel on AI, preliminary report (Chinese edition, PDF)",
+  "note": "A language edition of a UN report; the original-language edition is the one that would count.",
+  "linked": "UN system: as E2",
+  "class_override": "mirror"
+ },
+ "https://cgaig.fudan.edu.cn/_upload/article/files/20/2a/4c8df16343e492cc4fff38f993b9/86854661-b477-453e-b3aa-31b2a255c07d.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Yao Xu and others (Fudan University), Trends in Global AI Governance since the Global AI Governance Action Plan (Jul 2026, Chinese, PDF)",
+  "note": "Responds directly to E3's plan; PDF (rule 5).",
+  "linked": "Written about E3; no shared author found"
+ },
+ "https://www.tsinghua.edu.cn/info/1182/124190.htm": {
+  "questions": [],
+  "title": "Tsinghua University news page (media coverage section)",
+  "note": "A news report reposted on the university's site; the person reported on would be screened on their own text.",
+  "linked": "",
+  "class_override": "coverage"
+ },
+ "https://openai.com/zh-Hans-CN/index/ai-progress-and-recommendations/": {
+  "questions": [],
+  "title": "OpenAI, AI progress and recommendations (Chinese edition)",
+  "note": "A language edition of an English post.",
+  "linked": "OpenAI: same organization as A3 (register L19)",
+  "class_override": "mirror"
+ },
+ "https://www.caict.ac.cn/kxyj/qwfb/bps/202601/P020260109784447548497.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "CAICT, AI Safety Governance Blue Book (Jan 2026, Chinese, PDF)",
+  "note": "A government research institute's report with no named authors; PDF (rule 5).",
+  "linked": "CAICT is under China's industry ministry: a same-government tie to E3 to document"
+ },
+ "https://www.ncsti.gov.cn/kjdt/ztbd/2026rgzndh/202607/t20260716_251389.html": {
+  "questions": [],
+  "title": "Xinhua news report reposted on a government science-information site (Jul 16, 2026)",
+  "note": "A news report with no named author.",
+  "linked": "",
+  "class_override": "coverage"
+ },
+ "https://arxiv.org/html/2510.22814v1": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Mohamed El Louadi (University of Tunis) and Emna Ben Romdhane (University of Manouba), Will Humanity Be Rendered Obsolete by AI? (arXiv, Oct 2025)",
+  "note": "An argumentative essay on arXiv (stream 2, labeled preprint); Q3 only as questions for future work. Criticizes B7 and B1 by name.",
+  "linked": ""
+ },
+ "https://iasj.rdd.edu.iq/journals/uploads/2026/03/07/5aa54f2b3ea07db1462b5f628a98ea74.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Zina Saeed Ahmed (University of Baghdad), AI: Challenges and Opportunities, a Forward-Looking Vision (journal article, Mar 1, 2026, Arabic, PDF)",
+  "note": "Journal PDF (rule 5).",
+  "linked": ""
+ },
+ "https://assets.publishing.service.gov.uk/media/666aca63a729445dc9372dba/international_scientific_report_on_the_safety_of_advanced_ai_executive_summary_spanish.pdf": {
+  "questions": [],
+  "title": "International Scientific Report on the Safety of Advanced AI, executive summary (Spanish edition, PDF)",
+  "note": "A language edition of the interim report that preceded B4.",
+  "linked": "Bengio-chaired panel: same voice as B3 and B4 (register)",
+  "class_override": "mirror"
+ },
+ "https://blog.donweb.com/futuro-inteligencia-artificial-2026-como-termina/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Ariel Blanco, El futuro de la IA entre la ficción y el trabajo (Donweb company blog, Apr 11, 2026; updated Dec 15)",
+  "note": "A web-hosting company's marketing blog; author's role not stated.",
+  "linked": ""
+ },
+ "https://revistaelfaro.uflo.edu.ar/index.php/elfaro/article/download/87/40/191": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Pablo Etcheverry (Universidad de Flores, Argentina), Law in the age of AI (El Faro, accepted Jun 8, 2026, Spanish)",
+  "note": "Journal download (rule 5 to check).",
+  "linked": ""
+ },
+ "https://fpablovi.org/images/2025/Los_riesgos_de_la_inteligencia_artificial_Jose_Luis_Calvo.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "José Luis Calvo Salanova, Los riesgos de la inteligencia artificial (Fundación Pablo VI, 2025, Spanish, PDF)",
+  "note": "No date on the document (rule 3 to check); a Spanish foundation, not Latin American.",
+  "linked": ""
+ },
+ "https://abmes.org.br/blog/detalhe/19059": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Francisco Gaetani and Virgilio Almeida (Valor Econômico, Apr 30, 2026, Portuguese), reposted by ABMES",
+  "note": "A repost of a newspaper column; the original is in Valor Econômico (outside the streams). Leans on Anthropic material (Claude Mythos), so an Anthropic conflict note would apply.",
+  "linked": "",
+  "class_override": "mirror"
+ },
+ "https://repositorio.ufscar.br/bitstreams/b077d2f3-149c-465c-b1c4-ff266197d720/download": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Ana Cristina Oliveira Mahle (UFSCar), Regulation of AI: Challenges and Perspectives (doctoral thesis, 2026, Portuguese)",
+  "note": "A doctoral thesis, PDF (rule 5).",
+  "linked": ""
+ },
+ "https://repositorio.ucp.pt/bitstreams/975b3f70-c5e2-4b26-b535-ab9d104c4bf6/download": {
+  "questions": [
+   1,
+   3
+  ],
+  "title": "Morgado, Leonido and Gouveia, AI and Social Transformation (Revista EducaOnline, 2025, Portuguese)",
+  "note": "Portuguese authors (Europe); PDF.",
+  "linked": ""
+ },
+ "https://blog.grupogen.com.br/juridico/areas-de-interesse/direito-digital/ironia-inteligencia-artificial-riscos-vantagens/": {
+  "questions": [],
+  "title": "Grupo GEN law blog post",
+  "note": "The page failed to load at its site; not read, and not retried by another route.",
+  "linked": "",
+  "class_override": "not_read"
+ },
+ "https://revistas.ufrj.br/index.php/lc/article/view/73597": {
+  "questions": [
+   1,
+   4
+  ],
+  "title": "Andre Dantas, From Perception to Reality: AI in the Brazilian Context (Lugar Comum, Apr 28, 2026, Portuguese)",
+  "note": "Read from the abstract page.",
+  "linked": ""
+ },
+ "https://www.ntu.edu.sg/cas/news-events/news/detail/the-state-of-artificial-intelligence-%28ai%29-in-africa": {
+  "questions": [
+   1,
+   2
+  ],
+  "title": "Amit Jain (NTU Centre for African Studies, Singapore), The State of AI in Africa (Feb 24, 2026)",
+  "note": "Singapore-based author.",
+  "linked": ""
+ },
+ "https://www.ntu.edu.sg/cas/news-events/news/detail/the-state-of-artificial-intelligence-(ai)-in-africa": {
+  "questions": [],
+  "title": "NTU address with unencoded parentheses",
+  "note": "Same page as g9#4.",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.afd.fr/en/news/artificial-intelligence-driving-force-change-africa": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Paulin Melatagia Yonta (University of Yaoundé 1), AI, a driving force for change in Africa (AFD, Jan 2025, updated Jan 2026)",
+  "note": "Published by France's development agency as a news item in his words.",
+  "linked": ""
+ },
+ "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/africas-ai-opportunity-a-journey-of-agency-and-innovation/": {
+  "questions": [
+   1,
+   2,
+   3
+  ],
+  "title": "Charles Murito (Google), Africa's AI Opportunity (Google blog, Feb 13, 2026)",
+  "note": "",
+  "linked": "Google: A6 (Google DeepMind) and C6 (Google) already make two Google sources, so a third breaks draft rule 8"
+ },
+ "https://fri.ucdavis.edu/node/2936": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Bias In, Bias Out (UC Davis Future Faces of Research series, undated)",
+  "note": "No named author and no date (rule 3 fails as shown).",
+  "linked": ""
+ },
+ "https://www.gsma.com/about-us/regions/asia-pacific/general/changetheface/women-trust-and-the-new-ai-reality-who-gets-to-shape-the-future/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Farnaz Salehi (Rakuten Mobile), Women, Trust, and the New AI Reality (GSMA, Jul 3, 2026)",
+  "note": "A guest piece in a trade association's series on women in tech.",
+  "linked": ""
+ },
+ "https://www.imd.org/ibyimd/insights/women-must-play-leading-role-in-era-of-fair-ai-for-all/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Rupa Dash (World Woman Foundation), Women must play leading role in era of fair AI for all (IMD, Jan 16, 2025)",
+  "note": "A guest piece on a business school's site.",
+  "linked": ""
+ },
+ "https://www.imd.org/ibyimd/technology/women-must-play-leading-role-in-era-of-fair-ai-for-all/": {
+  "questions": [],
+  "title": "IMD alternate section address",
+  "note": "Same piece as w1#7 (same slug and title).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.imd.org/ibyimd/audio-articles/women-must-play-leading-role-in-era-of-fair-ai-for-all/": {
+  "questions": [],
+  "title": "IMD alternate section address",
+  "note": "Same piece as w1#7 (same slug and title).",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://www.weforum.org/stories/artificial-intelligence/women-and-ai-4-questions-opportunity-power-ai-economy/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Kim Piaget, Ximena Jativa and Yanjun Guo (WEF), Women and AI: 4 questions to ask (Jun 18, 2026)",
+  "note": "Written by WEF staff on the Forum's own site.",
+  "linked": ""
+ },
+ "https://www.weforum.org/stories/2026/06/women-and-ai-4-questions-opportunity-power-ai-economy/": {
+  "questions": [],
+  "title": "WEF dated address",
+  "note": "Same piece as w1#11.",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://dream.org/?p=3404": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Rachael Payton (Dream.Org), What AI Has to Get Right About Women (Mar 27, 2026)",
+  "note": "Written by the organization's communications director.",
+  "linked": ""
+ },
+ "https://www.gsma.com/about-us/regions/asia-pacific/general/changetheface/women-trust-and-the-new-ai-reality-by-tahnee-de-souza/": {
+  "questions": [],
+  "title": "GSMA series page with the same title",
+  "note": "Same title as w1#5 under a different byline in the address; not opened separately, marked as the same piece to confirm.",
+  "linked": "",
+  "class_override": "duplicate"
+ },
+ "https://santafe.edu/news-center/news/looking-at-agi-through-the-lens-of-natural-intelligence": {
+  "questions": [],
+  "title": "Santa Fe Institute news report",
+  "note": "A news report about a talk; the talk or the speaker's own text is the source.",
+  "linked": "",
+  "class_override": "coverage"
+ },
+ "https://blog.citp.princeton.edu/?p=18620": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Arvind Narayanan and Melanie Mitchell, A Guide to Cutting Through AI Hype (CITP blog, Apr 2, 2025; edited event transcript)",
+  "note": "Host-published transcript (stream 3).",
+  "linked": "Narayanan: same person as C1 and C7, so half of it is an existing voice"
+ },
+ "https://cse.buffalo.edu/~rapaport/Papers/llmtt2.pdf": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "William J. Rapaport (University at Buffalo), Has AI Succeeded? LLMs and the Turing Test (Oct 24, 2026)",
+  "note": "An academic essay on the author's own page, PDF (rule 5).",
+  "linked": ""
+ },
+ "https://faculty.ucr.edu/~eschwitz/SchwitzPapers/StrangeIntelligence-260204.htm": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Kendra Chilson and Eric Schwitzgebel (UC Riverside), AI as Strange Intelligence (Feb 4, 2026)",
+  "note": "A philosophy manuscript on the author's own page (HTML).",
+  "linked": ""
+ },
+ "https://pubmed.ncbi.nlm.nih.gov/41629664/": {
+  "questions": [],
+  "title": "PubMed record: Does AI already have human-level intelligence? The evidence is clear",
+  "note": "An abstract record; under draft rule 1 an abstract is not the source.",
+  "linked": "",
+  "class_override": "not_a_work"
+ },
+ "https://openaccess.city.ac.uk/id/eprint/38500/1/jintelligence-14-00249.pdf": {
+  "questions": [],
+  "title": "City, University of London repository PDF",
+  "note": "The repository's bot protection refused the fetch; not read, and not retried by another route.",
+  "linked": "",
+  "class_override": "not_read"
+ },
+ "https://internetsafetylabs.org/?p=4457": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Lisa LeVasseur (Internet Safety Labs), AI Agent, AI Spy: the Signal talk at 39C3 (Jan 14, 2026)",
+  "note": "A post about Signal's talk at the Chaos Communication Congress; the talk's own transcript would be the source for Signal's claims.",
+  "linked": ""
+ },
+ "https://apo.org.au/sites/default/files/resource-files/2026-06/apo-nid334841.pdf": {
+  "questions": [],
+  "title": "Analysis and Policy Observatory copy (PDF)",
+  "note": "A policy-document repository's copy; the issuer's own edition would be screened.",
+  "linked": "",
+  "class_override": "mirror"
+ },
+ "https://hai.stanford.edu/news/we-need-national-vision-ai?sf111147156=1": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Fei-Fei Li and John Etchemendy, We Need a National Vision for AI (Stanford HAI, Oct 22, 2019)",
+  "note": "Fails draft rule 4: published in 2019, before the window.",
+  "linked": ""
+ },
+ "https://siepr.stanford.edu/news/cutting-through-ai-noise": {
+  "questions": [],
+  "title": "SIEPR news report",
+  "note": "A news report about a talk or interview; the speaker's own text is the source.",
+  "linked": "",
+  "class_override": "coverage"
+ },
+ "https://hai.stanford.edu/news/fei-fei-li-says-understanding-how-world-works-next-step-ai": {
+  "questions": [],
+  "title": "Stanford HAI news report",
+  "note": "A news report about a talk or interview; the speaker's own text is the source.",
+  "linked": "",
+  "class_override": "coverage"
+ },
+ "https://engineering.stanford.edu/news/future-innovation-economy": {
+  "questions": [],
+  "title": "Stanford Engineering news report",
+  "note": "A news report about a talk or interview; the speaker's own text is the source.",
+  "linked": "",
+  "class_override": "coverage"
+ },
+ "https://setr.stanford.edu/technology/artificial-intelligence/2023": {
+  "questions": [
+   1,
+   2,
+   3
+  ],
+  "title": "Stanford Emerging Technology Review 2023, Artificial Intelligence chapter (Fei-Fei Li listed)",
+  "note": "The 2023 edition; a later edition would be screened instead.",
+  "linked": ""
+ },
+ "https://harmoniousdiscourse.substack.com/p/the-compute-rebellion": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "The Compute Rebellion (The Structural Lens Substack, May 24, 2026)",
+  "note": "The author is not named on the post (rule 3 to check).",
+  "linked": ""
+ },
+ "https://technology-networks-sciences.hastac.hcommons.org/?p=733": {
+  "questions": [
+   2,
+   3,
+   4
+  ],
+  "title": "Review of Chapter 7 of Kate Crawford's Atlas of AI (HASTAC, c. 2024)",
+  "note": "A book review by an unnamed doctoral student (rule 3 fails as shown).",
+  "linked": ""
+ },
+ "https://arxiv.org/html/2604.16106v1": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Janet Vertesi, danah boyd, Alex Taylor and Benjamin Shestakofsky, Reckoning with the Political Economy of AI (arXiv, Apr 17, 2026)",
+  "note": "A position paper (stream 2).",
+  "linked": ""
+ },
+ "https://ainowinstitute.org/publications/research/executive-summary-artificial-power": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "AI Now Institute, Artificial Power: executive summary (Jun 3, 2025)",
+  "note": "The institute's own site; its zero-trust policy agenda counts as Q3.",
+  "linked": ""
+ },
+ "https://zenodo.org/records/19457404": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Dan McQuillan (Goldsmiths), AI, Decomputing and the Interregnum (Zenodo, v2 Apr 7, 2026)",
+  "note": "A preprint (stream 2).",
+  "linked": ""
+ },
+ "https://theprint.in/opinion/between-political-lines/ai-will-replace-jobs-yes-but-indias-bigger-failure-will-be-to-miss-the-empowerment-wave/3049575/": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Ashutosh Varshney (Brown University), AI will replace jobs, yes, but India's bigger failure... (ThePrint, Sep 22, 2026)",
+  "note": "US-based; newspaper column.",
+  "linked": ""
+ },
+ "https://www.theindiaforum.in/society/artificial-intelligence-and-indias-industrial-strategy": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Chiranjib Sen (BML Munjal University, Gurugram), AI and India's Industrial Strategy (The India Forum, Apr 29, 2026)",
+  "note": "Online magazine.",
+  "linked": ""
+ },
+ "https://thebulletin.org/2026/12/latin-america-must-claim-its-place-in-the-ai-race/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Alejandro Toro (Colombian House of Representatives), Latin America must claim its place in the AI race (Bulletin of the Atomic Scientists, Dec 17, 2026)",
+  "note": "Magazine guest piece; faults Anthropic's risk-report reasoning, so an Anthropic conflict note would apply.",
+  "linked": ""
+ },
+ "https://thebulletin.org/2026/06/agis-eta-delayed-again-due-to-technical-difficulties/": {
+  "questions": [
+   1,
+   2,
+   4
+  ],
+  "title": "Sara Goudarzi (Bulletin editor), AGI's ETA: Delayed (again) due to technical difficulties (Jun 8, 2026)",
+  "note": "Written by the magazine's own editor; the publisher's bio says her.",
+  "linked": ""
+ },
+ "https://paper.people.com.cn/rmlt/pc/content/202602/06/content_30145679.html": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Ren Xianliang (Secretary-General, World Internet Conference), Building a Global AI Security and Governance System (People's Tribune, Feb 6, 2026, Chinese)",
+  "note": "State-media magazine; Q2 only as a normative aim. No official English version.",
+  "linked": ""
+ },
+ "https://www.news.cn/globe/20260804/359a956786b242b88523cb51a2d2f2b4/c.html": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Li Yan (CICIR), Addressing the Challenges of Global AI Governance (Globe magazine via Xinhua, Aug 4, 2026, Chinese)",
+  "note": "State-media magazine; no official English version.",
+  "linked": ""
+ },
+ "https://www.aljazeera.net/blogs/2026/8/4/الذكاء-الاصطناعي-يعيد-تشكيل-الإنسان": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Alaa Eddine Hamidi (University of Kairouan, Tunisia), AI reshapes humans, not just jobs (Al Jazeera Blogs, Aug 4, 2026, Arabic)",
+  "note": "A news site's guest blog.",
+  "linked": ""
+ },
+ "https://www.cronica.com.mx/opinion/2026/09/15/la-segunda-especie-inteligente/": {
+  "questions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "title": "Jorge Gaviño Ambriz, La segunda especie inteligente (La Crónica de Hoy, Sep 15, 2026, Spanish)",
+  "note": "Newspaper column.",
+  "linked": ""
+ },
+ "https://www.newsday.co.zw/southerneye/opinion-analysis/article/200058577/artificial-intelligence-must-be-africas-development-partner-not-its-dependency": {
+  "questions": [],
+  "title": "NewsDay Staff, AI must be Africa's development partner (Jul 22, 2026)",
+  "note": "Paywalled and unsigned; not tagged.",
+  "linked": ""
+ },
+ "https://www.semafor.com/article/10/09/2026/ais-uncertain-opportunity-for-africa": {
+  "questions": [
+   1,
+   2,
+   3
+  ],
+  "title": "Yinka Adegoke (Semafor Africa editor), AI's uncertain opportunity for Africa (Oct 9, 2026)",
+  "note": "A news site's signed view by its own editor.",
+  "linked": ""
+ },
+ "https://diplomatique.org.br/inteligencia-artificial-poder-epistemico-e-o-dividendo-civilizacional/": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Igor Freitas Elawar, Inteligência Artificial: poder epistêmico e o dividendo civilizacional (Le Monde Diplomatique Brasil, Oct 1, 2026, Portuguese)",
+  "note": "Magazine.",
+  "linked": ""
+ },
+ "https://yalereview.org/article/melanie-mitchell-jagged-intelligence": {
+  "questions": [
+   1,
+   3,
+   4
+  ],
+  "title": "Melanie Mitchell (Santa Fe Institute), Jagged Intelligence (Yale Review, Jun 8, 2026)",
+  "note": "Magazine. Her own newsletter has a Jun 9, 2026 post on the same subject, which would be the stream-1 edition to screen.",
+  "linked": ""
+ }
+}

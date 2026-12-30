@@ -1262,5 +1262,225 @@
     "evidence_offered": "none"
    }
   ]
+ },
+ {
+  "id": "A7",
+  "author": "Mark Zuckerberg",
+  "title": "Personal Superintelligence (letter on Meta's site)",
+  "date": "2025-07-30",
+  "url": "https://www.meta.com/superintelligence/",
+  "type": "blog",
+  "viewpoint": "Meta CEO; superintelligence is in sight and should be personal, put in each person's hands rather than directed centrally to automate work",
+  "why_picked": "Stream 1 (author's own site): a lab leader whose company releases open-weight models and whose vision is not in the corpus. Group A had the most room (6 of up to 8). Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md), which the author has not yet signed; to be rechecked against them once signed. Added Dec 23, 2026 on the author's instruction ('Collect now, marked').",
+  "text_status": "full (letter of about 600 words on meta.com, dated July 30, 2025 and signed 'Mark', read in the browser Dec 23, 2026).",
+  "added_in": "2026-12-23 batch 2 (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed)",
+  "stream": "stream 1: author's own site",
+  "claims": [
+   {
+    "cid": "A7-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Meta's AI systems have begun to show glimpses of improving themselves; the improvement is slow but undeniable, and developing superintelligence is now in sight.",
+    "confidence": "'undeniable'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Meta's own systems over the past few months (no detail given)."
+   },
+   {
+    "cid": "A7-02",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "In the coming years AI will improve all existing systems and enable discoveries not imaginable today; what superintelligence is directed toward is an open question.",
+    "confidence": "'It seems clear'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A7-03",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI's most meaningful effect on people's lives will likely come less from abundance than from everyone having a personal superintelligence that helps them reach their own goals.",
+    "confidence": "'will likely'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A7-04",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Superintelligence should be brought to everyone and put in people's hands to direct toward what they value, which is Meta's stated vision.",
+    "confidence": "stated as Meta's vision",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Historical argument that technology freed people from subsistence to pursue their own aims."
+   },
+   {
+    "cid": "A7-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Others in the industry wrongly believe superintelligence should be directed centrally toward automating all valuable work, leaving humanity to live on a dole of its output.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "unnamed 'others in the industry'",
+    "evidence_offered": "Progress has come from people pursuing their own aspirations."
+   },
+   {
+    "cid": "A7-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "If trends continue, people will spend less time in productivity software and more creating and connecting, and personal devices such as glasses that see and hear what the user does will become the primary computing devices.",
+    "confidence": "'If trends continue'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A7-07",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The benefits of superintelligence should be shared as broadly as possible, but its novel safety risks call for rigor and care about what to open-source.",
+    "confidence": "hedged ('That said')",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A7-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The rest of this decade is likely the decisive period for whether superintelligence becomes a tool for personal empowerment or a force for replacing large parts of society.",
+    "confidence": "'seems likely'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
+ },
+ {
+  "id": "A8",
+  "author": "Ilya Sutskever (interviewed by Dwarkesh Patel)",
+  "title": "Ilya Sutskever – We're moving from the age of scaling to the age of research (Dwarkesh Podcast transcript)",
+  "date": "2025-11-25",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+  "type": "interview transcript",
+  "viewpoint": "SSI co-founder and former OpenAI chief scientist; scaling has run its course and generalization is the core unsolved problem; superintelligence should care for sentient life",
+  "why_picked": "Stream 3 (host-published transcripts): a builder's view that scaling is over, which no lab leader in the corpus states. Only Sutskever's own turns are used. Former OpenAI co-founder and board member, registered as a link to A3, D3 and D7 (tier 3, provenance/linked_voices.csv L19). Picked by Claude under the draft selection rules (SOURCE-SELECTION.proposed.md), which the author has not yet signed; to be rechecked against them once signed. Added Dec 23, 2026 on the author's instruction ('Collect now, marked').",
+  "text_status": "partial (transcript published by the host on the podcast's own site with the episode, Nov 25, 2025; the host says the transcript is reworded to read like an essay; read in the browser Dec 23, 2026 by searching the page's text; claims taken only from Sutskever's turns).",
+  "added_in": "2026-12-23 batch 2 (fresh run against phase1-baseline-2026-12-22; picked under draft selection rules not yet signed)",
+  "stream": "stream 3: host-published transcript",
+  "claims": [
+   {
+    "cid": "A8-01",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Models do very well on hard evaluations, yet their economic impact lags dramatically behind, and they still make basic mistakes such as reintroducing a bug they just fixed.",
+    "confidence": "'very confusing'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Example of a coding model alternating between two bugs."
+   },
+   {
+    "cid": "A8-02",
+    "q": 1,
+    "kind": "descriptive",
+    "claim": "Today's models generalize dramatically worse than people do, which he calls the most fundamental problem.",
+    "confidence": "'super obvious'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Humans learn more deeply from far less data than pre-training uses."
+   },
+   {
+    "cid": "A8-03",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "AI companies inadvertently design reinforcement-learning training around the evaluations they want to look good on, which, with weak generalization, may explain the gap between evaluation scores and real-world performance.",
+    "confidence": "'I think that is something that happens'",
+    "prediction": null,
+    "target": "frontier AI companies' RL training practices",
+    "evidence_offered": "What he hears about companies' teams producing RL environments."
+   },
+   {
+    "cid": "A8-04",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "The age of scaling (roughly 2020 to 2025) is ending: a hundredfold increase in scale would not transform everything, so the field is back in an age of research, now with big computers.",
+    "confidence": "'I don't think that's true'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Pre-training data is finite; compute is already very large."
+   },
+   {
+    "cid": "A8-05",
+    "q": 4,
+    "kind": "criticism",
+    "claim": "Scaling sucked the air out of the room: everyone did the same thing, until there are more AI companies than ideas.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": "the AI industry during the scaling era",
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A8-06",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "AI will diffuse through the economy under very strong economic forces, and its impact will be felt very strongly, even though big investment figures feel abstract today.",
+    "confidence": "'I think'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A8-07",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "A system that can learn as well as a human, and as a result become superhuman, will arrive in about 5 to 20 years.",
+    "confidence": "a range ('I think like')",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Answer to the host's question about his forecast for such a system."
+   },
+   {
+    "cid": "A8-08",
+    "q": 2,
+    "kind": "forecast",
+    "claim": "As AI becomes more powerful, fierce competitors will start collaborating on AI safety, and governments and the public will increasingly want to do something.",
+    "confidence": "'This is a prediction'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Early collaboration between two labs; his own earlier talk."
+   },
+   {
+    "cid": "A8-09",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "The goal should be AI robustly aligned to care about sentient life, which may be easier to build than AI that cares about humans alone because the AI will itself be sentient.",
+    "confidence": "'there is a case to be made'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "Analogy to mirror neurons and human empathy for animals."
+   },
+   {
+    "cid": "A8-10",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "It would be materially helpful to cap the power of the most powerful superintelligence, though he does not know how.",
+    "confidence": "'I’m not sure'",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   },
+   {
+    "cid": "A8-11",
+    "q": 3,
+    "kind": "proposal",
+    "claim": "Even a lab aiming straight for superintelligence should release it gradually; gradualism belongs in any plan.",
+    "confidence": "firm",
+    "prediction": null,
+    "target": null,
+    "evidence_offered": "none"
+   }
+  ]
  }
 ]

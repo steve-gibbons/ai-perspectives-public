@@ -1,0 +1,17 @@
+id: TR-POLITICAL-SPREAD-001
+type: transformation-record
+status: candidate
+title: "Political and AI-policy spread of the commentator sources"
+transformation: "Written by Claude on Dec 23, 2026 on the author's question ('Is there enough diversity across the political spectrum where known or inferrable?'). AI-policy positions cite counted claims only; left or right only where stated or inferred from the source's own claims; candidates named, none collected. Status candidate until a person checks it."
+inputs:
+  - "extractions/A.json sha256:5db1a13f8fedd278f3df0e281b21cc368077474410b510ce47ef3cb6f4bc0a7d"
+  - "extractions/B.json sha256:7c8eccd147d437fdab88a01d7cc96f2f3230718b2b95bfe63dc5e8a8687c3820"
+  - "extractions/C.json sha256:0474515e265237db5ece9061ab56dd2b6a44f875094175093518217b0522d481"
+  - "extractions/D.json sha256:9df3453332ec1b73716ebebd84c51f4fc2b5a891c042a3e3d7d4ff2ba3fe146b"
+  - "extractions/E.json sha256:ce7d0a3f6744c4cde294e3af6f469d0ec632e9482a7b7c84e8cb08c66c2811d2"
+  - "provenance/claim_status.json sha256:c3db04da9f96d88612544406d4fc40597025f43b811d53495c00bc92e46e319f"
+outputs:
+  - "results/POLITICAL_SPREAD.md sha256:807d6f954b28306cb7cc1dc91cadaba8d402b6d046b9a6dec1100869b2bbb90f"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py
