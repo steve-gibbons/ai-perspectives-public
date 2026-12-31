@@ -42,6 +42,7 @@ records:
   - records/TR-CLUSTERING-001.yaml
   - records/TR-CONTESTED-AUDIT-001.yaml
   - records/TR-DEMOGRAPHIC-SPREAD-001.yaml
+  - records/TR-DIGEST-001.yaml
   - records/TR-ENTAILMENT-001.yaml
   - records/TR-EXTRACTION-001.yaml
   - records/TR-JOB-BOARD-001.yaml

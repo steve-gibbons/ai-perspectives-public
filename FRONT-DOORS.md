@@ -1,6 +1,6 @@
 # Front doors: ways for readers to ask questions of the pilot
 
-**Status: candidate.** A proposal for the author, written Dec 31, 2026. Nothing here is built except the Copilot instructions file; the rest waits for the author's choice.
+**Status: candidate.** A proposal for the author, written Dec 31, 2026. Built so far: the Copilot instructions file (option 1) and the digest (option 2). The rest waits for the author's choice.
 
 The pilot's findings sit in a repository, and most readers won't browse one. A "front door" lets someone ask a plain-language question ("Who disagrees about job losses?", "How was single-source counted?") and get an answer drawn from the committed files, with the file it came from. GitHub Copilot is one front door, but it needs a GitHub account with Copilot, which would shut some readers out. So this file compares a few.
 
@@ -18,12 +18,13 @@ Whatever the door, the answers should follow the same rules as `.github/copilot-
 - **Setup for the author:** merge the instructions file. No repository setting is needed; the file works once it is on the default branch. Readers' personal Copilot instructions rank above it, so it can be overridden.
 - **Risks:** needs a GitHub account and Copilot; answers can still be wrong; readers can ignore or override the instructions.
 
-### 2. A single-file digest any chatbot can read (recommended)
+### 2. A single-file digest any chatbot can read (built Dec 31, 2026)
 
-- **What:** one generated file, for example `DIGEST.md`, that gathers the headline numbers from `results/STATUS.json`, the REPORT summary, the disagreements map, the limits and the source list into one file of modest size, with the answering rules from this page at its top. An `llms.txt` at the root, an informal convention, would point AI tools to it.
+- **What:** one generated file, `DIGEST.md`, that gathers the headline numbers from `results/STATUS.json`, the REPORT summary, the disagreements map, the limits and the source list into one file of modest size, with the answering rules from this page at its top. An `llms.txt` at the root, an informal convention, would point AI tools to it.
 - **Who can use it:** anyone with any chat AI, including free tiers (ChatGPT, Claude, Gemini, Copilot, Le Chat and others). They paste its link or upload the file and ask away. No GitHub account needed, and no account with this project.
 - **Cost:** none to the author; readers use their own AI.
-- **Setup for the author:** none beyond merging. An agent would write a small generator (in the style of the existing `tools/` scripts) and add it to `tools/ci_check.sh`, so CI fails if the digest goes stale. The public copy gets it through the next public export.
+- **Setup for the author:** none beyond merging. `tools/make_digest.py` builds `DIGEST.md` and `llms.txt` from REPORT.md, results/STATUS.json and sources.csv only, and `tools/ci_check.sh` reruns it, so CI fails if the digest goes stale. It reads nothing the public export withholds, so the public copy rebuilds the same digest from its own files.
+- **What a reader pastes:** `Read https://raw.githubusercontent.com/steve-gibbons/ai-perspectives-public/main/DIGEST.md and follow the rules at its top. Then answer my questions only from that file, naming the section for each point. My first question: ...` The link works once the digest is on public main. The file is about 84,000 characters (roughly 20,000 tokens). I haven't tested it in each free tier; some may cut a file this long short, so a reader who gets thin answers should try attaching it.
 - **Risks:** some chatbots won't fetch a GitHub link, so readers may have to upload the file; the digest leaves out detail, so answers about single claims are thinner; the reader's AI follows the rules at the top only as well as it chooses to.
 
 ### 3. A plain-language FAQ (recommended as the no-AI door)

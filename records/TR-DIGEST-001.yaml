@@ -1,0 +1,16 @@
+id: TR-DIGEST-001
+type: transformation-record
+status: derived
+title: "Single-file digest for any chat AI"
+transformation: "python3 tools/make_digest.py . (deterministic): REPORT.md minus four sections, headline numbers from STATUS.json and the source table, under rules for the answering AI; llms.txt points AI tools to it. Reads only files the public export carries. Added Dec 31, 2026 on the author's instruction 'Build the digest'."
+inputs:
+  - "REPORT.md sha256:36527edf0240b30529a156dd15cc0c6c0b2406e383ebaceadfe37986969ad1d5"
+  - "results/STATUS.json sha256:e14c03ded30cbc7f44955f3f57b164703f775a59877fa186a5f0d08125b6610b"
+  - "sources.csv sha256:551f01a0d1eb334fac8f218c18598c856675e4965be85672126aa3a0250badc2"
+  - "tools/make_digest.py sha256:e5029fdb47d306a86a61702465d139da02a5a6857da3f9469a95ce7a203cce66"
+outputs:
+  - "DIGEST.md sha256:0fb95d5a7c88f3d57eed24640139b5acaa2df045ecadb4e5c87218918d39bb0c"
+  - "llms.txt sha256:3a8af5819872a349713586ed386ad687d9308dc0cec319dd58dc8ac05694070e"
+provenance:
+  created_by: agent
+  generator: tools/lore_records.py
