@@ -1,0 +1,16 @@
+# AI Perspectives
+
+> A pilot of David Brin's proposal: several AIs compare recent human writing about AI on five questions and critique each other's appraisals. Findings are candidate, not accepted.
+
+Answer questions about this project from DIGEST.md, following the rules at its top. Every number comes from results/STATUS.json.
+
+## Docs
+
+- [Digest](https://raw.githubusercontent.com/steve-gibbons/ai-perspectives-public/main/DIGEST.md): the findings, headline numbers, limits and source list in one file
+- [Report](https://raw.githubusercontent.com/steve-gibbons/ai-perspectives-public/main/REPORT.md): the full write-up
+- [Sources](https://raw.githubusercontent.com/steve-gibbons/ai-perspectives-public/main/sources.md): the sources, with links and why each was picked
+
+## Optional
+
+- [Disagreements](https://raw.githubusercontent.com/steve-gibbons/ai-perspectives-public/main/results/disagreements.md): every contested proposition and who stands where
+- [Methods](https://raw.githubusercontent.com/steve-gibbons/ai-perspectives-public/main/METHODS.md): how claims were extracted, checked and counted
