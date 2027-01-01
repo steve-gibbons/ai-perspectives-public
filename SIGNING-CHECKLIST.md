@@ -1,5 +1,7 @@
 # Signing checklist (for the author)
 
+> **PQC transition notice (2027-01-01):** This checklist currently uses the inherited Ed25519 signing path. NIST marked Ed25519 deprecated on 2026-12-30 and recommends migration now; it is scheduled to become disallowed for new signatures after 2027-12-31. Treat the steps below as a temporary legacy transition procedure, preserve existing signatures for historical verification, and review [PQC-TRANSITION-NOTE.md](PQC-TRANSITION-NOTE.md). No replacement signer or trust profile has been selected or approved here.
+
 Prepared by Claude on December 23, 2026, at the author's request ("Alright. Let's do it"). Signing is the author's act alone: no agent writes `status: accepted`, adds a signature reference or uses the preseed flag. This file only says what to do and in what order.
 
 You need the machine that holds your LORE signing key (active subkey `69FADB148F4DCAC85FD59E183E5A2E38850E0C22`, listed as `root` in REGISTRIES/trusted-signers.txt) and a clone of this private repository.
