@@ -30,6 +30,12 @@ RFC 9980's composite ML-DSA+EdDSA OpenPGP signature is a **hybrid** profile: it 
 
 The repository's current checklist does not select either option. Follow the LORE transition work and await an explicit owner-approved profile before changing the signing procedure.
 
+## Sources
+
+- NIST, [Cryptographic Algorithm Transitions](https://csrc.nist.gov/Projects/crypto-transitions), last updated 2026-12-30.
+- NIST, [FIPS 204 — ML-DSA](https://csrc.nist.gov/pubs/fips/204/final) and [FIPS 205 — SLH-DSA](https://csrc.nist.gov/pubs/fips/205/final).
+- IETF, [RFC 9980 — Post-Quantum Cryptography in OpenPGP](https://www.rfc-editor.org/rfc/rfc9980.html).
+
 ## Scope and checks
 
 This note is documentation only. It does not change any accepted decision, key, signature, trusted-signer entry, LORE submodule pointer, corpus record, or release. No cryptographic operation or pipeline regeneration was performed.
